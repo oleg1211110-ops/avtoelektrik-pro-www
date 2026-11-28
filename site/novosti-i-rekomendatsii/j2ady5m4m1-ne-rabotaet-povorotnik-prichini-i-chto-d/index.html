@@ -21,6 +21,7 @@
 :root{--bg:#111315;--panel:#1b1e21;--panel2:#23272b;--acc:#FFA500;--acc2:#ffb733;--tx:#f2f2f2;--mut:#9aa0a6;--ln:#2a2e33;--ok:#25D366;--grad1:#1e2226;--grad2:#17191c;--heroA:#15181b;--heroB:#111315;--barbg:rgba(17,19,21,.86);--mbarbg:rgba(20,22,25,.96);--tx2:#d8dbdf;--prose:#e6e8ea;--mapln1:#1b1e21;--mapln2:#191c1f;--maproad:rgba(255,255,255,.075);--maproad2:rgba(255,255,255,.035);--mapaccent:rgba(255,165,0,.16)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip;color-scheme:dark}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--acc);color:#111;padding:10px 16px;z-index:200;border-radius:0 0 8px 0;font-weight:700}.skip:focus{left:0}
 /* Якоря (#faq, #otzyvy, #rayony…) не прячутся под липкой шапкой */
 section[id],[id]{scroll-margin-top:72px}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -444,6 +445,7 @@ html.splash-seen #aep-splash{display:none}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Не работает поворотник — причины и что делать", "datePublished": "2026-03-20", "dateModified": "2026-10-19", "author": {"@type": "Person", "name": "Олег Дмитриев"}, "publisher": {"@type": "Organization", "name": "Автоэлектрик Олег", "logo": {"@type": "ImageObject", "url": "https://avtoelektrik-pro.kz/assets/icon-512.png"}}, "image": ["https://avtoelektrik-pro.kz/assets/img/62b7ffb26ddd68f80377.png"], "mainEntityOfPage": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/j2ady5m4m1-ne-rabotaet-povorotnik-prichini-i-chto-d"}</script>
 </head>
 <body>
+<a class="skip" href="#content">К содержимому</a>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KRSH9VKK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <noscript><div><img src="https://mc.yandex.ru/watch/108500613" style="position:absolute;left:-9999px" alt="" /></div></noscript>
 <div id="aep-splash" role="status" aria-label="Запуск диагностики">
@@ -510,6 +512,7 @@ html.splash-seen #aep-splash{display:none}
     <a class="call" href="tel:+77011211110">📞 +7 701 121 11 10</a>
   </div>
 </header>
+<main id="content">
 
 <div class="wrap crumbs"><a href="/">Главная</a> › <a href="/novosti-i-rekomendatsii">101 ошибка</a> › Не работает поворотник — причины и что делать</div>
 <section class="sec" style="border-top:0;padding-top:22px">
@@ -697,6 +700,7 @@ html.splash-seen #aep-splash{display:none}
     </div>
   </div>
 </section>
+</main>
 <footer>
   <div class="wrap">
     <div class="foot-official" role="note">
