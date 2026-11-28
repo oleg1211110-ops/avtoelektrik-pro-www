@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -660,7 +663,7 @@ html.splash-seen #aep-splash{display:none}
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/u4fcd24311-daf-95-zagorelsya-check-engine-s-viezdom" data-cat="diagnostika-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/682e9da68d226c40b0a2.webp"><img width="1200" height="675" src="/assets/img/682e9da68d226c40b0a2.jpg" alt="DAF 95 загорелся Check Engine — с выездом" loading="lazy" decoding="async"></picture><div class="b"><div class="t">DAF 95 загорелся Check Engine — с выездом</div><div class="d">📅 2026-10-02</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/irtgf4znz1-diagnostika-foton-chyornii-dim-i-poterya" data-cat="diagnostika-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/4aedce7f04daaa28d7b7.webp"><img width="1200" height="1482" src="/assets/img/4aedce7f04daaa28d7b7.jpg" alt="Диагностика Foton — чёрный дым и потеря тяги |" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Диагностика Foton — чёрный дым и потеря тяги |</div><div class="d">📅 2026-09-29</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/uj4mjta8d1-kompyuternaya-diagnostika-katerov-lodok" data-cat="diagnostika-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/96f97e6f1a3dc0b6cbec.webp"><img width="1200" height="675" src="/assets/img/96f97e6f1a3dc0b6cbec.jpg" alt="Компьютерная диагностика катеров, лодок и гидроциклов" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Компьютерная диагностика катеров, лодок и гидроциклов</div><div class="d">📅 2026-09-22</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/x4alpx7521-ekskavator-dvigatel-cummins-chyornii-dim" data-cat="diagnostika-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/49b0cbd5ae7138e38376.webp"><img width="960" height="1280" src="/assets/img/49b0cbd5ae7138e38376.jpg" alt="Экскаватор двигатель Cummins — чёрный дым: компьютерная диагностика с выездом" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Экскаватор двигатель Cummins — чёрный дым: компьютерная диагностика с выездом</div><div class="d">📅 2026-09-21</div></div></a></div></div></section>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/x4alpx7521-ekskavator-dvigatel-cummins-chyornii-dim" data-cat="diagnostika-gruzovyh"><img width="960" height="1280" src="/assets/img/49b0cbd5ae7138e38376.jpg" alt="Экскаватор двигатель Cummins — чёрный дым: компьютерная диагностика с выездом" loading="lazy" decoding="async"><div class="b"><div class="t">Экскаватор двигатель Cummins — чёрный дым: компьютерная диагностика с выездом</div><div class="d">📅 2026-09-21</div></div></a></div></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Контакты</span><h2>Контакты Олега</h2></div>
@@ -687,7 +690,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

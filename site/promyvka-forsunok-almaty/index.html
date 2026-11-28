@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -685,13 +688,13 @@ html.splash-seen #aep-splash{display:none}
 <p>📞 <strong><a href="tel:+77076780414">+7(707)67-80-414</a></strong><br>💬 <strong><a href="https://wa.me/+77076780414">Написать в WhatsApp</a></strong></p>
 
 <figure class="wp-block-gallery has-nested-images columns-default is-cropped">
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/3b5ca26aa2c0725e8c3b.webp"><img width="1200" height="1600" loading="lazy" decoding="async" src="/assets/img/3b5ca26aa2c0725e8c3b.jpg" alt="Запись на промывку форсунок"/></picture></figure>
+<figure class="wp-block-image size-large"><img width="1200" height="1600" loading="lazy" decoding="async" src="/assets/img/3b5ca26aa2c0725e8c3b.jpg" alt="Запись на промывку форсунок"/></figure>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/74a3225213cb402772b5.webp"><img width="1200" height="1600" loading="lazy" decoding="async" src="/assets/img/74a3225213cb402772b5.jpg" alt="Как понять, что форсунки пора чистить"/></picture></figure>
+<figure class="wp-block-image size-large"><img width="1200" height="1600" loading="lazy" decoding="async" src="/assets/img/74a3225213cb402772b5.jpg" alt="Как понять, что форсунки пора чистить"/></figure>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/2dae89809fa8abd41ea4.webp"><img width="702" height="1600" loading="lazy" decoding="async" src="/assets/img/2dae89809fa8abd41ea4.jpg" alt="Можно ли промыть форсунки без снятия"/></picture></figure>
+<figure class="wp-block-image size-large"><img width="702" height="1600" loading="lazy" decoding="async" src="/assets/img/2dae89809fa8abd41ea4.jpg" alt="Можно ли промыть форсунки без снятия"/></figure>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/65b77387fdd0fa8bdc90.webp"><img width="702" height="1600" loading="lazy" decoding="async" src="/assets/img/65b77387fdd0fa8bdc90.jpg" alt="Сколько времени занимает чистка"/></picture></figure>
+<figure class="wp-block-image size-large"><img width="702" height="1600" loading="lazy" decoding="async" src="/assets/img/65b77387fdd0fa8bdc90.jpg" alt="Сколько времени занимает чистка"/></figure>
 </figure>
 
 <h2 class="wp-block-heading">Чистка форсунок наша работа</h2>
@@ -854,7 +857,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -599,7 +602,7 @@ html.splash-seen #aep-splash{display:none}
 <p>Если проверки выше прошли, а расход всё равно высокий; если коррекции устойчиво уходят в минус (мотор компенсирует что-то богатое); если нужен замер давления топлива, слив форсунок по обратке, дымогенератор для поиска подсоса или проверка компрессии — это уже оборудование и опыт. Опишите, что уже делали по машине и что показал сканер — так диагностика пойдёт быстрее.</p>
 
 <h2>Цены</h2>
-<p>Компьютерная диагностика на сервисе — от 10 000 ₸. Выезд автоэлектрика с диагностикой по Алматы — от 10 000 ₸. Точную цену называю до начала работ, консультация по телефону — бесплатно.</p>
+<p>Компьютерная диагностика на сервисе — от 10 000 ₸. Выезд автоэлектрика с диагностикой по Алматы — от 15 000 ₸. Точную цену называю до начала работ, консультация по телефону — бесплатно.</p>
 
 <h2>Живые примеры из практики</h2>
 <ul>
@@ -778,7 +781,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

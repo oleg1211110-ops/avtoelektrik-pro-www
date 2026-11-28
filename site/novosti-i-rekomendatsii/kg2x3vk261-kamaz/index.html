@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -634,8 +637,8 @@ html.splash-seen #aep-splash{display:none}
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/lmxcxhr4n1-scania" data-cat="proshivka-adblue"><picture><source type="image/webp" srcset="/assets/img/81127d59e9000a9dbbc9.webp"><img width="1200" height="800" src="/assets/img/81127d59e9000a9dbbc9.jpg" alt="Scania" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Scania</div><div class="d">📅 2026-10-06</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/n23s33tbc1-spetstehnika" data-cat="proshivka-adblue"><picture><source type="image/webp" srcset="/assets/img/be76f60ebb5906a4a7ff.webp"><img width="960" height="1280" src="/assets/img/be76f60ebb5906a4a7ff.jpg" alt="Спецтехника" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Спецтехника</div><div class="d">📅 2026-06-12</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/o0out2plo1-selhoztehnika" data-cat="proshivka-adblue"><picture><source type="image/webp" srcset="/assets/img/2138f8b4ae158a6445a2.webp"><img width="183" height="275" src="/assets/img/2138f8b4ae158a6445a2.jpg" alt="Сельхозтехника" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Сельхозтехника</div><div class="d">📅 2026-06-12</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/n23s33tbc1-spetstehnika" data-cat="proshivka-adblue"><img width="960" height="1280" src="/assets/img/be76f60ebb5906a4a7ff.jpg" alt="Спецтехника" loading="lazy" decoding="async"><div class="b"><div class="t">Спецтехника</div><div class="d">📅 2026-06-12</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/o0out2plo1-selhoztehnika" data-cat="proshivka-adblue"><img width="183" height="275" src="/assets/img/2138f8b4ae158a6445a2.jpg" alt="Сельхозтехника" loading="lazy" decoding="async"><div class="b"><div class="t">Сельхозтехника</div><div class="d">📅 2026-06-12</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/nphx0rldl1-gruzovie" data-cat="proshivka-adblue"><picture><source type="image/webp" srcset="/assets/img/1cbdb560089c87169012.webp"><img width="1200" height="800" src="/assets/img/1cbdb560089c87169012.jpg" alt="Грузовые" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Грузовые</div><div class="d">📅 2026-06-12</div></div></a></div></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
@@ -663,7 +666,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

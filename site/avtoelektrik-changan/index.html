@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -738,7 +741,7 @@ html.splash-seen #aep-splash{display:none}
 <section class="sec">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Разборы</span><h2>Случаи по Changan</h2></div>
-    <div class="hscroll" role="list" aria-label="Статьи по марке"><a class="post-card reveal" href="/novosti-i-rekomendatsii/05bmgk2aa1-changan-2025-glohnet-i-plavayut-oboroti" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/874e09503a5d190447c3.webp"><img width="1280" height="720" src="/assets/img/874e09503a5d190447c3.jpg" alt="Changan 2025 глохнет и плавают обороты работа на выезд" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Changan 2025 глохнет и плавают обороты работа на выезд</div><div class="d">📅 2026-09-18</div></div></a>
+    <div class="hscroll" role="list" aria-label="Статьи по марке"><a class="post-card reveal" href="/novosti-i-rekomendatsii/05bmgk2aa1-changan-2025-glohnet-i-plavayut-oboroti" data-cat="101-oshibka"><img width="1280" height="720" src="/assets/img/874e09503a5d190447c3.jpg" alt="Changan 2025 глохнет и плавают обороты работа на выезд" loading="lazy" decoding="async"><div class="b"><div class="t">Changan 2025 глохнет и плавают обороты работа на выезд</div><div class="d">📅 2026-09-18</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/lnb7fg7n11-changan-cs55-plus-oshibka-p217700" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/efbc90caae3e7fd07bce.webp"><img width="1200" height="675" src="/assets/img/efbc90caae3e7fd07bce.jpg" alt="Changan CS55 PLUS — ошибка P217700," loading="lazy" decoding="async"></picture><div class="b"><div class="t">Changan CS55 PLUS — ошибка P217700,</div><div class="d">📅 2026-09-15</div></div></a></div>
   </div>
 </section>
@@ -829,7 +832,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -521,7 +524,7 @@ html.splash-seen #aep-splash{display:none}
     <article>
       <h1>Forland 2023 — аварийный режим, ошибка P246C</h1>
       <div class="meta"><span>📅 2026-08-06</span><span><a class="chip" href="/novosti-i-rekomendatsii?c=prozhig-sazhevogo-filtra">Прожиг сажевого фильтра</a></span></div>
-      <picture><source type="image/webp" srcset="/assets/img/1e4887aafc785163c354.webp"><img width="960" height="1280" class="cover reveal" src="/assets/img/1e4887aafc785163c354.jpg" alt="Forland 2023 — аварийный режим, ошибка P246C" loading="eager" decoding="async"></picture>
+      <img width="960" height="1280" class="cover reveal" src="/assets/img/1e4887aafc785163c354.jpg" alt="Forland 2023 — аварийный режим, ошибка P246C" loading="eager" decoding="async">
       <div class="prose"><h2 class="wp-block-heading"><span aria-hidden="true">🚛</span> Forland 2023 — аварийный режим, потеря мощности и забитый сажевый фильтр DPF</h2>
 
 <h3 class="wp-block-heading">Жалоба владельца</h3>
@@ -534,7 +537,7 @@ html.splash-seen #aep-splash{display:none}
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔍</span> Что показала компьютерная диагностика?</h2>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/cd736789b728f689d4dc.webp"><img width="1077" height="1600" loading="lazy" decoding="async" src="/assets/img/cd736789b728f689d4dc.jpg" alt="Что показала компьютерная диагностика — Forland 2023"/></picture></figure>
+<figure class="wp-block-image size-large"><img width="1077" height="1600" loading="lazy" decoding="async" src="/assets/img/cd736789b728f689d4dc.jpg" alt="Что показала компьютерная диагностика — Forland 2023"/></figure>
 
 <p>После подключения профессионального диагностического оборудования были считаны ошибки электронного блока управления.</p>
 
@@ -681,7 +684,7 @@ html.splash-seen #aep-splash{display:none}
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/2d1198yop1-mercedes-benz-vito-2019-oshibka-p13e400" data-cat="prozhig-sazhevogo-filtra"><picture><source type="image/webp" srcset="/assets/img/5fd467bb30816d65512f.webp"><img width="900" height="1600" src="/assets/img/5fd467bb30816d65512f.jpg" alt="Mercedes-Benz Vito 2019 — ошибка P13E400" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Mercedes-Benz Vito 2019 — ошибка P13E400</div><div class="d">📅 2026-08-06</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/zh5efy6zn1-volvo-fh-2015-oshibka-p24a100-prozhig" data-cat="prozhig-sazhevogo-filtra"><picture><source type="image/webp" srcset="/assets/img/4eef34db858808f4b6df.webp"><img width="1140" height="1599" src="/assets/img/4eef34db858808f4b6df.jpg" alt="Volvo FH 2015 — ошибка P24A100 прожиг" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Volvo FH 2015 — ошибка P24A100 прожиг</div><div class="d">📅 2026-08-06</div></div></a></div></div></section>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/zh5efy6zn1-volvo-fh-2015-oshibka-p24a100-prozhig" data-cat="prozhig-sazhevogo-filtra"><img width="1140" height="1599" src="/assets/img/4eef34db858808f4b6df.jpg" alt="Volvo FH 2015 — ошибка P24A100 прожиг" loading="lazy" decoding="async"><div class="b"><div class="t">Volvo FH 2015 — ошибка P24A100 прожиг</div><div class="d">📅 2026-08-06</div></div></a></div></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Контакты</span><h2>Контакты Олега</h2></div>
@@ -708,7 +711,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

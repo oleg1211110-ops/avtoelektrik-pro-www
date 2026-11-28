@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -582,19 +585,19 @@ html.splash-seen #aep-splash{display:none}
 
 <p>Check Engine, ошибки EVAP, запах бензина, повышенный расход, нестабильный холостой ход, трудный запуск, плавающие обороты, потеря мощности, плохие экотесты.</p>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/1aba7be91c5ffae9d80e.webp"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/1aba7be91c5ffae9d80e.jpg" alt=""/></picture></figure>
+<figure class="wp-block-image size-large"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/1aba7be91c5ffae9d80e.jpg" alt=""/></figure>
 
 <h3 class="wp-block-heading">Горит check engine</h3>
 
 <p>Загорание сигнала неисправности на панели приборов – один из наиболее очевидных симптомов.</p>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/ab0963334518341e9f99.webp"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/ab0963334518341e9f99.jpg" alt=""/></picture></figure>
+<figure class="wp-block-image size-large"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/ab0963334518341e9f99.jpg" alt=""/></figure>
 
 <h3 class="wp-block-heading">Ошибки по системе evap</h3>
 
 <p>Диагностические коды, указывающие на проблемы в систе вентиляции паров топлива.</p>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/c9a597741dae7675a311.webp"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/c9a597741dae7675a311.jpg" alt=""/></picture></figure>
+<figure class="wp-block-image size-large"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/c9a597741dae7675a311.jpg" alt=""/></figure>
 
 <h3 class="wp-block-heading">Запах бензина возле автомобиля</h3>
 
@@ -604,7 +607,7 @@ html.splash-seen #aep-splash{display:none}
 
 <p>В диагностику входит: компьютерное считывание ошибок, анализ текущих параметров, проверка клапанов EVAP, проверка питания, проверка массы, проверка предохранителей, проверка проводки, проверка исполнительных механизмов, проверка герметичности системы, поиск скрытых неисправностей.</p>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/c930935af2885acc48a3.webp"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/c930935af2885acc48a3.jpg" alt=""/></picture></figure>
+<figure class="wp-block-image size-large"><img width="768" height="512" loading="lazy" decoding="async" src="/assets/img/c930935af2885acc48a3.jpg" alt=""/></figure>
 
 <h2 class="wp-block-heading">О нас</h2>
 
@@ -853,7 +856,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -597,7 +600,7 @@ html.splash-seen #aep-splash{display:none}
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/7g2jyckv61-hyundai-accent-troit-dvigatel" data-cat="remont-avtoelektroniki"><picture><source type="image/webp" srcset="/assets/img/bf50edcfbd8c93887a76.webp"><img width="1200" height="675" src="/assets/img/bf50edcfbd8c93887a76.jpg" alt="Hyundai Accent — троит двигатель" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Hyundai Accent — троит двигатель</div><div class="d">📅 2026-09-26</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/zyxni7abl1-remont-nissan-juke-posle-moiki-dvigately" data-cat="remont-avtoelektroniki"><picture><source type="image/webp" srcset="/assets/img/129865e6d053ec559924.webp"><img width="1200" height="675" src="/assets/img/129865e6d053ec559924.jpg" alt="Ремонт Nissan Juke после мойки двигателя — восстановление платы" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт Nissan Juke после мойки двигателя — восстановление платы</div><div class="d">📅 2026-09-26</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/mv52rcxa51-kapchagai" data-cat="remont-avtoelektroniki"><picture><source type="image/webp" srcset="/assets/img/014189fc8dc911e444dd.webp"><img width="1200" height="800" src="/assets/img/014189fc8dc911e444dd.jpg" alt="Ремонт ЭБУ в Капчагае (Конаев) — диагностика" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт ЭБУ в Капчагае (Конаев) — диагностика</div><div class="d">📅 2026-06-30</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/g9n3r968p1-kaskelen" data-cat="remont-avtoelektroniki"><picture><source type="image/webp" srcset="/assets/img/bfaba6bd7f8a03ab0c2c.webp"><img width="1536" height="1024" src="/assets/img/bfaba6bd7f8a03ab0c2c.jpg" alt="Ремонт ЭБУ в Каскелене — диагностика и восстановление" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт ЭБУ в Каскелене — диагностика и восстановление</div><div class="d">📅 2026-06-23</div></div></a></div></div></section>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/g9n3r968p1-kaskelen" data-cat="remont-avtoelektroniki"><img width="1536" height="1024" src="/assets/img/bfaba6bd7f8a03ab0c2c.jpg" alt="Ремонт ЭБУ в Каскелене — диагностика и восстановление" loading="lazy" decoding="async"><div class="b"><div class="t">Ремонт ЭБУ в Каскелене — диагностика и восстановление</div><div class="d">📅 2026-06-23</div></div></a></div></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Контакты</span><h2>Контакты Олега</h2></div>
@@ -624,7 +627,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>

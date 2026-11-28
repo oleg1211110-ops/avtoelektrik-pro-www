@@ -268,6 +268,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button{flex:1 1 0;min-width:0;margin:0}
+.prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))) .wp-block-button__link{width:100%;justify-content:center;margin:0;padding:12px 10px}
 .prose .wp-block-details{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 16px;margin:0 0 10px}
 .prose .wp-block-details summary{cursor:pointer;font-weight:700}
 .prose .wp-block-separator{border:0;border-top:1px solid var(--ln);margin:22px 0}
@@ -521,7 +524,7 @@ html.splash-seen #aep-splash{display:none}
     <article>
       <h1>Отогрев BMW X6 на Абая — Ауэзова: прикуривание не помогло</h1>
       <div class="meta"><span>📅 2026-02-03</span><span><a class="chip" href="/novosti-i-rekomendatsii?c=otogrev-avto">Отогрев авто</a></span></div>
-      <img width="1200" height="675" class="cover reveal" src="/assets/img/79497193947c69a73391.webp" alt="Отогрев BMW X6 на Абая — Ауэзова: прикуривание не помогло" loading="eager" decoding="async">
+      <img class="cover reveal" src="/assets/img/79497193947c69a73391.webp" alt="Отогрев BMW X6 на Абая — Ауэзова: прикуривание не помогло" loading="eager" decoding="async">
       <div class="prose"><h2 class="wp-block-heading"><span aria-hidden="true">❄️</span> Отогрев BMW X6 на Абая — Ауэзова: прикуривание не помогло</h2>
 
 <p>Вечером поступила заявка на <strong>отогрев автомобиля с выездом</strong>. На парковке в районе перекрестка <strong>Абая — Ауэзова</strong> после нескольких часов стоянки не завелся <strong>BMW X6</strong>.</p>
@@ -638,8 +641,8 @@ html.splash-seen #aep-splash{display:none}
     </aside>
   </div>
 </section>
-<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/zbrnl0mom1-otogrev-hyundai-veloster-posle-dolgogo-p" data-cat="otogrev-avto"><picture><source type="image/webp" srcset="/assets/img/9d81b242b1d8471b74c5.webp"><img width="1200" height="675" src="/assets/img/9d81b242b1d8471b74c5.jpg" alt="Отогрев Hyundai Veloster после долгого простоя — выезд специалиста в ЖК Metropole" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Отогрев Hyundai Veloster после долгого простоя — выезд специалиста в ЖК Metropole</div><div class="d">📅 2026-10-02</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/1i8tv8gsv1-otogrev-avtomobilya-v-zhk-auezov-siti-ma" data-cat="otogrev-avto"><picture><source type="image/webp" srcset="/assets/img/fe0f9e891b7f4d13ac54.webp"><img width="1200" height="675" src="/assets/img/fe0f9e891b7f4d13ac54.jpg" alt="Отогрев автомобиля в ЖК Ауэзов Сити — машина не завелась утром при −15 °C" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Отогрев автомобиля в ЖК Ауэзов Сити — машина не завелась утром при −15 °C</div><div class="d">📅 2026-01-23</div></div></a></div></div></section>
+<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/zbrnl0mom1-otogrev-hyundai-veloster-posle-dolgogo-p" data-cat="otogrev-avto"><img width="1200" height="675" src="/assets/img/9d81b242b1d8471b74c5.jpg" alt="Отогрев Hyundai Veloster после долгого простоя — выезд специалиста в ЖК Metropole" loading="lazy" decoding="async"><div class="b"><div class="t">Отогрев Hyundai Veloster после долгого простоя — выезд специалиста в ЖК Metropole</div><div class="d">📅 2026-10-02</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/1i8tv8gsv1-otogrev-avtomobilya-v-zhk-auezov-siti-ma" data-cat="otogrev-avto"><img width="1200" height="675" src="/assets/img/fe0f9e891b7f4d13ac54.jpg" alt="Отогрев автомобиля в ЖК Ауэзов Сити — машина не завелась утром при −15 °C" loading="lazy" decoding="async"><div class="b"><div class="t">Отогрев автомобиля в ЖК Ауэзов Сити — машина не завелась утром при −15 °C</div><div class="d">📅 2026-01-23</div></div></a></div></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Контакты</span><h2>Контакты Олега</h2></div>
@@ -666,7 +669,6 @@ html.splash-seen #aep-splash{display:none}
       </a>
     </div>
     <ul class="contact-notes">
-      <li><span class="z">📄</span><span>Документы и чеки. Работаю на сервисе и выезжаю на место — на дом или в офис, по Алматы и области.</span></li>
       <li><span class="z">💬</span><span>Консультирую по телефону — помогу определить неисправность ещё до выезда.</span></li>
       <li><span class="z">🛠</span><span>Стаж 26 лет. Профессиональный ремонт авто и сложный ремонт блоков (ЭБУ).</span></li>
     </ul>
