@@ -321,12 +321,13 @@ footer .foot-official .fo-ic{font-size:20px;line-height:1;flex:0 0 auto}
 footer .foot-official .fo-txt{font-size:13px;line-height:1.5;color:var(--tx2)}
 footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 @keyframes devIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:6px max(12px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom));background:var(--mbarbg);backdrop-filter:blur(10px);border-top:1px solid var(--ln)}
-.mbar a,.mbar button{flex:1;min-width:0;text-align:center;font-weight:700;font-size:14px;letter-spacing:.01em;padding:11px 6px;border-radius:10px;white-space:nowrap}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:4px;padding:6px max(8px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom));background:var(--mbarbg);backdrop-filter:blur(10px);border-top:1px solid var(--ln)}
+.mbar a,.mbar button{flex:1;min-width:0;text-align:center;font-weight:700;font-size:11.5px;letter-spacing:-.01em;padding:11px 2px;border-radius:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mbar button{font-family:inherit;cursor:pointer;line-height:1.5}
 .mbar .c{background:var(--acc);color:#111}.mbar .w{background:var(--ok);color:#06351b}
 .mbar .pm{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
 .mbar .pm:hover{background:rgba(255,165,0,.1)}
+.mbar .sup{background:var(--panel2);color:var(--acc);border:1px solid var(--ln)}
 .toast{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--acc);border-radius:12px;padding:12px 18px;z-index:80;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(-6px)}
 /* ── ИИ-помощник Олега на сайте (голос + текст, ответы в стиле «сначала сам», передача в WhatsApp) ── */
@@ -538,25 +539,27 @@ html.splash-seen #aep-splash{display:none}
 </section>
 <section class="sec"><div class="wrap prose reveal">
   <h2>Коротко обо мне</h2>
-  <p>Меня зовут Олег Дмитриев, я автоэлектрик в Алматы. В профессии больше четверти века — прошёл путь от мастера в дилерском центре до собственного сервиса. Не просто ищу обрыв, а понимаю логику работы электронных систем автомобиля.</p>
+  <p>Меня зовут Олег Дмитриев, я автоэлектрик в Алматы, в профессии 26 лет. Начинал в дилерском центре — «Тойота Центр Жетысу», потом открыл собственные сервисы «Мир Авто», сейчас работаю под своим брендом «Автоэлектрик PRO». Прошёл путь от мастера до владельца сервиса. Не просто ищу обрыв — понимаю логику работы электронных систем автомобиля, поэтому нахожу причину, а не просто стираю ошибку.</p>
   <h2>Что делаю</h2>
   <ul>
-    <li>Компьютерная диагностика — легковые и грузовые (12/24 В).</li>
-    <li>Ремонт и восстановление ЭБУ (автокомпьютеров), иммобилайзеры, прописка ключей.</li>
+    <li>Компьютерная диагностика — легковые и грузовые (12/24 В), мотоциклы, гибриды и электромобили.</li>
+    <li>Ремонт и восстановление ЭБУ (автокомпьютеров), программирование и русификация блоков, иммобилайзеры, прописка ключей.</li>
     <li>Электрика: проводка, стартер, генератор; адаптации АКПП и дроссельной заслонки.</li>
+    <li>Диагностика перед покупкой: компьютерная диагностика, совпадение VIN, толщиномер лакокрасочного покрытия, компрессия, форсунки, у грузовых — моточасы.</li>
     <li>Отопление: автономки и печки. Помощь на дороге: прикуривание, отогрев.</li>
   </ul>
   <h2>Как работаю</h2>
-  <p>На сервисе по адресу ул. Мартынова, 39, Алматы и с выездом по Алматы и области — приезжаю за 30–60 минут, круглосуточно, без выходных. Консультация по телефону бесплатно: часто подсказываю, как запустить авто самому.</p>
+  <p>На сервисе по адресу ул. Мартынова, 39, Алматы и с выездом по Алматы и области — приезжаю за 30–60 минут, круглосуточно, без выходных. Консультация по телефону бесплатно: часто подсказываю, как запустить авто самому. Если после ремонта нужна повторная диагностика — делаю со скидкой или бесплатно.</p>
   <h2>Чему можно доверять</h2>
   <ul>
-    <li>Работаю официально: чеки и закрывающие документы, безналичная оплата — удобно организациям и автопаркам.</li>
+    <li>Работаю официально, на общеустановленном режиме: чеки, закрывающие документы, ЭСФ — удобно организациям и автопаркам.</li>
+    <li>Оплата любая: Kaspi QR, наличные, безналичный расчёт.</li>
     <li>Гарантия на выполненные работы входит в стоимость.</li>
     <li>Сначала стараюсь восстановить и отремонтировать как задумано инженерами, и только если иначе нельзя — замена.</li>
     <li>Предварительную стоимость называю до начала работ — платите за результат.</li>
   </ul>
   <h2>Оборудование</h2>
-  <p>Профессиональные диагностические сканеры, осциллограф, стенд и паяльная станция для ремонта плат ЭБУ, дилерские базы схем.</p>
+  <p>Работаю на профессиональном оборудовании: диагностический комплекс Launch SmartLink C V2.0 (легковые, грузовые 24 В, мотоциклы, электромобили, иммобилайзеры), Сканматик 2 Pro (диагностика и программирование блоков), Cummins INSITE для двигателей Cummins, толщиномер лакокрасочного покрытия, плюс оборудование для ремонта и восстановления плат ЭБУ.</p>
   <p><a class="mini" href="/servis">Все услуги и цены →</a></p>
 </div></section>
 <section class="sec" id="kontakty">
@@ -633,6 +636,7 @@ html.splash-seen #aep-splash{display:none}
   <a class="c" href="tel:+77011211110">📞 Звонок</a>
   <button type="button" class="pm pbot-open">💬 Помощник</button>
   <a class="w" href="https://wa.me/77011211110">WhatsApp</a>
+  <a class="sup" href="https://help.avtoelektrik-pro.kz/#podderzhat">Поддержать</a>
 </nav>
 <button type="button" class="to-top" aria-label="Наверх" title="Наверх">↑</button>
 <button class="pbot-fab pbot-open" aria-label="Спросить мастера"><span class="d"></span>💬 Спросить мастера</button>

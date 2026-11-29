@@ -321,12 +321,13 @@ footer .foot-official .fo-ic{font-size:20px;line-height:1;flex:0 0 auto}
 footer .foot-official .fo-txt{font-size:13px;line-height:1.5;color:var(--tx2)}
 footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 @keyframes devIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:6px max(12px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom));background:var(--mbarbg);backdrop-filter:blur(10px);border-top:1px solid var(--ln)}
-.mbar a,.mbar button{flex:1;min-width:0;text-align:center;font-weight:700;font-size:14px;letter-spacing:.01em;padding:11px 6px;border-radius:10px;white-space:nowrap}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:4px;padding:6px max(8px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom));background:var(--mbarbg);backdrop-filter:blur(10px);border-top:1px solid var(--ln)}
+.mbar a,.mbar button{flex:1;min-width:0;text-align:center;font-weight:700;font-size:11.5px;letter-spacing:-.01em;padding:11px 2px;border-radius:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mbar button{font-family:inherit;cursor:pointer;line-height:1.5}
 .mbar .c{background:var(--acc);color:#111}.mbar .w{background:var(--ok);color:#06351b}
 .mbar .pm{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
 .mbar .pm:hover{background:rgba(255,165,0,.1)}
+.mbar .sup{background:var(--panel2);color:var(--acc);border:1px solid var(--ln)}
 .toast{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--acc);border-radius:12px;padding:12px 18px;z-index:80;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(-6px)}
 /* ── ИИ-помощник Олега на сайте (голос + текст, ответы в стиле «сначала сам», передача в WhatsApp) ── */
@@ -938,6 +939,7 @@ html.splash-seen #aep-splash{display:none}
   <a class="c" href="tel:+77011211110">📞 Звонок</a>
   <button type="button" class="pm pbot-open">💬 Помощник</button>
   <a class="w" href="https://wa.me/77011211110">WhatsApp</a>
+  <a class="sup" href="https://help.avtoelektrik-pro.kz/#podderzhat">Поддержать</a>
 </nav>
 <button type="button" class="to-top" aria-label="Наверх" title="Наверх">↑</button>
 <button class="pbot-fab pbot-open" aria-label="Спросить мастера"><span class="d"></span>💬 Спросить мастера</button>
