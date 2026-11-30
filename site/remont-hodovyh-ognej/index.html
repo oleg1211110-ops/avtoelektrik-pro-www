@@ -284,9 +284,15 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 picture{display:contents}
 .abyline{font-size:13px;color:var(--mut);margin:6px 0 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .abyline a{color:var(--acc);text-decoration:none}
-.abcard{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--ln);border-radius:14px;padding:16px}
+.abcard{background:var(--panel);border:1px solid var(--ln);border-radius:14px;padding:16px}
+.abcard>summary{display:flex;gap:14px;align-items:center;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.abcard>summary::-webkit-details-marker{display:none}
 .abava{flex:0 0 auto;width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px}
-.abcard-t b{display:block;margin-bottom:4px}.abcard-t .mini{margin-top:8px;display:inline-block}
+.abcard-t{flex:1 1 auto;min-width:0}.abcard-t b{display:block}
+.abcard-hint{font-size:13.5px}
+.abcard-chev{flex:0 0 auto;color:var(--mut);font-size:18px;transition:transform .2s}
+.abcard[open] .abcard-chev{transform:rotate(180deg)}
+.abcard-body{margin-top:12px}.abcard-body .mini{margin-top:8px;display:inline-block}
 .meta{color:var(--mut);font-size:13.5px;margin:0 0 18px;display:flex;gap:14px;flex-wrap:wrap}
 .chip{display:inline-block;background:var(--panel2);border:1px solid var(--ln);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--mut);font-weight:600;cursor:pointer}
 .chip.on,.chip:hover{border-color:var(--acc);color:var(--acc)}
@@ -839,7 +845,7 @@ html.splash-seen #aep-splash{display:none}
     </div>
   </div>
 </section>
-<section class="sec"><div class="wrap"><div class="abcard reveal"><div class="abava" aria-hidden="true">ОД</div><div class="abcard-t"><b>Олег Дмитриев — автоэлектрик в Алматы</b><p class="muted">Стаж 26 лет. Компьютерная диагностика, ремонт и восстановление ЭБУ, иммобилайзеры и ключи — легковые и грузовые. Работаю на сервисе и с выездом по Алматы и области, официально, с гарантией на работы.</p><a class="mini" href="/ob-avtore">Подробнее об Олеге →</a></div></div></div></section>
+<section class="sec"><div class="wrap"><details class="abcard reveal"><summary><span class="abava" aria-hidden="true">ОД</span><span class="abcard-t"><b>Олег Дмитриев — автоэлектрик</b><span class="abcard-hint muted">Стаж 26 лет · подробнее</span></span><span class="abcard-chev" aria-hidden="true">⌄</span></summary><div class="abcard-body"><p class="muted">Компьютерная диагностика, ремонт и восстановление ЭБУ, иммобилайзеры и ключи — легковые и грузовые. Работаю на сервисе и с выездом по Алматы и области, официально, с гарантией на работы.</p><a class="mini" href="/ob-avtore">Подробнее об Олеге →</a></div></details></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Контакты</span><h2>Контакты Олега</h2></div>
