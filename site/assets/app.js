@@ -7,19 +7,15 @@ function $(s,r){return (r||document).querySelector(s);}
 function $all(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
 function wa(text){return 'https://wa.me/'+WA+(text?'?text='+encodeURIComponent(text):'');}
 
-/* Google Ads — конверсия «Заявка с сайта». Один помощник fireLead() на ВСЕ целевые действия:
-   клик по телефону/WhatsApp, отправка формы, завершение квиза, обратный звонок — чтобы ни одна заявка не терялась.
-   Метка из кабинета Олега. Беакон переживает переход (gtag шлёт через sendBeacon). В предпросмотре gtag нет — тихо ничего. */
+/* Google Ads — конверсия «Заявка с сайта» (метка из кабинета Олега).
+   Шлём ТОЛЬКО на сильные действия, которые автоматика Google сама НЕ считает: отправку формы,
+   завершение квиза и обратный звонок. Простые клики по тел:/WhatsApp здесь НЕ трогаем — их уже
+   считает Google («клик по телефону», «клик WhatsApp»); если дублировать своим fireLead, выходит
+   двойной счёт, и реклама крутит бюджет на раздутые цифры (разбор слива 01.12).
+   Беакон переживает переход (gtag через sendBeacon). В предпросмотре gtag нет — тихо ничего. */
 var LEAD_SEND_TO='AW-972695651/DxMVCJfywr4dEOPQ6M8D';
 function fireLead(){ if(typeof gtag==='function'){ try{ gtag('event','conversion',{send_to:LEAD_SEND_TO,value:1.0,currency:'USD'}); }catch(e){} } }
-(function(){
-  document.addEventListener('click',function(e){
-    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null; if(!a)return;
-    var h=a.getAttribute('href')||'';
-    if(h.indexOf('tel:')===0||h.indexOf('wa.me')>-1||h.indexOf('api.whatsapp.com')>-1){ fireLead(); }
-  },true);
-  document.addEventListener('submit',function(e){ var f=e.target; if(f&&f.matches&&f.matches('form.form')){ fireLead(); } },true);
-})();
+document.addEventListener('submit',function(e){ var f=e.target; if(f&&f.matches&&f.matches('form.form')){ fireLead(); } },true);
 
 /* «Поделиться» — системный шэринг (все приложения телефона); запасной вариант — копирование ссылки или WhatsApp */
 document.addEventListener('click',function(e){
@@ -249,7 +245,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     var a=document.createElement('a');
     a.className='pbot-wa';a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
     a.target='_blank';a.rel='noopener';a.textContent='📲 Отправить Олегу в WhatsApp';
-    a.addEventListener('click',function(){if(window.fireLead){try{fireLead();}catch(e){}}});
+    /* клик по этой wa.me-ссылке считает сама автоматика Google («клик WhatsApp») — свой fireLead не шлём, чтобы не задваивать */
     log.appendChild(a);toBottom();
   }
   function chips(items){
