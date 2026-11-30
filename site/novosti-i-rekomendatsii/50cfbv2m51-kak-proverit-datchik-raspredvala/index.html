@@ -285,14 +285,15 @@ picture{display:contents}
 .abyline{font-size:13px;color:var(--mut);margin:6px 0 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .abyline a{color:var(--acc);text-decoration:none}
 .abcard{background:var(--panel);border:1px solid var(--ln);border-radius:14px;padding:16px}
-.abcard>summary{display:flex;gap:14px;align-items:center;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.abcard>summary{display:flex;gap:14px;align-items:flex-start;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
 .abcard>summary::-webkit-details-marker{display:none}
 .abava{flex:0 0 auto;width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px}
-.abcard-t{flex:1 1 auto;min-width:0}.abcard-t b{display:block}
-.abcard-hint{font-size:13.5px}
-.abcard-chev{flex:0 0 auto;color:var(--mut);font-size:18px;transition:transform .2s}
-.abcard[open] .abcard-chev{transform:rotate(180deg)}
-.abcard-body{margin-top:12px}.abcard-body .mini{margin-top:8px;display:inline-block}
+.abcard-t{flex:1 1 auto;min-width:0}.abcard-t b{display:block;margin-bottom:4px}
+.abcard-lead{display:block;font-size:14.5px;line-height:1.5}
+.abcard-hint{display:block;margin-top:6px;font-size:13px;color:var(--acc);font-weight:600}
+.abcard-chev{flex:0 0 auto;color:var(--mut);font-size:18px;transition:transform .2s;margin-top:4px}
+.abcard[open] .abcard-chev{transform:rotate(180deg)}.abcard[open] .abcard-hint{display:none}
+.abcard-body{margin-top:12px;padding-left:62px}.abcard-body .mini{margin-top:8px;display:inline-block}
 .meta{color:var(--mut);font-size:13.5px;margin:0 0 18px;display:flex;gap:14px;flex-wrap:wrap}
 .chip{display:inline-block;background:var(--panel2);border:1px solid var(--ln);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--mut);font-weight:600;cursor:pointer}
 .chip.on,.chip:hover{border-color:var(--acc);color:var(--acc)}
@@ -736,7 +737,7 @@ html.splash-seen #aep-splash{display:none}
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/34iymvubz1-mercedes-benz-c-class-1996-blokirovka-im" data-cat="101-oshibka"><img width="720" height="1280" src="/assets/img/c10635969cff73df95f3.jpg" alt="Mercedes-Benz C-Class 1996 — блокировка иммобилайзера, восстановление запуска" loading="lazy" decoding="async"><div class="b"><div class="t">Mercedes-Benz C-Class 1996 — блокировка иммобилайзера, восстановление запуска</div><div class="d">📅 2026-11-01</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/la1z074n51-jeep-2022-ne-zavoditsya-akkumulyator-35" data-cat="101-oshibka"><img width="720" height="1280" src="/assets/img/5514964fa77847d2bc9a.jpg" alt="Jeep 2022 не заводится — аккумулятор 3,5 В, запуск с выездом" loading="lazy" decoding="async"><div class="b"><div class="t">Jeep 2022 не заводится — аккумулятор 3,5 В, запуск с выездом</div><div class="d">📅 2026-10-31</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/0avdjeifs1-gazel-cummins-2023-ne-zavoditsya-net-5-v" data-cat="101-oshibka"><img width="960" height="1280" src="/assets/img/f047c4f1c97ebec7eb5b.jpg" alt="Газель Cummins 2023 не заводится — нет 5 В, проверка ЭБУ с выездом" loading="lazy" decoding="async"><div class="b"><div class="t">Газель Cummins 2023 не заводится — нет 5 В, проверка ЭБУ с выездом</div><div class="d">📅 2026-10-30</div></div></a></div></div></section>
-<section class="sec"><div class="wrap"><details class="abcard reveal"><summary><span class="abava" aria-hidden="true">ОД</span><span class="abcard-t"><b>Олег Дмитриев — автоэлектрик</b><span class="abcard-hint muted">Стаж 26 лет · подробнее</span></span><span class="abcard-chev" aria-hidden="true">⌄</span></summary><div class="abcard-body"><p class="muted">Компьютерная диагностика, ремонт и восстановление ЭБУ, иммобилайзеры и ключи — легковые и грузовые. Работаю на сервисе и с выездом по Алматы и области, официально, с гарантией на работы.</p><a class="mini" href="/ob-avtore">Подробнее об Олеге →</a></div></details></div></section>
+<section class="sec"><div class="wrap"><details class="abcard reveal"><summary><span class="abava" aria-hidden="true">ОД</span><span class="abcard-t"><b>Олег Дмитриев — автоэлектрик</b><span class="abcard-lead muted">Стаж 26 лет. Компьютерная диагностика, ремонт и восстановление ЭБУ, иммобилайзеры и ключи — легковые и грузовые.</span><span class="abcard-hint">подробнее ↓</span></span><span class="abcard-chev" aria-hidden="true">⌄</span></summary><div class="abcard-body"><p class="muted">Работаю на сервисе и с выездом по Алматы и области, официально, с гарантией на работы. Прошёл путь от мастера до владельца сервиса — понимаю логику электроники, поэтому нахожу причину, а не просто стираю ошибку.</p><a class="mini" href="/ob-avtore">Подробнее об Олеге →</a></div></details></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Контакты</span><h2>Контакты Олега</h2></div>
