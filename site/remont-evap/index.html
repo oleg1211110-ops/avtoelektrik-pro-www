@@ -310,6 +310,13 @@ picture{display:contents}
 .moremarks .mm-chev{transition:transform .2s}
 .moremarks[open] .mm-chev{transform:rotate(180deg)}
 .moremarks .mm-body{margin-top:12px}
+.askblock{background:linear-gradient(180deg,rgba(255,165,0,.10),rgba(255,165,0,.03));border:1px solid var(--acc);border-radius:14px;padding:16px;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+.askblock-txt{flex:1 1 240px;min-width:0}
+.askblock-txt b{display:block;font-size:16px;margin-bottom:3px}
+.askblock-txt span{color:var(--mut);font-size:14px;line-height:1.45}
+.askblock-btn{flex:0 0 auto;background:var(--acc);color:#111;font-weight:800;border:0;border-radius:11px;padding:12px 18px;cursor:pointer;font-size:15px;-webkit-tap-highlight-color:transparent}
+.askblock-btn:hover{background:var(--acc2)}
+@media(max-width:560px){.askblock-btn{width:100%}}
 .meta{color:var(--mut);font-size:13.5px;margin:0 0 18px;display:flex;gap:14px;flex-wrap:wrap}
 .chip{display:inline-block;background:var(--panel2);border:1px solid var(--ln);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--mut);font-weight:600;cursor:pointer}
 .chip.on,.chip:hover{border-color:var(--acc);color:var(--acc)}
@@ -568,7 +575,12 @@ html.splash-seen #aep-splash{display:none}
 <section class="sec">
   <div class="wrap two-col">
     <div>
-      <div class="prose reveal"><p>Мы выполняем компьютерную диагностику и профессиональный ремонт системы EVAP, определяем точную причину неисправности и устраняем её без лишней замены исправных деталей. Цена ремонта — от 20 000 ₸.</p>
+      <div class="prose reveal"><div class="askblock">
+<div class="askblock-txt"><b>🧭 Не уверены, что с системой EVAP?</b><span>Опишите симптом — помощник подскажет, что проверить самому, а где уже нужен я. Можно голосом.</span></div>
+<button type="button" class="pbot-open askblock-btn" data-intro="Разберём, что с системой EVAP на вашей машине. Опишите симптом — запах бензина, горит Check по EVAP, не держит давление в баке — подскажу, что проверить самому, а где уже нужен я." data-chips="Горит Check по EVAP|Пахнет бензином|Крышка/бак не держит|Нужна диагностика EVAP">💬 Разобрать с помощником</button>
+</div>
+
+<p>Мы выполняем компьютерную диагностику и профессиональный ремонт системы EVAP, определяем точную причину неисправности и устраняем её без лишней замены исправных деталей. Цена ремонта — от 20 000 ₸.</p>
 
 <div class="wp-block-buttons">
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="tel:+77011211110">Заказать</a></div>
