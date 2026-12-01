@@ -384,6 +384,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 .pbot-chip{background:var(--panel2);border:1px solid var(--ln);color:var(--tx2);border-radius:999px;padding:7px 12px;font-size:12.5px;cursor:pointer}
 .pbot-chip:hover{border-color:var(--acc);color:var(--tx)}
 .pbot-wa{display:inline-flex;align-items:center;gap:7px;background:var(--ok);color:#06351b;font-weight:800;border-radius:11px;padding:10px 14px;font-size:13.5px;text-decoration:none;margin-top:2px}
+.pbot-lnk{display:inline-flex;align-items:center;gap:7px;background:transparent;color:var(--acc,#ffa500);border:1.5px solid var(--acc,#ffa500);font-weight:800;border-radius:11px;padding:9px 13px;font-size:13.5px;text-decoration:none;margin-top:2px}
 .pbot-foot{display:flex;align-items:center;gap:8px;padding:10px;border-top:1px solid var(--ln);background:var(--panel)}
 .pbot-foot input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--ln);color:var(--tx);border-radius:11px;padding:11px 13px;font-size:16px;outline:none}
 .pbot-foot input:focus{border-color:var(--acc)}
@@ -863,7 +864,7 @@ html.splash-seen #aep-splash{display:none}
   <div class="pbot-log" id="pbotLog"></div>
   <div class="pbot-foot">
     <button class="pbot-ic mic" id="pbotMic" type="button" aria-label="Сказать голосом" hidden>🎤</button>
-    <input id="pbotInput" type="text" inputmode="text" autocomplete="off" placeholder="Что с машиной? Словами или голосом…">
+    <input id="pbotInput" type="text" inputmode="text" autocomplete="off" placeholder="Что с машиной или код ошибки…">
     <button class="pbot-ic send" id="pbotSend" type="button" aria-label="Отправить">➤</button>
   </div>
 </div>

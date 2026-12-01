@@ -248,6 +248,45 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     /* клик по этой wa.me-ссылке считает сама автоматика Google («клик WhatsApp») — свой fireLead не шлём, чтобы не задваивать */
     log.appendChild(a);toBottom();
   }
+  function linkBtn(txt,href){
+    var a=document.createElement('a');a.className='pbot-lnk';a.href=href;a.textContent=txt;
+    try{if(new URL(href,location.href).host!==location.host){a.target='_blank';a.rel='noopener';}}catch(e){}
+    log.appendChild(a);toBottom();
+  }
+  /* Коды ошибок (Олег 01.12.2026, ключ роста «разбор полёта по коду»): человек пишет код — помощник сразу даёт
+     готовый разбор из /assets/kody-bot/<код>.json (собирает site_new.write_kody_bot из tools/kody_deep.json):
+     что значит, что проверить самому, можно ли ехать, когда остановиться + страница кода + услуга «по смыслу»
+     (та же, что на страницах кодов). Русские буквы-двойники (Р0420, С1200, В1342) и «О» вместо нуля понимаем.
+     Готового разбора у кода нет — даём ссылку на страницу кода и WhatsApp. */
+  var KODY='https://help.avtoelektrik-pro.kz/kody/';
+  function findCode(t){
+    var s=(t||'').toUpperCase();
+    var m=s.match(/(?:^|[^0-9A-Z])([PBCUРСВ])([0-9OО])([0-9A-FАВСЕOО]{3})(?![0-9A-Z])/);
+    if(!m)return null;
+    var mp={'Р':'P','С':'C','В':'B','А':'A','Е':'E','О':'0','O':'0'};
+    return (m[1]+m[2]+m[3]).replace(/[РСВАЕОO]/g,function(x){return mp[x];});
+  }
+  function findSpn(t){var m=(t||'').toUpperCase().match(/(?:SPN|СПН)\s*(\d{2,6})/);return m?m[1]:null;}
+  /* индекс страниц кодов, которые реально есть на help: ссылку даём только на них, иначе — «пришлите Олегу» (без 404) */
+  var KIDX=null;
+  function kodyIndex(){if(KIDX)return Promise.resolve(KIDX);return fetch('/assets/kody-bot/_index.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(a){KIDX={};a.forEach(function(s){KIDX[s]=1;});return KIDX;}).catch(function(){return null;});}
+  function noDeep(code,slug,t,yes,no){kodyIndex().then(function(ix){if(ix&&ix[slug]){addBot(yes);linkBtn('📖 Разбор кода '+code,KODY+slug+'/');}else{addBot(no);}waBtn(t,'код '+code);});}
+  function codeReply(code,t){
+    var slug=code.toLowerCase();
+    fetch('/assets/kody-bot/'+slug+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+      addBot('🔎 '+(d.t||('Код '+code)));
+      if(d.h)addBot('💡 '+d.h);
+      if(d.todo&&d.todo.length)addBot('Что проверить самому:\n• '+d.todo.join('\n• '));
+      if(d.drive)addBot('🚗 Можно ли ехать? '+d.drive);
+      if(d.stop&&d.stop.length){var sh=d.sh||'Когда к мастеру:';addBot((/остановит/i.test(sh)?'🛑 ':'🔧 ')+sh+'\n• '+d.stop.join('\n• '));}
+      if(d.url)linkBtn('📖 Полный разбор кода '+code,d.url);
+      if(d.svc&&d.svc[0])linkBtn('🔧 К Олегу: '+d.svc[1],d.svc[0]);
+      waBtn(t,'код '+code);
+    }).catch(function(){
+      noDeep(code,slug,t,'Код '+code+' — что он значит, частые причины и что проверить самому — на странице кода. Не уверены — пришлите код Олегу, подскажет по телефону бесплатно.',
+        'По коду '+code+' готового разбора у меня пока нет. Пришлите его Олегу с маркой и годом машины — разберёт лично и подскажет, что проверить.');
+    });
+  }
   function chips(items){
     var wrap=el('pbot-chips');
     items.forEach(function(it){var b=document.createElement('button');b.type='button';b.className='pbot-chip';b.textContent=it;
@@ -256,6 +295,10 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   }
 
   function respond(t){
+    var code=findCode(t);
+    if(code){codeReply(code,t);return;}
+    var spn=findSpn(t);
+    if(spn){noDeep('SPN '+spn,'spn-'+spn,t,'Грузовой код SPN '+spn+' — расшифровка и FMI на странице кода. Пришлите Олегу SPN и FMI с панели — подскажет, что проверить.','По SPN '+spn+' страницы пока нет. Пришлите Олегу SPN и FMI с панели — разберёт лично.');return;}
     var m=match(t);
     if(m){addBot(m.a);waBtn(t,m.t);}
     else{
@@ -266,7 +309,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   function userSay(t){t=(t||'').trim();if(!t)return;addUser(t);inp.value='';setTimeout(function(){respond(t);},260);}
 
   function greet(){
-    addBot('Привет! Я помощник Олега. Опишите словами или голосом, что с машиной — подскажу, что проверить самому, а если нужно, отправлю вопрос Олегу уже готовым.\n\nС чего начнём?');
+    addBot('Привет! Я помощник Олега. Опишите, что с машиной — подскажу, что проверить самому, а если нужно, отправлю вопрос Олегу уже готовым.\n\nЕсть код ошибки? Просто напишите его (например, P0420) — сразу дам разбор.\n\nС чего начнём?');
     chips(['Не заводится','Горит Check','Плавают обороты','Не работает электрика','После ремонта','Нужна диагностика']);
   }
   function openP(opener){panel.classList.add('open');if(!started){started=true;var ds=(opener&&opener.dataset)||{};if(ds.intro){addBot(ds.intro);if(ds.chips)chips(ds.chips.split('|'));}else{greet();}}setTimeout(function(){try{inp.focus();}catch(e){}},80);}
@@ -283,7 +326,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     mic.hidden=false;var rec=new SR();rec.lang='ru-RU';rec.interimResults=false;rec.maxAlternatives=1;var on=false;
     mic.addEventListener('click',function(){if(on){rec.stop();return;}try{rec.start();}catch(e){}});
     rec.onstart=function(){on=true;mic.classList.add('rec');inp.placeholder='Говорите…';};
-    rec.onend=function(){on=false;mic.classList.remove('rec');inp.placeholder='Что с машиной? Словами или голосом…';};
+    rec.onend=function(){on=false;mic.classList.remove('rec');inp.placeholder='Что с машиной или код ошибки…';};
     rec.onerror=function(){on=false;mic.classList.remove('rec');};
     rec.onresult=function(e){var txt=e.results[0][0].transcript;userSay(txt);};
   }
