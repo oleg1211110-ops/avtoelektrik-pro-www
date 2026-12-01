@@ -612,6 +612,30 @@ html.splash-seen #aep-splash{display:none}
 
 <!--SVCCODES-->
 
+<style>
+.ecalc{margin:28px 0;padding:18px;border:1px solid var(--ln);border-radius:16px;background:linear-gradient(180deg,var(--panel),var(--grad2))}
+.ecalc h2{margin:0 0 6px}
+.ecalc .ec-sub{color:var(--mut);margin:0 0 14px;font-size:15px;line-height:1.5}
+.ec-seg{display:flex;flex-wrap:wrap;gap:6px}
+.ec-seg button{flex:1 1 auto;padding:10px 12px;min-height:44px;border-radius:10px;border:1px solid var(--ln);background:var(--panel2);color:var(--tx);font:inherit;font-size:14px;font-weight:700;cursor:pointer;line-height:1.25}
+.ec-seg button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#111}
+.ec-tabs{margin:0 0 14px}
+.ec-row{display:block;margin:0 0 12px}
+.ec-l{display:block;font-size:13px;color:var(--mut);margin:0 0 6px;font-weight:700}
+.ec-in{width:100%;box-sizing:border-box;padding:11px 14px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit;font-size:18px;font-weight:800}
+.ec-in:focus{outline:2px solid var(--acc);outline-offset:1px}
+.ec-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;align-items:end}
+.ec-v{padding:14px;border-radius:12px;border:1px solid var(--ln);background:var(--bg)}
+.ec-v>b{display:block;font-size:17px;margin:0 0 6px;line-height:1.35}
+.ec-v p{margin:6px 0 0;color:var(--tx2);font-size:15px;line-height:1.5}
+.ec-ok{border-color:rgba(37,211,102,.6)}.ec-warn{border-color:rgba(255,165,0,.7)}.ec-bad{border-color:rgba(255,90,90,.7)}
+.ec-num{font-size:26px;font-weight:900;color:var(--acc);line-height:1.2}
+.ec-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ec-act .btn{flex:1 1 150px;justify-content:center;padding:12px 14px;font-size:15px}
+.ec-hint{color:var(--mut);margin:0;font-size:15px}
+.ec-note{font-size:12.5px;color:var(--mut);margin:12px 0 0;line-height:1.45}
+</style><section class="ecalc" data-calc="zaryad" id="kalkulyator"><h2>🔋 Проверьте зарядку сами — калькулятор</h2><p class="ec-sub">Нужен мультиметр или вольтметр в прикуриватель. Впишите, что показал прибор, — подскажу, что с аккумулятором, генератором и стартером.</p><div class="ec-row ec-tabs"><div class="ec-seg" data-k="tab" role="group" aria-label="tab"><button type="button" data-v="v" aria-pressed="true">⚡ Напряжение</button><button type="button" data-v="l" aria-pressed="false">🔌 Утечка тока</button></div></div><div data-pane="v"><div class="ec-row"><span class="ec-l">Бортовая сеть</span><div class="ec-seg" data-k="sys" role="group" aria-label="Бортовая сеть"><button type="button" data-v="12" aria-pressed="true">12 В — легковой</button><button type="button" data-v="24" aria-pressed="false">24 В — грузовой</button></div></div><div class="ec-row"><span class="ec-l">Когда мерили</span><div class="ec-seg" data-k="mode" role="group" aria-label="Когда мерили"><button type="button" data-v="rest" aria-pressed="true">Заглушена 2+ часа</button><button type="button" data-v="run" aria-pressed="false">Двигатель работает</button><button type="button" data-v="crank" aria-pressed="false">Во время пуска</button></div></div><label class="ec-row"><span class="ec-l">Напряжение на клеммах АКБ, В</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="u" value="12,4" placeholder=""></label></div><div data-pane="l" hidden><div class="ec-grid"><label class="ec-row"><span class="ec-l">Ток утечки, мА</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ma" value="40" placeholder=""></label><label class="ec-row"><span class="ec-l">Ёмкость АКБ, А·ч</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ah" value="60" placeholder=""></label></div></div><div class="ec-out" aria-live="polite"><noscript><p class="ec-hint">Калькулятор работает при включённом JavaScript.</p></noscript></div><p class="ec-note">Как считаю: заряд в покое — по напряжению без нагрузки (12,65 В ≈ 100%, 12,45 ≈ 75%, 12,24 ≈ 50%, 12,06 ≈ 25%); норма на работающем двигателе 13,5–14,8 В, при пуске — не ниже 10 В (для 24 В всё вдвое). Утечку меряют мультиметром (режим 10 А) в разрыв минусовой клеммы, когда блоки «уснули» — через 20–40 минут после закрытия машины; стартер с мультиметром в цепи не крутить. Дни до разряда — прикидка: летом заводит, пока АКБ не потерял около половины заряда, в мороз — около трети. У грузовых пишите ёмкость одного аккумулятора. Это подсказка, а не диагноз: точно скажу после проверки.</p></section><script src="/assets/calc.js" defer></script>
+
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
 <style>.faqx .fg{font-size:17px;font-weight:700;color:var(--acc,#ffa500);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln,#2a2f36);display:flex;align-items:center;gap:8px;letter-spacing:.2px}.faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}.faqx details.q summary{font-weight:600}</style>
