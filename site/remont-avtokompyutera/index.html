@@ -299,6 +299,7 @@ picture{display:contents}
 .abadge{background:var(--panel);border:1px solid var(--ln);border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:600;white-space:nowrap}
 .eqh{font-size:15px;color:var(--acc);margin:16px 0 6px;display:flex;align-items:center;gap:8px}
 .eqph{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:6px 0 12px}
+.phrow{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0 20px}.phrow figure{margin:0;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--panel)}.phrow img{display:block;width:100%;height:auto}.phrow figcaption{padding:8px 12px;font-size:14px;color:var(--mut);line-height:1.45}@media(min-width:760px){.phrow{grid-template-columns:repeat(3,1fr)}.phrow img{aspect-ratio:4/3;object-fit:cover}}
 .eqp{background:var(--panel2);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .eqp img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#0b0c0e;margin:0;border-radius:0}
 .eqp .ph{aspect-ratio:1/1;display:grid;place-items:center;font-size:46px;background:var(--panel)}
@@ -603,6 +604,10 @@ html.splash-seen #aep-splash{display:none}
 <h2 class="wp-block-heading">🔧 Что делаю с блоком</h2>
 
 <p>💻 Диагностика ЭБУ и ECU/ECM<br>💧 Восстановление после попадания влаги<br>🔥 Ремонт после короткого замыкания<br>🔋 Ремонт после переполюсовки<br>🧵 Восстановление повреждённых дорожек платы<br>🔌 Ремонт разъёмов и контактов<br>⚡ Восстановление питания блока<br>📡 Восстановление связи с блоком<br>💾 Прошивка и перепрограммирование<br>🧬 Клонирование блока и перенос данных<br>🔑 Привязка блока к иммобилайзеру и ключам</p>
+
+<h2><span aria-hidden="true">📸</span> Из практики: перепайка и проверка блока на столе</h2>
+<p>Блок DAF MX-11 / MX-13 (PACCAR PCI): перепаял процессоры, подключил на столе — блок включился и отвечает сканеру.</p>
+<div class="phrow"><figure><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-perepayka-bga.jpg" alt="Плата блока DAF PACCAR PCI: процессоры BGA сняты перед перепайкой" width="900" height="1109"><figcaption>Перепайка процессоров (BGA): микросхемы сняты, площадки на плате подготовлены.</figcaption></figure><figure><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-na-stole.jpg" alt="Блок управления DAF подключён к питанию и сканеру на рабочем столе" width="900" height="503"><figcaption>Подключение на столе: блок запитан и подключён к сканеру — без машины.</figcaption></figure><figure><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-oshibki-na-stole.jpg" alt="Сканер читает ошибки блока DAF CF 2019 MX-11 / MX-13 на столе" width="900" height="503"><figcaption>Блок ожил: отвечает сканеру и отдаёт ошибки. Часть ошибок на столе — норма: нет машины, нагрузки и других блоков.</figcaption></figure></div>
 
 <h2 class="wp-block-heading">🏭 Блоки каких производителей ремонтирую</h2>
 
