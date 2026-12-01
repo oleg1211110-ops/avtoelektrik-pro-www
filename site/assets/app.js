@@ -271,11 +271,13 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   var KIDX=null;
   function kodyIndex(){if(KIDX)return Promise.resolve(KIDX);return fetch('/assets/kody-bot/_index.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(a){KIDX={};a.forEach(function(s){KIDX[s]=1;});return KIDX;}).catch(function(){return null;});}
   function noDeep(code,slug,t,yes,no){kodyIndex().then(function(ix){if(ix&&ix[slug]){addBot(yes);linkBtn('📖 Разбор кода '+code,KODY+slug+'/');}else{addBot(no);}waBtn(t,'код '+code);});}
-  function codeReply(code,t){
-    var slug=code.toLowerCase();
+  function codeReply(code,t,slug){
+    slug=slug||code.toLowerCase();
     fetch('/assets/kody-bot/'+slug+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
       addBot('🔎 '+(d.t||('Код '+code)));
+      if(d.svt)addBot(({go:'🟢',care:'🟡',stop:'🔴'}[d.sv]||'⚠️')+' '+d.svt);
       if(d.h)addBot('💡 '+d.h);
+      if(d.ca&&d.ca.length)addBot('Частые причины:\n• '+d.ca.join('\n• '));
       if(d.todo&&d.todo.length)addBot('Что проверить самому:\n• '+d.todo.join('\n• '));
       if(d.drive)addBot('🚗 Можно ли ехать? '+d.drive);
       if(d.stop&&d.stop.length){var sh=d.sh||'Когда к мастеру:';addBot((/остановит/i.test(sh)?'🛑 ':'🔧 ')+sh+'\n• '+d.stop.join('\n• '));}
@@ -298,7 +300,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     var code=findCode(t);
     if(code){codeReply(code,t);return;}
     var spn=findSpn(t);
-    if(spn){noDeep('SPN '+spn,'spn-'+spn,t,'Грузовой код SPN '+spn+' — расшифровка и FMI на странице кода. Пришлите Олегу SPN и FMI с панели — подскажет, что проверить.','По SPN '+spn+' страницы пока нет. Пришлите Олегу SPN и FMI с панели — разберёт лично.');return;}
+    if(spn){codeReply('SPN '+spn,t,'spn-'+spn);return;}
     var m=match(t);
     if(m){addBot(m.a);waBtn(t,m.t);}
     else{
