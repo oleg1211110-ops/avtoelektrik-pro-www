@@ -261,7 +261,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   var KODY='https://help.avtoelektrik-pro.kz/kody/';
   function findCode(t){
     var s=(t||'').toUpperCase();
-    var m=s.match(/(?:^|[^0-9A-Z])([PBCUРСВ])([0-9OО])([0-9A-FАВСЕOО]{3})(?![0-9A-Z])/);
+    /* «U116700», «P0420-00»: последние 2 знака — байт типа отказа UDS (так пишут сканеры) — берём сам код (как в приложении, 04.12) */
+    var m=s.match(/(?:^|[^0-9A-Z])([PBCUРСВ])([0-9OО])([0-9A-FАВСЕOО]{3})(?:-?[0-9A-FАВСЕ]{2})?(?![0-9A-Z])/);
     if(!m)return null;
     var mp={'Р':'P','С':'C','В':'B','А':'A','Е':'E','О':'0','O':'0'};
     return (m[1]+m[2]+m[3]).replace(/[РСВАЕОO]/g,function(x){return mp[x];});
@@ -270,6 +271,17 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   /* индекс страниц кодов, которые реально есть на help: ссылку даём только на них, иначе — «пришлите Олегу» (без 404) */
   var KIDX=null;
   function kodyIndex(){if(KIDX)return Promise.resolve(KIDX);return fetch('/assets/kody-bot/_index.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(a){KIDX={};a.forEach(function(s){KIDX[s]=1;});return KIDX;}).catch(function(){return null;});}
+  /* «SPN 116700» — часто не SPN, а UDS-код U1167 + байт 00. Как в приложении (04.12): 6 цифр, первая 0–3, страницы
+     такого SPN нет, а код «буква + первые 4 цифры» есть (U, P, C, B по очереди) — отвечаем по нему; иначе — как SPN. */
+  function udsCode(d){
+    if(d.length!==6||'0123'.indexOf(d.charAt(0))<0)return Promise.resolve(null);
+    return kodyIndex().then(function(ix){
+      if(!ix||ix['spn-'+d])return null;
+      var c4=d.slice(0,4),L='UPCB';
+      for(var i=0;i<L.length;i++)if(ix[(L.charAt(i)+c4).toLowerCase()])return L.charAt(i)+c4;
+      return null;
+    });
+  }
   function noDeep(code,slug,t,yes,no){kodyIndex().then(function(ix){if(ix&&ix[slug]){addBot(yes);linkBtn('📖 Разбор кода '+code,KODY+slug+'/');}else{addBot(no);}waBtn(t,'код '+code);});}
   function codeReply(code,t,slug){
     slug=slug||code.toLowerCase();
@@ -300,7 +312,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     var code=findCode(t);
     if(code){codeReply(code,t);return;}
     var spn=findSpn(t);
-    if(spn){codeReply('SPN '+spn,t,'spn-'+spn);return;}
+    if(spn){udsCode(spn).then(function(c){if(c)codeReply(c,t);else codeReply('SPN '+spn,t,'spn-'+spn);});return;}
     var m=match(t);
     if(m){addBot(m.a);waBtn(t,m.t);}
     else{
