@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Clean-param: amp&utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&fbclid
+Clean-param: c /novosti-i-rekomendatsii
 Sitemap: https://avtoelektrik-pro.kz/sitemap.xml
