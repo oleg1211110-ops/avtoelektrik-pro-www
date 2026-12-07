@@ -125,7 +125,7 @@ if(counters.length){
 /* Квиз «Что с машиной?» — 3 шага → WhatsApp с заполненным текстом. */
 $all('.quiz').forEach(function(q){
   var steps=$all('.q-step',q), fill=$('.bar>i',q), ans=[], idx=0;
-  function show(i){ idx=i; steps.forEach(function(s,k){s.classList.toggle('on',k===i);}); if(fill)fill.style.width=Math.round((i+1)/steps.length*100)+'%'; }
+  function show(i){ idx=i; steps.forEach(function(s,k){s.classList.toggle('on',k===i);}); if(fill)fill.style.transform='scaleX('+((i+1)/steps.length)+')'; }
   $all('.opt',q).forEach(function(b){
     b.addEventListener('click',function(){
       var s=b.closest('.q-step'); var si=steps.indexOf(s); ans[si]=b.getAttribute('data-v')||b.textContent.trim();

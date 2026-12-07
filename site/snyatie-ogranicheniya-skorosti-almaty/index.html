@@ -43,7 +43,7 @@ nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
-.burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative;transition:.2s}
+.burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
 #nav-t{display:none}
 .hero{position:relative;padding:56px 0 48px;overflow:hidden;background:radial-gradient(1200px 400px at 80% -10%,rgba(255,165,0,.18),transparent),linear-gradient(180deg,var(--heroA),var(--heroB))}
@@ -65,18 +65,19 @@ nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .hero .circuit .trace{stroke:rgba(255,170,40,.13);stroke-width:1.5;fill:none}
 .hero .circuit .spark{stroke:var(--acc);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-dasharray:0 9999;opacity:0}
 .hero .circuit .node{fill:rgba(255,170,40,.26)}
-.hero .badge .live{width:9px;height:9px;border-radius:50%;background:#28c76f;display:inline-block;box-shadow:0 0 0 0 rgba(40,199,111,.55)}
+.hero .badge .live{width:9px;height:9px;border-radius:50%;background:#28c76f;display:inline-block;position:relative}
+.hero .badge .live::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(40,199,111,.55);opacity:0}
 .svc{position:relative;overflow:hidden}
 .svc::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,transparent,var(--acc),transparent);transform:translateX(-101%);transition:transform .55s ease}
 .svc:hover::after{transform:translateX(101%)}
 @media (prefers-reduced-motion:no-preference){
   .hero .circuit .spark{stroke-dasharray:40 3000;opacity:1;filter:drop-shadow(0 0 5px rgba(255,170,40,.7));animation:flow 4.6s linear infinite}
   .hero .circuit .node{animation:nodepulse 3.2s ease-in-out infinite}
-  .hero .badge .live{animation:livedot 2.4s ease-out infinite}
+  .hero .badge .live::after{animation:livering 2.4s ease-out infinite}
 }
 @keyframes flow{from{stroke-dashoffset:300}to{stroke-dashoffset:-3000}}
 @keyframes nodepulse{0%,100%{opacity:.22}50%{opacity:.85}}
-@keyframes livedot{0%{box-shadow:0 0 0 0 rgba(40,199,111,.55)}70%{box-shadow:0 0 0 7px rgba(40,199,111,0)}100%{box-shadow:0 0 0 0 rgba(40,199,111,0)}}
+@keyframes livering{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.55);opacity:0}}
 /* анимированная машина «живой ток» (блок «моя работа») — Олег, 24.11 */
 .workcar{position:relative;background:radial-gradient(130% 100% at 72% 0%,rgba(255,165,0,.12),transparent 55%),linear-gradient(165deg,#161b21,#0c0f12);border:1px solid var(--ln);border-radius:16px;padding:16px;overflow:hidden;margin:4px 0 10px}
 .workcar svg{width:100%;height:auto;display:block}
@@ -227,7 +228,7 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .sched-status{font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;border:1px solid var(--ln);color:var(--mut);white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
 .sched-status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.55}
 .sched-status.open{color:#0c1a10;background:#28c76f;border-color:transparent}
-.sched-status.open::before{background:#0c1a10;opacity:.9;animation:livedot 2.4s ease-out infinite}
+.sched-status.open::before{background:#0c1a10;opacity:.9}
 .sched-status.closed{color:var(--mut);background:var(--bg)}
 .sched-rows{list-style:none;margin:0;padding:0}
 .sched-rows li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:10px;font-size:15px}
@@ -247,7 +248,7 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .quiz .opt{text-align:left;background:var(--panel2);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;color:var(--tx);font-weight:600;cursor:pointer;font-size:15.5px}
 .quiz .opt:hover{border-color:var(--acc)}
 .quiz .bar{height:6px;border-radius:4px;background:var(--panel2);overflow:hidden;margin-bottom:16px}
-.quiz .bar>i{display:block;height:100%;background:var(--acc);width:33%;transition:width .3s}
+.quiz .bar>i{display:block;height:100%;background:var(--acc);width:100%;transform-origin:0 50%;transform:scaleX(.33);transition:transform .3s}
 .quiz .back{background:none;border:0;color:var(--mut);cursor:pointer;margin-top:12px;font-size:14px}
 /* формы */
 .form{display:grid;gap:12px;max-width:460px}
@@ -266,6 +267,8 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 .prose img,.prose figure img{border-radius:14px;border:1px solid var(--ln);margin:6px 0}
 .prose figure{margin:18px 0}
 .prose a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+/* ссылки внутри текста — не только цветом (доступность): подчёркивание у ссылок без своего класса в абзацах, списках, вопросах-ответах */
+main p a:not([class]),main li a:not([class]),main .muted a:not([class]),main details a:not([class]),main td a:not([class]){text-decoration:underline!important;text-underline-offset:2px}
 .prose .wp-block-button__link{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#111!important;font-weight:800;padding:12px 20px;border-radius:12px;text-decoration:none;margin:4px 8px 4px 0}
 .prose .wp-block-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .prose .wp-block-buttons:has(.wp-block-button:nth-child(2)):not(:has(.wp-block-button:nth-child(3))){flex-wrap:nowrap}
@@ -378,7 +381,9 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 /* ── ИИ-помощник Олега на сайте (голос + текст, ответы в стиле «сначала сам», передача в WhatsApp) ── */
 .pbot-fab{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:62;display:inline-flex;align-items:center;gap:8px;padding:12px 16px 12px 14px;border:0;border-radius:999px;background:var(--acc);color:#111;font:800 14px/1 inherit;cursor:pointer;box-shadow:0 10px 30px -8px rgba(0,0,0,.55);transition:transform .15s,filter .15s}
 .pbot-fab:hover{filter:brightness(1.05)}.pbot-fab:active{transform:scale(.97)}
-.pbot-fab .d{width:8px;height:8px;border-radius:50%;background:#1b7a3c;box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:pbot-live 2.4s ease-out infinite}
+.pbot-fab .d{width:8px;height:8px;border-radius:50%;background:#1b7a3c;position:relative}
+.pbot-fab .d::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(37,211,102,.55);opacity:0;animation:pbot-ring 2.4s ease-out infinite}
+@keyframes pbot-ring{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.75);opacity:0}}
 @keyframes pbot-live{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 7px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 .pbot-panel{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));width:380px;max-width:calc(100vw - 32px);height:min(560px,76vh);z-index:85;display:none;flex-direction:column;background:var(--panel);border:1px solid var(--ln);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px -18px rgba(0,0,0,.7)}
 .pbot-panel.open{display:flex;animation:pbot-in .2s ease}
@@ -488,11 +493,11 @@ html.splash-seen #aep-splash{display:none}
 .aep-val{position:absolute;left:0;right:0;top:58px;text-align:center;font:800 26px ui-monospace,monospace;color:#FFA500}
 .aep-cap{position:absolute;left:0;right:0;top:90px;text-align:center;font:600 11px ui-monospace,monospace;color:#8b949c;letter-spacing:2px}
 .aep-lines{width:100%;max-width:340px;display:flex;flex-direction:column;gap:9px;font:600 13.5px ui-monospace,monospace}
-.aep-line{display:flex;align-items:center;gap:10px;color:#9fb0bf;opacity:0;transform:translateX(-6px)}
-.aep-line.show{opacity:1;transform:none;transition:all .3s ease}
+.aep-line{display:flex;align-items:center;gap:10px;color:#9fb0bf;opacity:0;transform:translateX(-6px);will-change:transform,opacity}
+.aep-line.show{opacity:1;transform:none;transition:opacity .3s ease,transform .3s ease}
 .aep-line .mk{width:16px;color:#49d0a0}
 .aep-bar{width:100%;max-width:340px;height:6px;border-radius:4px;background:#172029;overflow:hidden}
-.aep-bar i{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,#FFA500,#ff8c00)}
+.aep-bar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:0 50%;border-radius:4px;background:linear-gradient(90deg,#FFA500,#ff8c00)}
 .aep-status{font:800 17px ui-monospace,monospace;letter-spacing:2px;color:#49d0a0;opacity:0}
 .aep-status.show{opacity:1;transition:opacity .4s ease}
 .aep-skip{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));color:#8b949c;font-size:13px;background:#141b23;border:1px solid #232b34;border-radius:9px;padding:9px 14px;cursor:pointer}
@@ -587,7 +592,7 @@ nav.menu a.mu-menu{color:var(--acc);font-weight:700}.mu-menu .mu-ic{font-size:17
   at(120,function(){sweep(-90,80,900);});
   at(1100,function(){sweep(80,-6,700);});
   for(var i=0;i<lines.length;i++){(function(l,idx){at(380+idx*340,function(){l.classList.add('show');});})(lines[i],i);}
-  at(320,function(){bar.style.transition='width 1.9s ease';bar.style.width='100%';});
+  at(320,function(){bar.style.transition='transform 1.9s ease';bar.style.transform='scaleX(1)';});
   at(2200,function(){status.classList.add('show');});
   at(2750,dismiss);
 })();
@@ -624,7 +629,7 @@ nav.menu a.mu-menu{color:var(--acc);font-weight:700}.mu-menu .mu-ic{font-size:17
     </div>
   </div>
 </section>
-<div class="wrap" style="margin-top:18px"><picture><source type="image/webp" srcset="/assets/img/a9946aac2dbce9f317a9.webp"><img width="1536" height="1024" class="cover reveal" src="/assets/img/a9946aac2dbce9f317a9.jpg" alt="Снятие ограничения скорости на грузовых в Алматы 8(701)121 1110 Олег" loading="eager" decoding="async"></picture></div>
+<div class="wrap" style="margin-top:18px"><img class="cover reveal" src="/assets/img/a9946aac2dbce9f317a9.jpg" alt="Снятие ограничения скорости на грузовых в Алматы 8(701)121 1110 Олег" loading="eager" decoding="async"></div>
 <section class="sec" style="padding:18px 0 0"><div class="wrap"><div class="askblock"><div class="askblock-txt"><b><span aria-hidden="true">🧭</span> Что с ограничением скорости?</b><span>Опишите проблему — подскажу, что проверить самому, а где уже нужен я.</span></div><button type="button" class="pbot-open askblock-btn" data-intro="Разберёмся вместе: опишите, о каком ограничении речь (машина не едет быстрее, режим ограничения мощности), подскажу, что проверить самому, а где уже нужен я." data-chips="Грузовик/ЭБУ|Горит Check|Нужна диагностика|Дизель/AdBlue">💬 Разобрать с помощником</button></div></div></section>
 <section class="sec">
   <div class="wrap two-col">
@@ -882,7 +887,7 @@ nav.menu a.mu-menu{color:var(--acc);font-weight:700}.mu-menu .mu-ic{font-size:17
       <div class="sec-head" style="margin-bottom:6px"><span class="tag">Сначала сам</span></div>
       <h2 style="margin:0">Попробуйте решить сами — это бесплатно</h2>
       <p class="muted" style="max-width:640px">Выберите симптом — подскажу, что проверить своими руками. Не поможет — тогда звоните.</p>
-      <div class="diag" data-diag='{"nezavoditsya": "<ul><li>Проверьте заряд аккумулятора: тускнеют ли приборы, щёлкает ли втягивающее.</li><li>Пошевелите клеммы — окисление частая причина.</li><li>Если стартер крутит, но не схватывает — возможно, нет искры или подачи топлива.</li></ul>", "oshibka": "<ul><li>Запишите точный код (например, P0300) — я подскажу по телефону, что он значит.</li><li>Если есть сканер: считать код, сбросить, прокатиться и посмотреть, вернётся ли.</li><li>После недавнего ремонта ходовой — частый виновник датчик того колеса, с которым работали.</li></ul>", "elektrika": "<ul><li>Проверьте предохранители нужной цепи и их посадку.</li><li>Осмотрите массу (минус) на кузове — окисление даёт «плавающие» глюки.</li><li>Магнитный датчик мог собрать металлический мусор — снять и очистить.</li></ul>", "immo": "<ul><li>Попробуйте запасной ключ — часто дело в чипе или батарейке.</li><li>Поднесите ключ ближе к катушке иммобилайзера (рулевая колонка).</li><li>Если прописка/привязка ключей — это уже с оборудованием, звоните.</li></ul>"}' style="margin-top:14px;max-width:520px">
+      <div class="diag" role="group" aria-label="Что случилось с машиной" data-diag='{"nezavoditsya": "<ul><li>Проверьте заряд аккумулятора: тускнеют ли приборы, щёлкает ли втягивающее.</li><li>Пошевелите клеммы — окисление частая причина.</li><li>Если стартер крутит, но не схватывает — возможно, нет искры или подачи топлива.</li></ul>", "oshibka": "<ul><li>Запишите точный код (например, P0300) — я подскажу по телефону, что он значит.</li><li>Если есть сканер: считать код, сбросить, прокатиться и посмотреть, вернётся ли.</li><li>После недавнего ремонта ходовой — частый виновник датчик того колеса, с которым работали.</li></ul>", "elektrika": "<ul><li>Проверьте предохранители нужной цепи и их посадку.</li><li>Осмотрите массу (минус) на кузове — окисление даёт «плавающие» глюки.</li><li>Магнитный датчик мог собрать металлический мусор — снять и очистить.</li></ul>", "immo": "<ul><li>Попробуйте запасной ключ — часто дело в чипе или батарейке.</li><li>Поднесите ключ ближе к катушке иммобилайзера (рулевая колонка).</li><li>Если прописка/привязка ключей — это уже с оборудованием, звоните.</li></ul>"}' style="margin-top:14px;max-width:520px">
         <label class="muted" for="sym">Что случилось?</label>
         <select id="sym" class="diag-sym" style="width:100%;background:var(--panel2);border:1px solid var(--ln);border-radius:11px;padding:13px 14px;color:var(--tx);font:inherit;margin-top:6px">
           <option value="">— выберите симптом —</option>
@@ -908,7 +913,7 @@ nav.menu a.mu-menu{color:var(--acc);font-weight:700}.mu-menu .mu-ic{font-size:17
     <div class="grid g2" style="align-items:start">
       <div>
         <p style="font-size:19px;margin:0 0 12px"><b>📞 <a href="tel:+77011211110">+7 701 121 11 10</a></b> — звоните в любое время</p>
-        <div class="sched" aria-label="График работы сервиса">
+        <div class="sched" role="group" aria-label="График работы сервиса">
           <div class="sched-head"><h3>График работы</h3><span class="sched-status" data-sched>Приём на сервисе</span></div>
           <ul class="sched-rows">
             <li data-day="wd"><span class="d">Пн&nbsp;–&nbsp;Пт</span><span class="h">09:00&nbsp;–&nbsp;18:00</span></li>
@@ -944,7 +949,7 @@ nav.menu a.mu-menu{color:var(--acc);font-weight:700}.mu-menu .mu-ic{font-size:17
   <div class="wrap">
     <div class="sec-head"><span class="tag">Отзывы</span><h2>Нам доверяют — 4,4 ★ на Google</h2></div>
     <p class="muted" style="margin:-8px 0 14px;max-width:620px">На каждый отзыв отвечаю лично — так сервис и приложение становятся лучше.</p>
-    <div class="rev-carousel" role="list" aria-label="Отзывы клиентов">
+    <div class="rev-carousel" role="group" aria-label="Отзывы клиентов">
       <div class="rev"><div class="who">Emil Terlikpaev</div><div class="src" style="margin:3px 0 7px"><span class="stars">★★★★★</span> · Google</div><div class="txt">Быстро подъехал, всё оперативно сделал, выслал отчёт о неисправностях и посоветовал нужное СТО. Рекомендую.</div></div><div class="rev"><div class="who">Данил Бакаев</div><div class="src" style="margin:3px 0 7px"><span class="stars">★★★★★</span> · Google</div><div class="txt">Сделал компьютерную диагностику на G63 AMG. Профессионально, всё объяснил, отчёты на WhatsApp отправил. Спасибо! Рекомендую.</div></div><div class="rev"><div class="who">Assyl Kuanyshbayev</div><div class="src" style="margin:3px 0 7px"><span class="stars">★★★★★</span> · Google</div><div class="txt">Приехал на дом в обещанное время и даже раньше. Адаптацию сделал менее чем за 5 минут. Профессионально, без нареканий. Спасибо большое!</div></div><div class="rev"><div class="who">Маргабат Дуанаев</div><div class="src" style="margin:3px 0 7px"><span class="stars">★★★★★</span> · Google</div><div class="txt">Обратился за адаптацией АКПП (Kia K5). Всё сделал профессионально и оперативно. Дополнительно произвёл полную диагностику авто и дал полезную консультацию. Отличный специалист. Всем советую.</div></div><a class="rev" href="https://www.google.com/maps?cid=15303955675384448033" style="display:flex;flex-direction:column;justify-content:center;text-align:center;border-style:dashed;color:var(--tx)"><div style="font-size:26px;font-weight:800;color:var(--acc);line-height:1">4,4<span style="font-size:16px"> ★</span></div><div class="muted" style="margin:5px 0 3px">185 отзывов на Google</div><b style="color:var(--acc)">Читать все →</b></a>
     </div>
   </div>
