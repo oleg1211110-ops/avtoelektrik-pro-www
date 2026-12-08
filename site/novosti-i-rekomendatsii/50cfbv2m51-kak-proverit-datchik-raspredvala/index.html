@@ -567,7 +567,7 @@ footer .share-grid a.done .l{color:var(--ok)}
 <script>gtag('js',new Date());gtag('config','AW-972695651');gtag('config','G-D5E79MWR50');</script>
 <script>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');ym(108500613,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://avtoelektrik-pro.kz/"}, {"@type": "ListItem", "position": 2, "name": "101 ошибка", "item": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii"}, {"@type": "ListItem", "position": 3, "name": "Как проверить датчик распредвала", "item": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/50cfbv2m51-kak-proverit-datchik-raspredvala"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Как проверить датчик распредвала", "datePublished": "2026-03-28", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "Олег Дмитриев", "jobTitle": "Автоэлектрик", "url": "https://avtoelektrik-pro.kz/ob-avtore"}, "publisher": {"@type": "Organization", "name": "Автоэлектрик Олег", "logo": {"@type": "ImageObject", "url": "https://avtoelektrik-pro.kz/assets/icon-512.png"}}, "image": ["https://avtoelektrik-pro.kz/assets/img/90214dfb1e45537c66f9.jpg"], "mainEntityOfPage": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/50cfbv2m51-kak-proverit-datchik-raspredvala"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Как проверить датчик распредвала", "datePublished": "2026-03-28", "dateModified": "2026-12-08", "author": {"@type": "Person", "name": "Олег Дмитриев", "jobTitle": "Автоэлектрик", "url": "https://avtoelektrik-pro.kz/ob-avtore"}, "publisher": {"@type": "Organization", "name": "Автоэлектрик Олег", "logo": {"@type": "ImageObject", "url": "https://avtoelektrik-pro.kz/assets/icon-512.png"}}, "image": ["https://avtoelektrik-pro.kz/assets/img/90214dfb1e45537c66f9.jpg"], "mainEntityOfPage": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/50cfbv2m51-kak-proverit-datchik-raspredvala"}</script>
 </head>
 <body>
 <a class="skip" href="#content">К содержимому</a>
@@ -727,7 +727,7 @@ footer .share-grid a.done .l{color:var(--ok)}
 <ul class="wp-block-list">
 <li>При прокрутке двигателя датчик должен выдавать импульсы</li>
 
-<li>Если сигнала нет — датчик неисправен</li>
+<li>Если сигнала нет, а питание, масса и провод в порядке, — под подозрением сам датчик</li>
 </ul>
 
 <h3 class="wp-block-heading">3. Проверка сканером</h3>
@@ -758,7 +758,7 @@ footer .share-grid a.done .l{color:var(--ok)}
 <li>Попробуйте завести машину</li>
 </ul>
 
-<p>Если двигатель начал заводиться — датчик, скорее всего, неисправен.</p>
+<p>Если двигатель начал заводиться — датчик или его цепь под подозрением. Но этот приём работает не на всех машинах: часть моторов без сигнала распредвала не запускается вовсе, и тогда он ничего не покажет. После него в памяти останется ошибка.</p>
 
 <h2 class="wp-block-heading">Важный момент</h2>
 
@@ -769,9 +769,9 @@ footer .share-grid a.done .l{color:var(--ok)}
 <p>Менять датчик нужно если:</p>
 
 <ul class="wp-block-list">
-<li>Нет сигнала при проверке</li>
+<li>Нет сигнала при исправных питании, массе и проводке</li>
 
-<li>Есть ошибка по датчику</li>
+<li>Есть ошибка по датчику, а питание, масса, провод и метки ГРМ уже проверены: сам по себе код датчик не приговаривает</li>
 
 <li>Машина не заводится и исключены другие причины</li>
 
@@ -805,6 +805,54 @@ footer .share-grid a.done .l{color:var(--ok)}
 
 <li>или причина совсем в другом</li>
 </ul>
+
+<h2 class="wp-block-heading">🔎 Три контакта: где питание, где масса, где сигнал</h2>
+
+<p>Два провода на датчике — скорее всего индуктивный, ему питание не нужно. Три — чаще датчик Холла или магниторезистивный. По внешнему виду и цвету проводов тип не угадаешь: берите схему своей машины.</p>
+
+<ol class="wp-block-list">
+<li>Включите зажигание и меряйте на фишке относительно минуса аккумулятора.</li>
+
+<li>Масса: около 0 В и звонится на минус.</li>
+
+<li>Питание: у многих моторов 5 В, у некоторых 12 В.</li>
+
+<li>Сигнальный провод: на нём тоже может быть напряжение от блока управления, часто те же 5 В.</li>
+</ol>
+
+<p>Поэтому «где 5 В, там и питание» — ошибка. Примеры из руководств: Toyota 1UR-FE — питание 4,5–5,0 В; Mitsubishi Pajero IV — на первом контакте питание 5 В, второй масса, на третьем (сигнальном) тоже 4,9–5,1 В; Subaru с мотором H4DO — питание не меньше 10 В.</p>
+
+<h2 class="wp-block-heading">📈 Как проверить сигнал</h2>
+
+<ul class="wp-block-list">
+<li>Осциллограф — лучший способ: у датчика Холла ровные прямоугольные импульсы при прокрутке и на холостых</li>
+
+<li>мультиметр показывает только среднее напряжение: при прокрутке оно должно меняться, а норма у каждого мотора своя</li>
+
+<li>сигнал есть, а ошибка осталась — смотрите провод до блока управления, метки ГРМ и сам блок</li>
+</ul>
+
+<p><strong>Омметром датчик Холла не прозванивайте:</strong> Hella предупреждает, что так можно его убить, поэтому, пока тип датчика не выяснен, омметр к нему не подключайте. У индуктивного датчика сопротивление мерить можно. Пример Toyota 1MZ-FE: 835–1400 Ом на холодном и 1060–1645 Ом на горячем. У других моторов цифры другие.</p>
+
+<h2 class="wp-block-heading">🚗 Что будет без сигнала распредвала — у всех по-разному</h2>
+
+<p>По одному из руководств Mitsubishi мотор доработает по запомненной схеме, пока его не заглушат, а повторный запуск после этого не предусмотрен. У других машин пуск просто долгий, мотор переходит на аварийный режим впрыска или глохнет. Случай одной машины не переносите на свою.</p>
+
+<p>Коды: <a href="https://help.avtoelektrik-pro.kz/kody/p0340/">P0340</a> — неисправность цепи, <a href="https://help.avtoelektrik-pro.kz/kody/p0341/">P0341</a> — сигнал не такой, как ждёт блок, <a href="https://help.avtoelektrik-pro.kz/kody/p0342/">P0342</a> — низкий, <a href="https://help.avtoelektrik-pro.kz/kody/p0343/">P0343</a> — высокий, <a href="https://help.avtoelektrik-pro.kz/kody/p0344/">P0344</a> — пропадает. Если рядом <a href="https://help.avtoelektrik-pro.kz/kody/p0016/">P0016</a> (несовпадение коленвала и распредвала), сначала проверьте метки ГРМ, а не датчик.</p>
+
+<p><em>Источники, сверено 08.12.2026: <a href="https://www.hella.com/techworld/en/technical/sensors-and-actuators/camshaft-position-sensor/" target="_blank" rel="nofollow noopener">Hella Tech World: датчик распредвала</a>; <a href="https://www.hella.com/techworld/en/technical/sensors-and-actuators/crankshaft-sensor/" target="_blank" rel="nofollow noopener">Hella Tech World: датчик коленвала и предупреждение про омметр</a>; <a href="https://mitsubishitechinfo.com/data/RE/2019/13/HTML/M113155510117401USA.htm" target="_blank" rel="nofollow noopener">Mitsubishi: поведение при отказе</a>.</em></p>
+
+<h2 class="wp-block-heading">❓ Частые вопросы</h2>
+
+<div class="faqx">
+<div class="fg"><span aria-hidden="true">🧭</span> Датчик распредвала</div>
+<details class="q"><summary>Как проверить датчик распредвала на три контакта мультиметром?</summary><div class="a">По схеме найдите питание, массу и сигнал. При включённом зажигании проверьте питание и массу, потом при прокрутке стартером смотрите, меняется ли напряжение на сигнальном проводе. Точно форму сигнала покажет только осциллограф.</div></details>
+<details class="q"><summary>Где находится датчик распредвала?</summary><div class="a">Обычно на головке блока, у конца распредвала или рядом с его шестернёй. На моторах с двумя распредвалами и на V-образных датчиков бывает два или четыре.</div></details>
+<details class="q"><summary>Заведётся ли машина без датчика распредвала?</summary><div class="a">Зависит от машины: одни заводятся с долгой прокруткой, другие не заводятся вовсе. Смотрите по руководству и по сканеру.</div></details>
+<details class="q"><summary>Есть ошибка P0340 — менять датчик?</summary><div class="a">Сначала проверьте разъём, провод, питание, массу и метки ГРМ. Код говорит о неисправности цепи, а не о том, что виноват именно датчик.</div></details>
+</div>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как проверить датчик распредвала на три контакта мультиметром?", "acceptedAnswer": {"@type": "Answer", "text": "По схеме найдите питание, массу и сигнал. При включённом зажигании проверьте питание и массу, потом при прокрутке стартером смотрите, меняется ли напряжение на сигнальном проводе. Точно форму сигнала покажет только осциллограф."}}, {"@type": "Question", "name": "Где находится датчик распредвала?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно на головке блока, у конца распредвала или рядом с его шестернёй. На моторах с двумя распредвалами и на V-образных датчиков бывает два или четыре."}}, {"@type": "Question", "name": "Заведётся ли машина без датчика распредвала?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от машины: одни заводятся с долгой прокруткой, другие не заводятся вовсе. Смотрите по руководству и по сканеру."}}, {"@type": "Question", "name": "Есть ошибка P0340 — менять датчик?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала проверьте разъём, провод, питание, массу и метки ГРМ. Код говорит о неисправности цепи, а не о том, что виноват именно датчик."}}]}</script>
 
 <p><strong>Читайте также:</strong> «<a href="/novosti-i-rekomendatsii/e8udxg2l01-kak-proverit-datchik-kolenvala-samostoya">Как проверить датчик коленвала самостоятельно</a>» и «<a href="/novosti-i-rekomendatsii/e4883r1pu1-kak-sdelat-kompyuternuyu-diagnostiku-avt">Как сделать компьютерную диагностику авто</a>».<br><strong>Нужна помощь?</strong> <a href="https://avtoelektrik-pro.kz/kompyuternaya-diagnostika-avto-v-almaty">Компьютерная диагностика авто в Алматы</a> — выезд по городу и области.</p>
 
