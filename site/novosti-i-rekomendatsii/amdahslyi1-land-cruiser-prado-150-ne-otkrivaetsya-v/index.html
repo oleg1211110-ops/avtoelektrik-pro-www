@@ -183,6 +183,10 @@ details.q summary::-webkit-details-marker{display:none}
 details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
+/* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
+   показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
+   в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
+.ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -557,6 +561,11 @@ footer .share-grid svg{width:21px;height:21px;display:block}
 footer .share-grid a.done .i{background:var(--ok);color:#fff;border-color:var(--ok)}
 footer .share-grid a.done .l{color:var(--ok)}
 @media(prefers-reduced-motion:reduce){footer .share-panel,footer .share.open .share-panel,footer .share-btn .chev{transition:none}}
+@supports (interpolate-size:allow-keywords) and selector(::details-content){@media (prefers-reduced-motion:no-preference){
+details{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size .3s ease,content-visibility .3s ease allow-discrete}
+details[open]::details-content{block-size:auto}
+}}
 .read-progress{}</style>
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://mc.yandex.ru">
@@ -827,6 +836,7 @@ footer .share-grid a.done .l{color:var(--ok)}
 <script src="/assets/app.js" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=e0bc5830" defer></script>
+<script src="/assets/details.js?v=a0ccd5d8" defer></script>
 <script src="/assets/music.js" defer></script>
 </body>
 </html>
