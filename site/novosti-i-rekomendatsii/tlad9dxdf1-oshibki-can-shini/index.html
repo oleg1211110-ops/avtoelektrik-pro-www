@@ -590,7 +590,7 @@ details[open]::details-content{block-size:auto}
 <script>gtag('js',new Date());gtag('config','AW-972695651');gtag('config','G-D5E79MWR50');</script>
 <script>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');ym(108500613,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://avtoelektrik-pro.kz/"}, {"@type": "ListItem", "position": 2, "name": "101 ошибка", "item": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii"}, {"@type": "ListItem", "position": 3, "name": "Ошибки CAN-шины", "item": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/tlad9dxdf1-oshibki-can-shini"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ошибки CAN-шины", "datePublished": "2026-05-27", "dateModified": "2026-10-19", "author": {"@type": "Person", "name": "Олег Дмитриев", "jobTitle": "Автоэлектрик", "url": "https://avtoelektrik-pro.kz/ob-avtore"}, "publisher": {"@type": "Organization", "name": "Автоэлектрик Олег", "logo": {"@type": "ImageObject", "url": "https://avtoelektrik-pro.kz/assets/icon-512.png"}}, "image": ["https://avtoelektrik-pro.kz/assets/img/58d2ff445e30e13faf70.jpg"], "mainEntityOfPage": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/tlad9dxdf1-oshibki-can-shini"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ошибки CAN-шины", "datePublished": "2026-05-27", "dateModified": "2026-12-09", "author": {"@type": "Person", "name": "Олег Дмитриев", "jobTitle": "Автоэлектрик", "url": "https://avtoelektrik-pro.kz/ob-avtore"}, "publisher": {"@type": "Organization", "name": "Автоэлектрик Олег", "logo": {"@type": "ImageObject", "url": "https://avtoelektrik-pro.kz/assets/icon-512.png"}}, "image": ["https://avtoelektrik-pro.kz/assets/img/58d2ff445e30e13faf70.jpg"], "mainEntityOfPage": "https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/tlad9dxdf1-oshibki-can-shini"}</script>
 </head>
 <body>
 <a class="skip" href="#content">К содержимому</a>
@@ -764,7 +764,7 @@ details[open]::details-content{block-size:auto}
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔹</span> Около 60 Ом</h2>
 
-<p>Это стандартное значение для большинства автомобилей.</p>
+<p>Это значение для высокоскоростной шины (High Speed CAN) — см. оговорку ниже.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🧠</span> Почему именно 60 Ом</h2>
 
@@ -778,11 +778,17 @@ details[open]::details-content{block-size:auto}
 
 <p>Формула сопротивления:</p>
 
-<p>R=120⋅120120+120=60 ΩR=\frac{120 \cdot 120}{120+120}=60\ \OmegaR=120+120120⋅120​=60 Ω</p>
+<p>R = (120 × 120) ÷ (120 + 120) = 60 Ом</p>
 
 <p>Поэтому исправная сеть обычно показывает:</p>
 
 <p>✅ 60 Ом</p>
+
+<p>Оговорка. Цифра 60 Ом относится к высокоскоростной шине (High Speed CAN). Её меряют на выводах 6 (CAN-H) и 14 (CAN-L) диагностического разъёма при отключённом аккумуляторе: в бюллетене GM норма 60 ± 5 Ом, а около 120 Ом бывает при обрыве шины. Но выводы 6 и 14 подходят не везде: у Chrysler (бюллетень FCA) три шины на разных парах выводов — 6 и 14, 12 и 13, 11 и 3 — и на каждой около 60 Ом. У FCA и Ram бывает защитный шлюз (SGW), который обычно не даёт проверять шину через диагностический разъём.</p>
+
+<p>У низкоскоростной шины (fault-tolerant, до 125 кбит/с) терминаторы стоят в каждом блоке отдельно, поэтому 60 Ом на ней мерить нельзя — показания будут другими. После отключения аккумулятора подождите несколько минут: пока в блоках остаётся заряд, замер лучше не делать.</p>
+
+<p><em>Источники, сверено 09.12.2026: <a href="https://static.nhtsa.gov/odi/tsbs/2015/MC-10114600-9999.pdf" target="_blank" rel="nofollow noopener">GM, бюллетень PIT4667D: диагностика высокоскоростной шины (NHTSA)</a>; <a href="https://static.nhtsa.gov/odi/tsbs/2020/MC-10175684-9999.pdf" target="_blank" rel="nofollow noopener">FCA, бюллетень STAR S1508000235: сопротивление CAN-шин (NHTSA)</a>; <a href="https://vehicleservicepros.com/service-repair/article/53089732/diagnosing-faults-in-high-speed-communications-2021-04-05" target="_blank" rel="nofollow noopener">Vehicle Service Pros — диагностика высокоскоростной CAN-шины</a>; <a href="https://www.ni.com/en/support/documentation/supplemental/09/can-physical-layer-and-termination-guide.html" target="_blank" rel="nofollow noopener">NI — CAN: физический уровень и терминаторы</a>.</em></p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">⚠️</span> Что означают отклонения сопротивления</h2>
 
