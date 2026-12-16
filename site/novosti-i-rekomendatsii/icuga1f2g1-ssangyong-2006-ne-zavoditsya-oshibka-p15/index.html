@@ -43,6 +43,8 @@ header.bar{position:sticky;top:0;z-index:50;background:var(--barbg);backdrop-fil
 nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
+/* шапка 821–1040 px (17.12, пункт «Курсы» — Олег 16.12 «Да ставь в меню»): пункты в одну строку, телефон не уезжает за край */
+@media(min-width:821px) and (max-width:1040px){.bar .row{gap:10px}.logo{font-size:16px;gap:7px}.logo .spark{width:26px;height:26px;font-size:16px}nav.menu{gap:10px;font-size:13.5px}nav.menu a{white-space:nowrap}.bar .call{padding:8px 11px;font-size:14px;gap:5px}}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
@@ -653,6 +655,7 @@ details[open]::details-content{block-size:auto}
     <label class="burger" for="nav-t" aria-label="Меню"><span></span></label>
     <nav class="menu" aria-label="Меню">
       <a href="/servis">Услуги</a>
+<a href="/kursy-avtoelektrika-almaty">Курсы</a>
 <a href="/#otzyvy">Отзывы</a>
 <a href="/#faq">Вопросы</a>
 <a href="/rayony">Районы</a>
@@ -703,7 +706,7 @@ details[open]::details-content{block-size:auto}
 <p>В памяти блока управления присутствовала ошибка:</p>
 
 <ul class="wp-block-list">
-<li>⚠️ <strong><a href="https://help.avtoelektrik-pro.kz/kody/p1570/">P1570</a></strong> — блокировка запуска двигателя системой иммобилайзера.</li>
+<li>⚠️ <strong><a href="https://help.avtoelektrik-pro.kz/#kod=P1570">P1570</a></strong> — блокировка запуска двигателя системой иммобилайзера.</li>
 </ul>
 
 <p>Для подтверждения причины была проведена дополнительная ручная диагностика и проверка электрических сигналов с использованием <strong>осциллографа</strong>.</p>
@@ -766,7 +769,7 @@ details[open]::details-content{block-size:auto}
 
 <p>🔹 <strong>SsangYong:</strong> на этой машине сканер расшифровал P1570 как блокировку запуска иммобилайзером — и причина действительно была в иммобилайзере.<br>🔹 <strong>Volkswagen, Audi, Skoda, Seat:</strong> P1570 (в их нумерации 17978) — блок двигателя заблокирован иммобилайзером: машина заводится и сразу глохнет, на приборке мигает лампа иммобилайзера.<br>🔹 <strong>Hyundai, Kia и другие марки:</strong> смотрите расшифровку именно для своей марки — номер может значить другое.</p>
 
-<p>Что значит код и что проверить — <a href="https://help.avtoelektrik-pro.kz/kody/p1570/">P1570</a>.</p>
+<p>Что значит код и что проверить — <a href="https://help.avtoelektrik-pro.kz/#kod=P1570">P1570</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💡</span> Полезный совет автоэлектрика</h2>
 
@@ -853,7 +856,7 @@ details[open]::details-content{block-size:auto}
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔑</span> Ошибка P1570</div>
 <details class="q"><summary>Что означает ошибка P1570 на SsangYong?</summary><div class="a">На этом SsangYong сканер расшифровал P1570 как блокировку запуска иммобилайзером. Причина была в усилителе антенны иммобилайзера, который отказывал на горячую.</div></details>
-<details class="q"><summary>P1570 на Volkswagen — это тоже иммобилайзер?</summary><div class="a">Да. У VW, Audi, Skoda и Seat P1570 (17978) значит, что блок двигателя заблокирован иммобилайзером: заводится и сразу глохнет. Подробно — <a href="https://help.avtoelektrik-pro.kz/kody/p1570/">P1570</a>.</div></details>
+<details class="q"><summary>P1570 на Volkswagen — это тоже иммобилайзер?</summary><div class="a">Да. У VW, Audi, Skoda и Seat P1570 (17978) значит, что блок двигателя заблокирован иммобилайзером: заводится и сразу глохнет. Подробно — <a href="https://help.avtoelektrik-pro.kz/#kod=P1570">P1570</a>.</div></details>
 <details class="q"><summary>Почему машина не заводится на горячую, а на холодную заводится?</summary><div class="a">Одна из причин — электроника, которая отказывает при нагреве: антенна иммобилайзера, её усилитель, разъёмы. Бывает и топливо, и стартер — поэтому сначала коды и приборка: моргает ли лампа ключа.</div></details>
 <details class="q"><summary>Можно ли сбросить P1570 и ездить?</summary><div class="a">Сброс не лечит: при следующем отказе иммобилайзер снова не даст завести мотор. Ищите причину — ключ, антенну, разъёмы, питание.</div></details>
 </div>
@@ -934,6 +937,7 @@ details[open]::details-content{block-size:auto}
       <a href="/servis">Услуги</a>
       <a href="/nashi-raboty">Примеры работ</a>
       <a href="/kompyuternaya-diagnostika-avto-v-almaty">Диагностика</a>
+      <a href="/kursy-avtoelektrika-almaty">Курсы</a>
       <a href="/#faq">Вопросы</a>
       <a href="https://help.avtoelektrik-pro.kz/kody/">Коды ошибок</a>
       <a href="https://help.avtoelektrik-pro.kz/">Приложение</a>

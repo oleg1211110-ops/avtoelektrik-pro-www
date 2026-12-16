@@ -43,6 +43,8 @@ header.bar{position:sticky;top:0;z-index:50;background:var(--barbg);backdrop-fil
 nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
+/* шапка 821–1040 px (17.12, пункт «Курсы» — Олег 16.12 «Да ставь в меню»): пункты в одну строку, телефон не уезжает за край */
+@media(min-width:821px) and (max-width:1040px){.bar .row{gap:10px}.logo{font-size:16px;gap:7px}.logo .spark{width:26px;height:26px;font-size:16px}nav.menu{gap:10px;font-size:13.5px}nav.menu a{white-space:nowrap}.bar .call{padding:8px 11px;font-size:14px;gap:5px}}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
@@ -652,6 +654,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
     <label class="burger" for="nav-t" aria-label="Меню"><span></span></label>
     <nav class="menu" aria-label="Меню">
       <a href="/servis">Услуги</a>
+<a href="/kursy-avtoelektrika-almaty">Курсы</a>
 <a href="/#otzyvy">Отзывы</a>
 <a href="/#faq">Вопросы</a>
 <a href="/rayony">Районы</a>
@@ -721,9 +724,9 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 
 <p>Прекратите попытки завести, если:<br>🔥 пахнет горелой проводкой или сильно греются кабели;<br>🔊 слышен металлический скрежет;<br>💨 появился дым;<br>⚙️ стартер продолжает крутить после запуска двигателя.<br>Последнее особенно опасно, ездить так нельзя: заглушите двигатель, а если стартер не останавливается — снимите минусовую клемму и звоните.</p>
 
-<h2 class="wp-block-heading">🛠️ Как проходит ремонт</h2>
+<h2 class="wp-block-heading">🛠️ Как проходит ремонт стартера в Алматы</h2>
 
-<p>1️⃣ Нахожу, почему не заводится.<br>2️⃣ Проверяю питание, силовые провода и массу.<br>3️⃣ Проверяю управляющий сигнал на стартер.<br>4️⃣ Если виноват стартер — снимаю и разбираю.<br>5️⃣ Меняю только изношенное и сломанное.<br>6️⃣ Собираю, проверяю и ставлю на место.<br>7️⃣ Проверяю запуск.<br>В цену от 20 000 ₸ входит весь цикл: снятие, ремонт и установка. У других бывает дешевле — но там часто только ремонт, без снятия и установки. Гарантия — от месяца.</p>
+<p>1️⃣ Нахожу, почему не заводится.<br>2️⃣ Проверяю питание, силовые провода и массу.<br>3️⃣ Проверяю управляющий сигнал на стартер.<br>4️⃣ Если виноват стартер — снимаю и разбираю.<br>5️⃣ Меняю только изношенное и сломанное.<br>6️⃣ Собираю, проверяю и ставлю на место.<br>7️⃣ Проверяю запуск.<br>В цену от 20 000 ₸ входит весь цикл: снятие, ремонт и установка. У других бывает дешевле — но там часто только ремонт, без снятия и установки. Ремонт с гарантией, гарантия входит в стоимость.</p>
 
 <h2 class="wp-block-heading">⚙️ Замена бендикса: когда хватит его одного</h2>
 
@@ -741,7 +744,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 
 <p>Стартеры ремонтирую сам, на стенде. После сборки проверяю под нагрузкой, а не «на слух»: как срабатывает втягивающее реле, как выходит и возвращается бендикс. На машину ставлю только проверенный стартер. Проверить стартер самому — <a href="/novosti-i-rekomendatsii/pr0brjaay1-kak-proverit-starter-avtomobilya-prostay">простая диагностика своими руками</a>.</p>
 
-<h2 class="wp-block-heading">🚛 Грузовой стартер 24 В: что проверить до снятия</h2>
+<h2 class="wp-block-heading">🚛 Ремонт стартеров грузовых автомобилей 24 В: что проверить до снятия</h2>
 
 <p>На грузовиках стартер часто «виноват» зря. Что проверить самому:</p>
 
@@ -791,7 +794,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 
 <h2 class="wp-block-heading">🔢 Коды цепи стартера — разбор</h2>
 
-<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0615/">P0615</a> — цепь реле стартера;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0616/">P0616</a> — цепь реле стартера: низкий сигнал;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0617/">P0617</a> — цепь реле стартера: высокий сигнал.</p>
+<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0615">P0615</a> — цепь реле стартера;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0616">P0616</a> — цепь реле стартера: низкий сигнал;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0617">P0617</a> — цепь реле стартера: высокий сигнал.</p>
 
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
@@ -968,6 +971,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
       <a href="/servis">Услуги</a>
       <a href="/nashi-raboty">Примеры работ</a>
       <a href="/kompyuternaya-diagnostika-avto-v-almaty">Диагностика</a>
+      <a href="/kursy-avtoelektrika-almaty">Курсы</a>
       <a href="/#faq">Вопросы</a>
       <a href="https://help.avtoelektrik-pro.kz/kody/">Коды ошибок</a>
       <a href="https://help.avtoelektrik-pro.kz/">Приложение</a>

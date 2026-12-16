@@ -43,6 +43,8 @@ header.bar{position:sticky;top:0;z-index:50;background:var(--barbg);backdrop-fil
 nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
+/* шапка 821–1040 px (17.12, пункт «Курсы» — Олег 16.12 «Да ставь в меню»): пункты в одну строку, телефон не уезжает за край */
+@media(min-width:821px) and (max-width:1040px){.bar .row{gap:10px}.logo{font-size:16px;gap:7px}.logo .spark{width:26px;height:26px;font-size:16px}nav.menu{gap:10px;font-size:13.5px}nav.menu a{white-space:nowrap}.bar .call{padding:8px 11px;font-size:14px;gap:5px}}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
@@ -652,6 +654,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
     <label class="burger" for="nav-t" aria-label="Меню"><span></span></label>
     <nav class="menu" aria-label="Меню">
       <a href="/servis">Услуги</a>
+<a href="/kursy-avtoelektrika-almaty">Курсы</a>
 <a href="/#otzyvy">Отзывы</a>
 <a href="/#faq">Вопросы</a>
 <a href="/rayony">Районы</a>
@@ -766,7 +769,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 <li>Заправляться на проверенных заправках.</li>
 </ul>
 
-<h2 class="wp-block-heading">🧰 Как проходит работа по шагам</h2>
+<h2 class="wp-block-heading">🧰 Как проходит прожиг сажевого фильтра DPF в Алматы по шагам</h2>
 
 <ol class="wp-block-list">
 <li>Разговор: когда загорелся значок, как ездит машина, что делали с ней недавно — меняли форсунки, масло, датчики, ремонтировали турбину.</li>
@@ -790,7 +793,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 
 <h2 class="wp-block-heading">🔢 Коды сажевого фильтра — разбор</h2>
 
-<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p2463/">P2463</a> — в фильтре много сажи;<br><a href="https://help.avtoelektrik-pro.kz/kody/p2002/">P2002</a> — эффективность фильтра ниже нормы;<br><a href="https://help.avtoelektrik-pro.kz/kody/p2452/">P2452</a> — цепь датчика перепада давления;<br><a href="https://help.avtoelektrik-pro.kz/kody/p2453/">P2453</a> — датчик перепада давления: сигнал вне нормы.</p>
+<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/#kod=P2463">P2463</a> — в фильтре много сажи;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P2002">P2002</a> — эффективность фильтра ниже нормы;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P2452">P2452</a> — цепь датчика перепада давления;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P2453">P2453</a> — датчик перепада давления: сигнал вне нормы.</p>
 
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
@@ -811,7 +814,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 <details class="q"><summary>Вы делаете с выездом?</summary><div class="a">Нет — работаю в сервисе, по записи: нужны сканер, время и безопасные условия. Звоните — подскажу по телефону.</div></details>
 </div>
 
-<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/be385227d7e7994a6124.webp"><img width="1536" height="1024" loading="lazy" decoding="async" src="/assets/img/be385227d7e7994a6124.jpg" alt="Прожиг сажевого фильтра DPF: диагностика и принудительная регенерация"/></picture></figure>
+<figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/be385227d7e7994a6124.webp"><img width="1536" height="1024" loading="lazy" decoding="async" src="/assets/img/be385227d7e7994a6124.jpg" alt="Прожиг сажевого фильтра DPF в Алматы: диагностика и принудительная регенерация"/></picture></figure>
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что значит значок сажевого фильтра?", "acceptedAnswer": {"@type": "Answer", "text": "Фильтр накопил сажу, и ему нужна регенерация. Горит значок — сажи уже много: на ранней стадии можно помочь самому, на поздней нужен сервис."}}, {"@type": "Question", "name": "Что сделать самому до сервиса?", "acceptedAnswer": {"@type": "Answer", "text": "Если значок только загорелся — проехать по трассе на ровных оборотах, проверить масло, не глушить мотор сразу. Не помогло — к мастеру."}}, {"@type": "Question", "name": "Можно ли принудительно прожечь фильтр?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если состояние фильтра и датчиков позволяет безопасно. Предварительно смотрю загрузку и давление."}}, {"@type": "Question", "name": "Когда прожиг не поможет?", "acceptedAnswer": {"@type": "Answer", "text": "При сильно забитом, повреждённом или расплавленном фильтре и при неисправных датчиках. Тогда чистка на стенде или замена."}}, {"@type": "Question", "name": "Сколько стоит прожиг?", "acceptedAnswer": {"@type": "Answer", "text": "От 60 000 ₸. Окончательно называю после диагностики, до начала работы."}}, {"@type": "Question", "name": "Вы делаете с выездом?", "acceptedAnswer": {"@type": "Answer", "text": "Нет — работаю в сервисе, по записи: нужны сканер, время и безопасные условия. Звоните — подскажу по телефону."}}, {"@type": "Question", "name": "Сколько длится принудительная регенерация?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно от 20 до 40 минут, но это зависит от машины и от того, насколько забит фильтр. Всё это время двигатель работает на повышенных оборотах, а температуру контролируем по сканеру."}}, {"@type": "Question", "name": "Как часто должна проходить регенерация?", "acceptedAnswer": {"@type": "Answer", "text": "У каждой машины по-своему: на трассе реже, в городе чаще. Если значок загорается каждую неделю или две, это не норма — фильтр забивают форсунки, EGR, датчик или масло."}}, {"@type": "Question", "name": "Можно ли ездить с горящим значком?", "acceptedAnswer": {"@type": "Answer", "text": "Недолго: до трассы или до сервиса. Значок мигает, пропала тяга или машина ушла в аварийный режим — лучше не ехать дальше: мотор работает на ограничении, а сажа продолжает копиться, и прожига потом может уже не хватить."}}, {"@type": "Question", "name": "Почему растёт уровень масла?", "acceptedAnswer": {"@type": "Answer", "text": "При прерванной регенерации часть топлива попадает в масло. Масло становится жиже и хуже смазывает. Если уровень заметно вырос, масло меняют, а причину частых регенераций ищут."}}, {"@type": "Question", "name": "Помогают ли присадки?", "acceptedAnswer": {"@type": "Answer", "text": "На ранней стадии и для профилактики иногда помогают. Уже забитый фильтр или фильтр с золой присадка не очистит — там нужен прожиг, чистка на стенде или замена."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Прожиг сажевого фильтра (DPF) Алматы 8(701)1211110 Олег" data-sh-u="https://avtoelektrik-pro.kz/prozhig-sazhevogo-filtra-dpf">Поделиться</button></div>
@@ -858,7 +861,6 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
       <a class="svc-card reveal" href="/remont-evap"><span class="n">Ремонт системы EVAP</span><span class="p">от 15 000 ₸</span></a>
       <a class="svc-card reveal" href="/remont-gbo-almaty"><span class="n">Ремонт ГБО</span><span class="p">подробнее →</span></a>
       <a class="svc-card reveal" href="/bolshoy-rashod-topliva"><span class="n">Большой расход топлива: причины, что проверить самому и коды ошибок</span><span class="p">от 20 000 ₸</span></a>
-      <a class="svc-card reveal" href="/toplivnaya-sistema-i-rashod-topliva"><span class="n">Топливная система и расход топлива: разбор через коды ошибок</span><span class="p">от 20 000 ₸</span></a>
       <a class="svc-card reveal" href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty"><span class="n">Компьютерная диагностика грузовых авто</span><span class="p">от 20 000 ₸</span></a>
       <a class="svc-card reveal" href="/remont-avtokompyutera"><span class="n">Ремонт ЭБУ</span><span class="p">от 40 000 ₸</span></a>
     </div>
@@ -966,6 +968,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
       <a href="/servis">Услуги</a>
       <a href="/nashi-raboty">Примеры работ</a>
       <a href="/kompyuternaya-diagnostika-avto-v-almaty">Диагностика</a>
+      <a href="/kursy-avtoelektrika-almaty">Курсы</a>
       <a href="/#faq">Вопросы</a>
       <a href="https://help.avtoelektrik-pro.kz/kody/">Коды ошибок</a>
       <a href="https://help.avtoelektrik-pro.kz/">Приложение</a>

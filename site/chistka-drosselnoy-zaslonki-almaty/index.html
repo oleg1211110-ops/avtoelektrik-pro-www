@@ -43,6 +43,8 @@ header.bar{position:sticky;top:0;z-index:50;background:var(--barbg);backdrop-fil
 nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
+/* шапка 821–1040 px (17.12, пункт «Курсы» — Олег 16.12 «Да ставь в меню»): пункты в одну строку, телефон не уезжает за край */
+@media(min-width:821px) and (max-width:1040px){.bar .row{gap:10px}.logo{font-size:16px;gap:7px}.logo .spark{width:26px;height:26px;font-size:16px}nav.menu{gap:10px;font-size:13.5px}nav.menu a{white-space:nowrap}.bar .call{padding:8px 11px;font-size:14px;gap:5px}}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
@@ -652,6 +654,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
     <label class="burger" for="nav-t" aria-label="Меню"><span></span></label>
     <nav class="menu" aria-label="Меню">
       <a href="/servis">Услуги</a>
+<a href="/kursy-avtoelektrika-almaty">Курсы</a>
 <a href="/#otzyvy">Отзывы</a>
 <a href="/#faq">Вопросы</a>
 <a href="/rayony">Районы</a>
@@ -693,7 +696,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 
 <p>Что проверить самому:<br>🔎 вспомните, когда дроссель чистили в последний раз;<br>🔎 снимите гофру и загляните в горловину — чёрный нагар по кромке заслонки значит, что пора чистить;<br>🔎 послушайте у впуска свист — это подсос, а не дроссель;<br>🔎 у электронного дросселя не крутите заслонку пальцем и не заливайте очиститель в электронику.<br>Не помогло или не уверены — звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, посмотрю и скажу, чистить или искать другую причину.</p>
 
-<h2 class="wp-block-heading">🔧 Что делаю</h2>
+<h2 class="wp-block-heading">🔧 Что делаю при чистке дроссельной заслонки в Алматы</h2>
 
 <p>📟 читаю ошибки и параметры холостого;<br>🧴 снимаю дроссель и чищу заслонку и канал;<br>🎓 после установки делаю адаптацию, иначе обороты будут плавать;<br>🚗 проверяю холостой и отклик педали.<br>Цена — от 20 000 ₸: чистка с адаптацией. Дешевле выходит, если дроссель не сильно закоксован. Саму адаптацию отдельно смотрите на странице <a href="/adaptatsiya-drosselnoy-zaslonki">адаптация дроссельной заслонки</a>.</p>
 
@@ -703,9 +706,9 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 
 <p>Значит, причина не только в дросселе. Проверяю <a href="/proverka-podsosa-vozduha">подсос воздуха</a>, состояние форсунок (при необходимости — <a href="/promyvka-forsunok-almaty">промывка форсунок</a>) и датчики через <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерную диагностику</a>. Так вы не платите за чистку, которая не лечит.</p>
 
-<h2 class="wp-block-heading">💰 Сколько стоит чистка дросселя</h2>
+<h2 class="wp-block-heading">💰 Сколько стоит чистка дроссельной заслонки в Алматы</h2>
 
-<p>Чистка, промывка, прочистка дроссельной заслонки — одна и та же работа. У меня — от 20 000 ₸, и в эту цену входит всё:</p>
+<p>Чистка, промывка, прочистка или очистка дроссельной заслонки — одна и та же работа. У меня — от 20 000 ₸, и в эту цену входит всё:</p>
 
 <p>📟 проверка ошибок и холостого до работы;<br>🔧 снятие дросселя;<br>🧴 чистка заслонки и канала;<br>🎓 адаптация после установки;<br>🚗 проверка оборотов и отклика педали.</p>
 
@@ -761,7 +764,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 
 <h2 class="wp-block-heading">🔢 Коды по дросселю и холостому ходу — разбор</h2>
 
-<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p2135/">P2135</a> — сигналы двух датчиков дросселя не совпадают;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0506/">P0506</a> — обороты холостого хода ниже нормы;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0122/">P0122</a> — датчик положения дросселя: низкий сигнал.</p>
+<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p2135/">P2135</a> — сигналы двух датчиков дросселя не совпадают;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0506">P0506</a> — обороты холостого хода ниже нормы;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0122/">P0122</a> — датчик положения дросселя: низкий сигнал.</p>
 
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
@@ -932,6 +935,7 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
       <a href="/servis">Услуги</a>
       <a href="/nashi-raboty">Примеры работ</a>
       <a href="/kompyuternaya-diagnostika-avto-v-almaty">Диагностика</a>
+      <a href="/kursy-avtoelektrika-almaty">Курсы</a>
       <a href="/#faq">Вопросы</a>
       <a href="https://help.avtoelektrik-pro.kz/kody/">Коды ошибок</a>
       <a href="https://help.avtoelektrik-pro.kz/">Приложение</a>
