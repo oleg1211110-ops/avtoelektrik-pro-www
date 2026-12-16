@@ -43,6 +43,8 @@ header.bar{position:sticky;top:0;z-index:50;background:var(--barbg);backdrop-fil
 nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
+/* шапка 821–1040 px (17.12, пункт «Курсы» — Олег 16.12 «Да ставь в меню»): пункты в одну строку, телефон не уезжает за край */
+@media(min-width:821px) and (max-width:1040px){.bar .row{gap:10px}.logo{font-size:16px;gap:7px}.logo .spark{width:26px;height:26px;font-size:16px}nav.menu{gap:10px;font-size:13.5px}nav.menu a{white-space:nowrap}.bar .call{padding:8px 11px;font-size:14px;gap:5px}}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
@@ -652,6 +654,7 @@ details[open]::details-content{block-size:auto}
     <label class="burger" for="nav-t" aria-label="Меню"><span></span></label>
     <nav class="menu" aria-label="Меню">
       <a href="/servis">Услуги</a>
+<a href="/kursy-avtoelektrika-almaty">Курсы</a>
 <a href="/#otzyvy">Отзывы</a>
 <a href="/#faq">Вопросы</a>
 <a href="/rayony">Районы</a>
@@ -716,7 +719,7 @@ details[open]::details-content{block-size:auto}
 
 <h2 class="wp-block-heading">🔢 Коды, связанные с блоком — разбор</h2>
 
-<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0604/">P0604</a> — ошибка оперативной памяти блока;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0607/">P0607</a> — блок не прошёл самопроверку;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0001/">U0001</a> — шина CAN: ошибка связи.</p>
+<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0604">P0604</a> — ошибка оперативной памяти блока;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0607">P0607</a> — блок не прошёл самопроверку;<br><a href="https://help.avtoelektrik-pro.kz/#kod=U0001">U0001</a> — шина CAN: ошибка связи.</p>
 
 <h2 class="wp-block-heading">Частые вопросы</h2>
 
@@ -726,9 +729,12 @@ details[open]::details-content{block-size:auto}
 <details class="q" open><summary><span aria-hidden="true">💧</span> Блок Delphi залило водой — его ещё можно спасти?</summary><div class="a">Часто да, если не тянуть. Не заводите машину и не включайте зажигание, снимите клемму и привезите блок как есть: чем дольше окисел ест плату, тем хуже. Точно скажу после вскрытия.</div></details>
 <details class="q"><summary><span aria-hidden="true">🛠️</span> Ремонтируете или только меняете?</summary><div class="a">В первую очередь ремонтирую — новый блок дорогой и его надо привязывать. Донор с клонированием — только когда ремонт невозможен, и скажу об этом честно.</div></details>
 <details class="q"><summary><span aria-hidden="true">💰</span> Сколько стоит ремонт блока Delphi?</summary><div class="a">Называю после диагностики: зависит от неисправности и от того, нужны ли прошивка, клонирование или привязка.</div></details>
+<details class="q"><summary><span aria-hidden="true">❓</span> Блок Delphi «не виден» сканеру — с чего начать?</summary><div class="a">С питания: проверьте напряжение на АКБ, клеммы, массу на кузов и двигатель, предохранители блока и бензонасоса. Осмотрите разъём — вода или окисел на контактах дают «нет связи». Если питание в норме, а блок молчит — привозите, смотрю плату. Это общий порядок для любых блоков, в том числе Delphi на Chevrolet, Opel и SsangYong.</div></details>
+<details class="q"><summary><span aria-hidden="true">⚡</span> После замены катушек или форсунки пропали искра или впрыск — что смотреть?</summary><div class="a">Сначала проверьте, правильно ли поставлена новая деталь и надёжно ли села фишка, нет ли замыкания в самой катушке или форсунке — из-за него и выгорают драйверы блока. Прозвоните проводку. Если с исправной деталью искры или впрыска по-прежнему нет — возможен выгоревший драйвер в блоке. Не меняйте детали подряд — привозите, проверю драйвер.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔧</span> Дизель DCM3.x на SsangYong или Kia не заводится, ошибок много — что проверить самому?</summary><div class="a">Проверьте АКБ (под нагрузкой стартера не должна проседать сильно), клеммы, массу, предохранители и реле. Посмотрите, нет ли воды у блока и целы ли фишки форсунок. Сделайте фото ошибок со сканера. Если питание в порядке, а блок молчит или ошибки массово возвращаются — привозите блок, посмотрю.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Блок Delphi залило водой — его ещё можно спасти?", "acceptedAnswer": {"@type": "Answer", "text": "Часто да, если не тянуть. Не заводите машину и не включайте зажигание, снимите клемму и привезите блок как есть: чем дольше окисел ест плату, тем хуже. Точно скажу после вскрытия."}}, {"@type": "Question", "name": "Ремонтируете или только меняете?", "acceptedAnswer": {"@type": "Answer", "text": "В первую очередь ремонтирую — новый блок дорогой и его надо привязывать. Донор с клонированием — только когда ремонт невозможен, и скажу об этом честно."}}, {"@type": "Question", "name": "Сколько стоит ремонт блока Delphi?", "acceptedAnswer": {"@type": "Answer", "text": "Называю после диагностики: зависит от неисправности и от того, нужны ли прошивка, клонирование или привязка."}}]}</script></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Блок Delphi залило водой — его ещё можно спасти?", "acceptedAnswer": {"@type": "Answer", "text": "Часто да, если не тянуть. Не заводите машину и не включайте зажигание, снимите клемму и привезите блок как есть: чем дольше окисел ест плату, тем хуже. Точно скажу после вскрытия."}}, {"@type": "Question", "name": "Ремонтируете или только меняете?", "acceptedAnswer": {"@type": "Answer", "text": "В первую очередь ремонтирую — новый блок дорогой и его надо привязывать. Донор с клонированием — только когда ремонт невозможен, и скажу об этом честно."}}, {"@type": "Question", "name": "Сколько стоит ремонт блока Delphi?", "acceptedAnswer": {"@type": "Answer", "text": "Называю после диагностики: зависит от неисправности и от того, нужны ли прошивка, клонирование или привязка."}}, {"@type": "Question", "name": "Блок Delphi «не виден» сканеру — с чего начать?", "acceptedAnswer": {"@type": "Answer", "text": "С питания: проверьте напряжение на АКБ, клеммы, массу на кузов и двигатель, предохранители блока и бензонасоса. Осмотрите разъём — вода или окисел на контактах дают «нет связи». Если питание в норме, а блок молчит — привозите, смотрю плату. Это общий порядок для любых блоков, в том числе Delphi на Chevrolet, Opel и SsangYong."}}, {"@type": "Question", "name": "После замены катушек или форсунки пропали искра или впрыск — что смотреть?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала проверьте, правильно ли поставлена новая деталь и надёжно ли села фишка, нет ли замыкания в самой катушке или форсунке — из-за него и выгорают драйверы блока. Прозвоните проводку. Если с исправной деталью искры или впрыска по-прежнему нет — возможен выгоревший драйвер в блоке. Не меняйте детали подряд — привозите, проверю драйвер."}}, {"@type": "Question", "name": "Дизель DCM3.x на SsangYong или Kia не заводится, ошибок много — что проверить самому?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте АКБ (под нагрузкой стартера не должна проседать сильно), клеммы, массу, предохранители и реле. Посмотрите, нет ли воды у блока и целы ли фишки форсунок. Сделайте фото ошибок со сканера. Если питание в порядке, а блок молчит или ошибки массово возвращаются — привозите блок, посмотрю."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Ремонт ЭБУ Delphi — Олег" data-sh-u="https://avtoelektrik-pro.kz/remont-ebu-delphi">Поделиться</button></div>
     </div>
     <aside>
@@ -866,6 +872,7 @@ details[open]::details-content{block-size:auto}
       <a href="/servis">Услуги</a>
       <a href="/nashi-raboty">Примеры работ</a>
       <a href="/kompyuternaya-diagnostika-avto-v-almaty">Диагностика</a>
+      <a href="/kursy-avtoelektrika-almaty">Курсы</a>
       <a href="/#faq">Вопросы</a>
       <a href="https://help.avtoelektrik-pro.kz/kody/">Коды ошибок</a>
       <a href="https://help.avtoelektrik-pro.kz/">Приложение</a>

@@ -43,6 +43,8 @@ header.bar{position:sticky;top:0;z-index:50;background:var(--barbg);backdrop-fil
 nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
+/* шапка 821–1040 px (17.12, пункт «Курсы» — Олег 16.12 «Да ставь в меню»): пункты в одну строку, телефон не уезжает за край */
+@media(min-width:821px) and (max-width:1040px){.bar .row{gap:10px}.logo{font-size:16px;gap:7px}.logo .spark{width:26px;height:26px;font-size:16px}nav.menu{gap:10px;font-size:13.5px}nav.menu a{white-space:nowrap}.bar .call{padding:8px 11px;font-size:14px;gap:5px}}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
@@ -653,6 +655,7 @@ details[open]::details-content{block-size:auto}
     <label class="burger" for="nav-t" aria-label="Меню"><span></span></label>
     <nav class="menu" aria-label="Меню">
       <a href="/servis">Услуги</a>
+<a href="/kursy-avtoelektrika-almaty">Курсы</a>
 <a href="/#otzyvy">Отзывы</a>
 <a href="/#faq">Вопросы</a>
 <a href="/rayony">Районы</a>
@@ -682,7 +685,7 @@ details[open]::details-content{block-size:auto}
 
 <p>После замены двигателя автомобиль длительное время эксплуатировался и нормально ездил. Проблема с запуском возникла значительно позже.</p>
 
-<h3 class="wp-block-heading"><a href="https://avtoelektrik-pro.kz/kompyuternaya-diagnostika-avto-v-almaty">Компьютерная диагностика</a> — ошибка <a href="https://help.avtoelektrik-pro.kz/kody/p1200/">P1200</a></h3>
+<h3 class="wp-block-heading"><a href="https://avtoelektrik-pro.kz/kompyuternaya-diagnostika-avto-v-almaty">Компьютерная диагностика</a> — ошибка <a href="https://help.avtoelektrik-pro.kz/#kod=P1200">P1200</a></h3>
 
 <p>После прибытия подключили диагностическое оборудование и проверили электронную систему управления двигателем.</p>
 
@@ -702,7 +705,7 @@ details[open]::details-content{block-size:auto}
 
 <p>🔹 <strong>Toyota и Lexus:</strong> P1200 — цепь реле топливного насоса. Блок двигателя включает бензонасос через реле и следит за этой цепью. Реле, предохранитель или проводка не дают нужного сигнала — записывается P1200, мотор может не заводиться или глохнуть.<br>🔹 <strong>Chrysler, Jeep, Dodge, Nissan:</strong> тот же номер значит цепь управления форсунками — совсем другая проверка.</p>
 
-<p>Поэтому смотрите расшифровку именно для своей марки — <a href="https://help.avtoelektrik-pro.kz/kody/p1200/">P1200</a>. На этом Hiace код после сброса не вернулся, а мотор так и не заводился: виноват оказался сам насос и контакт в модуле.</p>
+<p>Поэтому смотрите расшифровку именно для своей марки — <a href="https://help.avtoelektrik-pro.kz/#kod=P1200">P1200</a>. На этом Hiace код после сброса не вернулся, а мотор так и не заводился: виноват оказался сам насос и контакт в модуле.</p>
 
 <h3 class="wp-block-heading">Проверка питания бензонасоса</h3>
 
@@ -774,7 +777,7 @@ details[open]::details-content{block-size:auto}
 
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">⛽</span> Ошибка P1200</div>
-<details class="q"><summary>Что означает ошибка P1200 на Toyota?</summary><div class="a">У Toyota и Lexus P1200 — неисправность в цепи реле топливного насоса: реле, предохранители EFI и бензонасоса, разъёмы и проводка, реже сам насос. Подробно — <a href="https://help.avtoelektrik-pro.kz/kody/p1200/">P1200</a>.</div></details>
+<details class="q"><summary>Что означает ошибка P1200 на Toyota?</summary><div class="a">У Toyota и Lexus P1200 — неисправность в цепи реле топливного насоса: реле, предохранители EFI и бензонасоса, разъёмы и проводка, реже сам насос. Подробно — <a href="https://help.avtoelektrik-pro.kz/#kod=P1200">P1200</a>.</div></details>
 <details class="q"><summary>P1200 после сброса не вернулась, а машина не заводится — почему?</summary><div class="a">Код мог остаться от прошлого сбоя, а насос отказывает уже без ошибки. Так было на этом Hiace: питание на насос шло, а сам насос не работал. Проверяйте насос и контакт в топливном модуле.</div></details>
 <details class="q"><summary>Можно ли ездить с ошибкой P1200?</summary><div class="a">Не стоит далеко: машина может заглохнуть на ходу и не завестись. Если код появился, проверьте предохранители и реле насоса как можно скорее.</div></details>
 <details class="q"><summary>P1200 на Nissan и Jeep — это тоже бензонасос?</summary><div class="a">Нет. У Chrysler, Jeep, Dodge и Nissan этот номер означает цепь управления форсунками. Смотрите расшифровку именно для своей марки.</div></details>
@@ -853,6 +856,7 @@ details[open]::details-content{block-size:auto}
       <a href="/servis">Услуги</a>
       <a href="/nashi-raboty">Примеры работ</a>
       <a href="/kompyuternaya-diagnostika-avto-v-almaty">Диагностика</a>
+      <a href="/kursy-avtoelektrika-almaty">Курсы</a>
       <a href="/#faq">Вопросы</a>
       <a href="https://help.avtoelektrik-pro.kz/kody/">Коды ошибок</a>
       <a href="https://help.avtoelektrik-pro.kz/">Приложение</a>

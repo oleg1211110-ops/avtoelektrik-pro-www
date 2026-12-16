@@ -43,6 +43,8 @@ header.bar{position:sticky;top:0;z-index:50;background:var(--barbg);backdrop-fil
 nav.menu{display:flex;gap:18px;margin-left:auto;font-size:14.5px;font-weight:600}
 nav.menu a{color:var(--mut)}nav.menu a:hover{color:var(--tx)}
 .bar .call{display:inline-flex;align-items:center;gap:7px;background:var(--acc);color:#111;font-weight:800;padding:9px 15px;border-radius:10px;white-space:nowrap}
+/* шапка 821–1040 px (17.12, пункт «Курсы» — Олег 16.12 «Да ставь в меню»): пункты в одну строку, телефон не уезжает за край */
+@media(min-width:821px) and (max-width:1040px){.bar .row{gap:10px}.logo{font-size:16px;gap:7px}.logo .spark{width:26px;height:26px;font-size:16px}nav.menu{gap:10px;font-size:13.5px}nav.menu a{white-space:nowrap}.bar .call{padding:8px 11px;font-size:14px;gap:5px}}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--ln);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center}
 .burger span,.burger span::before,.burger span::after{content:"";display:block;width:20px;height:2px;background:var(--tx);position:relative}
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
@@ -651,6 +653,7 @@ details[open]::details-content{block-size:auto}
     <label class="burger" for="nav-t" aria-label="Меню"><span></span></label>
     <nav class="menu" aria-label="Меню">
       <a href="/servis">Услуги</a>
+<a href="/kursy-avtoelektrika-almaty">Курсы</a>
 <a href="/#otzyvy">Отзывы</a>
 <a href="/#faq">Вопросы</a>
 <a href="/rayony">Районы</a>
@@ -673,7 +676,7 @@ details[open]::details-content{block-size:auto}
 <a class="card reveal" href="/novosti-i-rekomendatsii/vkmzi2sa61-avtoelektrik-zhetisuskii-raion"><b>Жетысуский район</b><br><span class="muted">Северное кольцо, Айнабулак, Кулагер</span></a>
 <a class="card reveal" href="/novosti-i-rekomendatsii/xj10ll9ed1-naurizbaiskii-raion-avtoelektrik"><b>Наурызбайский район</b><br><span class="muted">Калкаман, Тастыбулак, Актобе, Шугыла</span></a>
 <a class="card reveal" href="/novosti-i-rekomendatsii/xg9kyz9lg1-avtoelektrik-auezovskii-raion"><b>Ауэзовский район</b><br><span class="muted">Аксай, Мамыр, Жетысу, Тараз</span></a>
-<a class="card reveal" href="/novosti-i-rekomendatsii/dnvsp0jsm1-avtoelektrik-alatauskii-raion"><b>Алатауский район</b><br><span class="muted">Шанырак, Акжар, Улжан, Трудовик</span></a></div><p class="muted" style="margin-top:14px">Не нашли свой район? Звоните — выезжаю по всему Алматы и области.</p></div></section>
+<a class="card reveal" href="/novosti-i-rekomendatsii/dnvsp0jsm1-avtoelektrik-alatauskii-raion"><b>Алатауский район</b><br><span class="muted">Шанырак, Акжар, Улжан, Трудовик</span></a></div><p class="muted" style="margin-top:14px">Не нашли свой район? Звоните — выезжаю по всему Алматы и области.</p><p class="muted">Пригород, Каскелен: <a href="/novosti-i-rekomendatsii/y91ka9n2x1-kaskelene">грузовой автоэлектрик в Каскелене</a>, <a href="/novosti-i-rekomendatsii/g9n3r968p1-kaskelen">ремонт ЭБУ</a>, <a href="/novosti-i-rekomendatsii/dvm50yaru1-kaskelen">диагностика грузовых и спецтехники</a> и <a href="/novosti-i-rekomendatsii/tvav1yiiz1-kaskelen">ремонт иммобилайзера</a>.</p></div></section>
 <section class="sec" id="kontakty">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Контакты</span><h2>Контакты Олега</h2></div>
@@ -711,6 +714,7 @@ details[open]::details-content{block-size:auto}
       <a href="/servis">Услуги</a>
       <a href="/nashi-raboty">Примеры работ</a>
       <a href="/kompyuternaya-diagnostika-avto-v-almaty">Диагностика</a>
+      <a href="/kursy-avtoelektrika-almaty">Курсы</a>
       <a href="/#faq">Вопросы</a>
       <a href="https://help.avtoelektrik-pro.kz/kody/">Коды ошибок</a>
       <a href="https://help.avtoelektrik-pro.kz/">Приложение</a>
