@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Как проверить MAP-сенсор — признаки неисправности и диагностика</title>
-<meta name="description" content="Как проверить MAP-сенсор самостоятельно: основные признаки неисправности, способы диагностики мультиметром и через сканер.">
+<title>Датчик MAP (мап сенсор): признаки неисправности и проверка</title>
+<meta name="description" content="Что такое датчик MAP (мап сенсор, датчик абсолютного давления): где стоит, признаки неисправности и как проверить мультиметром и сканером.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/h9vcbbjvi1-kak-proverit-map-sensor-datchik-absolyut">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Как проверить MAP-сенсор — признаки неисправности и диагностика">
-<meta property="og:description" content="Как проверить MAP-сенсор самостоятельно: основные признаки неисправности, способы диагностики мультиметром и через сканер.">
+<meta property="og:title" content="Датчик MAP (мап сенсор): признаки неисправности и проверка">
+<meta property="og:description" content="Что такое датчик MAP (мап сенсор, датчик абсолютного давления): где стоит, признаки неисправности и как проверить мультиметром и сканером.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/h9vcbbjvi1-kak-proverit-map-sensor-datchik-absolyut">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/027e44b162603d98719e.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -788,6 +791,16 @@ details[open]::details-content{block-size:auto}
 
 <p>Если значения «зависли» или не соответствуют — датчик врёт.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🔤</span> MAP-сенсор, мап датчик, датчик MAP — это один и тот же датчик</h2>
+
+<p>Это один датчик под разными названиями. <strong>MAP</strong> — от английского Manifold Absolute Pressure, «абсолютное давление во впускном коллекторе». По-русски его называют МАП-датчик, мап сенсор, MAP sensor, датчик абсолютного давления (иногда пишут «МАР» с русской «р» — тоже он).</p>
+
+<p>Он измеряет давление воздуха во впуске: от разрежения на холостом ходу до давления наддува (на турбомоторах датчик часто совмещён с температурой воздуха — такой называют TMAP).</p>
+
+<p><strong>MAP в ГБО</strong> — отдельный датчик газового оборудования. Он считывает давление газа и разрежение во впуске и помогает газовому блоку подбирать подачу. Это не штатный датчик автомобиля, поэтому проверка и настройка проходят по инструкции на конкретное ГБО. Если после установки газа ошибка не уходит, это вопрос к мастеру по газовому оборудованию (<a href="/remont-gbo-almaty">ремонт ГБО</a>).</p>
+
+<p><strong>Когда к мастеру.</strong> Вы нашли датчик, но не уверены в его типе или не понимаете, штатный он или газовый. Сначала определите по документации, потом измеряйте.</p>
+
 <h2 class="wp-block-heading">📊 Какие цифры смотреть в сканере</h2>
 
 <p>В сканере смотрите давление во впуске в трёх состояниях:</p>
@@ -818,6 +831,24 @@ details[open]::details-content{block-size:auto}
 
 <p>Если нет опыта — лучше сделать нормальную диагностику, чтобы не менять лишние детали.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🧰</span> Какие бывают MAP-датчики и как это влияет на проверку</h2>
+
+<p>От типа датчика зависит, <strong>что именно</strong> вы измеряете:</p>
+
+<ul class="wp-block-list">
+<li><strong>Аналоговый, три провода</strong> (питание, масса, сигнал). Самый частый. Сигнал — постоянное напряжение, которое меняется вместе с давлением во впуске. Питание у большинства 5 В.</li>
+
+<li><strong>Частотный.</strong> Сигнал — не вольты, а частота, его меряют мультиметром с частотой или осциллографом; простым вольтметром он выглядит как «дрожащее» напряжение.</li>
+
+<li><strong>Совмещённый с температурой (TMAP).</strong> Лишний провод и свой набор ошибок по температуре воздуха.</li>
+</ul>
+
+<p>Проверка дома: питание и масса на разъёме при включенном зажигании; затем сигнал при включённом зажигании без мотора и на холостом. Если есть ручной вакуумный насос, создайте разрежение на датчике и смотрите, как меняется сигнал: он должен реагировать плавно, без скачков.</p>
+
+<p>Цифры в вольтах и килопаскалях для вашей машины — <strong>только из документации</strong> на мотор: у разных датчиков они разные. Важно не абсолютное число, а то, что сигнал разумно меняется, а в сканере давление при выключенном моторе близко к атмосферному.</p>
+
+<p><strong>Когда к мастеру.</strong> Сигнал плавает, на холостом не реагирует на газ, питание и масса в норме, шланг цел. Тогда нужна диагностика сканером, а при подозрении на подсос — <a href="/proverka-podsosa-vozduha">проверка подсоса воздуха</a>.</p>
+
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
 <div class="faqx">
@@ -826,9 +857,16 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Можно ли ездить с неисправным МАП-датчиком?</summary><div class="a">Недолго. Блок переходит на запасные значения: растёт расход, может пропасть тяга, мотор работает неровно. Не тяните с проверкой.</div></details>
 <details class="q"><summary>Можно ли почистить МАП-датчик?</summary><div class="a">Да, если он в масле и нагаре: снять, аккуратно промыть очистителем для датчиков, в отверстие ничем не лезть. Не помогло — замена.</div></details>
 <details class="q"><summary>Чем МАП отличается от волюметра?</summary><div class="a">Волюметр меряет, сколько воздуха прошло, МАП — давление во впуске. Задача у них одна: посчитать воздух для смеси. Способы разные.</div></details>
+<div class="fg"><span aria-hidden="true">🧰</span> MAP-датчик</div>
+<details class="q"><summary>Что значит мап сенсор — расшифровка?</summary><div class="a">MAP — Manifold Absolute Pressure, абсолютное давление во впускном коллекторе. Мап сенсор и мап датчик — названия одного и того же датчика, который сообщает блоку давление во впуске.</div></details>
+<details class="q"><summary>Где находится датчик MAP?</summary><div class="a">Чаще всего на впускном коллекторе или на дроссельном узле, иногда отдельно на кузове с вакуумным шлангом к коллектору. На турбомоторах рядом может стоять ещё датчик давления наддува.</div></details>
+<details class="q"><summary>Какие признаки неисправности датчика MAP?</summary><div class="a">Плавающие обороты, потеря тяги, повышенный расход, трудный пуск, ошибка Check Engine, иногда мотор глохнет. Те же признаки у подсоса воздуха и у <a href="/novosti-i-rekomendatsii/bbd7oxmfn1-kak-proverit-volyumetr-dmrv-priznaki-nei">волюметра (ДМРВ)</a>, поэтому датчик «наугад» не меняют.</div></details>
+<details class="q"><summary>Какие ошибки бывают по датчику MAP?</summary><div class="a">Чаще всего P0105–P0109: цепь, диапазон, низкий и высокий сигнал, пропадающий сигнал. Сама ошибка не гарантирует неисправный датчик: сначала проверяют шланг, разъём и подсос.</div></details>
+<details class="q"><summary>MAP-датчик ГБО — это тот же датчик, что и в моторе?</summary><div class="a">Нет. Это отдельный датчик газового оборудования, он ставится в систему ГБО. Его проверяют и настраивают по инструкции на ваше ГБО.</div></details>
+<details class="q"><summary>Как проверить MAP без сканера?</summary><div class="a">Осмотрите шланг и разъём, проверьте питание и массу мультиметром, затем сигнал на включённом зажигании и на холостом. Есть вакуумный насос — подайте разрежение и смотрите, плавно ли меняется сигнал.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое МАП в машине?", "acceptedAnswer": {"@type": "Answer", "text": "Это датчик абсолютного давления во впускном коллекторе. По его цифрам блок управления считает, сколько воздуха идёт в мотор и сколько подать топлива."}}, {"@type": "Question", "name": "Можно ли ездить с неисправным МАП-датчиком?", "acceptedAnswer": {"@type": "Answer", "text": "Недолго. Блок переходит на запасные значения: растёт расход, может пропасть тяга, мотор работает неровно. Не тяните с проверкой."}}, {"@type": "Question", "name": "Можно ли почистить МАП-датчик?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если он в масле и нагаре: снять, аккуратно промыть очистителем для датчиков, в отверстие ничем не лезть. Не помогло — замена."}}, {"@type": "Question", "name": "Чем МАП отличается от волюметра?", "acceptedAnswer": {"@type": "Answer", "text": "Волюметр меряет, сколько воздуха прошло, МАП — давление во впуске. Задача у них одна: посчитать воздух для смеси. Способы разные."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое МАП в машине?", "acceptedAnswer": {"@type": "Answer", "text": "Это датчик абсолютного давления во впускном коллекторе. По его цифрам блок управления считает, сколько воздуха идёт в мотор и сколько подать топлива."}}, {"@type": "Question", "name": "Можно ли ездить с неисправным МАП-датчиком?", "acceptedAnswer": {"@type": "Answer", "text": "Недолго. Блок переходит на запасные значения: растёт расход, может пропасть тяга, мотор работает неровно. Не тяните с проверкой."}}, {"@type": "Question", "name": "Можно ли почистить МАП-датчик?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если он в масле и нагаре: снять, аккуратно промыть очистителем для датчиков, в отверстие ничем не лезть. Не помогло — замена."}}, {"@type": "Question", "name": "Чем МАП отличается от волюметра?", "acceptedAnswer": {"@type": "Answer", "text": "Волюметр меряет, сколько воздуха прошло, МАП — давление во впуске. Задача у них одна: посчитать воздух для смеси. Способы разные."}}, {"@type": "Question", "name": "Что значит мап сенсор — расшифровка?", "acceptedAnswer": {"@type": "Answer", "text": "MAP — Manifold Absolute Pressure, абсолютное давление во впускном коллекторе. Мап сенсор и мап датчик — названия одного и того же датчика, который сообщает блоку давление во впуске."}}, {"@type": "Question", "name": "Где находится датчик MAP?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего на впускном коллекторе или на дроссельном узле, иногда отдельно на кузове с вакуумным шлангом к коллектору. На турбомоторах рядом может стоять ещё датчик давления наддува."}}, {"@type": "Question", "name": "Какие признаки неисправности датчика MAP?", "acceptedAnswer": {"@type": "Answer", "text": "Плавающие обороты, потеря тяги, повышенный расход, трудный пуск, ошибка Check Engine, иногда мотор глохнет. Те же признаки у подсоса воздуха и у волюметра (ДМРВ), поэтому датчик «наугад» не меняют."}}, {"@type": "Question", "name": "Какие ошибки бывают по датчику MAP?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего P0105–P0109: цепь, диапазон, низкий и высокий сигнал, пропадающий сигнал. Сама ошибка не гарантирует неисправный датчик: сначала проверяют шланг, разъём и подсос."}}, {"@type": "Question", "name": "MAP-датчик ГБО — это тот же датчик, что и в моторе?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это отдельный датчик газового оборудования, он ставится в систему ГБО. Его проверяют и настраивают по инструкции на ваше ГБО."}}, {"@type": "Question", "name": "Как проверить MAP без сканера?", "acceptedAnswer": {"@type": "Answer", "text": "Осмотрите шланг и разъём, проверьте питание и массу мультиметром, затем сигнал на включённом зажигании и на холостом. Есть вакуумный насос — подайте разрежение и смотрите, плавно ли меняется сигнал."}}]}</script>
 
 <!--ARTLINK--></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
@@ -838,17 +876,19 @@ details[open]::details-content{block-size:auto}
     <aside>
       <div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
-        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
+        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
+        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kod=P0105">🔢 P0105 — датчик абсолютного давления во впуске (MAP): неисправность цепи → разбор в приложении</a>
+        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kod=P0109">🔢 P0109 — датчик абсолютного давления во впуске (MAP): сигнал пропадает → разбор в приложении</a>
+        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=engine">🟡 Значок «Check Engine» — можно ли ехать</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/">💬 Спросите помощника: «Как проверить датчик самому?»</a>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-scan">🎓 Курс «Диагностика сканером» — часть уроков бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/">🎓 Курсы</a></p>
       </div>
     </aside>
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/bbd7oxmfn1-kak-proverit-volyumetr-dmrv-priznaki-nei" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/9df19f2bee3c3e79ba2b.webp"><img width="256" height="197" src="/assets/img/9df19f2bee3c3e79ba2b.jpg" alt="Как проверить волюметр (ДМРВ) — признаки неисправности" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить волюметр (ДМРВ) — признаки неисправности</div><div class="d">📅 2026-03-20</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/u98zmjnbg1-oshibki-absorbera-klapana-produvki-baka" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/f4ed3cde9dd891761a94.webp"><img width="920" height="591" src="/assets/img/f4ed3cde9dd891761a94.jpg" alt="Ошибки абсорбера, клапана продувки бака и MAP-сенсора" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ошибки абсорбера, клапана продувки бака и MAP-сенсора</div><div class="d">📅 2026-04-02</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/mz56fof8o1-kak-proverit-podsos-vozduha-samostoyatel" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/90575358c40762fc983b.webp"><img width="259" height="194" src="/assets/img/90575358c40762fc983b.jpg" alt="Как проверить подсос воздуха самостоятельно" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить подсос воздуха самостоятельно</div><div class="d">📅 2026-03-31</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/b5hzn3b961-kak-proverit-drosselnuyu-zaslonku-prosta" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/0de136dbe25416ed5dd7.webp"><img width="430" height="300" src="/assets/img/0de136dbe25416ed5dd7.jpg" alt="Как проверить дроссельную заслонку — простая диагностика своими руками" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить дроссельную заслонку — простая диагностика своими руками</div><div class="d">📅 2026-03-19</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

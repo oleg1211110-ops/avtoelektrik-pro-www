@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Как проверить датчик детонации — причины неисправности и способы диагностики</title>
-<meta name="description" content="Как проверить датчик детонации своими руками: симптомы неисправности, проверка мультиметром и диагностика. Почему появляется ошибка и что делать.">
+<title>Как проверить датчик детонации мультиметром: пошагово</title>
+<meta name="description" content="Как проверить датчик детонации мультиметром и по сканеру: что прозвонить, зачем нужен осциллограф, при каких ошибках (P0325) менять и что смотреть сначала.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/im5jlsb2k1-kak-proverit-datchik-detonatsii">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Как проверить датчик детонации — причины неисправности и способы диагностики">
-<meta property="og:description" content="Как проверить датчик детонации своими руками: симптомы неисправности, проверка мультиметром и диагностика. Почему появляется ошибка и что делать.">
+<meta property="og:title" content="Как проверить датчик детонации мультиметром: пошагово">
+<meta property="og:description" content="Как проверить датчик детонации мультиметром и по сканеру: что прозвонить, зачем нужен осциллограф, при каких ошибках (P0325) менять и что смотреть сначала.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/im5jlsb2k1-kak-proverit-datchik-detonatsii">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/636ffe94b59e56673b5f.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -851,6 +854,28 @@ details[open]::details-content{block-size:auto}
 
 <p>Мультиметр в режиме переменных милливольт даст разве что грубую подсказку: заводской нормы для такой проверки я не нашёл. По сканеру смотрят, меняется ли поправка угла: у Toyota это параметр Knock Feedback Value, у GM — Knock Retard (на сколько градусов блок отодвинул зажигание).</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🔬</span> Как прозвонить датчик детонации мультиметром — по порядку</h2>
+
+<p>Мультиметром датчик детонации проверяют не «одной цифрой», а по цепочке. Сразу честно: общей нормы сопротивления у датчиков детонации нет — у разных машин это сотни килоом, мегаомы, а на старых схемах несколько килоом. Поэтому ориентир — <strong>руководство на ваш мотор</strong>.</p>
+
+<p>Что можно сделать самому:</p>
+
+<ol class="wp-block-list">
+<li>Выключите зажигание, снимите разъём датчика, осмотрите провод у фишки и под коллектором — самая частая поломка тут.</li>
+
+<li>Мультиметр на сопротивление, <strong>самый большой предел</strong> (мегаомы): у многих исправных датчиков прибор на малом пределе покажет «обрыв», хотя датчик цел.</li>
+
+<li>Сравните с цифрой из руководства. «Обрыв» там, где по документу должно быть конкретное сопротивление, или короткое между выводами — повод к замене.</li>
+
+<li>Прозвоните <strong>провод</strong> от разъёма датчика до блока управления: он должен быть целым и без обрыва при шевелении жгута, и не замыкаться на массу и экран (кроме схем, где один вывод сам служит экраном).</li>
+
+<li>Мультиметр на переменные милливольты и лёгкий стук металлом по блоку рядом с датчиком даст разве что грубую подсказку: заводской нормы для такой проверки нет.</li>
+</ol>
+
+<p><strong>Для Toyota</strong> и других марок точнее всего смотреть данные сканера (Toyota — Knock Feedback Value, GM — Knock Retard): они показывают, насколько блок отодвигает зажигание. Для конкретной машины используйте её документацию, а не чужую цифру.</p>
+
+<p><strong>Когда к мастеру.</strong> Сопротивление «в норме», а ошибка P0325 осталась, провод цел — нужен осциллограф и сканер, чтобы увидеть сигнал. <a href="/kompyuternaya-diagnostika-avto-v-almaty">Компьютерная диагностика</a> покажет, меняется ли поправка зажигания при стуке и на газу.</p>
+
 <h2 class="wp-block-heading">🔌 Проводка: что померить до замены датчика</h2>
 
 <ul class="wp-block-list">
@@ -862,6 +887,26 @@ details[open]::details-content{block-size:auto}
 </ul>
 
 <p>Коды по первому датчику — <a href="https://help.avtoelektrik-pro.kz/#kod=P0325">P0325</a>, <a href="https://help.avtoelektrik-pro.kz/#kod=P0326">P0326</a>, <a href="https://help.avtoelektrik-pro.kz/#kod=P0327">P0327</a>, <a href="https://help.avtoelektrik-pro.kz/#kod=P0328">P0328</a> и P0329 (цепь, диапазон, низкий сигнал, высокий сигнал, пропадает). Те же неисправности второго датчика на V-образных моторах — с <a href="https://help.avtoelektrik-pro.kz/#kod=P0330">P0330</a> по P0334.</p>
+
+<h2 class="wp-block-heading"><span aria-hidden="true">🎧</span> Как работает датчик детонации и зачем он блоку</h2>
+
+<p>Внутри датчика детонации — пьезоэлемент: от вибрации блока двигателя он вырабатывает небольшое напряжение. Блок управления сравнивает этот сигнал с «шумом» нормальной работы и, если слышит стук (детонацию), <strong>отодвигает зажигание</strong> — позже подаёт искру, чтобы стук ушёл.</p>
+
+<p>Из этого видно, почему датчик «врёт» не только из-за поломки:</p>
+
+<ul class="wp-block-list">
+<li><strong>плохая посадка</strong> — перетянули, недотянули, посадочная площадка грязная;</li>
+
+<li><strong>провод</strong> — перелом у разъёма или под коллектором;</li>
+
+<li><strong>некачественное топливо</strong> — датчик исправен, но блок часто слышит детонацию и сильно отодвигает зажигание: машина теряет тягу, растёт расход;</li>
+
+<li><strong>шум мотора</strong> — посторонние стуки (клапана, ремень) блок может принять за детонацию.</li>
+</ul>
+
+<p>Что смотреть без разборки: сканер, строка поправки угла зажигания по детонации. Растёт при ускорении и при плохом бензине — это нормально для умеренных значений; всегда на максимуме или не меняется вообще — подозрение на датчик или цепь.</p>
+
+<p><strong>Когда к мастеру.</strong> Датчик стоит под коллектором, добраться без разборки нельзя; ошибка вернулась после замены; перегоняли двигатель на другом топливе. Если машина стала «тупить» и расходовать больше, <a href="/bolshoy-rashod-topliva">проверка причин большого расхода топлива</a> поможет не пропустить другие причины.</p>
 
 <h2 class="wp-block-heading">🚙 У разных машин — своя причина</h2>
 
@@ -877,21 +922,26 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Мультиметр показывает обрыв — датчик мёртвый?</summary><div class="a">Не обязательно. У многих исправных датчиков сопротивление в мегаомах, и прибор на малом пределе покажет обрыв. Переключите предел и сверьтесь с руководством.</div></details>
 <details class="q"><summary>Как проверить датчик детонации без снятия?</summary><div class="a">Считать коды и параметры сканером, проверить провод до блока управления и посмотреть сигнал осциллографом, легко постукивая по блоку рядом с датчиком.</div></details>
 <details class="q"><summary>Можно ли ездить с неисправным датчиком детонации?</summary><div class="a">До мастерской обычно доехать можно: блок управления уводит зажигание в более позднее, мотор тупит и ест больше. Не грузите двигатель, а если слышен металлический звон под нагрузкой — не тяните с диагностикой.</div></details>
+<div class="fg"><span aria-hidden="true">🔬</span> Проверка датчика детонации</div>
+<details class="q"><summary>Как прозвонить датчик детонации мультиметром?</summary><div class="a">Снимите разъём при выключенном зажигании, поставьте сопротивление на самый большой предел и сравните с цифрой для вашего мотора. Затем прозвоните провод до блока. Одна цифра датчик не оправдывает и не обвиняет.</div></details>
+<details class="q"><summary>Можно ли проверить датчик детонации без мультиметра?</summary><div class="a">Да: по сканеру. Прогрейте мотор, посмотрите поправку угла зажигания по детонации и стукните металлом по блоку рядом с датчиком. Если параметр не реагирует — проверяйте провод и сам датчик.</div></details>
+<details class="q"><summary>Что показывает датчик детонации в сканере?</summary><div class="a">Либо напряжение сигнала датчика, либо поправку угла зажигания: на сколько градусов блок отодвинул зажигание из-за стука. У разных марок параметр называется по-разному (Knock Retard, Knock Feedback).</div></details>
+<details class="q"><summary>Ошибка P0325 на Toyota — что проверять первым?</summary><div class="a">Разъём и провод датчика (перелом у фишки, под коллектором), затяжку датчика, чистоту посадочной площадки. Меняйте сам датчик, только когда провод и посадка исключены, и сверяясь с документацией на конкретный мотор.</div></details>
+<details class="q"><summary>Что будет, если отключить датчик детонации?</summary><div class="a">Блок запишет ошибку и перейдёт на «безопасное» зажигание: появятся потеря тяги и перерасход. Ездить так можно недолго; «глушить» датчик резистором без причины не стоит.</div></details>
+<details class="q"><summary>Плохой бензин убивает датчик детонации?</summary><div class="a">Сам датчик от бензина не ломается, но на плохом топливе возникает детонация, и блок сильно отодвигает зажигание. Машина вялая, а датчик при этом исправен. Смотрите поправку в сканере.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Какое сопротивление у датчика детонации?", "acceptedAnswer": {"@type": "Answer", "text": "Одной нормы нет: у разных моторов это от сотен килоом до мегаом, а на старых системах бывает и несколько килоом. Сверяйтесь с руководством на свой двигатель."}}, {"@type": "Question", "name": "Мультиметр показывает обрыв — датчик мёртвый?", "acceptedAnswer": {"@type": "Answer", "text": "Не обязательно. У многих исправных датчиков сопротивление в мегаомах, и прибор на малом пределе покажет обрыв. Переключите предел и сверьтесь с руководством."}}, {"@type": "Question", "name": "Как проверить датчик детонации без снятия?", "acceptedAnswer": {"@type": "Answer", "text": "Считать коды и параметры сканером, проверить провод до блока управления и посмотреть сигнал осциллографом, легко постукивая по блоку рядом с датчиком."}}, {"@type": "Question", "name": "Можно ли ездить с неисправным датчиком детонации?", "acceptedAnswer": {"@type": "Answer", "text": "До мастерской обычно доехать можно: блок управления уводит зажигание в более позднее, мотор тупит и ест больше. Не грузите двигатель, а если слышен металлический звон под нагрузкой — не тяните с диагностикой."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Какое сопротивление у датчика детонации?", "acceptedAnswer": {"@type": "Answer", "text": "Одной нормы нет: у разных моторов это от сотен килоом до мегаом, а на старых системах бывает и несколько килоом. Сверяйтесь с руководством на свой двигатель."}}, {"@type": "Question", "name": "Мультиметр показывает обрыв — датчик мёртвый?", "acceptedAnswer": {"@type": "Answer", "text": "Не обязательно. У многих исправных датчиков сопротивление в мегаомах, и прибор на малом пределе покажет обрыв. Переключите предел и сверьтесь с руководством."}}, {"@type": "Question", "name": "Как проверить датчик детонации без снятия?", "acceptedAnswer": {"@type": "Answer", "text": "Считать коды и параметры сканером, проверить провод до блока управления и посмотреть сигнал осциллографом, легко постукивая по блоку рядом с датчиком."}}, {"@type": "Question", "name": "Можно ли ездить с неисправным датчиком детонации?", "acceptedAnswer": {"@type": "Answer", "text": "До мастерской обычно доехать можно: блок управления уводит зажигание в более позднее, мотор тупит и ест больше. Не грузите двигатель, а если слышен металлический звон под нагрузкой — не тяните с диагностикой."}}, {"@type": "Question", "name": "Как прозвонить датчик детонации мультиметром?", "acceptedAnswer": {"@type": "Answer", "text": "Снимите разъём при выключенном зажигании, поставьте сопротивление на самый большой предел и сравните с цифрой для вашего мотора. Затем прозвоните провод до блока. Одна цифра датчик не оправдывает и не обвиняет."}}, {"@type": "Question", "name": "Можно ли проверить датчик детонации без мультиметра?", "acceptedAnswer": {"@type": "Answer", "text": "Да: по сканеру. Прогрейте мотор, посмотрите поправку угла зажигания по детонации и стукните металлом по блоку рядом с датчиком. Если параметр не реагирует — проверяйте провод и сам датчик."}}, {"@type": "Question", "name": "Что показывает датчик детонации в сканере?", "acceptedAnswer": {"@type": "Answer", "text": "Либо напряжение сигнала датчика, либо поправку угла зажигания: на сколько градусов блок отодвинул зажигание из-за стука. У разных марок параметр называется по-разному (Knock Retard, Knock Feedback)."}}, {"@type": "Question", "name": "Ошибка P0325 на Toyota — что проверять первым?", "acceptedAnswer": {"@type": "Answer", "text": "Разъём и провод датчика (перелом у фишки, под коллектором), затяжку датчика, чистоту посадочной площадки. Меняйте сам датчик, только когда провод и посадка исключены, и сверяясь с документацией на конкретный мотор."}}, {"@type": "Question", "name": "Что будет, если отключить датчик детонации?", "acceptedAnswer": {"@type": "Answer", "text": "Блок запишет ошибку и перейдёт на «безопасное» зажигание: появятся потеря тяги и перерасход. Ездить так можно недолго; «глушить» датчик резистором без причины не стоит."}}, {"@type": "Question", "name": "Плохой бензин убивает датчик детонации?", "acceptedAnswer": {"@type": "Answer", "text": "Сам датчик от бензина не ломается, но на плохом топливе возникает детонация, и блок сильно отодвигает зажигание. Машина вялая, а датчик при этом исправен. Смотрите поправку в сканере."}}]}</script>
 
 <!--ARTLINK--></div>
-      <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
-<p>Если своими силами разобраться не вышло, следующий шаг — здесь:</p><ul><li><a href="/bolshoy-rashod-topliva">диагностика топливной системы</a> — детонацию часто дают плохое топливо и бедная смесь, а не сам датчик</li></ul></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Как проверить датчик детонации" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/im5jlsb2k1-kak-proverit-datchik-detonatsii">Поделиться</button></div>
     </article>
     <aside>
       <div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
+        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kod=P0325">🔢 P0325 — датчик детонации 1 (банк 1): неисправность цепи → разбор в приложении</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kod=P0329">🔢 P0329 — датчик детонации 1 (банк 1): сигнал пропадает → разбор в приложении</a>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kod=P0334">🔢 P0334 — датчик детонации 2 (банк 2): сигнал пропадает → разбор в приложении</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=engine">🟡 Значок «Check Engine» — можно ли ехать</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/">💬 Спросите помощника: «Троит двигатель или нет искры — с чего начать?»</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/">🎓 Курсы</a></p>
@@ -900,8 +950,8 @@ details[open]::details-content{block-size:auto}
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/50cfbv2m51-kak-proverit-datchik-raspredvala" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/90214dfb1e45537c66f9.webp"><img width="800" height="451" src="/assets/img/90214dfb1e45537c66f9.jpg" alt="Как проверить датчик распредвала" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить датчик распредвала</div><div class="d">📅 2026-03-28</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/bbd7oxmfn1-kak-proverit-volyumetr-dmrv-priznaki-nei" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/9df19f2bee3c3e79ba2b.webp"><img width="256" height="197" src="/assets/img/9df19f2bee3c3e79ba2b.jpg" alt="Как проверить волюметр (ДМРВ) — признаки неисправности" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить волюметр (ДМРВ) — признаки неисправности</div><div class="d">📅 2026-03-20</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/e8udxg2l01-kak-proverit-datchik-kolenvala-samostoya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/1c189d59a80c70d65353.webp"><img width="640" height="480" src="/assets/img/1c189d59a80c70d65353.jpg" alt="Как проверить датчик коленвала самостоятельно" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить датчик коленвала самостоятельно</div><div class="d">📅 2026-03-28</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/bbd7oxmfn1-kak-proverit-volyumetr-dmrv-priznaki-nei" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/9df19f2bee3c3e79ba2b.webp"><img width="256" height="197" src="/assets/img/9df19f2bee3c3e79ba2b.jpg" alt="Как проверить волюметр (ДМРВ) — признаки неисправности" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить волюметр (ДМРВ) — признаки неисправности</div><div class="d">📅 2026-03-20</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

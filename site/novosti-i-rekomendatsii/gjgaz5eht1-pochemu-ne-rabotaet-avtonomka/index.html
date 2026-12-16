@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Почему не работает автономка — причины и ремонт отопителя</title>
-<meta name="description" content="Почему автономка не запускается, дымит или отключается? Основные причины неисправности автономного отопителя, советы по проверке и диагностика автономок">
+<title>Автономка не работает: причины, насос щёлкает, ремонт</title>
+<meta name="description" content="Автономка не запускается, тухнет или не греет: что проверить самому — топливо, насос, свечу, напряжение — и когда нужен ремонт автономного отопителя.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/gjgaz5eht1-pochemu-ne-rabotaet-avtonomka">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Почему не работает автономка — причины и ремонт отопителя">
-<meta property="og:description" content="Почему автономка не запускается, дымит или отключается? Основные причины неисправности автономного отопителя, советы по проверке и диагностика автономок">
+<meta property="og:title" content="Автономка не работает: причины, насос щёлкает, ремонт">
+<meta property="og:description" content="Автономка не запускается, тухнет или не греет: что проверить самому — топливо, насос, свечу, напряжение — и когда нужен ремонт автономного отопителя.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/gjgaz5eht1-pochemu-ne-rabotaet-avtonomka">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/78674eb3fb6d81a05c76.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -838,6 +841,26 @@ details[open]::details-content{block-size:auto}
 
 <p>Что сделать самому: проверьте, что топлива в баке хватает — у многих автономок свой заборник, и стоит он выше основного, поэтому при малом остатке отопитель уже не берёт топливо. Осмотрите трубку от бака до насоса на перегибы и трещины. Зимой убедитесь, что солярка зимняя.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🌡</span> Автономка работает, но не греет салон</h2>
+
+<p>Бывает, что автономка исправно запускается и «гудит», но тепла в салоне нет. Это значит, что <strong>горелка работает, а тепло до салона не доходит</strong>.</p>
+
+<p>Что проверить самому:</p>
+
+<ol class="wp-block-list">
+<li><strong>Уровень антифриза.</strong> Низкий уровень или воздушная пробка в контуре — частая причина. Долейте и стравите воздух по инструкции.</li>
+
+<li><strong>Циркуляционный насос (помпа) автономки.</strong> При работе отопителя он должен гудеть и гнать жидкость. Если помпа молчит, горелка перегреется и отключится, а печка останется холодной.</li>
+
+<li><strong>Шланги отопителя.</strong> Оба патрубка должны быть тёплыми или горячими. Один горячий, второй холодный — жидкость стоит или перегнулся шланг.</li>
+
+<li><strong>Заслонки печки и режим климата</strong> — в салоне выставлена горячая температура и включена подача воздуха на печку.</li>
+
+<li><strong>Вентилятор печки.</strong> Если жидкость в контуре горячая, а из дефлекторов идёт холодный воздух, смотрите вентилятор, его предохранитель и резистор, а не автономку.</li>
+</ol>
+
+<p><strong>Когда к мастеру.</strong> Помпа исправна, воздуха в контуре нет, а автономка работает, но тепло слабое; отопитель включается и скоро отключается по перегреву. Часто причина — нагар в камере сгорания или проблема с помпой, а это работа <a href="/remont-avtopechek-almaty">ремонта автопечек</a> и отопителей.</p>
+
 <h2 class="wp-block-heading">⏹️ Включается и сразу выключается</h2>
 
 <p>Если автономка стартует и через минуту-другую тухнет, обычно блок защищает себя:</p>
@@ -916,6 +939,24 @@ details[open]::details-content{block-size:auto}
 <li>ремонт грузовых автономок и спецтехники.</li>
 </ul>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🚫</span> Автономка не запускается: что проверить по порядку</h2>
+
+<p>Если при включении автономка не стартует вообще (ни щелчков, ни шума, ни пламени), проверяйте по порядку:</p>
+
+<ol class="wp-block-list">
+<li><strong>Напряжение.</strong> Запуск автономки требует много тока (стартовый нагрев). Слабый аккумулятор или окисленные клеммы дают «не запускается» или «запустилась и потухла». Проверьте клеммы и напряжение на аккумуляторе.</li>
+
+<li><strong>Предохранители</strong> питания отопителя: у них обычно свой предохранитель на плюсовом проводе у батареи и ещё один у самого отопителя.</li>
+
+<li><strong>Топливо.</strong> Уровень в баке, не засорена ли заборная трубка или фильтр-сетка, нет ли воздуха в магистрали. Насос-дозатор должен тикать при запуске — подробнее выше.</li>
+
+<li><strong>Пульт и таймер.</strong> Разряженная батарейка в пульте, сбитый таймер, переключатель в режиме «выкл» — бывает и такое.</li>
+
+<li><strong>Код неисправности.</strong> Многие отопители при отказе показывают код миганием лампы на пульте или на панели. Расшифровку ищите в инструкции именно на вашу модель — коды у производителей разные.</li>
+</ol>
+
+<p><strong>Когда к мастеру.</strong> Топливо идёт, напряжение хорошее, пульт исправен, а отопитель не запускается; запах дыма и сажи; слышен вой вентилятора без розжига. Это неисправность свечи накала, датчика пламени или блока управления: <a href="/remont-avtonomok-almaty">ремонт автономных отопителей</a>.</p>
+
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
 <div class="faqx">
@@ -924,9 +965,16 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Почему автономка включается и сразу выключается?</summary><div class="a">Блок защищается: просело напряжение, датчик пламени не видит горения или отопитель перегрелся. Начните с аккумулятора, массы и клемм.</div></details>
 <details class="q"><summary>Можно ли прокачать насос автономки самому?</summary><div class="a">Часто да: несколько запусков подряд, пока топливо не дойдёт до горелки. У части отопителей есть режим прокачки с пульта или сканером. Не помогло — ищите подсос воздуха в трубках.</div></details>
 <details class="q"><summary>Почему не щёлкает насос автономки?</summary><div class="a">На насос не приходит питание или блок отключил запуск раньше — по ошибке напряжения, свечи или датчика. Проверьте предохранитель автономки и фишку насоса.</div></details>
+<div class="fg"><span aria-hidden="true">🔥</span> Автономка</div>
+<details class="q"><summary>Что делать, если автономка не запускается?</summary><div class="a">Проверьте напряжение на аккумуляторе и клеммах, предохранители питания отопителя, уровень топлива и пульт. Затем послушайте, тикает ли насос-дозатор. Код неисправности смотрите в инструкции на вашу модель.</div></details>
+<details class="q"><summary>Почему автономка работает, но не греет салон?</summary><div class="a">Либо в контуре воздух или мало антифриза, либо не работает циркуляционный насос, либо в салоне закрыта подача тёплого воздуха. Проверьте оба патрубка отопителя на нагрев.</div></details>
+<details class="q"><summary>Что означает мигающий код неисправности автономки?</summary><div class="a">Отопитель сообщает о неисправности числом вспышек или кодом на пульте. Расшифровка есть в инструкции на конкретную модель — общей таблицы для всех нет.</div></details>
+<details class="q"><summary>Почему автономка отключается во время работы?</summary><div class="a">Причины: перегрев из-за воздуха в контуре или неработающей помпы, нехватка топлива, просадка напряжения, засор камеры сгорания. Начните с уровня антифриза и напряжения.</div></details>
+<details class="q"><summary>Можно ли отремонтировать автономку самому?</summary><div class="a">Простое — можно: клеммы, предохранитель, фильтр-сетку, прокачку топливной магистрали, замену батарейки пульта. Разбирать камеру сгорания и менять свечу накала лучше доверить мастеру.</div></details>
+<details class="q"><summary>Нужно ли запускать автономку летом?</summary><div class="a">Многие производители рекомендуют запускать отопитель периодически и в тёплое время, чтобы не залипали насос и детали. Подробности — в инструкции вашей модели.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему насос автономки щёлкает, но не качает?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего воздух в трубке, загустевшее топливо, забитая сеточка насоса или заборник в баке, пережатая трубка. Проверьте уровень топлива и трубку, зимой — топливо."}}, {"@type": "Question", "name": "Почему автономка включается и сразу выключается?", "acceptedAnswer": {"@type": "Answer", "text": "Блок защищается: просело напряжение, датчик пламени не видит горения или отопитель перегрелся. Начните с аккумулятора, массы и клемм."}}, {"@type": "Question", "name": "Можно ли прокачать насос автономки самому?", "acceptedAnswer": {"@type": "Answer", "text": "Часто да: несколько запусков подряд, пока топливо не дойдёт до горелки. У части отопителей есть режим прокачки с пульта или сканером. Не помогло — ищите подсос воздуха в трубках."}}, {"@type": "Question", "name": "Почему не щёлкает насос автономки?", "acceptedAnswer": {"@type": "Answer", "text": "На насос не приходит питание или блок отключил запуск раньше — по ошибке напряжения, свечи или датчика. Проверьте предохранитель автономки и фишку насоса."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему насос автономки щёлкает, но не качает?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего воздух в трубке, загустевшее топливо, забитая сеточка насоса или заборник в баке, пережатая трубка. Проверьте уровень топлива и трубку, зимой — топливо."}}, {"@type": "Question", "name": "Почему автономка включается и сразу выключается?", "acceptedAnswer": {"@type": "Answer", "text": "Блок защищается: просело напряжение, датчик пламени не видит горения или отопитель перегрелся. Начните с аккумулятора, массы и клемм."}}, {"@type": "Question", "name": "Можно ли прокачать насос автономки самому?", "acceptedAnswer": {"@type": "Answer", "text": "Часто да: несколько запусков подряд, пока топливо не дойдёт до горелки. У части отопителей есть режим прокачки с пульта или сканером. Не помогло — ищите подсос воздуха в трубках."}}, {"@type": "Question", "name": "Почему не щёлкает насос автономки?", "acceptedAnswer": {"@type": "Answer", "text": "На насос не приходит питание или блок отключил запуск раньше — по ошибке напряжения, свечи или датчика. Проверьте предохранитель автономки и фишку насоса."}}, {"@type": "Question", "name": "Что делать, если автономка не запускается?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте напряжение на аккумуляторе и клеммах, предохранители питания отопителя, уровень топлива и пульт. Затем послушайте, тикает ли насос-дозатор. Код неисправности смотрите в инструкции на вашу модель."}}, {"@type": "Question", "name": "Почему автономка работает, но не греет салон?", "acceptedAnswer": {"@type": "Answer", "text": "Либо в контуре воздух или мало антифриза, либо не работает циркуляционный насос, либо в салоне закрыта подача тёплого воздуха. Проверьте оба патрубка отопителя на нагрев."}}, {"@type": "Question", "name": "Что означает мигающий код неисправности автономки?", "acceptedAnswer": {"@type": "Answer", "text": "Отопитель сообщает о неисправности числом вспышек или кодом на пульте. Расшифровка есть в инструкции на конкретную модель — общей таблицы для всех нет."}}, {"@type": "Question", "name": "Почему автономка отключается во время работы?", "acceptedAnswer": {"@type": "Answer", "text": "Причины: перегрев из-за воздуха в контуре или неработающей помпы, нехватка топлива, просадка напряжения, засор камеры сгорания. Начните с уровня антифриза и напряжения."}}, {"@type": "Question", "name": "Можно ли отремонтировать автономку самому?", "acceptedAnswer": {"@type": "Answer", "text": "Простое — можно: клеммы, предохранитель, фильтр-сетку, прокачку топливной магистрали, замену батарейки пульта. Разбирать камеру сгорания и менять свечу накала лучше доверить мастеру."}}, {"@type": "Question", "name": "Нужно ли запускать автономку летом?", "acceptedAnswer": {"@type": "Answer", "text": "Многие производители рекомендуют запускать отопитель периодически и в тёплое время, чтобы не залипали насос и детали. Подробности — в инструкции вашей модели."}}]}</script>
 
 <!--ARTLINK--></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
@@ -944,9 +992,9 @@ details[open]::details-content{block-size:auto}
     </aside>
   </div>
 </section>
-<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/rp6p2786j1-pochemu-ne-zavoditsya-mashina" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/f62d0c1a465b0299e4e9.webp"><img width="1200" height="800" src="/assets/img/f62d0c1a465b0299e4e9.jpg" alt="Почему не заводится машина" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Почему не заводится машина</div><div class="d">📅 2026-05-15</div></div></a>
+<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/zmj18xgiv1-ne-rabotaet-pechka-v-avtomobile" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/7c5e4a969d20a721dbb8.webp"><img width="800" height="533" src="/assets/img/7c5e4a969d20a721dbb8.jpg" alt="Не работает печка в автомобиле" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Не работает печка в автомобиле</div><div class="d">📅 2026-04-01</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/rp6p2786j1-pochemu-ne-zavoditsya-mashina" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/f62d0c1a465b0299e4e9.webp"><img width="1200" height="800" src="/assets/img/f62d0c1a465b0299e4e9.jpg" alt="Почему не заводится машина" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Почему не заводится машина</div><div class="d">📅 2026-05-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/f3nx2z66j1-pochemu-ne-rabotaet-benzonasos-osnovnie" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/a071fc3c6086541b8a40.webp"><img width="730" height="522" src="/assets/img/a071fc3c6086541b8a40.jpg" alt="Почему не работает бензонасос — основные причины и проверка" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Почему не работает бензонасос — основные причины и проверка</div><div class="d">📅 2026-03-13</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/hh8g86rzu1-kak-prokachat-toplivnuyu-sistemu" data-cat="avtoelektrik-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/0c7a5870849179221196.webp"><img width="1200" height="800" src="/assets/img/0c7a5870849179221196.jpg" alt="Как прокачать топливную систему" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как прокачать топливную систему</div><div class="d">📅 2026-07-24</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

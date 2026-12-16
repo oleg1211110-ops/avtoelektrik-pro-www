@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Как проверить стартер автомобиля — простая диагностика своими руками</title>
-<meta name="description" content="Как проверить стартер автомобиля самостоятельно. Основные признаки неисправности стартера, проверка питания, реле и втягивающего реле.">
+<title>Как проверить стартер: от аккумулятора, мультиметром, без снятия</title>
+<meta name="description" content="Как проверить стартер на машине: без снятия, напрямую от аккумулятора и мультиметром, втягивающее реле. Что можно самому и когда звать автоэлектрика.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/pr0brjaay1-kak-proverit-starter-avtomobilya-prostay">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Как проверить стартер автомобиля — простая диагностика своими руками">
-<meta property="og:description" content="Как проверить стартер автомобиля самостоятельно. Основные признаки неисправности стартера, проверка питания, реле и втягивающего реле.">
+<meta property="og:title" content="Как проверить стартер: от аккумулятора, мультиметром, без снятия">
+<meta property="og:description" content="Как проверить стартер на машине: без снятия, напрямую от аккумулятора и мультиметром, втягивающее реле. Что можно самому и когда звать автоэлектрика.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/pr0brjaay1-kak-proverit-starter-avtomobilya-prostay">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/4d440809569911de3c0a.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -710,7 +713,7 @@ details[open]::details-content{block-size:auto}
 
 <p>🔂 <strong>Один громкий щелчок, свет не тускнеет.</strong> Ток есть, а стартер не крутит. Это втягивающее реле, его силовые контакты, щётки или коллектор стартера, плохая масса или подгнивший плюсовой провод.</p>
 
-<p>🔇 <strong>Щелчок где-то под капотом в блоке, а внизу у мотора тишина.</strong> Сработало реле стартера в блоке предохранителей, а до втягивающего ток не дошёл: провод, разъём, контакт.</p>
+<p>🔇 <strong>Щелчок где-то под капотом в блоке, а внизу у мотора тишина.</strong> Сработало реле стартера в блоке предохранителей, а до втягивающего ток не дошёл: провод, разъём, контакт. Если реле не щёлкает один раз, а трещит очередью, — разбор: <a href="/novosti-i-rekomendatsii/f5gnlbkz41-pochemu-treschit-rele-v-avtomobile-prich">почему трещит реле в машине</a>.</p>
 
 <h4 class="wp-block-heading"><span aria-hidden="true">2️⃣</span> Проверка фарами — без приборов</h4>
 
@@ -829,8 +832,8 @@ details[open]::details-content{block-size:auto}
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/l9lpepe2d1-remont-startera-hyundai-tucson" data-cat="remont-startera"><picture><source type="image/webp" srcset="/assets/img/c4b70f156cb6e3e4ebfd.webp"><img width="1200" height="675" src="/assets/img/c4b70f156cb6e3e4ebfd.jpg" alt="Ремонт стартера Hyundai Tucson" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт стартера Hyundai Tucson</div><div class="d">📅 2026-09-26</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/f5gnlbkz41-pochemu-treschit-rele-v-avtomobile-prich" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/85073f6e9ede2ef69f2d.webp"><img width="1280" height="720" src="/assets/img/85073f6e9ede2ef69f2d.jpg" alt="Почему трещит реле в автомобиле — причины и решение проблемы" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Почему трещит реле в автомобиле — причины и решение проблемы</div><div class="d">📅 2026-03-14</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/7iaks5jvm1-kak-proverit-akkumulyator-avtomobilya-po" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/88c6f687252acc190ecb.webp"><img width="1280" height="720" src="/assets/img/88c6f687252acc190ecb.jpg" alt="Как проверить аккумулятор автомобиля — пошагово" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить аккумулятор автомобиля — пошагово</div><div class="d">📅 2026-03-14</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/k7f0xrsjv1-kak-proverit-massu-v-avtomobile" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/d86b06cfd7d214e5c04c.webp"><img width="600" height="471" src="/assets/img/d86b06cfd7d214e5c04c.jpg" alt="Как проверить массу в автомобиле" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить массу в автомобиле</div><div class="d">📅 2026-03-14</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

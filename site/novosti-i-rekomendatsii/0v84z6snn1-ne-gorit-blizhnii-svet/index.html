@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Не горит ближний свет — причины и решение проблемы</title>
-<meta name="description" content="Если в автомобиле перестал гореть ближний свет фар, это может быть связано с предохранителями, лампами, реле, проводкой или блоком управления.">
+<title>Не горит ближний свет: причины и что проверить сначала</title>
+<meta name="description" content="Не горит ближний свет: что проверить сначала — лампу, предохранитель, реле, разъём. Если не горит на одной фаре и если ближний не горит, а дальний горит.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/0v84z6snn1-ne-gorit-blizhnii-svet">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Не горит ближний свет — причины и решение проблемы">
-<meta property="og:description" content="Если в автомобиле перестал гореть ближний свет фар, это может быть связано с предохранителями, лампами, реле, проводкой или блоком управления.">
+<meta property="og:title" content="Не горит ближний свет: причины и что проверить сначала">
+<meta property="og:description" content="Не горит ближний свет: что проверить сначала — лампу, предохранитель, реле, разъём. Если не горит на одной фаре и если ближний не горит, а дальний горит.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/0v84z6snn1-ne-gorit-blizhnii-svet">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/7f5ce441b9391ca8c786.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -754,6 +757,26 @@ details[open]::details-content{block-size:auto}
 
 <p>Пошаговая проверка — в статье <a href="/novosti-i-rekomendatsii/04lacdkjd1-kak-proverit-blizhnii-svet-v-avtomobile">как проверить ближний свет</a>.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🔦</span> Не горит ближний свет на одной фаре</h2>
+
+<p>Когда ближний не горит <strong>только на одной стороне</strong>, причина почти всегда локальная — в этой фаре, а не в общем предохранителе. Проверьте по порядку:</p>
+
+<ol class="wp-block-list">
+<li><strong>Лампа.</strong> Замените или поменяйте местами лампы слева и справа: перестала гореть другая фара — лампа сгорела; не перестала — проблема в разъёме, проводке или реле. Галогенную лампу берите за цоколь, не касаясь стеклянной колбы пальцами.</li>
+
+<li><strong>Патрон и разъём.</strong> Потемнение, оплавление, окисленные контакты — частая причина, особенно после мойки.</li>
+
+<li><strong>Масса фары.</strong> Ненадёжная масса даёт «моргание» или полное исчезновение света.</li>
+
+<li><strong>Предохранитель</strong> именно этой стороны (у многих машин левый и правый ближний на разных предохранителях).</li>
+
+<li><strong>Фара целиком.</strong> На машинах со светодиодной или ксеноновой фарой за свет отвечает блок розжига или драйвер: если лампа не загорается и разъём в порядке, причина может быть там.</li>
+</ol>
+
+<p>Как проверить ближний свет подробнее, в том числе без помощника: <a href="/novosti-i-rekomendatsii/04lacdkjd1-kak-proverit-blizhnii-svet-v-avtomobile">как проверить ближний свет в автомобиле</a>.</p>
+
+<p><strong>Когда к мастеру.</strong> Лампа исправна, патрон чистый, а фара не горит; свет пропадает при тряске; горит одна фара, но на приборах ошибка по лампам. Это провод или разъём: <a href="/remont-hodovyh-ognej">ремонт света и фар</a>.</p>
+
 <h2 class="wp-block-heading">🔁 Перестал гореть после замены лампы</h2>
 
 <p>🔒 лампа не села в посадочное место или не защёлкнулся фиксатор;<br>🔄 у светодиодной лампы на части моделей важна полярность — переверните разъём на 180°;<br>🧠 на машинах с контролем ламп блок может отключить канал или ругаться на светодиоды — нужна лампа, которую машина понимает;<br>🖐️ за стекло галогенной лампы брали пальцами — жир на колбе перегревает её, такая лампа горит недолго.</p>
@@ -767,6 +790,26 @@ details[open]::details-content{block-size:auto}
 <h2 class="wp-block-heading"><span aria-hidden="true">⚠️</span> Важно</h2>
 
 <p>Не стоит долго ездить без ближнего света — это опасно и может привести к штрафу и аварийной ситуации.</p>
+
+<h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Какой предохранитель отвечает за ближний свет</h2>
+
+<p>Предохранитель ближнего света ищут на схеме в крышке блока (в салоне или под капотом). Подпись разная: <strong>HEAD LOW, HEAD LO, H/L LH и RH, ближний, ДХО</strong> (последнее — иногда дневные огни). Точное название и расположение — в руководстве по эксплуатации.</p>
+
+<p>Что важно знать:</p>
+
+<ul class="wp-block-list">
+<li>у многих машин <strong>два предохранителя</strong> — на левую и правую фару отдельно; если не горит одна фара, смотрите предохранитель этой стороны;</li>
+
+<li>ближний свет часто включается через <strong>реле</strong> (отдельное от дальнего);</li>
+
+<li>если не горят <strong>обе</strong> фары ближнего света, а дальний работает — смотрите реле ближнего света и переключатель света на руле;</li>
+
+<li>поменяйте предохранитель на такой же <strong>номинал</strong>, не больше.</li>
+</ul>
+
+<p>Как проверить предохранитель: <a href="/novosti-i-rekomendatsii/pz6xgb07y1-kak-samostoyatelno-proverit-predohranite">как понять, что предохранитель сгорел</a>. Где искать блок: <a href="/novosti-i-rekomendatsii/i4nhxzvo61-gde-nahoditsya-blok-predohranitelei-v-av">где находится блок предохранителей</a>. А если не горит дальний — читайте <a href="/novosti-i-rekomendatsii/prl0vh9fp1-ne-gorit-dalnii-svet">не горит дальний свет</a>.</p>
+
+<p><strong>Когда к мастеру.</strong> Предохранитель целый, реле заменено, а ближний не горит; перегорает лампа за лампой; неисправность появилась после замены оптики или перебрав электрики.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Диагностика автоэлектрика</h2>
 
@@ -796,15 +839,22 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Почему не горит ближний свет на одной фаре?</summary><div class="a">Чаще всего лампа или контакт в разъёме. Поменяйте лампы местами: не горит та же лампа — меняйте её, не горит та же сторона — ищите питание и массу.</div></details>
 <details class="q"><summary>Почему часто перегорают лампы ближнего света?</summary><div class="a">Завышенная зарядка — проверьте напряжение на заведённом моторе, норма 13,8–14,2 В. Ещё причины: плохой контакт в разъёме греет патрон, трогали колбу пальцами, дешёвые лампы.</div></details>
 <details class="q"><summary>Ближний свет горит тускло — что это?</summary><div class="a">Чаще падение напряжения: окисленный разъём, плохая масса фары. Бывает, что просто помутнели фары — тогда дело не в электрике.</div></details>
+<div class="fg"><span aria-hidden="true">🔦</span> Ближний свет</div>
+<details class="q"><summary>Почему не горит ближний свет на одной фаре?</summary><div class="a">Чаще лампа, реже патрон, провод, масса или предохранитель этой стороны. Поменяйте лампы местами: проблема «перешла» — лампа, не перешла — разъём или проводка.</div></details>
+<details class="q"><summary>Какой предохранитель отвечает за ближний свет?</summary><div class="a">Подписан на крышке блока как HEAD LOW, HEAD LO, H/L (иногда LH и RH для левой и правой фары), на русском — «ближний». Часто их два, по одному на фару. Номинал и место — по схеме в руководстве.</div></details>
+<details class="q"><summary>Пропал ближний свет, а габариты горят — что это?</summary><div class="a">Габариты и ближний — разные цепи. Смотрите предохранитель и реле ближнего света, затем переключатель на руле, разъёмы фар и проводку.</div></details>
+<details class="q"><summary>Можно ли ездить без ближнего света?</summary><div class="a">Ночью и в плохую видимость нельзя: вас не видят, и вы не видите дорогу. Устраните неисправность до выезда; на светлое время суток это не отменяет риска, что вас не заметят.</div></details>
+<details class="q"><summary>Ближний свет гаснет или моргает на ходу — в чём причина?</summary><div class="a">Чаще плохой контакт в разъёме или масса, реже перегретая лампа, реле или блок розжига у ксенона. Проблема «плавающая», поэтому ищут её шевелением проводов и проверкой контактов.</div></details>
+<details class="q"><summary>Лампа целая, а ближний не горит ни на одной фаре — что проверять?</summary><div class="a">Реле и предохранитель ближнего света, переключатель света на руле, общий разъём или массу. Если стоит блок управления светом — нужна диагностика сканером.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему не горит ближний свет, а дальний горит?", "acceptedAnswer": {"@type": "Answer", "text": "В лампе H4 сгорела нить ближнего. Если лампы раздельные — смотрите лампу, предохранитель и реле ближнего, потом подрулевой переключатель."}}, {"@type": "Question", "name": "Почему не горит ближний свет на одной фаре?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего лампа или контакт в разъёме. Поменяйте лампы местами: не горит та же лампа — меняйте её, не горит та же сторона — ищите питание и массу."}}, {"@type": "Question", "name": "Почему часто перегорают лампы ближнего света?", "acceptedAnswer": {"@type": "Answer", "text": "Завышенная зарядка — проверьте напряжение на заведённом моторе, норма 13,8–14,2 В. Ещё причины: плохой контакт в разъёме греет патрон, трогали колбу пальцами, дешёвые лампы."}}, {"@type": "Question", "name": "Ближний свет горит тускло — что это?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще падение напряжения: окисленный разъём, плохая масса фары. Бывает, что просто помутнели фары — тогда дело не в электрике."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему не горит ближний свет, а дальний горит?", "acceptedAnswer": {"@type": "Answer", "text": "В лампе H4 сгорела нить ближнего. Если лампы раздельные — смотрите лампу, предохранитель и реле ближнего, потом подрулевой переключатель."}}, {"@type": "Question", "name": "Почему не горит ближний свет на одной фаре?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего лампа или контакт в разъёме. Поменяйте лампы местами: не горит та же лампа — меняйте её, не горит та же сторона — ищите питание и массу."}}, {"@type": "Question", "name": "Почему часто перегорают лампы ближнего света?", "acceptedAnswer": {"@type": "Answer", "text": "Завышенная зарядка — проверьте напряжение на заведённом моторе, норма 13,8–14,2 В. Ещё причины: плохой контакт в разъёме греет патрон, трогали колбу пальцами, дешёвые лампы."}}, {"@type": "Question", "name": "Ближний свет горит тускло — что это?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще падение напряжения: окисленный разъём, плохая масса фары. Бывает, что просто помутнели фары — тогда дело не в электрике."}}, {"@type": "Question", "name": "Почему не горит ближний свет на одной фаре?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще лампа, реже патрон, провод, масса или предохранитель этой стороны. Поменяйте лампы местами: проблема «перешла» — лампа, не перешла — разъём или проводка."}}, {"@type": "Question", "name": "Какой предохранитель отвечает за ближний свет?", "acceptedAnswer": {"@type": "Answer", "text": "Подписан на крышке блока как HEAD LOW, HEAD LO, H/L (иногда LH и RH для левой и правой фары), на русском — «ближний». Часто их два, по одному на фару. Номинал и место — по схеме в руководстве."}}, {"@type": "Question", "name": "Пропал ближний свет, а габариты горят — что это?", "acceptedAnswer": {"@type": "Answer", "text": "Габариты и ближний — разные цепи. Смотрите предохранитель и реле ближнего света, затем переключатель на руле, разъёмы фар и проводку."}}, {"@type": "Question", "name": "Можно ли ездить без ближнего света?", "acceptedAnswer": {"@type": "Answer", "text": "Ночью и в плохую видимость нельзя: вас не видят, и вы не видите дорогу. Устраните неисправность до выезда; на светлое время суток это не отменяет риска, что вас не заметят."}}, {"@type": "Question", "name": "Ближний свет гаснет или моргает на ходу — в чём причина?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще плохой контакт в разъёме или масса, реже перегретая лампа, реле или блок розжига у ксенона. Проблема «плавающая», поэтому ищут её шевелением проводов и проверкой контактов."}}, {"@type": "Question", "name": "Лампа целая, а ближний не горит ни на одной фаре — что проверять?", "acceptedAnswer": {"@type": "Answer", "text": "Реле и предохранитель ближнего света, переключатель света на руле, общий разъём или массу. Если стоит блок управления светом — нужна диагностика сканером."}}]}</script>
 
 <p><strong>Урок:</strong> Тот же порядок проверки по шагам — в моём бесплатном уроке <a href="https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/">«Не горит ближний или дальний свет»</a>.</p>
 
 <!--ARTLINK--></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
-<p>Когда самостоятельная проверка не помогла, пригодится:</p><ul><li><a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика автомобиля</a> — на машинах, где светом управляет блок кузова, он часто пишет ошибку обрыва цепи, по ней проще понять, где искать</li><li><a href="/remont-provodki-avto">ремонт проводки</a> — обрыв, перетёртый провод или окисленный разъём — поиск по схеме и восстановление</li><li><a href="/remont-hodovyh-ognej">ремонт света и фар</a> — лампы и предохранитель целы, а ближний не горит — поиск по цепи до блока</li></ul></div>
+<p>Когда самостоятельная проверка не помогла, пригодится:</p><ul><li><a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика автомобиля</a> — на машинах, где светом управляет блок кузова, он часто пишет ошибку обрыва цепи, по ней проще понять, где искать</li><li><a href="/remont-provodki-avto">ремонт проводки</a> — обрыв, перетёртый провод или окисленный разъём — поиск по схеме и восстановление</li></ul></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Не горит ближний свет" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/0v84z6snn1-ne-gorit-blizhnii-svet">Поделиться</button></div>
     </article>
     <aside>
@@ -819,8 +869,8 @@ details[open]::details-content{block-size:auto}
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/04lacdkjd1-kak-proverit-blizhnii-svet-v-avtomobile" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/c3d054d99108b4678922.webp"><img width="789" height="431" src="/assets/img/c3d054d99108b4678922.jpg" alt="Как проверить ближний свет в автомобиле" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить ближний свет в автомобиле</div><div class="d">📅 2026-03-14</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/9orv7erio1-pochemu-ne-rabotayut-protivotumanki-pric" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/c0e6f7fb944196fa78cf.webp"><img width="447" height="536" src="/assets/img/c0e6f7fb944196fa78cf.jpg" alt="Почему не работают противотуманки — причины и ремонт" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Почему не работают противотуманки — причины и ремонт</div><div class="d">📅 2026-03-20</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/v3tmppf2o1-novie-shtrafi-za-svet-v-kazahstane-2026" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/e2a511ea2b2b6245772a.webp"><img width="1024" height="1536" src="/assets/img/e2a511ea2b2b6245772a.jpg" alt="Новые штрафы за свет в Казахстане 2026" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Новые штрафы за свет в Казахстане 2026</div><div class="d">📅 2026-04-23</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/sdfizrozf1-ne-rabotayut-hodovie-ogni" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/515353d718a2b8c3548d.webp"><img width="1536" height="1024" src="/assets/img/515353d718a2b8c3548d.jpg" alt="Не работают ходовые огни" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Не работают ходовые огни</div><div class="d">📅 2026-07-07</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

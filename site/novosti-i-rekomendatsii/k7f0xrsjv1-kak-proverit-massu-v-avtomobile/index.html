@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Как проверить массу в автомобиле</title>
-<meta name="description" content="Как проверить массу в автомобиле своими руками. Признаки плохой массы, простая проверка контакта массы и советы автоэлектрика по диагностике электрической…">
+<title>Что такое масса в машине и как проверить её мультиметром</title>
+<meta name="description" content="Масса в машине — это «минус» электрики. Что такое плохая масса, какие симптомы и как проверить массу на двигателе и стартере мультиметром и без него.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/k7f0xrsjv1-kak-proverit-massu-v-avtomobile">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Как проверить массу в автомобиле">
-<meta property="og:description" content="Как проверить массу в автомобиле своими руками. Признаки плохой массы, простая проверка контакта массы и советы автоэлектрика по диагностике электрической…">
+<meta property="og:title" content="Что такое масса в машине и как проверить её мультиметром">
+<meta property="og:description" content="Масса в машине — это «минус» электрики. Что такое плохая масса, какие симптомы и как проверить массу на двигателе и стартере мультиметром и без него.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/k7f0xrsjv1-kak-proverit-massu-v-avtomobile">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/d86b06cfd7d214e5c04c.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -732,6 +735,16 @@ details[open]::details-content{block-size:auto}
 
 <p>Если во время запуска появляется заметное падение напряжения, это может указывать на плохой контакт массы.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Что такое масса в автомобиле — простыми словами</h2>
+
+<p><strong>Масса</strong> в автомобиле — это общий «минус» электрической цепи. Аккумулятор отдаёт ток по проводу плюса, потребитель (стартер, фара, датчик) его использует, а возвращается ток <strong>не по второму проводу, а по металлу кузова и двигателя</strong>, соединённым с минусом аккумулятора. Поэтому «масса» — это сам кузов и двигатель вместе с массовыми проводами, которыми их связали с аккумулятором.</p>
+
+<p>Почему это важно: любой контакт «на массу» — болт, зачищенный до металла, клемма, жгут — часть цепи. Если соединение окислилось, ослабло или перегорело, ток идёт плохо, и электрика ведёт себя странно: тусклые лампы, глюки приборов, слабый стартер, ошибки датчиков. Часто «сломанным» кажется датчик или блок, а виновата масса.</p>
+
+<p>Основные массы в машине: <strong>минус аккумулятора на кузов</strong>, <strong>двигатель на кузов</strong> (толстый провод, часто плетёный), массы блоков управления и массы групп проводки (багажник, фары, панель).</p>
+
+<p><strong>Когда к мастеру.</strong> Масса «рассыпалась» там, где нет доступа, или проблемы повторяются после зачистки — нужно искать недостающую или повреждённую массу по схеме. Помогает <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
+
 <h2 class="wp-block-heading">🔩 Масса двигателя — где она и чем опасна плохая</h2>
 
 <p>Масса — это «минус» всей электрики. Ток к каждому прибору идёт по проводу, а обратно к аккумулятору возвращается через кузов и двигатель. Основных масс обычно три:</p>
@@ -740,13 +753,45 @@ details[open]::details-content{block-size:auto}
 
 <p>Масса двигателя самая нагруженная: через неё идёт ток стартера. Если она гнилая или оторвана, ток ищет обходной путь — через тросики, трубки, тонкие провода датчиков, и они греются и горят. Отсюда и признаки плохой массы на двигатель: медленная прокрутка при заряженном аккумуляторе, ошибки сразу по нескольким датчикам, оплавленные тонкие провода и тросики.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">⚠️</span> Плохая масса — симптомы и что проверить самому</h2>
+
+<p>Плохая масса на двигателе или кузове проявляется по-разному, но почти всегда <strong>нескольким признаками сразу</strong>:</p>
+
+<ul class="wp-block-list">
+<li>стартер крутит вяло, а аккумулятор исправен;</li>
+
+<li>лампы горят тускло или меняют яркость при включении потребителей;</li>
+
+<li>щиток приборов, магнитола, датчики «глючат» без явной причины;</li>
+
+<li>появляются случайные ошибки по разным датчикам;</li>
+
+<li>греются провода, клеммы, болты массы;</li>
+
+<li>генератор плохо заряжает аккумулятор.</li>
+</ul>
+
+<p>Что проверить самому без разборки:</p>
+
+<ol class="wp-block-list">
+<li><strong>Осмотр.</strong> Клеммы аккумулятора, болт массы на кузове и на двигателе: зелёный или белый налёт, ржавчина, окислы, ослабший болт.</li>
+
+<li><strong>Затяжка.</strong> Подтяните болты, снимите и зачистите контактную площадку до блестящего металла, смажьте консистентной смазкой — но не краской и не лаком.</li>
+
+<li><strong>Шевеление.</strong> Шевельните провод массы на заведённом моторе: если приборы моргнули или стартер реагирует — контакт ненадёжный.</li>
+
+<li><strong>Временная перемычка.</strong> При выключенном зажигании временно соедините кузов и двигатель дополнительным проводом того же сечения. Если проблема исчезла — масса в порядке не была. Только провод массы; плюс не трогайте.</li>
+</ol>
+
+<p><strong>Когда к мастеру.</strong> Всё зачистили, а симптомы остались; провод массы греется или рассыпается под изоляцией; после мойки двигателя начались неисправности. Тут нужна проверка падением напряжения (раздел ниже) и поиск обрыва по схеме.</p>
+
 <h2 class="wp-block-heading">⚡ Проверка падением напряжения — как делаю я</h2>
 
 <p>Самый точный способ проверить массу — померить, сколько вольт на ней теряется под нагрузкой:</p>
 
 <p>1️⃣ мультиметр — на постоянное напряжение;<br>2️⃣ один щуп — на саму минусовую клемму аккумулятора (на свинцовый вывод, а не на зажим), второй — на корпус двигателя;<br>3️⃣ помощник крутит стартер, вы смотрите на прибор.</p>
 
-<p>Норма — до 0,2–0,3 В. Больше — плохой контакт массы: зачищайте и затягивайте. Так же проверяют и плюсовую сторону: от плюсового вывода аккумулятора до плюсовой клеммы стартера, тоже во время прокрутки, — там норма до 0,5 В.</p>
+<p>Норма — до 0,2 В. Больше — плохой контакт массы: зачищайте и затягивайте. Так же проверяют и плюсовую сторону: от плюсового вывода аккумулятора до плюсовой клеммы стартера, тоже во время прокрутки, — там норма до 0,5 В.</p>
 
 <p>Если массы в порядке, а электрика всё равно сбоит, проверьте зарядку и стартер — <a href="/novosti-i-rekomendatsii/pr0brjaay1-kak-proverit-starter-avtomobilya-prostay">как проверить стартер</a>.</p>
 
@@ -792,9 +837,16 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Где находится масса двигателя?</summary><div class="a">Обычно это толстый провод или плетёная лента от блока цилиндров, головки или коробки к кузову или лонжерону. Часто есть ещё провод с минуса аккумулятора прямо на мотор. Точное место зависит от машины.</div></details>
 <details class="q"><summary>Можно ли просто добавить ещё один провод массы?</summary><div class="a">Продублировать можно, если провод толстый и прикручен к чистому металлу. Но лучше найти и починить родную массу: дубль прячет проблему, а не убирает её.</div></details>
 <details class="q"><summary>После мойки мотора начались проблемы с электрикой — это масса?</summary><div class="a">Может быть: влага и химия попадают на контакты масс и разъёмов. Просушите, зачистите и затяните массы, проверьте фишки.</div></details>
+<div class="fg"><span aria-hidden="true">🔌</span> Масса в машине</div>
+<details class="q"><summary>Что такое масса на двигателе?</summary><div class="a">Это провод или контакт, которым корпус двигателя соединён с минусом аккумулятора. Через него возвращается ток от стартера, генератора и датчиков. Окислилась или ослабла — стартер крутит вяло, пропадает зарядка.</div></details>
+<details class="q"><summary>Как проверить массу на стартере?</summary><div class="a">Мультиметр на постоянное напряжение: щупы на минус аккумулятора и на корпус стартера, пока стартер крутит двигатель. Падение напряжения по процедурам Toyota и Fluke — около 0,2 В и меньше.</div></details>
+<details class="q"><summary>Как понять по симптомам, что масса плохая?</summary><div class="a">Вялый стартер при исправном аккумуляторе, тусклые лампы, глючащий щиток, случайные ошибки по разным датчикам, греющиеся провода или клеммы. Важный признак: симптомы «плавают» и пропадают, если пошевелить провод.</div></details>
+<details class="q"><summary>Чем «масса» отличается от «минуса» в машине?</summary><div class="a">Практически ничем: масса — это минус цепи, который идёт по кузову и двигателю. Минусом чаще называют клемму или провод, массой — кузов и точки подключения.</div></details>
+<details class="q"><summary>Можно ли проверить массу контрольной лампой?</summary><div class="a">Грубо: лампа от плюса к массе горит, но под нагрузкой (стартер) показать плохую массу она не может. Надёжнее — замер падения напряжения при работающем стартере.</div></details>
+<details class="q"><summary>Как проверить массу на автомобиле без мультиметра?</summary><div class="a">Осмотрите и зачистите клеммы и болты массы, подтяните их, шевельните провод на заведённом моторе, а при выключенном зажигании временно поставьте дополнительную перемычку кузов-двигатель. Исчезли симптомы — дело было в массе.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое масса в автомобиле?", "acceptedAnswer": {"@type": "Answer", "text": "Это «минус» всей электрики. Вместо второго провода к каждому прибору ток возвращается к аккумулятору через кузов и двигатель. Поэтому минус аккумулятора соединён с кузовом и двигателем толстыми проводами."}}, {"@type": "Question", "name": "Где находится масса двигателя?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно это толстый провод или плетёная лента от блока цилиндров, головки или коробки к кузову или лонжерону. Часто есть ещё провод с минуса аккумулятора прямо на мотор. Точное место зависит от машины."}}, {"@type": "Question", "name": "Можно ли просто добавить ещё один провод массы?", "acceptedAnswer": {"@type": "Answer", "text": "Продублировать можно, если провод толстый и прикручен к чистому металлу. Но лучше найти и починить родную массу: дубль прячет проблему, а не убирает её."}}, {"@type": "Question", "name": "После мойки мотора начались проблемы с электрикой — это масса?", "acceptedAnswer": {"@type": "Answer", "text": "Может быть: влага и химия попадают на контакты масс и разъёмов. Просушите, зачистите и затяните массы, проверьте фишки."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое масса в автомобиле?", "acceptedAnswer": {"@type": "Answer", "text": "Это «минус» всей электрики. Вместо второго провода к каждому прибору ток возвращается к аккумулятору через кузов и двигатель. Поэтому минус аккумулятора соединён с кузовом и двигателем толстыми проводами."}}, {"@type": "Question", "name": "Где находится масса двигателя?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно это толстый провод или плетёная лента от блока цилиндров, головки или коробки к кузову или лонжерону. Часто есть ещё провод с минуса аккумулятора прямо на мотор. Точное место зависит от машины."}}, {"@type": "Question", "name": "Можно ли просто добавить ещё один провод массы?", "acceptedAnswer": {"@type": "Answer", "text": "Продублировать можно, если провод толстый и прикручен к чистому металлу. Но лучше найти и починить родную массу: дубль прячет проблему, а не убирает её."}}, {"@type": "Question", "name": "После мойки мотора начались проблемы с электрикой — это масса?", "acceptedAnswer": {"@type": "Answer", "text": "Может быть: влага и химия попадают на контакты масс и разъёмов. Просушите, зачистите и затяните массы, проверьте фишки."}}, {"@type": "Question", "name": "Что такое масса на двигателе?", "acceptedAnswer": {"@type": "Answer", "text": "Это провод или контакт, которым корпус двигателя соединён с минусом аккумулятора. Через него возвращается ток от стартера, генератора и датчиков. Окислилась или ослабла — стартер крутит вяло, пропадает зарядка."}}, {"@type": "Question", "name": "Как проверить массу на стартере?", "acceptedAnswer": {"@type": "Answer", "text": "Мультиметр на постоянное напряжение: щупы на минус аккумулятора и на корпус стартера, пока стартер крутит двигатель. Падение напряжения по процедурам Toyota и Fluke — около 0,2 В и меньше."}}, {"@type": "Question", "name": "Как понять по симптомам, что масса плохая?", "acceptedAnswer": {"@type": "Answer", "text": "Вялый стартер при исправном аккумуляторе, тусклые лампы, глючащий щиток, случайные ошибки по разным датчикам, греющиеся провода или клеммы. Важный признак: симптомы «плавают» и пропадают, если пошевелить провод."}}, {"@type": "Question", "name": "Чем «масса» отличается от «минуса» в машине?", "acceptedAnswer": {"@type": "Answer", "text": "Практически ничем: масса — это минус цепи, который идёт по кузову и двигателю. Минусом чаще называют клемму или провод, массой — кузов и точки подключения."}}, {"@type": "Question", "name": "Можно ли проверить массу контрольной лампой?", "acceptedAnswer": {"@type": "Answer", "text": "Грубо: лампа от плюса к массе горит, но под нагрузкой (стартер) показать плохую массу она не может. Надёжнее — замер падения напряжения при работающем стартере."}}, {"@type": "Question", "name": "Как проверить массу на автомобиле без мультиметра?", "acceptedAnswer": {"@type": "Answer", "text": "Осмотрите и зачистите клеммы и болты массы, подтяните их, шевельните провод на заведённом моторе, а при выключенном зажигании временно поставьте дополнительную перемычку кузов-двигатель. Исчезли симптомы — дело было в массе."}}]}</script>
 
 <!--ARTLINK--></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
@@ -812,9 +864,9 @@ details[open]::details-content{block-size:auto}
     </aside>
   </div>
 </section>
-<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/pr0brjaay1-kak-proverit-starter-avtomobilya-prostay" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/4d440809569911de3c0a.webp"><img width="635" height="354" src="/assets/img/4d440809569911de3c0a.jpg" alt="Как проверить стартер автомобиля — простая диагностика своими руками" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить стартер автомобиля — простая диагностика своими руками</div><div class="d">📅 2026-03-13</div></div></a>
+<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/fonlfak1n1-okislilis-kontakti-v-mashine" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/b2aef20bf873ce2ae3df.webp"><img width="639" height="430" src="/assets/img/b2aef20bf873ce2ae3df.jpg" alt="Окислились контакты в машине" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Окислились контакты в машине</div><div class="d">📅 2026-03-28</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/pr0brjaay1-kak-proverit-starter-avtomobilya-prostay" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/4d440809569911de3c0a.webp"><img width="635" height="354" src="/assets/img/4d440809569911de3c0a.jpg" alt="Как проверить стартер автомобиля — простая диагностика своими руками" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить стартер автомобиля — простая диагностика своими руками</div><div class="d">📅 2026-03-13</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/haopr4s0s1-kak-proverit-provodku-avtomobilya-multim" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/d852726b03faf8fc410d.webp"><img width="269" height="188" src="/assets/img/d852726b03faf8fc410d.jpg" alt="Как проверить проводку автомобиля мультиметром" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить проводку автомобиля мультиметром</div><div class="d">📅 2026-03-23</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/a70mm3hbs1-korotkoe-zamikanie-v-avtomobile" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/c6663a59bcd7eabf1f4c.webp"><img width="290" height="174" src="/assets/img/c6663a59bcd7eabf1f4c.jpg" alt="Короткое замыкание в автомобиле" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Короткое замыкание в автомобиле</div><div class="d">📅 2026-03-23</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

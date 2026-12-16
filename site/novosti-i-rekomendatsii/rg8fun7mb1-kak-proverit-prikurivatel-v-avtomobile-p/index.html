@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Как проверить прикуриватель в автомобиле – предохранитель CIG / PWR OUTLET</title>
-<meta name="description" content="Не работает прикуриватель? Узнайте, как проверить предохранитель CIG, CIGAR или PWR OUTLET, питание и контакты прикуривателя. Простые советы автоэлектрика.">
+<title>Предохранитель прикуривателя: где находится и как проверить</title>
+<meta name="description" content="Какой предохранитель отвечает за прикуриватель (CIG, PWR OUTLET), где он стоит в салоне или под капотом и как проверить его мультиметром.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/rg8fun7mb1-kak-proverit-prikurivatel-v-avtomobile-p">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Как проверить прикуриватель в автомобиле – предохранитель CIG / PWR OUTLET">
-<meta property="og:description" content="Не работает прикуриватель? Узнайте, как проверить предохранитель CIG, CIGAR или PWR OUTLET, питание и контакты прикуривателя. Простые советы автоэлектрика.">
+<meta property="og:title" content="Предохранитель прикуривателя: где находится и как проверить">
+<meta property="og:description" content="Какой предохранитель отвечает за прикуриватель (CIG, PWR OUTLET), где он стоит в салоне или под капотом и как проверить его мультиметром.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/rg8fun7mb1-kak-proverit-prikurivatel-v-avtomobile-p">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/fcfb02715b6d7a7cd4f0.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -832,6 +835,28 @@ details[open]::details-content{block-size:auto}
 
 <p>Номера зависят от года и комплектации. И не забудьте про второй блок: если в салоне всё цело, загляните под капот.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">📍</span> Где находится предохранитель прикуривателя и как он подписан</h2>
+
+<p>Предохранитель прикуривателя стоит в одном из блоков предохранителей: <strong>в салоне</strong> (слева под рулём, справа сбоку торпеды, иногда в бардачке) или <strong>под капотом</strong>. Точное место зависит от машины, поэтому быстрее всего смотреть на <strong>обратной стороне крышки блока</strong> — там схема — и в руководстве по эксплуатации.</p>
+
+<p>Как прикуриватель подписан на схеме. В разных машинах встречаются разные надписи:</p>
+
+<ul class="wp-block-list">
+<li><strong>CIG, CIGAR, CIG LTR</strong> — «сигарный» прикуриватель;</li>
+
+<li><strong>LIGHTER, C/LIGHTER</strong> — то же слово по-английски;</li>
+
+<li><strong>PWR OUTLET, P/OUTLET, POWER SOCKET, ACC SOCKET</strong> — розетка 12 В: так её называют, когда прикуриватель давно используют как розетку;</li>
+
+<li>иногда просто значок розетки или «12V».</li>
+</ul>
+
+<p>Если на машине несколько розеток (передняя, задняя, в багажнике), у каждой может быть <strong>свой</strong> предохранитель — не ищите один на все.</p>
+
+<p>Что сделать самому: найдите блок по схеме, вытащите предохранитель пластиковым пинцетом при выключенном зажигании, посмотрите перемычку и проверьте мультиметром (как это делать — выше в статье). Где вообще искать блоки, если схема стёрлась: <a href="/novosti-i-rekomendatsii/i4nhxzvo61-gde-nahoditsya-blok-predohranitelei-v-av">где находится блок предохранителей</a>.</p>
+
+<p><strong>Когда к мастеру.</strong> Предохранитель целый, а розетки нет, или он сгорает сразу после замены — значит, где-то замыкание в проводке или в самой розетке. Номинал выше заводского не ставьте. Поиск замыкания — работа для <a href="/remont-provodki-avto">ремонта проводки</a>.</p>
+
 <h2 class="wp-block-heading">⚡ Сколько ватт выдержит розетка 12 В</h2>
 
 <ul class="wp-block-list">
@@ -847,6 +872,26 @@ details[open]::details-content{block-size:auto}
 </ul>
 
 <p>Обратите внимание: предохранитель на 20 А не значит, что в розетку можно включить 20 А. У Vesta и Rio предел 10 А. Мощный компрессор или инвертор — повод читать этикетку и руководство.</p>
+
+<h2 class="wp-block-heading"><span aria-hidden="true">🔥</span> Прикуриватель в машине: из чего он состоит</h2>
+
+<p>Прикуриватель — это обычная розетка 12 В на автомобиле. Внутри гнезда два контакта: <strong>центральный</strong> (плюс, через предохранитель) и <strong>боковые пружины</strong> (минус, масса). Большинство зарядок и регистраторов берёт питание именно так.</p>
+
+<p>Отсюда простые причины поломок, которые можно проверить сами:</p>
+
+<ul class="wp-block-list">
+<li><strong>нет контакта центрального «пятачка»</strong> — он сел или окислился, зарядка пропадает от тряски;</li>
+
+<li><strong>боковые пружины ослабли</strong> — вилка болтается, зарядка то греется, то не держит;</li>
+
+<li><strong>предохранитель сгорел</strong> из-за слишком мощного потребителя или замыкания в вилке;</li>
+
+<li><strong>подсветка гнезда не горит</strong> — это отдельная лампочка, на питание розетки она не влияет.</li>
+</ul>
+
+<p>Не вставляйте в прикуриватель то, что не рассчитано на него по мощности, и не нагружайте переходник-«тройник» несколькими мощными устройствами: сгорает предохранитель, а при самодельных вилках плавится гнездо.</p>
+
+<p><strong>Когда к мастеру.</strong> Гнездо оплавлено, пахнет горелым, предохранитель горит повторно — не меняйте его «потолще», а покажите машину: причина в проводке. Если нужна помощь с розеткой, не работающей из-за обрыва, смотрите статью <a href="/novosti-i-rekomendatsii/j34b01jk31-ne-rabotaet-prikurivatel-avtomobilya">не работает прикуриватель автомобиля</a>.</p>
 
 <h2 class="wp-block-heading">🔑 Работает только с ключом или всегда</h2>
 
@@ -874,9 +919,16 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Почему не работает прикуриватель, а предохранитель цел?</summary><div class="a">Проверьте второй блок предохранителей, питание на центральном контакте при включённом зажигании, массу на боковом контакте гнезда и предохранитель в вилке прибора.</div></details>
 <details class="q"><summary>Как проверить прикуриватель мультиметром?</summary><div class="a">Режим постоянного напряжения: чёрный щуп на боковой контакт гнезда или на кузов, красный на центральный. Должно быть напряжение аккумулятора.</div></details>
 <details class="q"><summary>Почему горит предохранитель прикуривателя?</summary><div class="a">Замыкание в гнезде (монета, скрепка), неисправный адаптер или слишком мощный прибор. Не ставьте номинал больше — найдите причину.</div></details>
+<div class="fg"><span aria-hidden="true">🔌</span> Предохранитель прикуривателя</div>
+<details class="q"><summary>Где находится предохранитель прикуривателя?</summary><div class="a">В салонном блоке (слева под рулём, сбоку торпеды, в бардачке) или в блоке под капотом. Точное место и номер — на схеме с обратной стороны крышки блока и в руководстве по эксплуатации.</div></details>
+<details class="q"><summary>Чем отличаются надписи CIG, CIGAR, PWR OUTLET, P/OUTLET на схеме?</summary><div class="a">Это разные названия одного и того же: цепи питания прикуривателя или розетки 12 В. Производители подписывают её по-разному, ищите любую из этих надписей на крышке блока.</div></details>
+<details class="q"><summary>Если в машине два прикуривателя и один не работает, предохранитель один на оба?</summary><div class="a">Не всегда. Передняя и задняя розетки часто стоят на разных предохранителях, багажная — отдельно. Смотрите схему: рядом с каждой розеткой своя надпись.</div></details>
+<details class="q"><summary>Можно ли поставить предохранитель прикуривателя на больший ток?</summary><div class="a">Нет. Проводка рассчитана на заводской номинал; больший предохранитель перестаёт защищать провод, и он может перегреться и расплавиться. Ставьте только номинал, указанный на схеме.</div></details>
+<details class="q"><summary>Предохранитель целый, а прикуриватель не работает — что проверить дальше?</summary><div class="a">Контакты самой розетки (центральный пятачок, боковые пружины), разъём за розеткой, массу и провод от предохранителя до розетки. Проще всего — прозвонить по цепи мультиметром при выключенном зажигании.</div></details>
+<details class="q"><summary>Прикуриватель работает, а телефон от зарядки не заряжается — это предохранитель?</summary><div class="a">Скорее нет: если прикуриватель выдаёт питание, предохранитель цел. Проверьте саму зарядку и вилку — контакт на центральном пятачке и пружинах — и попробуйте другую зарядку.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как обозначается предохранитель прикуривателя?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего CIG, CIGAR, C/LIGHTER, POWER OUTLET, PWR OUTLET или по-русски «прикуриватель», «розетка». Иногда вместо слова нарисован значок."}}, {"@type": "Question", "name": "Почему не работает прикуриватель, а предохранитель цел?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте второй блок предохранителей, питание на центральном контакте при включённом зажигании, массу на боковом контакте гнезда и предохранитель в вилке прибора."}}, {"@type": "Question", "name": "Как проверить прикуриватель мультиметром?", "acceptedAnswer": {"@type": "Answer", "text": "Режим постоянного напряжения: чёрный щуп на боковой контакт гнезда или на кузов, красный на центральный. Должно быть напряжение аккумулятора."}}, {"@type": "Question", "name": "Почему горит предохранитель прикуривателя?", "acceptedAnswer": {"@type": "Answer", "text": "Замыкание в гнезде (монета, скрепка), неисправный адаптер или слишком мощный прибор. Не ставьте номинал больше — найдите причину."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Как обозначается предохранитель прикуривателя?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего CIG, CIGAR, C/LIGHTER, POWER OUTLET, PWR OUTLET или по-русски «прикуриватель», «розетка». Иногда вместо слова нарисован значок."}}, {"@type": "Question", "name": "Почему не работает прикуриватель, а предохранитель цел?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте второй блок предохранителей, питание на центральном контакте при включённом зажигании, массу на боковом контакте гнезда и предохранитель в вилке прибора."}}, {"@type": "Question", "name": "Как проверить прикуриватель мультиметром?", "acceptedAnswer": {"@type": "Answer", "text": "Режим постоянного напряжения: чёрный щуп на боковой контакт гнезда или на кузов, красный на центральный. Должно быть напряжение аккумулятора."}}, {"@type": "Question", "name": "Почему горит предохранитель прикуривателя?", "acceptedAnswer": {"@type": "Answer", "text": "Замыкание в гнезде (монета, скрепка), неисправный адаптер или слишком мощный прибор. Не ставьте номинал больше — найдите причину."}}, {"@type": "Question", "name": "Где находится предохранитель прикуривателя?", "acceptedAnswer": {"@type": "Answer", "text": "В салонном блоке (слева под рулём, сбоку торпеды, в бардачке) или в блоке под капотом. Точное место и номер — на схеме с обратной стороны крышки блока и в руководстве по эксплуатации."}}, {"@type": "Question", "name": "Чем отличаются надписи CIG, CIGAR, PWR OUTLET, P/OUTLET на схеме?", "acceptedAnswer": {"@type": "Answer", "text": "Это разные названия одного и того же: цепи питания прикуривателя или розетки 12 В. Производители подписывают её по-разному, ищите любую из этих надписей на крышке блока."}}, {"@type": "Question", "name": "Если в машине два прикуривателя и один не работает, предохранитель один на оба?", "acceptedAnswer": {"@type": "Answer", "text": "Не всегда. Передняя и задняя розетки часто стоят на разных предохранителях, багажная — отдельно. Смотрите схему: рядом с каждой розеткой своя надпись."}}, {"@type": "Question", "name": "Можно ли поставить предохранитель прикуривателя на больший ток?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Проводка рассчитана на заводской номинал; больший предохранитель перестаёт защищать провод, и он может перегреться и расплавиться. Ставьте только номинал, указанный на схеме."}}, {"@type": "Question", "name": "Предохранитель целый, а прикуриватель не работает — что проверить дальше?", "acceptedAnswer": {"@type": "Answer", "text": "Контакты самой розетки (центральный пятачок, боковые пружины), разъём за розеткой, массу и провод от предохранителя до розетки. Проще всего — прозвонить по цепи мультиметром при выключенном зажигании."}}, {"@type": "Question", "name": "Прикуриватель работает, а телефон от зарядки не заряжается — это предохранитель?", "acceptedAnswer": {"@type": "Answer", "text": "Скорее нет: если прикуриватель выдаёт питание, предохранитель цел. Проверьте саму зарядку и вилку — контакт на центральном пятачке и пружинах — и попробуйте другую зарядку."}}]}</script>
 
 <p><strong>Урок:</strong> Порядок поиска с тренажёром — в бесплатном уроке <a href="https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/">«Не работает прикуриватель или розетка 12 В»</a>.</p>
 
@@ -898,7 +950,7 @@ details[open]::details-content{block-size:auto}
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/j34b01jk31-ne-rabotaet-prikurivatel-avtomobilya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/56df6beadc29bd82b393.webp"><img width="1200" height="800" src="/assets/img/56df6beadc29bd82b393.jpg" alt="Не работает прикуриватель автомобиля" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Не работает прикуриватель автомобиля</div><div class="d">📅 2026-06-03</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/i4nhxzvo61-gde-nahoditsya-blok-predohranitelei-v-av" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/23764223cca6d6925bb0.webp"><img width="686" height="386" src="/assets/img/23764223cca6d6925bb0.jpg" alt="Где находится блок предохранителей в автомобиле" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Где находится блок предохранителей в автомобиле</div><div class="d">📅 2026-03-29</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/la8htukth1-avtoelektrik-lada-vaz" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/b250bdc2c28faad42699.webp"><img width="300" height="168" src="/assets/img/b250bdc2c28faad42699.jpg" alt="Автоэлектрик LADA (ВАЗ)" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Автоэлектрик LADA (ВАЗ)</div><div class="d">📅 2025-10-04</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/pz6xgb07y1-kak-samostoyatelno-proverit-predohranite" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/666dea694e93b3ae3742.webp"><img width="550" height="367" src="/assets/img/666dea694e93b3ae3742.jpg" alt="Как самостоятельно проверить предохранители автомобиля — пошаговая инструкция" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как самостоятельно проверить предохранители автомобиля — пошаговая инструкция</div><div class="d">📅 2026-01-19</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Как проверить датчик коленвала — признаки неисправности</title>
-<meta name="description" content="Подробная инструкция, как проверить датчик коленвала своими руками. Признаки поломки, способы проверки мультиметром и советы автоэлектрика.">
+<title>Датчик коленвала: где находится и как проверить</title>
+<meta name="description" content="Где стоит датчик коленвала (ДПКВ): у шкива или у маховика, как найти его на своей машине и проверить. Что сделать самому и когда нужен мастер.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/e8udxg2l01-kak-proverit-datchik-kolenvala-samostoya">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Как проверить датчик коленвала — признаки неисправности">
-<meta property="og:description" content="Подробная инструкция, как проверить датчик коленвала своими руками. Признаки поломки, способы проверки мультиметром и советы автоэлектрика.">
+<meta property="og:title" content="Датчик коленвала: где находится и как проверить">
+<meta property="og:description" content="Где стоит датчик коленвала (ДПКВ): у шкива или у маховика, как найти его на своей машине и проверить. Что сделать самому и когда нужен мастер.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/e8udxg2l01-kak-proverit-datchik-kolenvala-samostoya">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/img/1c189d59a80c70d65353.jpg">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -716,6 +719,26 @@ details[open]::details-content{block-size:auto}
 
 <p>Точное расположение зависит от марки автомобиля.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🔍</span> Как найти датчик коленвала на своей машине</h2>
+
+<p>Единого места нет: на одних моторах датчик стоит <strong>спереди, у шкива коленвала</strong>, на других — <strong>сзади, у маховика</strong>, у картера коробки. Поэтому ищите не «точку», а признаки.</p>
+
+<p>Что можно сделать самому:</p>
+
+<ol class="wp-block-list">
+<li>Заглушите мотор, дайте ему остыть. Под машиной и под капотом найдите зубчатый диск (шкив с зубьями или маховик в окошке картера) — датчик всегда смотрит торцом именно на него.</li>
+
+<li>Найдите короткий провод из двух или трёх жил с небольшим разъёмом: он идёт к датчику, датчик крепится одним болтом.</li>
+
+<li>Не нашли — откройте каталог запчастей по VIN или руководство на ваш мотор: там датчик подписан как «датчик положения коленвала», CKP или CKPS.</li>
+
+<li>Не путайте с датчиком распредвала — он стоит выше, у головки блока или на клапанной крышке (<a href="/novosti-i-rekomendatsii/50cfbv2m51-kak-proverit-datchik-raspredvala">как проверить датчик распредвала</a>).</li>
+</ol>
+
+<p>Подсказка по ошибкам: если сканер показал <a href="https://help.avtoelektrik-pro.kz/kody/p0335/" target="_blank" rel="noopener">P0335</a> или <a href="https://help.avtoelektrik-pro.kz/kody/p0336/" target="_blank" rel="noopener">P0336</a>, это цепь датчика коленвала — начните с разъёма и провода.</p>
+
+<p><strong>Когда к мастеру.</strong> Датчик сзади, у маховика, часто доступен только с подъёмника или после снятия защиты. Если ошибка есть, а разъём и провод целы, датчик не меняют наугад: сначала проверяют сигнал и проводку. С этим поможет <a href="/remont-provodki-avto">ремонт проводки автомобиля</a>.</p>
+
 <h2 class="wp-block-heading">Способы проверки датчика коленвала</h2>
 
 <h3 class="wp-block-heading">1. Визуальный осмотр</h3>
@@ -891,15 +914,22 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Как проверить датчик коленвала с 3 контактами?</summary><div class="a">Мерить сопротивление бесполезно. Включите зажигание и проверьте на фишке питание и массу, а сигнал — сканером (обороты при прокрутке) или осциллографом.</div></details>
 <details class="q"><summary>Может ли датчик коленвала отказывать только на горячую?</summary><div class="a">Да, это частая история: на холодную работает, прогрелся — глохнет или не заводится, остыл — снова заводится. Ловят сканером или осциллографом в момент отказа.</div></details>
 <details class="q"><summary>Поменял датчик, а ошибка осталась — почему?</summary><div class="a">Проверьте проводку и фишку, зазор, чистоту магнита и сам венец: загнутые или сколотые зубья и стружка на датчике дают ту же ошибку. Бывает, что новый датчик просто не подходит к машине.</div></details>
+<div class="fg"><span aria-hidden="true">🔍</span> Где стоит датчик коленвала и как его проверить</div>
+<details class="q"><summary>Где расположен датчик положения коленвала на двигателе?</summary><div class="a">Рядом с зубчатым диском коленвала: либо спереди у шкива, либо сзади у маховика, у картера коробки. Единого места для всех моторов нет — точное смотрите по VIN в каталоге.</div></details>
+<details class="q"><summary>Датчик коленвала и датчик положения коленвала — это одно и то же?</summary><div class="a">Да. ДПКВ, CKP, CKPS, «датчик синхронизации» — названия одного датчика, который сообщает блоку управления положение и скорость вращения коленвала.</div></details>
+<details class="q"><summary>Чем датчик коленвала отличается от датчика распредвала?</summary><div class="a">Коленвальный считывает зубья диска на коленвале и даёт блоку обороты и положение поршней. Распредвальный показывает фазу газораспределения. Стоят они в разных местах, коды у них разные.</div></details>
+<details class="q"><summary>Какая ошибка бывает при неисправном датчике коленвала?</summary><div class="a">Чаще всего P0335 (цепь датчика), P0336 (сигнал вне диапазона), P0337 и P0338 (низкий и высокий сигнал). Сама по себе ошибка не говорит, что датчик мёртв: сначала проверяют разъём и провод.</div></details>
+<details class="q"><summary>Что будет, если отсоединить разъём датчика коленвала на работающем моторе?</summary><div class="a">Мотор заглохнет, блок запишет ошибку. Для проверки это не нужно и вредно: разъём снимают на заглушенном двигателе с выключенным зажиганием.</div></details>
+<details class="q"><summary>Как найти датчик коленвала, если его не видно?</summary><div class="a">Идите по проводу от жгута к зубчатому диску. Если датчик у маховика, его видно через защиту картера или сзади мотора. Без подъёмника или ямы может не получиться — не лезьте под машину без надёжных опор.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится датчик коленвала?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего у маховика — сзади мотора, на блоке или на картере коробки — или спереди у шкива коленвала. Быстрее всего найти его по проводу у зубчатого венца или задающего диска либо по каталогу запчастей по VIN своей машины."}}, {"@type": "Question", "name": "Как проверить датчик коленвала с 3 контактами?", "acceptedAnswer": {"@type": "Answer", "text": "Мерить сопротивление бесполезно. Включите зажигание и проверьте на фишке питание и массу, а сигнал — сканером (обороты при прокрутке) или осциллографом."}}, {"@type": "Question", "name": "Может ли датчик коленвала отказывать только на горячую?", "acceptedAnswer": {"@type": "Answer", "text": "Да, это частая история: на холодную работает, прогрелся — глохнет или не заводится, остыл — снова заводится. Ловят сканером или осциллографом в момент отказа."}}, {"@type": "Question", "name": "Поменял датчик, а ошибка осталась — почему?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте проводку и фишку, зазор, чистоту магнита и сам венец: загнутые или сколотые зубья и стружка на датчике дают ту же ошибку. Бывает, что новый датчик просто не подходит к машине."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где находится датчик коленвала?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего у маховика — сзади мотора, на блоке или на картере коробки — или спереди у шкива коленвала. Быстрее всего найти его по проводу у зубчатого венца или задающего диска либо по каталогу запчастей по VIN своей машины."}}, {"@type": "Question", "name": "Как проверить датчик коленвала с 3 контактами?", "acceptedAnswer": {"@type": "Answer", "text": "Мерить сопротивление бесполезно. Включите зажигание и проверьте на фишке питание и массу, а сигнал — сканером (обороты при прокрутке) или осциллографом."}}, {"@type": "Question", "name": "Может ли датчик коленвала отказывать только на горячую?", "acceptedAnswer": {"@type": "Answer", "text": "Да, это частая история: на холодную работает, прогрелся — глохнет или не заводится, остыл — снова заводится. Ловят сканером или осциллографом в момент отказа."}}, {"@type": "Question", "name": "Поменял датчик, а ошибка осталась — почему?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте проводку и фишку, зазор, чистоту магнита и сам венец: загнутые или сколотые зубья и стружка на датчике дают ту же ошибку. Бывает, что новый датчик просто не подходит к машине."}}, {"@type": "Question", "name": "Где расположен датчик положения коленвала на двигателе?", "acceptedAnswer": {"@type": "Answer", "text": "Рядом с зубчатым диском коленвала: либо спереди у шкива, либо сзади у маховика, у картера коробки. Единого места для всех моторов нет — точное смотрите по VIN в каталоге."}}, {"@type": "Question", "name": "Датчик коленвала и датчик положения коленвала — это одно и то же?", "acceptedAnswer": {"@type": "Answer", "text": "Да. ДПКВ, CKP, CKPS, «датчик синхронизации» — названия одного датчика, который сообщает блоку управления положение и скорость вращения коленвала."}}, {"@type": "Question", "name": "Чем датчик коленвала отличается от датчика распредвала?", "acceptedAnswer": {"@type": "Answer", "text": "Коленвальный считывает зубья диска на коленвале и даёт блоку обороты и положение поршней. Распредвальный показывает фазу газораспределения. Стоят они в разных местах, коды у них разные."}}, {"@type": "Question", "name": "Какая ошибка бывает при неисправном датчике коленвала?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего P0335 (цепь датчика), P0336 (сигнал вне диапазона), P0337 и P0338 (низкий и высокий сигнал). Сама по себе ошибка не говорит, что датчик мёртв: сначала проверяют разъём и провод."}}, {"@type": "Question", "name": "Что будет, если отсоединить разъём датчика коленвала на работающем моторе?", "acceptedAnswer": {"@type": "Answer", "text": "Мотор заглохнет, блок запишет ошибку. Для проверки это не нужно и вредно: разъём снимают на заглушенном двигателе с выключенным зажиганием."}}, {"@type": "Question", "name": "Как найти датчик коленвала, если его не видно?", "acceptedAnswer": {"@type": "Answer", "text": "Идите по проводу от жгута к зубчатому диску. Если датчик у маховика, его видно через защиту картера или сзади мотора. Без подъёмника или ямы может не получиться — не лезьте под машину без надёжных опор."}}]}</script>
 
 <!--ARTLINK--></div>
       <div class="prose"><h2><span aria-hidden="true">🔢</span> Коды ошибок по теме — разбор</h2>
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0335/">P0335</a> — цепь датчика положения коленвала (ДПКВ);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0336/">P0336</a> — датчик коленвала: сигнал вне нормы;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0337/">P0337</a> — датчик положения коленвала (ДПКВ): низкий сигнал;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0315/">P0315</a> — не обучена коррекция датчика коленвала.</p></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
-<p>Если своими силами разобраться не вышло, следующий шаг — здесь:</p><ul><li><a href="/remont-ebu-bosch">ремонт ЭБУ Bosch</a> — блоки Bosch — ME7, MED17, EDC16, EDC17: когда датчик и проводка исправны, а ошибка остаётся</li><li><a href="/remont-provodki-avto">ремонт проводки</a> — если сигнал теряется в жгуте</li></ul></div>
+<p>Если своими силами разобраться не вышло, следующий шаг — здесь:</p><ul><li><a href="/remont-ebu-bosch">ремонт ЭБУ Bosch</a> — блоки Bosch — ME7, MED17, EDC16, EDC17: когда датчик и проводка исправны, а ошибка остаётся</li></ul></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Как проверить датчик коленвала самостоятельно" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/e8udxg2l01-kak-proverit-datchik-kolenvala-samostoya">Поделиться</button></div>
     </article>
     <aside>
@@ -907,17 +937,17 @@ details[open]::details-content{block-size:auto}
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/kody/p0335/">🔢 P0335 — цепь датчика положения коленвала (ДПКВ) → разбор</a>
+        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/kody/p0336/">🔢 P0336 — датчик коленвала: сигнал вне нормы → разбор</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=engine">🟡 Значок «Check Engine» — можно ли ехать</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/">💬 Спросите помощника: «Троит двигатель или нет искры — с чего начать?»</a>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-grm">🎓 Курс «ГРМ и зажигание» — часть уроков бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/">🎓 Курсы</a></p>
       </div>
     </aside>
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/50cfbv2m51-kak-proverit-datchik-raspredvala" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/90214dfb1e45537c66f9.webp"><img width="800" height="451" src="/assets/img/90214dfb1e45537c66f9.jpg" alt="Как проверить датчик распредвала" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить датчик распредвала</div><div class="d">📅 2026-03-28</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/s2dppfb091-kamaz-mercedes-glohnet-na-1200-oborotah" data-cat="avtoelektrik-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/1ad52364c54eca22d957.webp"><img width="1200" height="675" src="/assets/img/1ad52364c54eca22d957.jpg" alt="КамАЗ Mercedes глохнет на 1200 оборотах" loading="lazy" decoding="async"></picture><div class="b"><div class="t">КамАЗ Mercedes глохнет на 1200 оборотах</div><div class="d">📅 2026-10-09</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/k90i93rdt1-kak-ustanovit-signalizatsiyu-chtobi-mash" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/4b661b0f9b0beff48df6.webp"><img width="299" height="168" src="/assets/img/4b661b0f9b0beff48df6.jpg" alt="Как установить сигнализацию, чтобы машину не угнали" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как установить сигнализацию, чтобы машину не угнали</div><div class="d">📅 2026-03-27</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/ck79hnn2d1-chto-oznachaet-korrelyatsiya-datchikov-v" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/a8816740c609ca127e4a.webp"><img width="303" height="166" src="/assets/img/a8816740c609ca127e4a.jpg" alt="Что означает корреляция датчиков в автомобиле" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Что означает корреляция датчиков в автомобиле</div><div class="d">📅 2026-03-28</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>

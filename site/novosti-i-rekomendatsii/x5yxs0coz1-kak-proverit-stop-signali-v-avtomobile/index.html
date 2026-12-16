@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
-<title>Как проверить стоп-сигналы в автомобиле</title>
-<meta name="description" content="Как проверить стоп-сигналы автомобиля своими руками. Простая инструкция проверки ламп стопов, предохранителя и датчика педали тормоза.">
+<title>Не горят стоп-сигналы: как проверить лампы и лягушку</title>
+<meta name="description" content="Не горят стоп-сигналы: как проверить лампы, предохранитель и «лягушку» педали тормоза, в том числе одному, без помощника. Что сделать самому и когда к мастеру.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/x5yxs0coz1-kak-proverit-stop-signali-v-avtomobile">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Как проверить стоп-сигналы в автомобиле">
-<meta property="og:description" content="Как проверить стоп-сигналы автомобиля своими руками. Простая инструкция проверки ламп стопов, предохранителя и датчика педали тормоза.">
+<meta property="og:title" content="Не горят стоп-сигналы: как проверить лампы и лягушку">
+<meta property="og:description" content="Не горят стоп-сигналы: как проверить лампы, предохранитель и «лягушку» педали тормоза, в том числе одному, без помощника. Что сделать самому и когда к мастеру.">
 <meta property="og:url" content="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/x5yxs0coz1-kak-proverit-stop-signali-v-avtomobile">
 <meta property="og:image" content="https://avtoelektrik-pro.kz/assets/icon-512.png">
 <meta property="og:locale" content="ru_RU">
@@ -190,6 +190,9 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
    показываем (Олег 09.12.2026: «Да убирай» — как на главной в «Подробно»). Звонок и WhatsApp остаются на первом экране,
    в «Контактах», в подвале и в плавающей панели. Разметку виджета не трогаем: его скрипт сам ставит ссылку в .wa. */
 .ao-w .card .btns,.ao-w .aoe .btns,.ao-w .btns:has(a[href^="tel:"]){display:none!important}
+/* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
+   шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
+.ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -754,6 +757,24 @@ details[open]::details-content{block-size:auto}
 
 <p>Этот датчик находится возле педали тормоза. Когда вы нажимаете педаль, он включает стоп-сигналы. Если датчик неисправен, стопы могут не загораться. В таком случае необходимо проверить контакты или заменить датчик.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">📹</span> Как проверить стоп-сигналы одному, без помощника</h2>
+
+<p>Проверить стопы можно и без второго человека — нужно только увидеть, горят ли задние огни, когда вы жмёте на тормоз. Способы по удобству:</p>
+
+<ol class="wp-block-list">
+<li><strong>Отражение.</strong> Подъедьте задом к гаражной двери, витрине или стене, включите зажигание (мотор можно не заводить) и нажмите педаль тормоза: красные отсветы на поверхности видны в боковые зеркала или оглянувшись.</li>
+
+<li><strong>Видео на телефон.</strong> Поставьте телефон на заднюю полку или багажник, включите запись и нажмите тормоз — потом по записи видно, горят ли обе лампы и третий стоп.</li>
+
+<li><strong>Распорка на педаль.</strong> Включите зажигание и упритесь в педаль тормоза подходящим предметом (например, палкой), обойдите машину и посмотрите. Машина стоит на ручнике или на передаче «P», мотор не заведён.</li>
+
+<li><strong>Помощь прохожего</strong> или соседа — самый простой вариант.</li>
+</ol>
+
+<p>Что смотреть: горят ли <strong>обе лампы</strong>, горит ли <strong>третий стоп</strong>, не слишком ли тускло, не горит ли что-то при отпущенной педали.</p>
+
+<p><strong>Когда к мастеру.</strong> Стопы не горят вообще, при этом лампы и предохранитель целы; горят постоянно при отпущенной педали; горит только одна сторона после замены лампы. Это уже выключатель, проводка или реле: <a href="/remont-provodki-avto">ремонт света и электрики</a>.</p>
+
 <h2 class="wp-block-heading">🐸 Как проверить лягушку (выключатель стоп-сигнала)</h2>
 
 <p>Лягушкой называют выключатель стоп-сигнала у педали тормоза. Когда вы жмёте педаль, его шток выходит, контакты замыкаются, и стопы загораются. Проверить его можно самому:</p>
@@ -772,6 +793,24 @@ details[open]::details-content{block-size:auto}
 
 <p>Проверка стоп-сигналов занимает всего несколько минут, но помогает избежать аварий и проблем на дороге. Регулярная проверка ламп, предохранителей и датчика тормоза позволит вовремя обнаружить неисправность и устранить её.</p>
 
+<h2 class="wp-block-heading"><span aria-hidden="true">🔴</span> Как работает стоп-сигнал в машине</h2>
+
+<p><strong>Стоп-сигнал</strong> (стопы, «стопари» в разговоре) — красные огни сзади, которые загораются, когда вы нажимаете тормоз. Цепь простая:</p>
+
+<ul class="wp-block-list">
+<li><strong>педаль тормоза</strong> нажимается;</li>
+
+<li><strong>выключатель стоп-сигнала</strong> (его называют «лягушкой») замыкает контакт;</li>
+
+<li>ток идёт через <strong>предохранитель</strong> к лампам или светодиодам, в том числе в третьем стопе;</li>
+
+<li>лампы загораются; цепь замыкается на массу.</li>
+</ul>
+
+<p>Поэтому при поломке виновата одна из четырёх деталей: лампа, предохранитель, лягушка или проводка (в том числе масса). Если не горят <strong>оба</strong> стопа сразу, лампы обычно ни при чём — смотрите предохранитель и лягушку. Если не горит <strong>один</strong> — чаще всего лампа или её патрон. Горят стопы <strong>постоянно</strong>, даже когда педаль отпущена, — обычно лягушка сместилась или залипла (подробнее выше).</p>
+
+<p><strong>Когда к мастеру.</strong> Предохранитель цел, лягушка проверена, лампы целые, а стопы не горят — искать нужно обрыв или окисление в проводке и разъёмах.</p>
+
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
 <div class="faqx">
@@ -780,15 +819,22 @@ details[open]::details-content{block-size:auto}
 <details class="q"><summary>Почему стоп-сигналы горят постоянно?</summary><div class="a">Чаще всего выпал или раскрошился упор педали тормоза, на который давит лягушка, или залипла сама лягушка. Так ещё и садится аккумулятор — не тяните.</div></details>
 <details class="q"><summary>Как проверить лягушку стоп-сигнала без мультиметра?</summary><div class="a">Нажмите педаль рукой и послушайте щелчок, попросите помощника посмотреть на стопы. Есть щелчок, а стопы не горят — смотрите предохранитель и лампы. Нет щелчка — лягушка или её упор.</div></details>
 <details class="q"><summary>Почему не горит только центральный стоп?</summary><div class="a">Лампа или светодиодная планка, либо обрыв провода в гофре крышки багажника — он там постоянно гнётся.</div></details>
+<div class="fg"><span aria-hidden="true">🔴</span> Стоп-сигналы</div>
+<details class="q"><summary>Как проверить стоп-сигналы одному, без помощника?</summary><div class="a">Подъедьте задом к стене или витрине и посмотрите отражение, снимите видео на телефон, поставленный сзади, или упритесь в педаль тормоза распоркой при включённом зажигании и обойдите машину. Мотор при этом не заводят.</div></details>
+<details class="q"><summary>Где находится лягушка тормоза?</summary><div class="a">Над педалью тормоза, на кронштейне педального узла под приборной панелью, рядом с толкателем. Это небольшой выключатель с разъёмом; он замыкается при нажатии на педаль.</div></details>
+<details class="q"><summary>Какой предохранитель отвечает за стоп-сигналы?</summary><div class="a">Подписан на крышке блока как STOP, BRAKE или STOP LP — у разных марок по-разному. Точное место и номинал смотрите по схеме на крышке или в руководстве.</div></details>
+<details class="q"><summary>Не горят оба стоп-сигнала сразу — что проверить в первую очередь?</summary><div class="a">Предохранитель и лягушку: обе лампы одновременно перегорают очень редко. Затем разъём лягушки и проводку.</div></details>
+<details class="q"><summary>Почему стоп-сигнал горит тусклее обычного?</summary><div class="a">Плохая масса, окисленный патрон лампы, неподходящая лампа или севший светодиод. Проверьте контакт патрона и массу, затем лампу.</div></details>
+<details class="q"><summary>Можно ли ездить без стоп-сигналов?</summary><div class="a">Опасно: идущий сзади не видит торможения. Ехать можно только до ближайшего места ремонта, медленно и осторожно, а лучше устранить неисправность сразу.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое стоп-сигнал в машине?", "acceptedAnswer": {"@type": "Answer", "text": "Это красные огни сзади, которые загораются при нажатии на тормоз. Обычно их три: левый, правый и центральный — над стеклом или на спойлере."}}, {"@type": "Question", "name": "Почему стоп-сигналы горят постоянно?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего выпал или раскрошился упор педали тормоза, на который давит лягушка, или залипла сама лягушка. Так ещё и садится аккумулятор — не тяните."}}, {"@type": "Question", "name": "Как проверить лягушку стоп-сигнала без мультиметра?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите педаль рукой и послушайте щелчок, попросите помощника посмотреть на стопы. Есть щелчок, а стопы не горят — смотрите предохранитель и лампы. Нет щелчка — лягушка или её упор."}}, {"@type": "Question", "name": "Почему не горит только центральный стоп?", "acceptedAnswer": {"@type": "Answer", "text": "Лампа или светодиодная планка, либо обрыв провода в гофре крышки багажника — он там постоянно гнётся."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что такое стоп-сигнал в машине?", "acceptedAnswer": {"@type": "Answer", "text": "Это красные огни сзади, которые загораются при нажатии на тормоз. Обычно их три: левый, правый и центральный — над стеклом или на спойлере."}}, {"@type": "Question", "name": "Почему стоп-сигналы горят постоянно?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего выпал или раскрошился упор педали тормоза, на который давит лягушка, или залипла сама лягушка. Так ещё и садится аккумулятор — не тяните."}}, {"@type": "Question", "name": "Как проверить лягушку стоп-сигнала без мультиметра?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите педаль рукой и послушайте щелчок, попросите помощника посмотреть на стопы. Есть щелчок, а стопы не горят — смотрите предохранитель и лампы. Нет щелчка — лягушка или её упор."}}, {"@type": "Question", "name": "Почему не горит только центральный стоп?", "acceptedAnswer": {"@type": "Answer", "text": "Лампа или светодиодная планка, либо обрыв провода в гофре крышки багажника — он там постоянно гнётся."}}, {"@type": "Question", "name": "Как проверить стоп-сигналы одному, без помощника?", "acceptedAnswer": {"@type": "Answer", "text": "Подъедьте задом к стене или витрине и посмотрите отражение, снимите видео на телефон, поставленный сзади, или упритесь в педаль тормоза распоркой при включённом зажигании и обойдите машину. Мотор при этом не заводят."}}, {"@type": "Question", "name": "Где находится лягушка тормоза?", "acceptedAnswer": {"@type": "Answer", "text": "Над педалью тормоза, на кронштейне педального узла под приборной панелью, рядом с толкателем. Это небольшой выключатель с разъёмом; он замыкается при нажатии на педаль."}}, {"@type": "Question", "name": "Какой предохранитель отвечает за стоп-сигналы?", "acceptedAnswer": {"@type": "Answer", "text": "Подписан на крышке блока как STOP, BRAKE или STOP LP — у разных марок по-разному. Точное место и номинал смотрите по схеме на крышке или в руководстве."}}, {"@type": "Question", "name": "Не горят оба стоп-сигнала сразу — что проверить в первую очередь?", "acceptedAnswer": {"@type": "Answer", "text": "Предохранитель и лягушку: обе лампы одновременно перегорают очень редко. Затем разъём лягушки и проводку."}}, {"@type": "Question", "name": "Почему стоп-сигнал горит тусклее обычного?", "acceptedAnswer": {"@type": "Answer", "text": "Плохая масса, окисленный патрон лампы, неподходящая лампа или севший светодиод. Проверьте контакт патрона и массу, затем лампу."}}, {"@type": "Question", "name": "Можно ли ездить без стоп-сигналов?", "acceptedAnswer": {"@type": "Answer", "text": "Опасно: идущий сзади не видит торможения. Ехать можно только до ближайшего места ремонта, медленно и осторожно, а лучше устранить неисправность сразу."}}]}</script>
 
 <p><strong>Урок:</strong> Что значит, когда не горит один стоп, все три или они не гаснут, — в <a href="https://help.avtoelektrik-pro.kz/kursy/dlya-voditeley/">бесплатном уроке про стоп-сигналы</a>.</p>
 
 <!--ARTLINK--></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
-<p>Когда самостоятельная проверка не помогла, пригодится:</p><ul><li><a href="/remont-provodki-avto">ремонт проводки</a> — частое место обрыва — жгут в петле крышки багажника, где провода гнутся при каждом открытии</li><li><a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a> — если лампы целы и проблема в электронике</li><li><a href="/remont-hodovyh-ognej">ремонт фар и фонарей</a> — лампы и предохранитель целы, а стоп-сигналы не горят — концевик, разъёмы, блок</li></ul><p>Похожий случай: <a href="/novosti-i-rekomendatsii/9k5mx0hib1-volkswagen-polo-2019-gorit-abs-ne-rabota">Volkswagen Polo 2019 — горит ABS, не работают поворотники и стоп-сигналы</a></p></div>
+<p>Когда самостоятельная проверка не помогла, пригодится:</p><ul><li><a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a> — если лампы целы и проблема в электронике</li><li><a href="/remont-hodovyh-ognej">ремонт фар и фонарей</a> — лампы и предохранитель целы, а стоп-сигналы не горят — концевик, разъёмы, блок</li></ul><p>Похожий случай: <a href="/novosti-i-rekomendatsii/9k5mx0hib1-volkswagen-polo-2019-gorit-abs-ne-rabota">Volkswagen Polo 2019 — горит ABS, не работают поворотники и стоп-сигналы</a></p></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Как проверить стоп-сигналы в автомобиле" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/x5yxs0coz1-kak-proverit-stop-signali-v-avtomobile">Поделиться</button></div>
     </article>
     <aside>
@@ -803,8 +849,8 @@ details[open]::details-content{block-size:auto}
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/xt7zsxuvi1-ne-pereklyuchaetsya-selektor-akpp" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/b265f24b72c63d9cc804.webp"><img width="1200" height="800" src="/assets/img/b265f24b72c63d9cc804.jpg" alt="Не переключается селектор АКПП" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Не переключается селектор АКПП</div><div class="d">📅 2026-05-13</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/0y3c1r7361-kak-proverit-podsvetku-nomera-avtomobily" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/cbd941291741ae4dcb07.webp"><img width="640" height="480" src="/assets/img/cbd941291741ae4dcb07.jpg" alt="Как проверить подсветку номера автомобиля" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить подсветку номера автомобиля</div><div class="d">📅 2026-03-15</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/8qyscvc2d1-ne-rabotaet-rozetka-pritsepa" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/55a5a1bce4ef5912b122.webp"><img width="1200" height="800" src="/assets/img/55a5a1bce4ef5912b122.jpg" alt="Не работает розетка прицепа" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Не работает розетка прицепа</div><div class="d">📅 2026-12-17</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/j2ady5m4m1-ne-rabotaet-povorotnik-prichini-i-chto-d" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/62b7ffb26ddd68f80377.webp"><img width="601" height="272" src="/assets/img/62b7ffb26ddd68f80377.png" alt="Не работает поворотник — причины и что делать" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Не работает поворотник — причины и что делать</div><div class="d">📅 2026-03-20</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/p4h1cok2k1-ne-rabotaet-abs" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/e9b6fbe371a7ab755954.webp"><img width="1200" height="800" src="/assets/img/e9b6fbe371a7ab755954.jpg" alt="Не работает ABS" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Не работает ABS</div><div class="d">📅 2026-05-22</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7.webp"><img width="900" height="1200" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 2026-12-16</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fd5ac66650f196b371d4.webp"><img width="900" height="1200" src="/assets/img/fd5ac66650f196b371d4.jpg" alt="Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Toyota Camry 2018: задымилась проводка — реле блокировки без предохранителя</div><div class="d">📅 2026-12-15</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/u01v16qer1-chevrolet-trax-2021-sel-akkumulyator-oshibki" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/970ce50c06f2bda41b9e.webp"><img width="1125" height="1200" src="/assets/img/970ce50c06f2bda41b9e.jpg" alt="Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chevrolet Trax 2021: сел аккумулятор и ошибки низкого напряжения</div><div class="d">📅 2026-12-15</div></div></a>
