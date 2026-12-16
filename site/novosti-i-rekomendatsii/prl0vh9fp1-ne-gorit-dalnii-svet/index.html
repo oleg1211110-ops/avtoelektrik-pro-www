@@ -351,6 +351,17 @@ details.q.tools .a{padding:2px 14px 14px}
 .askblock-txt span{color:var(--mut);font-size:14px;line-height:1.45}
 .askblock-btn{flex:0 0 auto;background:var(--acc);color:#111;font-weight:800;border:0;border-radius:11px;padding:12px 18px;cursor:pointer;font-size:15px;-webkit-tap-highlight-color:transparent}
 .askblock-btn:hover{background:var(--acc2)}
+.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}
 @media(max-width:560px){.askblock-btn{width:100%}}
 .meta{color:var(--mut);font-size:13.5px;margin:0 0 18px;display:flex;gap:14px;flex-wrap:wrap}
 .chip{display:inline-block;background:var(--panel2);border:1px solid var(--ln);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--mut);font-weight:600;cursor:pointer}
@@ -690,6 +701,7 @@ details[open]::details-content{block-size:auto}
 <li>электронной (блок управления, CAN-шина)</li>
 </ul>
 
+<div class="askcard" role="group" aria-label="Разобрать вашу ситуацию — дальний свет"><div class="askcard-t"><span aria-hidden="true">🤖</span> Разобрать вашу ситуацию — дальний свет</div><p class="askcard-l">Нажмите, что похоже, — помощник спросит, что делали с машиной, и подскажет, что проверить самому</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Не горит дальний свет на обеих фарах">Не горит на обеих фарах</button><button type="button" class="pbot-open askcard-btn" data-ask="Дальний свет не горит на одной фаре">Не горит на одной фаре</button><button type="button" class="pbot-open askcard-btn" data-ask="Дальним моргнуть можно, а включить постоянно — нет">Моргнуть можно, а включить — нет</button><button type="button" class="pbot-open askcard-btn" data-ask="Дальний свет перестал гореть после замены лампы или ремонта">Перестал после замены лампы или ремонта</button></div></div>
 <h2 class="wp-block-heading"><span aria-hidden="true">🔦</span> 1. Перегорела лампа дальнего света</h2>
 
 <h3 class="wp-block-heading">Самая частая причина</h3>
@@ -1080,7 +1092,7 @@ details[open]::details-content{block-size:auto}
       <div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/">💬 Спросите помощника: «Не горит свет или поворотник — что проверить?»</a>
+        <button type="button" class="mini pbot-open" style="margin-bottom:8px" data-ask="Не горит дальний свет — с чего начать проверку?">💬 Спросите помощника: «Не горит дальний свет — с чего начать проверку?»</button>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-driver">🎓 Курс «Для водителей» — все уроки бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/">🎓 Курсы</a></p>
       </div>
@@ -1193,7 +1205,7 @@ details[open]::details-content{block-size:auto}
   </div>
 </div>
 
-<script src="/assets/app.js?v=c1b7921b" defer></script>
+<script src="/assets/app.js?v=b34a0fb9" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=e0bc5830" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
