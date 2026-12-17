@@ -178,6 +178,10 @@ telephone или видимый текст <main> несут номер ДРУГ
 docs/text-loss-ok.txt она записана (avtoelektrik-pro-www → эталон, avtoelektrik-app → help, pdd-pro-www → pdd); в sites-www вместо
 домена можно папку (oneservice/…); в общем файле avtoelektrik-src строка без домена не действует (⚠ со счётом). Файл исключений репо
 источника читается и из git-коммита (клон без рабочего дерева). Ключ страницы — «<сайт>::<адрес>».
+Версия 1.22.6 (17.12.2026, «Главная»; Олег 16.12 «Да конечно», совет Сергея 24.11): ⚠ (не красное, код выхода не меняется — как с телефонами 16.12:
+«гейт не меняем, предупреждения оставляем») — внешняя ссылка (другой домен: WhatsApp, карты, отзывы, магазины приложений, наши help/эталон/OneService)
+без target="_blank". Свой домен (из canonical страницы; www. и new. — свои), tel:/mailto:/якоря/относительные, ссылки в <script>/<style> не считаются.
+Исправляет движок (tools/ext_links.py → site_new.write_file и сборки pdd/help), не руки.
 Версия 1.22.5 (14.12.2026, «Главная»): (а) mir-auto.kz — 10 новых за выкладку, 10 за сутки (окно 24 ч до выкладки, считая её саму;
 сверх — красный), 70 за 7 дней (было 10 / 10). Олег 14.12 ~21:50: «будем выпускать по 10 страниц в день допустим чтобы их сразу
 индексировать если индекса не хватает значит выпускаем меньше чтобы у нас не было выходящих страницы без индексации гугла». Остальные
@@ -217,7 +221,7 @@ import sys
 import time
 from html.parser import HTMLParser
 
-VERSION = "1.22.5"
+VERSION = "1.22.6"
 DEFAULT_MIN_WORDS = 25
 DEFAULT_MIN_PCT = 3.0
 OK_FILE_REL = "docs/text-loss-ok.txt"
@@ -4026,6 +4030,110 @@ def render_anchors(res, allowed, md=False):
     return "\n".join(L)
 
 
+# ---------------------------------------------------------------- внешние ссылки без новой вкладки (1.22.6, 17.12)
+# ⚠ не блокирует. Правило Олега 16.12: ссылка на другой домен открывается в новой вкладке (target="_blank" rel="noopener"), чтобы наш сайт
+# у клиента не закрылся. Считаем по <a href="http(s)://…">/«//…» вне <script>/<style>/<textarea>/<title>/комментариев; свой домен — по canonical
+# страницы (иначе по папке/--host), www. и new. — свои. Большие сайты (> ANCHOR_FULL_MAX страниц, help) — только новые и изменённые страницы.
+_EXT_RAW = re.compile(rb"<!--.*?-->|<(script|style|textarea|title)\b[^>]*>.*?</\1\s*>", re.I | re.S)
+_EXT_A = re.compile(rb"<a(?=[\s/>])((?:[^>\"']|\"[^\"]*\"|'[^']*')*)>", re.I)
+_EXT_ATTR = re.compile(rb"""([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?""")
+_EXT_CANON = re.compile(rb"""<link\b[^>]*\brel\s*=\s*["']?canonical["']?[^>]*\bhref\s*=\s*["']([^"']+)["']|<link\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*\brel\s*=\s*["']?canonical""", re.I)
+
+
+def _ext_host(u):
+    from urllib.parse import urlsplit
+    u = html.unescape(u or "").strip()
+    if not re.match(r"(?i)^(?:https?:)?//", u):
+        return None
+    try:
+        return re.sub(r"^www\.", "", (urlsplit(u if not u.startswith("//") else "https:" + u).hostname or "").lower()) or None
+    except ValueError:
+        return None
+
+
+def ext_missing(raw, host_hint=""):
+    """-> [(href, host)] внешних ссылок страницы без target="_blank"."""
+    raw = raw or b""
+    own = set()
+    m = _EXT_CANON.search(raw)
+    for u in ((m.group(1) or m.group(2)).decode("utf-8", "replace"),) if m else ():
+        h = _ext_host(u)
+        if h:
+            own |= {h, "new." + h}
+    if host_hint:
+        h = re.sub(r"^www\.", "", host_hint.lower())
+        own |= {h, "new." + h}
+    out, i = [], 0
+    parts = []
+    for rm in _EXT_RAW.finditer(raw):
+        parts.append(raw[i:rm.start()])
+        i = rm.end()
+    parts.append(raw[i:])
+    for part in parts:
+        for am in _EXT_A.finditer(part):
+            at = {}
+            for x in _EXT_ATTR.finditer(am.group(1)):
+                k = x.group(1).decode("utf-8", "replace").lower()
+                if k not in at:
+                    v = x.group(2) if x.group(2) is not None else (x.group(3) if x.group(3) is not None else x.group(4))
+                    at[k] = (v or b"").decode("utf-8", "replace")
+            if "href" not in at:
+                continue
+            h = _ext_host(at["href"])
+            if h is None or h in own:
+                continue
+            if at.get("target", "").strip().lower() != "_blank":
+                out.append((html.unescape(at["href"]), h))
+    return out
+
+
+def ext_check(old, new, subdirs, host=""):
+    """-> dict(pages=[(путь, хост, адрес, [(href, host)…])], total=N, checked=N, notes=[])."""
+    res = dict(pages=[], total=0, checked=0, notes=[])
+    nfiles = new.files()
+    npg = _site_pages(nfiles, subdirs, host)
+    paths = sorted(npg)
+    if len(paths) > ANCHOR_FULL_MAX:
+        ofiles = old.files()
+
+        def tok(src, files, p):
+            return files[p] if files[p] is not None else src.token(p)
+        paths = [p for p in paths if p not in ofiles or tok(old, ofiles, p) != tok(new, nfiles, p)]
+        res["notes"].append(f"{len(npg)} страниц — внешние ссылки проверяются только на новых и изменённых ({len(paths)})")
+    new.prefetch(paths)
+    for p in paths:
+        _pre, hst, url = npg[p]
+        res["checked"] += 1
+        bad = ext_missing(new.read(p), hst if "." in (hst or "") else "")
+        if bad:
+            res["pages"].append((p, hst, url, bad))
+            res["total"] += len(bad)
+    return res
+
+
+def render_ext(res, md=False):
+    L = [""]
+    li = "- " if md else "  "
+    for x in res["notes"]:
+        L.append("⚠ " + x)
+    if not res["pages"]:
+        L.append("ВНЕШНИЕ ССЫЛКИ — ВСЕ В НОВОЙ ВКЛАДКЕ ✅" + (f" (страниц {res['checked']})" if res["checked"] else "")
+                 if not md else f"Внешние ссылки — все в новой вкладке (страниц {res['checked']}).")
+        return "\n".join(L)
+    hosts = {}
+    for _p, _h, _u, bad in res["pages"]:
+        for _href, h in bad:
+            hosts[h] = hosts.get(h, 0) + 1
+    L.append(f"⚠ Внимание (не блокирует): внешних ссылок без target=\"_blank\" — {res['total']} на {len(res['pages'])} стр. "
+             "(правило Олега 16.12: ссылка на другой домен — в новой вкладке; чинится в движке, tools/ext_links.py). Домены: "
+             + ", ".join(f"{h} ×{n}" for h, n in sorted(hosts.items(), key=lambda kv: -kv[1])[:8]))
+    for _p, hst, url, bad in res["pages"][:10]:
+        L.append(li + f"{(hst + url) if hst else url} — {len(bad)}: {bad[0][0][:90]}")
+    if len(res["pages"]) > 10:
+        L.append(f"  … и ещё {len(res['pages']) - 10} стр.")
+    return "\n".join(L)
+
+
 def dups_report(src_spec, subdirs, host, out_path):
     """Полный список групп дублей title/description (для ручного разбора): --dups-report файл --new <источник>."""
     new = make_source(src_spec)
@@ -4312,6 +4420,7 @@ def main(argv=None):
         (anc_ok.append((p, hst, url, why, ok)) if ok else keep.append((p, hst, url, why)))
     anc_res["red"] = keep
     anc = anc_res["red"]
+    ext_res = ext_check(old, new, subdirs, args.host)     # 1.22.6: ⚠ внешние ссылки без новой вкладки (код выхода не меняет)
     nwi_plan, nwi_notes, nwi_ladder = newidx_plan(nwi_res, args, entries, old, new, subdirs)
     nwi_text, nwi = render_newidx(nwi_res, nwi_plan, entries, nwi_notes, nwi_ladder)
     sub_bad = subdir_check(new, subdirs)
@@ -4320,7 +4429,8 @@ def main(argv=None):
             + render_orphans(orp, orp_ok, orp_long) + render_tpl(tpl, tpl_long) + render_menu(mnu, mnu_ok, mnu_note, mnu_n)
             + render_float(flt, flt_ok, flt_note, flt_n) + render_dups(dup, dup_ok, dup_yellow, dup_notes)
             + render_ready(rdy_rows, rdy_ok) + render_verify(vrf, vrf_ok, vrf_notes) + render_reach(rch, rch_ok, rch_long, rch_notes)
-            + render_std(std_res, std_ok) + render_phones(phn_res, phn_ok) + render_anchors(anc_res, anc_ok))
+            + render_std(std_res, std_ok) + render_phones(phn_res, phn_ok) + render_anchors(anc_res, anc_ok)
+            + render_ext(ext_res))
     print(text)
     if args.md:
         for ml in (args.md_max_lines, 4, 2, 0):      # у GitHub лимит ~65 тыс. знаков на issue: уменьшаем подробности, список страниц остаётся
@@ -4341,7 +4451,8 @@ def main(argv=None):
                   + render_reach(rch if ml > 2 else rch[:40], rch_ok, rch_long if ml > 2 else rch_long[:20], rch_notes, md=True)
                   + render_std(std_res, std_ok, md=True)
                   + render_phones(phn_res, phn_ok, md=True)
-                  + render_anchors(anc_res, anc_ok, md=True))
+                  + render_anchors(anc_res, anc_ok, md=True)
+                  + render_ext(ext_res, md=True))
             if len(md) <= 55000:
                 break
         if len(md) > 60000:

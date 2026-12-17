@@ -132,7 +132,7 @@ $all('.quiz').forEach(function(q){
       if(si<steps.length-1){show(si+1);}
       else{
         var txt='Здравствуйте, Олег! Нужна помощь автоэлектрика.\n'+ans.filter(Boolean).map(function(a,i){return (i+1)+') '+a;}).join('\n')+'\nПодскажите, пожалуйста, что делать?';
-        fireLead(); window.location.href=wa(txt);
+        fireLead(); window.open(wa(txt),'_blank','noopener');   /* 17.12: WhatsApp — в новой вкладке, сайт у клиента остаётся */
       }
     });
   });
@@ -148,7 +148,7 @@ $all('[data-callback]').forEach(function(btn){
     fireLead();
     // десктоп → WhatsApp, мобильный → предложим звонок
     if(/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)){ window.location.href='tel:'+TEL; }
-    else { window.open(wa(txt),'_blank'); }
+    else { window.open(wa(txt),'_blank','noopener'); }
   });
 });
 
@@ -179,7 +179,7 @@ $all('form.form').forEach(function(f){
     if(!ok)return;
     var name=(f.querySelector('[name=name]')||{}).value||'', phone=(f.querySelector('[name=phone]')||{}).value||'', msg=(f.querySelector('[name=msg]')||{}).value||'';
     var txt='Заявка с сайта:\nИмя: '+name+'\nТелефон: '+phone+(msg?('\nВопрос: '+msg):'');
-    window.open(wa(txt),'_blank');
+    window.open(wa(txt),'_blank','noopener');
     toast('Открываю WhatsApp — отправьте сообщение Олегу');
     f.reset();
   });
@@ -187,7 +187,10 @@ $all('form.form').forEach(function(f){
 function toast(m){var t=$('#toast'); if(!t){t=document.createElement('div');t.id='toast';t.className='toast';document.body.appendChild(t);} t.textContent=m;t.classList.add('on');setTimeout(function(){t.classList.remove('on');},3200);}
 
 /* внешние ссылки (другой домен) — открывать в новой вкладке, чтобы не терять сайт (совет Сергея, 24.11); rel дополняем, а не затираем: nofollow из разметки (подвал «OneService», карта, карточка приложения) остаётся (11.12) */
-document.querySelectorAll('a[href]').forEach(function(a){try{var u=new URL(a.href,location.href);if((u.protocol==='http:'||u.protocol==='https:')&&u.host!==location.host){a.target='_blank';var r=(a.getAttribute('rel')||'').split(/\s+/).filter(Boolean);['noopener','noreferrer'].forEach(function(x){if(r.indexOf(x)<0)r.push(x);});a.rel=r.join(' ');}}catch(e){}});
+function extTab(a){try{var u=new URL(a.href,location.href);if((u.protocol==='http:'||u.protocol==='https:')&&u.host!==location.host){a.target='_blank';var r=(a.getAttribute('rel')||'').split(/\s+/).filter(Boolean);['noopener','noreferrer'].forEach(function(x){if(r.indexOf(x)<0)r.push(x);});a.rel=r.join(' ');}}catch(e){}}
+document.querySelectorAll('a[href]').forEach(extTab);
+/* 17.12: и ссылки, которые скрипт нарисовал уже после загрузки (помощник, подбор, калькулятор): перед переходом — тот же target и rel. В разметке они проставлены при сборке (tools/ext_links.py) */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(a)extTab(a);},true);
 
 /* PWA */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
