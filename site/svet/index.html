@@ -649,7 +649,22 @@ details[open]::details-content{block-size:auto}
 @keyframes d_scrglow{0%,100%{opacity:0}50%{opacity:.06}}
 @keyframes d_blink{0%,50%{opacity:1}51%,100%{opacity:0}}
 @keyframes d_barh{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1)}}
-.dcard{display:flex;flex-direction:column;gap:6px;color:var(--tx)}.dcard b{font-size:17px}.dcard b a{color:var(--tx)}a.dcard:hover{border-color:#3a4047}</style>
+.dcard{display:flex;flex-direction:column;gap:6px;color:var(--tx)}.dcard b{font-size:17px}.dcard b a{color:var(--tx)}a.dcard:hover{border-color:#3a4047}
+.an-card{background:var(--panel);border:1px solid var(--ln);border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;min-width:0;max-width:760px}
+.an-card .an-meta{font-size:13px;color:var(--mut)}
+.an-card h3{margin:0;font-size:19px;line-height:1.3;overflow-wrap:anywhere}
+.an-card h3 a{color:var(--tx)}
+.an-card p{margin:0;color:var(--mut);font-size:15px;line-height:1.5;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.an-card .btn{align-self:flex-start;margin-top:4px}
+.an-fn{font-size:.75em;margin-left:1px}
+.an-src{padding-left:22px}
+.an-src li{margin:0 0 8px;overflow-wrap:anywhere}
+.an-svc{display:grid;gap:12px}
+.an-prose h2{margin:28px 0 10px}
+.an-prose ul,.an-prose ol{padding-left:22px}
+.an-prose li{margin:0 0 8px}
+.hero .an-hero~.wrap,.hero .an-hero+.wrap{position:relative}
+</style>
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://mc.yandex.ru">
 <!-- Аналитика: GTM, Google Ads AW-972695651, GA4 G-D5E79MWR50, Яндекс.Метрика 108500613 -->
@@ -928,6 +943,18 @@ details[open]::details-content{block-size:auto}
         <a class="mini" href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener"><div class="e">🎓</div><b>Курсы автоэлектрика</b><br><span class="muted">Уроки без регистрации</span></a>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="novost-nedeli">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Новость недели</span><h2>Автоновости глазами электрика</h2></div>
+    <article class="an-card">
+      <div class="an-meta"><time datetime="2026-12-19">19 декабря 2026</time></div>
+      <h3><a href="/avtonovosti/elektrotaksi-zimoy-almaty">Почему электротакси в Алматы зимой не тянет план — глазами автоэлектрика</a></h3>
+      <p>Мороз забирает треть запаса хода и больше. Что помогает электротакси.</p>
+      <a class="btn ghost" href="/avtonovosti/elektrotaksi-zimoy-almaty">Читать</a>
+    </article>
   </div>
 </section>
 
