@@ -787,6 +787,17 @@ details[open]::details-content{block-size:auto}
 
 <p>✔️ Ошибки блоков управления</p>
 
+<style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Разобрать вашу ситуацию — кнопка Start-Stop"><div class="askcard-t"><span aria-hidden="true">🤖</span> Разобрать вашу ситуацию — кнопка Start-Stop</div><p class="askcard-l">Нажмите, что похоже, — помощник спросит, что делали с машиной, и подскажет, что проверить самому</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Кнопка Start-Stop не реагирует совсем">Кнопка не реагирует совсем</button><button type="button" class="pbot-open askcard-btn" data-ask="При нажатии Start-Stop пишет, что ключ не обнаружен">Пишет, что ключ не обнаружен</button><button type="button" class="pbot-open askcard-btn" data-ask="Нажимаю тормоз и кнопку Start-Stop, а машина не заводится">Нажимаю на тормоз — не заводится</button><button type="button" class="pbot-open askcard-btn" data-ask="Нажимаю Start-Stop, стартер не крутит">Стартер не крутит</button></div></div>
 <h2 class="wp-block-heading"><span aria-hidden="true">🔑</span> Как завести, если машина не видит смарт-ключ</h2>
 
 <p>Сначала посмотрите на панель: на многих машинах она пишет «ключ не обнаружен» или «низкий заряд батарейки ключа». Часто помогает самый простой способ: приложить брелок к кнопке Start-Stop или к метке, указанной в руководстве (у некоторых машин — подстаканник или консоль). В брелоке есть резервная антенна, и она читается даже при севшей батарейке.</p>
@@ -847,7 +858,7 @@ details[open]::details-content{block-size:auto}
       <div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">💬 Спросите помощника: «Не заводится — с чего начать?»</a>
+        <button type="button" class="mini pbot-open" style="margin-bottom:8px" data-ask="Не реагирует кнопка Start-Stop — что проверить самому?">💬 Спросите помощника: «Не реагирует кнопка Start-Stop — что проверить самому?»</button>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-driver" target="_blank" rel="noopener">🎓 Курс «Для водителей» — все уроки бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
       </div>
@@ -963,7 +974,7 @@ details[open]::details-content{block-size:auto}
   </div>
 </div>
 
-<script src="/assets/app.js?v=dfaf860a" defer></script>
+<script src="/assets/app.js?v=0a2805b1" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=e0bc5830" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

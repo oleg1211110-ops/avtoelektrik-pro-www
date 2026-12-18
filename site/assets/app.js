@@ -508,7 +508,16 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     addBot('Привет! Я помощник Олега. Опишите, что с машиной — подскажу, что проверить самому, а если нужно, отправлю вопрос Олегу уже готовым.\n\nЕсть код ошибки? Просто напишите его (например, P0420) — сразу дам разбор.\n\nС чего начнём?');
     chips(['Не заводится','Горит Check','Плавают обороты','Не работает электрика','После ремонта','Нужна диагностика']);
   }
-  function openP(opener){panel.classList.add('open');if(!started){started=true;var ds=(opener&&opener.dataset)||{};if(ds.intro){addBot(ds.intro);if(ds.chips)chips(ds.chips.split('|'));}else{greet();}}setTimeout(function(){try{inp.focus();}catch(e){}},80);}
+  // Кнопки в статьях (Олег 17.12, «помощник в статье»): data-ask — открыть и сразу задать вопрос, как будто его напечатали
+  // (тот же вопрос в этом диалоге второй раз не шлём; поле не фокусируем — на телефоне клавиатура закрыла бы ответ);
+  // data-fill — открыть и вставить шаблон в поле БЕЗ отправки, курсор в конце (человек дописывает свои цифры).
+  var asked={},fillHint=false;
+  function openP(opener){var ds=(opener&&opener.dataset)||{};panel.classList.add('open');
+    if(ds.ask){started=true;if(!asked[ds.ask]){asked[ds.ask]=1;userSay(ds.ask);}else{toBottom();}return;}
+    if(!started){started=true;if(ds.intro){addBot(ds.intro);if(ds.chips)chips(ds.chips.split('|'));}else if(!ds.fill){greet();}}
+    if(ds.fill){if(!fillHint){fillHint=true;addBot(ds.hint||'Впишите свои цифры вместо многоточий и нажмите «Отправить».');}
+      inp.value=ds.fill;setTimeout(function(){try{inp.focus();var n=inp.value.length;inp.setSelectionRange(n,n);}catch(e){}},80);return;}
+    setTimeout(function(){try{inp.focus();}catch(e){}},80);}
   function closeP(){panel.classList.remove('open');}
 
   for(var oi=0;oi<openers.length;oi++)openers[oi].addEventListener('click',function(ev){openP(ev.currentTarget);});
