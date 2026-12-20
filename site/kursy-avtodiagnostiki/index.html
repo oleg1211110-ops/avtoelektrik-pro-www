@@ -741,7 +741,7 @@ details[open]::details-content{block-size:auto}
   var sp=document.getElementById('aep-splash'); if(!sp) return;
   var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
   var seen=false; try{seen=!!sessionStorage.getItem('aepSplash');}catch(e){}
-  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3||performance.now()>300;}catch(e){}
+  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3||performance.now()>700;}catch(e){}
   if(seen||reduce||slow){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
   try{sessionStorage.setItem('aepSplash','1');}catch(e){}
   var q=function(s){return [].slice.call(sp.querySelectorAll(s));},sch=q('.aep-sch')[0],im=q('.aep-im'),lm=q('.aep-lm'),tr=q('.aep-tr'),nd=q('.aep-nd'),
