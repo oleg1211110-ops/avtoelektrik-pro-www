@@ -643,7 +643,8 @@ details[open]::details-content{block-size:auto}
   var sp=document.getElementById('aep-splash'); if(!sp) return;
   var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
   var seen=false; try{seen=!!sessionStorage.getItem('aepSplash');}catch(e){}
-  if(seen||reduce){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
+  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3||performance.now()>300;}catch(e){}
+  if(seen||reduce||slow){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
   try{sessionStorage.setItem('aepSplash','1');}catch(e){}
   var q=function(s){return [].slice.call(sp.querySelectorAll(s));},sch=q('.aep-sch')[0],im=q('.aep-im'),lm=q('.aep-lm'),tr=q('.aep-tr'),nd=q('.aep-nd'),
       val=q('.aep-val')[0],bar=q('.aep-dl b')[0],ln=q('.aep-line'),st=q('.aep-status')[0],kn=q('.aep-kn')[0],T=[],raf=0,done=false,run=false,U='/assets/vstup/';

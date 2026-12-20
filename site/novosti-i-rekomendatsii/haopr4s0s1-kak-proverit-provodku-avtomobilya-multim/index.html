@@ -643,7 +643,8 @@ details[open]::details-content{block-size:auto}
   var sp=document.getElementById('aep-splash'); if(!sp) return;
   var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
   var seen=false; try{seen=!!sessionStorage.getItem('aepSplash');}catch(e){}
-  if(seen||reduce){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
+  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3||performance.now()>300;}catch(e){}
+  if(seen||reduce||slow){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
   try{sessionStorage.setItem('aepSplash','1');}catch(e){}
   var q=function(s){return [].slice.call(sp.querySelectorAll(s));},sch=q('.aep-sch')[0],im=q('.aep-im'),lm=q('.aep-lm'),tr=q('.aep-tr'),nd=q('.aep-nd'),
       val=q('.aep-val')[0],bar=q('.aep-dl b')[0],ln=q('.aep-line'),st=q('.aep-status')[0],kn=q('.aep-kn')[0],T=[],raf=0,done=false,run=false,U='/assets/vstup/';
@@ -768,7 +769,7 @@ details[open]::details-content{block-size:auto}
 <li><strong>Сопротивление (Ω)</strong> — помогает выявить проблемы в цепи</li>
 </ul>
 
-<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s}.kn.on video{opacity:1}
+<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;height:calc(100% - 1px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
 function all(){K.forEach(pl)}
