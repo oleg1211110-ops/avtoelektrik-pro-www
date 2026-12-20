@@ -17,31 +17,21 @@ jobs:
       - name: Safari
         env: { URLS: "${{ inputs.urls }}" }
         run: |
-          mkdir shots
-          sudo safaridriver --enable || true
-          (safaridriver -p 4444 > driver.log 2>&1 &) ; sleep 2
+          mkdir shots; xcrun simctl openurl $UDID https://example.com/ || true; sleep 45
+          xcrun simctl openurl $UDID https://example.com/; sleep 10
           cat > t.py <<'PY'
-          import json,urllib.request,os,time,subprocess
-          B='http://127.0.0.1:4444'
-          def w(m,p,d=None):
-              r=urllib.request.Request(B+p,method=m,data=None if d is None else json.dumps(d).encode(),headers={'Content-Type':'application/json'})
-              try: return json.load(urllib.request.urlopen(r,timeout=180))['value']
-              except urllib.error.HTTPError as e: return {'err':e.read().decode()[:300]}
-          JS="""return JSON.stringify({sw:!!(navigator.serviceWorker&&navigator.serviceWorker.controller),rm:matchMedia('(prefers-reduced-motion:reduce)').matches,zast:!!(document.getElementById('ms')||document.getElementById('aep-splash')),w:innerWidth+'/'+document.documentElement.scrollWidth,v:[...document.querySelectorAll('video')].filter(v=>v.offsetWidth).slice(0,4).map(v=>[(v.currentSrc||v.dataset.src||'').split('/').pop().slice(0,30),v.paused?'стоит':'играет',+v.currentTime.toFixed(2),'rs'+v.readyState,v.error&&v.error.code,v.parentNode.className,Math.round(v.getBoundingClientRect().top)])})"""
-          s=w('POST','/session',{'capabilities':{'alwaysMatch':{'browserName':'Safari','platformName':'iOS','safari:useSimulator':True,'safari:deviceUDID':os.environ['UDID']}}}); print('сессия',str(s)[:400],flush=True)
-          S=s.get('sessionId')
-          n=0
-          if S:
-              for u in os.environ['URLS'].split():
-                  for k in (1,2):
-                      w('POST','/session/%s/url'%S,{'url':u})
-                      for t in ((1.2,6,2) if k==1 else (6,2)):
-                          time.sleep(t); n+=1
-                          print(u,'заход',k,w('POST','/session/%s/execute/sync'%S,{'script':JS,'args':[]}),flush=True)
-                          subprocess.run(['xcrun','simctl','io',os.environ['UDID'],'screenshot','--type=jpeg','shots/%02d.jpg'%n],capture_output=True)
-              w('DELETE','/session/'+S)
+          import os,time,subprocess
+          D=os.environ['UDID']; n=0
+          for u in os.environ['URLS'].split():
+              for k in (1,2):
+                  subprocess.run(['xcrun','simctl','openurl',D,u])
+                  t0=time.time()
+                  for i,t in enumerate((1.5,9,10.5)):
+                      time.sleep(max(0,t-(time.time()-t0))); n+=1; f='shots/%02d.jpg'%n
+                      subprocess.run(['xcrun','simctl','io',D,'screenshot','--type=jpeg',f],capture_output=True); print(f,u,'заход',k,round(time.time()-t0,1),flush=True)
+                  subprocess.run(['xcrun','simctl','openurl',D,'https://example.com/']); time.sleep(2.5)
           PY
-          python3 t.py; tail -5 driver.log
+          python3 t.py; sips -Z 900 shots/*.jpg >/dev/null
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: shots, path: shots, retention-days: 3 }
