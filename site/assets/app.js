@@ -539,7 +539,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='61ed5602', AK=null, AKP=null, AKC={};
+  var AKV='a8bb3cdd', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
@@ -559,15 +559,19 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   }
   function akGo(id,t,fb){
     if(AK&&AK.n[id]){addBot(AK.n[id].q);akChips(AK.n[id].o,t);return;}
-    akCard(id).then(function(c){akShow(c,t);}).catch(function(){if(fb)fb();else{addBot(FALLBACK);waBtn(t,null);}});
+    akCard(id).then(function(c){akShow(c,t,id);}).catch(function(){if(fb)fb();else{addBot(FALLBACK);waBtn(t,null);}});
   }
-  function akShow(c,t){
+  /* водитель сказал, что у него есть сканер или ELM327 — к ответу о поломке короткий порядок проверки (Олег, 20.12.2026); то же в приложении: scanNoteHTML */
+  var SCH=/(^|[^a-z])elm\s*-?\s*(327)?(?![a-z])|(^|[^а-я])(елм|элм|эльм)(?![а-я]{2})|(^|[^а-я])(есть|имеется|купил[аи]?|взял[аи]?|заказал[аи]?|подключил[аи]?|свой|своим)\s[^.!?]{0,25}(сканер|адаптер[а-я]*\s*(obd|обд)|(obd|обд)[\s-]*(2|ii)?[\s-]*адаптер|диагностическ[а-я]*\s*(прибор|адаптер)|autel|launch|лаунч|автел)/,SCN=/(нет|без|не\s*имею)\s*(у\s*меня\s*)?(никакого\s*)?(сканер|адаптер|elm|елм|элм)/,HSC=0;
+  function scNote(id,t){var n=norm(t);if(SCH.test(n)&&!SCN.test(n))HSC=1;if(HSC&&!/^R_(scan|check|obd|gas_smell|burn|lang_none)$/.test(id||''))addBot('🔎 Раз есть сканер — проверьте сами: прочитайте и запишите ошибки → сбросьте → проверьте ещё раз → сравните параметры двигателя с эталоном. Код вернулся после сброса — начинайте с него.');}
+  function akShow(c,t,id){
     addBot((c.t?c.t+'\n\n':'')+c.lead);
     if(c.warn)addBot('⚠️ '+c.warn);
     var st=(c.steps||[]).slice();
     if(c.truck)for(var i=0;i<c.truck.length;i++)st.push('Грузовик: '+c.truck[i].charAt(0).toLowerCase()+c.truck[i].slice(1));
     if(st.length)addBot((c.sh||'Что сделать')+':\n• '+st.join('\n• '));
     if(c.fuses)addBot('Какой предохранитель проверить:\n• '+c.fuses.join('\n• ')+'\nТочное место — на схеме внутри крышки блока. Ставьте только такой же номинал.');
+    scNote(id,t);
     if(c.tip)for(var j=0;j<c.tip.length;j++)addBot('💡 Совет Олега: '+c.tip[j]);
     if(EAP){if(c.pro)addBot(c.pro);if(c.l)linkBtn(c.l[0],c.l[1]);}
     if(c.les){addBot('📚 Есть урок по этой теме:');linkBtn('«'+c.les[0]+'»',c.les[1]);}
