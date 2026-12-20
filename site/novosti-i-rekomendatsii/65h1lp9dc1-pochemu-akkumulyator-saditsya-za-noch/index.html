@@ -505,29 +505,49 @@ label.burger{user-select:none}
 @keyframes hero-glow{from{transform:translate3d(0,0,0) scale(1);opacity:.7}to{transform:translate3d(30px,10px,0) scale(1.15);opacity:1}}
 /* Плавные переходы между страницами (прогрессивно, с деградацией) */
 @view-transition{navigation:auto}
-#aep-splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:26px;background:radial-gradient(120% 90% at 50% 20%,rgba(255,165,0,.09),transparent 60%),#070a0d;color:#e9edf0;animation:aep-splash-out .55s ease 3.6s forwards}
-#aep-splash.gone{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .55s ease,visibility 0s .55s}
+#aep-splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:min(18px,2.2vh);padding:64px 22px 58px;background:radial-gradient(90% 60% at 50% 34%,#15130f,transparent 70%),#050608;color:#e9edf0;overflow:hidden;animation:aep-splash-out .55s ease 4.4s forwards}
+#aep-splash.gone{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .4s ease,visibility 0s .4s}
 html.splash-seen #aep-splash{display:none}
 @media (prefers-reduced-motion:reduce){#aep-splash{display:none}}
 @keyframes aep-splash-out{to{opacity:0;visibility:hidden;pointer-events:none}}
-.aep-brand{position:fixed;top:calc(22px + env(safe-area-inset-top));left:0;right:0;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:17px}
+.aep-brand{position:absolute;top:calc(20px + env(safe-area-inset-top));left:0;right:0;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:17px}
 .aep-brand .l{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#FFA500,#ff8c00);display:grid;place-items:center;font-size:18px;color:#1a1206}
-.aep-gauge{position:relative;width:180px;height:110px}
-.aep-gauge svg{width:100%;height:100%;overflow:visible}
-.aep-gt{fill:none;stroke:#1d2733;stroke-width:9;stroke-linecap:round}
-.aep-gf{fill:none;stroke:url(#aepgg);stroke-width:9;stroke-linecap:round;stroke-dasharray:220;stroke-dashoffset:220}
-.aep-needle{stroke:#FFA500;stroke-width:3.5;stroke-linecap:round;transform-origin:90px 96px;transform:rotate(-90deg)}
-.aep-val{position:absolute;left:0;right:0;top:58px;text-align:center;font:800 26px ui-monospace,monospace;color:#FFA500}
-.aep-cap{position:absolute;left:0;right:0;top:90px;text-align:center;font:600 11px ui-monospace,monospace;color:#8b949c;letter-spacing:2px}
-.aep-lines{width:100%;max-width:340px;display:flex;flex-direction:column;gap:9px;font:600 13.5px ui-monospace,monospace}
-.aep-line{display:flex;align-items:center;gap:10px;color:#9fb0bf;opacity:0;transform:translateX(-6px);will-change:transform,opacity}
-.aep-line.show{opacity:1;transform:none;transition:opacity .3s ease,transform .3s ease}
+.aep-sch{position:relative;flex:none;width:min(114vw,820px,122vh);aspect-ratio:12/5;container-type:inline-size;margin:0 -30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent 1%,#000 13%,#000 84%,transparent 99%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent),linear-gradient(transparent 1%,#000 13%,#000 84%,transparent 99%);mask-composite:intersect}
+.aep-sch>i{position:absolute;display:block}
+.aep-im{inset:0;background-size:100% 100%;opacity:0;transition:opacity .28s ease}
+.aep-im.on{opacity:1}
+.aep-lm{width:10%;height:22%;transform:translate(-50%,-50%);background-size:1000% 454.55%;opacity:0;transition:opacity .3s ease;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent)}
+.aep-lm.on{opacity:1}
+.aep-tr{width:29.2%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;opacity:.9;background:conic-gradient(from -120deg,rgba(255,140,0,0) 0deg,rgba(255,165,0,.62) var(--a,0deg),transparent var(--a,0deg));-webkit-mask-image:radial-gradient(closest-side,transparent 66%,#000 80%,#000 97%,transparent);mask-image:radial-gradient(closest-side,transparent 66%,#000 80%,#000 97%,transparent)}
+.aep-nd{width:13.4%;height:.95cqw;margin-top:-.475cqw;transform-origin:0 50%;border-radius:1cqw;background:linear-gradient(90deg,rgba(255,120,0,0) 18%,#ff8a00 34%,#ffc25a);box-shadow:0 0 1.6cqw rgba(255,150,0,.75);opacity:0;transition:opacity .25s}
+.aep-hb{width:9.4%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 36% 28%,#4a515c,#1b1e24 48%,#0a0b0e 72%);box-shadow:0 .5cqw 1.4cqw #000,inset 0 0 0 .22cqw rgba(255,255,255,.10)}
+.aep-sch.go .aep-nd{opacity:1}
+.aep-val{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);font:800 30px/1 ui-monospace,monospace;font:800 8.2cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#FFB52E;text-shadow:0 0 2.4cqw rgba(255,165,0,.55);opacity:0;transition:opacity .25s,color .3s,text-shadow .3s}
+.aep-sch.go .aep-val{opacity:1}
+.aep-dl{left:40.6%;top:66%;width:18.8%;height:1.1cqw;border-radius:1cqw;background:#18202a;overflow:hidden}
+.aep-dl b{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#FFA500,#ffc25a)}
+.aep-cap{font:600 11px ui-monospace,monospace;color:#8b949c;letter-spacing:2px;margin-top:-4px}
+.aep-lines{width:100%;max-width:300px;display:flex;flex-direction:column;gap:7px;font:600 13.5px ui-monospace,monospace}
+.aep-line{display:flex;align-items:center;gap:10px;color:#b9c6d2;opacity:0;transform:translateX(-8px)}
+.aep-line.show{opacity:1;transform:none;transition:opacity .4s ease,transform .4s ease}
 .aep-line .mk{width:16px;color:#49d0a0}
-.aep-bar{width:100%;max-width:340px;height:6px;border-radius:4px;background:#172029;overflow:hidden}
-.aep-bar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:0 50%;border-radius:4px;background:linear-gradient(90deg,#FFA500,#ff8c00)}
-.aep-status{font:800 17px ui-monospace,monospace;letter-spacing:2px;color:#49d0a0;opacity:0}
-.aep-status.show{opacity:1;transition:opacity .4s ease}
-.aep-skip{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));color:#8b949c;font-size:13px;background:#141b23;border:1px solid #232b34;border-radius:9px;padding:9px 14px;cursor:pointer}
+.aep-kn{position:relative;flex:none;width:clamp(92px,19vh,164px);aspect-ratio:1;margin-top:4px;border-radius:50%;background:#0a0b0e center/100% 100%;box-shadow:0 10px 30px rgba(0,0,0,.7);transition:transform .12s ease,filter .25s ease}
+.aep-kn:before,.aep-kn:after{content:'';position:absolute;inset:8.5%;border-radius:50%;box-shadow:0 0 0 2px rgba(255,165,0,.9),0 0 26px 4px rgba(255,150,0,.55),inset 0 0 22px rgba(255,150,0,.45);opacity:.35;transition:opacity .3s,box-shadow .35s}
+.aep-kn:after{inset:8.5%;opacity:0}
+.aep-kn.dn{transform:scale(.93);filter:brightness(1.35)}
+.aep-kn.go:before{opacity:1}
+.aep-kn.go:after{animation:aep-wv 1.1s ease-out}
+@keyframes aep-wv{0%{opacity:.9;transform:none}100%{opacity:0;transform:scale(2.6)}}
+#aep-splash.ok .aep-kn:before{box-shadow:0 0 0 2px rgba(73,208,160,.95),0 0 34px 8px rgba(55,210,140,.55),inset 0 0 24px rgba(55,210,140,.45)}
+#aep-splash.ok .aep-val{color:#62f0b4;text-shadow:0 0 2.4cqw rgba(60,230,150,.6)}
+#aep-splash.ok .aep-dl b{background:linear-gradient(90deg,#2fbf86,#62f0b4)}
+#aep-splash.ok .aep-sch{animation:aep-sh .34s linear}
+@keyframes aep-sh{0%,100%{transform:none}20%{transform:translate(1.5px,-1px)}40%{transform:translate(-1.5px,1px)}60%{transform:translate(1px,1px)}80%{transform:translate(-1px,-1px)}}
+.aep-status{font:800 16px ui-monospace,monospace;letter-spacing:2px;color:#49d0a0;opacity:0}
+.aep-status.show{opacity:1;transition:opacity .25s ease}
+.aep-fl{position:fixed;left:0;top:0;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;pointer-events:none;opacity:0;z-index:10000;background:radial-gradient(closest-side,transparent 78%,rgba(255,200,110,.0) 80%,rgba(255,190,90,.85) 93%,rgba(255,165,0,0))}
+.aep-skip{position:absolute;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));color:#8b949c;font-size:13px;background:#141b23;border:1px solid #232b34;border-radius:9px;padding:9px 14px;cursor:pointer}
+@media(max-height:620px){#aep-splash{gap:8px;padding:56px 18px 48px}.aep-cap{display:none}.aep-lines{gap:4px;font-size:12.5px}}
 .mu,.mu-mini,.mu-home{--m-bg:var(--panel);--m-s:var(--panel2);--m-ln:var(--ln);--m-tx:var(--tx);--m-mut:var(--mut)}
 .mu{margin:0 0 18px;padding:14px 16px;border:1px solid var(--m-ln);border-radius:16px;background:var(--m-bg);color:var(--m-tx)}
 .mu-h{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}.mu-h b{font-size:15px}
@@ -606,23 +626,15 @@ details[open]::details-content{block-size:auto}
 <noscript><div><img src="https://mc.yandex.ru/watch/108500613" style="position:absolute;left:-9999px" alt="" /></div></noscript>
 <div id="aep-splash" role="status" aria-label="Запуск диагностики">
   <div class="aep-brand"><span class="l">⚡</span>Автоэлектрик Олег</div>
-  <div class="aep-gauge">
-    <svg viewBox="0 0 180 110" aria-hidden="true">
-      <defs><linearGradient id="aepgg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#49d0a0"/><stop offset="1" stop-color="#FFA500"/></linearGradient></defs>
-      <path class="aep-gt" d="M14,96 A82,82 0 0,1 166,96"/>
-      <path class="aep-gf" id="aepGf" d="M14,96 A82,82 0 0,1 166,96"/>
-      <line class="aep-needle" id="aepNeedle" x1="90" y1="96" x2="90" y2="30"/>
-    </svg>
-    <div class="aep-val" id="aepVal">0</div>
-    <div class="aep-cap">ДИАГНОСТИКА · ДЕМО</div>
-  </div>
+  <div class="aep-sch" id="aepSch"><i class="aep-im"></i><i class="aep-im"></i><i class="aep-lm" style="left:15.83%;top:74.67%;background-position:12.04% 81.62%"></i><i class="aep-lm" style="left:26.39%;top:74.67%;background-position:23.77% 81.62%"></i><i class="aep-lm" style="left:50.00%;top:90.33%;background-position:50.00% 101.71%"></i><i class="aep-lm" style="left:73.61%;top:74.67%;background-position:76.23% 81.62%"></i><i class="aep-lm" style="left:84.17%;top:74.33%;background-position:87.96% 81.20%"></i><i class="aep-tr" style="left:21.11%;top:52%"></i><i class="aep-nd" style="left:21.11%;top:52%"></i><i class="aep-hb" style="left:21.11%;top:52%"></i><i class="aep-tr" style="left:78.89%;top:52%"></i><i class="aep-nd" style="left:78.89%;top:52%"></i><i class="aep-hb" style="left:78.89%;top:52%"></i><div class="aep-val" id="aepVal">0</div><i class="aep-dl"><b id="aepBar"></b></i></div>
+  <div class="aep-cap">ДИАГНОСТИКА · ДЕМО</div>
   <div class="aep-lines" id="aepLines">
     <div class="aep-line"><span class="mk">›</span><span>Подключение к ЭБУ…</span></div>
     <div class="aep-line"><span class="mk">›</span><span>Опрос датчиков…</span></div>
     <div class="aep-line"><span class="mk">›</span><span>Проверка цепей питания…</span></div>
     <div class="aep-line"><span class="mk">›</span><span>Чтение кодов ошибок — не найдено</span></div>
   </div>
-  <div class="aep-bar"><i id="aepBar"></i></div>
+  <div class="aep-kn" id="aepKn" aria-hidden="true"></div>
   <div class="aep-status" id="aepStatus">✓ СИСТЕМА В НОРМЕ</div>
   <button class="aep-skip" id="aepSkip" type="button">пропустить ›</button>
 </div>
@@ -633,22 +645,30 @@ details[open]::details-content{block-size:auto}
   var seen=false; try{seen=!!sessionStorage.getItem('aepSplash');}catch(e){}
   if(seen||reduce){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
   try{sessionStorage.setItem('aepSplash','1');}catch(e){}
-  var needle=document.getElementById('aepNeedle'),val=document.getElementById('aepVal'),gf=document.getElementById('aepGf'),
-      bar=document.getElementById('aepBar'),lines=sp.querySelectorAll('.aep-line'),status=document.getElementById('aepStatus');
-  var timers=[],raf=0,done=false;
-  function at(ms,fn){timers.push(setTimeout(fn,ms));}
-  function sweep(from,to,dur){var t0=performance.now();function step(t){var k=Math.min(1,(t-t0)/dur);var e=1-Math.pow(1-k,3);var a=from+(to-from)*e;
-    needle.style.transform='rotate('+a+'deg)';val.textContent=Math.round(((a+90)/180)*6000/10)*10;gf.style.strokeDashoffset=220-220*((a+90)/180);
-    if(k<1)raf=requestAnimationFrame(step);}raf=requestAnimationFrame(step);}
-  function dismiss(){ if(done)return; done=true; for(var i=0;i<timers.length;i++)clearTimeout(timers[i]); cancelAnimationFrame(raf);
-    sp.classList.add('gone'); setTimeout(function(){if(sp.parentNode)sp.parentNode.removeChild(sp);},650); }
-  sp.addEventListener('click',function(){dismiss();});
-  at(120,function(){sweep(-90,80,900);});
-  at(1100,function(){sweep(80,-6,700);});
-  for(var i=0;i<lines.length;i++){(function(l,idx){at(380+idx*340,function(){l.classList.add('show');});})(lines[i],i);}
-  at(320,function(){bar.style.transition='transform 1.9s ease';bar.style.transform='scaleX(1)';});
-  at(2200,function(){status.classList.add('show');});
-  at(2750,dismiss);
+  var q=function(s){return [].slice.call(sp.querySelectorAll(s));},sch=q('.aep-sch')[0],im=q('.aep-im'),lm=q('.aep-lm'),tr=q('.aep-tr'),nd=q('.aep-nd'),
+      val=q('.aep-val')[0],bar=q('.aep-dl b')[0],ln=q('.aep-line'),st=q('.aep-status')[0],kn=q('.aep-kn')[0],T=[],raf=0,done=false,run=false,U='/assets/vstup/';
+  function at(ms,f){T.push(setTimeout(f,ms));}
+  function ease(k){return k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;}
+  function set(k,jit){var a=240*k;nd.forEach(function(n,i){n.style.transform='rotate('+(-210+a*(i?.96:1)+(jit||0))+'deg)';});tr.forEach(function(n,i){n.style.setProperty('--a',Math.max(.1,a*(i?.96:1))+'deg');});val.textContent=Math.round(k*700)*10;}
+  function end(){ if(done)return; done=true; T.forEach(clearTimeout); cancelAnimationFrame(raf); sp.classList.add('gone'); setTimeout(function(){if(sp.parentNode)sp.parentNode.removeChild(sp);},450); }
+  function reveal(){ if(done)return; done=true; cancelAnimationFrame(raf);                       // свет из кнопки раскрывает сайт
+    var r=kn.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y))*1.12,f=document.createElement('i'),t0=performance.now(),D=820;
+    f.className='aep-fl';f.style.left=x+'px';f.style.top=y+'px';document.body.appendChild(f);sp.style.animation='none';sp.style.pointerEvents='none';
+    (function go(t){var k=Math.min(1,Math.max(0,(t-t0)/D)),e=k*k*(1.6-.6*k),p=e*R,m='radial-gradient(circle at '+x+'px '+y+'px,transparent '+Math.max(0,p-46)+'px,#000 '+(p+2)+'px)';
+      sp.style.webkitMaskImage=m;sp.style.maskImage=m;f.style.transform='scale('+(p*2.16/100+.01)+')';f.style.opacity=k<.1?k*10:1-Math.pow(k,3);
+      if(k<1)requestAnimationFrame(go);else{if(sp.parentNode)sp.parentNode.removeChild(sp);f.parentNode.removeChild(f);}})(t0); }
+  function start(){ if(run||done)return; run=true; sp.style.animation='none'; im[0].classList.add('on');
+    at(260,function(){kn.classList.add('dn');});
+    at(470,function(){kn.classList.remove('dn');kn.classList.add('go');im[1].classList.add('on');sch.classList.add('go');lm.forEach(function(n){n.classList.add('on');});});
+    at(600,function(){var t0=performance.now();(function step(t){var s=t-t0,k=s<1050?ease(Math.max(0,s)/1050):s<2050?1-.885*ease((s-1050)/1000):.115;bar.style.transform='scaleX('+Math.min(1,s/2150)+')';set(k,s>2050?Math.sin(s/23)*.5:0);raf=requestAnimationFrame(step);})(t0);});
+    [0,1,3,4,2].forEach(function(n,i){at(1650+i*230,function(){lm[n].classList.remove('on');});});
+    ln.forEach(function(l,i){at(720+i*480,function(){l.classList.add('show');});});
+    at(2750,function(){sp.classList.add('ok');st.classList.add('show');});
+    at(3450,reveal); }
+  sp.addEventListener('click',end); set(0);
+  var left=4,ok=function(){if(--left<1)start();};
+  ['shchitok-0','shchitok-1','shchitok-2','knopka'].forEach(function(n,i){var p=new Image();p.onload=p.onerror=ok;p.src=U+n+'.webp';var u='url('+U+n+'.webp)';if(i<2)im[i].style.backgroundImage=u;else if(i==2)lm.forEach(function(l){l.style.backgroundImage=u;});else kn.style.backgroundImage=u;});
+  at(900,start);                                                                                 // медленная сеть: картинок не ждём дольше 0,9 с
 })();
 </script>
 <div class="read-progress"></div>
