@@ -21,8 +21,9 @@ document.addEventListener('submit',function(e){ var f=e.target; if(f&&f.matches&
 document.addEventListener('click',function(e){
   var b=e.target&&e.target.closest?e.target.closest('.ao-share'):null; if(!b)return;
   e.preventDefault();
-  var t=b.getAttribute('data-sh-t')||document.title, u=b.getAttribute('data-sh-u')||location.href, full=t+' '+u;
-  if(navigator.share){ navigator.share({title:t,text:t,url:u}).catch(function(){}); return; }
+  /* только ссылка (21.12.2026): заголовок и описание мессенджер берёт из og-карточки страницы; раньше title+text+url склеивались — заголовок шёл два раза */
+  var u=b.getAttribute('data-sh-u')||location.href, full=u;
+  if(navigator.share){ navigator.share({url:u}).catch(function(){}); return; }
   if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(full).then(function(){ var o=b.textContent; b.textContent='Ссылка скопирована ✓'; setTimeout(function(){b.textContent=o;},2500); },function(){ window.open('https://wa.me/?text='+encodeURIComponent(full),'_blank','noopener'); }); }
   else { window.open('https://wa.me/?text='+encodeURIComponent(full),'_blank','noopener'); }
 });
@@ -539,7 +540,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='313c973e', AK=null, AKP=null, AKC={};
+  var AKV='68adaa07', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
