@@ -527,6 +527,7 @@ html.splash-seen #aep-splash{display:none}
 .aep-dl{left:40.6%;top:66%;width:18.8%;height:1.1cqw;border-radius:1cqw;background:#18202a;overflow:hidden}
 .aep-dl b{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#FFA500,#ffc25a)}
 .aep-cap{font:600 11px ui-monospace,monospace;color:#8b949c;letter-spacing:2px;margin-top:-4px}
+#aep-splash [data-t]::before{content:attr(data-t)}
 .aep-lines{width:100%;max-width:300px;display:flex;flex-direction:column;gap:7px;font:600 13.5px ui-monospace,monospace}
 .aep-line{display:flex;align-items:center;gap:10px;color:#b9c6d2;opacity:0;transform:translateX(-8px)}
 .aep-line.show{opacity:1;transform:none;transition:opacity .4s ease,transform .4s ease}
@@ -627,15 +628,15 @@ details[open]::details-content{block-size:auto}
 <div id="aep-splash" role="status" aria-label="Запуск диагностики">
   <div class="aep-brand"><span class="l">⚡</span>Автоэлектрик Олег</div>
   <div class="aep-sch" id="aepSch"><i class="aep-im"></i><i class="aep-im"></i><i class="aep-lm" style="left:15.83%;top:74.67%;background-position:12.04% 81.62%"></i><i class="aep-lm" style="left:26.39%;top:74.67%;background-position:23.77% 81.62%"></i><i class="aep-lm" style="left:50.00%;top:90.33%;background-position:50.00% 101.71%"></i><i class="aep-lm" style="left:73.61%;top:74.67%;background-position:76.23% 81.62%"></i><i class="aep-lm" style="left:84.17%;top:74.33%;background-position:87.96% 81.20%"></i><i class="aep-tr" style="left:21.11%;top:52%"></i><i class="aep-nd" style="left:21.11%;top:52%"></i><i class="aep-hb" style="left:21.11%;top:52%"></i><i class="aep-tr" style="left:78.89%;top:52%"></i><i class="aep-nd" style="left:78.89%;top:52%"></i><i class="aep-hb" style="left:78.89%;top:52%"></i><div class="aep-val" id="aepVal">0</div><i class="aep-dl"><b id="aepBar"></b></i></div>
-  <div class="aep-cap">ДИАГНОСТИКА · ДЕМО</div>
+  <div class="aep-cap" data-t="ДИАГНОСТИКА · ДЕМО"></div>
   <div class="aep-lines" id="aepLines">
-    <div class="aep-line"><span class="mk">›</span><span>Подключение к ЭБУ…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Опрос датчиков…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Проверка цепей питания…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Чтение кодов ошибок — не найдено</span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Подключение к ЭБУ…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Опрос датчиков…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Проверка цепей питания…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Чтение кодов ошибок — не найдено"></span></div>
   </div>
   <div class="aep-kn" id="aepKn" aria-hidden="true"></div>
-  <div class="aep-status" id="aepStatus">✓ СИСТЕМА В НОРМЕ</div>
+  <div class="aep-status" id="aepStatus" data-t="✓ СИСТЕМА В НОРМЕ"></div>
   <button class="aep-skip" id="aepSkip" type="button">пропустить ›</button>
 </div>
 <script>

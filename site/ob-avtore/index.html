@@ -527,6 +527,7 @@ html.splash-seen #aep-splash{display:none}
 .aep-dl{left:40.6%;top:66%;width:18.8%;height:1.1cqw;border-radius:1cqw;background:#18202a;overflow:hidden}
 .aep-dl b{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#FFA500,#ffc25a)}
 .aep-cap{font:600 11px ui-monospace,monospace;color:#8b949c;letter-spacing:2px;margin-top:-4px}
+#aep-splash [data-t]::before{content:attr(data-t)}
 .aep-lines{width:100%;max-width:300px;display:flex;flex-direction:column;gap:7px;font:600 13.5px ui-monospace,monospace}
 .aep-line{display:flex;align-items:center;gap:10px;color:#b9c6d2;opacity:0;transform:translateX(-8px)}
 .aep-line.show{opacity:1;transform:none;transition:opacity .4s ease,transform .4s ease}
@@ -627,15 +628,15 @@ details[open]::details-content{block-size:auto}
 <div id="aep-splash" role="status" aria-label="Запуск диагностики">
   <div class="aep-brand"><span class="l">⚡</span>Автоэлектрик Олег</div>
   <div class="aep-sch" id="aepSch"><i class="aep-im"></i><i class="aep-im"></i><i class="aep-lm" style="left:15.83%;top:74.67%;background-position:12.04% 81.62%"></i><i class="aep-lm" style="left:26.39%;top:74.67%;background-position:23.77% 81.62%"></i><i class="aep-lm" style="left:50.00%;top:90.33%;background-position:50.00% 101.71%"></i><i class="aep-lm" style="left:73.61%;top:74.67%;background-position:76.23% 81.62%"></i><i class="aep-lm" style="left:84.17%;top:74.33%;background-position:87.96% 81.20%"></i><i class="aep-tr" style="left:21.11%;top:52%"></i><i class="aep-nd" style="left:21.11%;top:52%"></i><i class="aep-hb" style="left:21.11%;top:52%"></i><i class="aep-tr" style="left:78.89%;top:52%"></i><i class="aep-nd" style="left:78.89%;top:52%"></i><i class="aep-hb" style="left:78.89%;top:52%"></i><div class="aep-val" id="aepVal">0</div><i class="aep-dl"><b id="aepBar"></b></i></div>
-  <div class="aep-cap">ДИАГНОСТИКА · ДЕМО</div>
+  <div class="aep-cap" data-t="ДИАГНОСТИКА · ДЕМО"></div>
   <div class="aep-lines" id="aepLines">
-    <div class="aep-line"><span class="mk">›</span><span>Подключение к ЭБУ…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Опрос датчиков…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Проверка цепей питания…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Чтение кодов ошибок — не найдено</span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Подключение к ЭБУ…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Опрос датчиков…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Проверка цепей питания…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Чтение кодов ошибок — не найдено"></span></div>
   </div>
   <div class="aep-kn" id="aepKn" aria-hidden="true"></div>
-  <div class="aep-status" id="aepStatus">✓ СИСТЕМА В НОРМЕ</div>
+  <div class="aep-status" id="aepStatus" data-t="✓ СИСТЕМА В НОРМЕ"></div>
   <button class="aep-skip" id="aepSkip" type="button">пропустить ›</button>
 </div>
 <script>
@@ -749,7 +750,7 @@ details[open]::details-content{block-size:auto}
   <div class="eqgrid">
     <div class="eqc"><span class="eqi" aria-hidden="true">🧾</span><div><b>Официально</b><span>общеустановленный режим: чеки, закрывающие документы, ЭСФ — удобно организациям и автопаркам</span></div></div>
     <div class="eqc"><span class="eqi" aria-hidden="true">💳</span><div><b>Оплата любая</b><span>Kaspi QR, наличные, безналичный расчёт</span></div></div>
-    <div class="eqc"><span class="eqi" aria-hidden="true">✅</span><div><b>Гарантия</b><span>на выполненные работы входит в стоимость; на ремонт блоков (ЭБУ) — от месяца, зависит от дефекта</span></div></div>
+    <div class="eqc"><span class="eqi" aria-hidden="true">✅</span><div><b>Гарантия</b><span>на выполненные работы, в том числе на ремонт блоков (ЭБУ), входит в стоимость</span></div></div>
     <div class="eqc"><span class="eqi" aria-hidden="true">🔧</span><div><b>Сначала ремонт</b><span>стараюсь восстановить как задумано инженерами, замена — только если иначе нельзя</span></div></div>
     <div class="eqc"><span class="eqi" aria-hidden="true">💬</span><div><b>Цена заранее</b><span>предварительную стоимость называю до начала работ — платите за результат</span></div></div>
   </div>
@@ -761,6 +762,13 @@ details[open]::details-content{block-size:auto}
 <h3 class="eqh"><span aria-hidden="true">🔩</span> Пайка и ремонт</h3><div class="eqph"><div class="eqp"><picture><source type="image/webp" srcset="/assets/img/ob/payalnik.webp"><img width="720" height="720" src="/assets/img/ob/payalnik.jpg" alt="Портативный паяльник с дисплеем" loading="lazy" decoding="async"></picture><div class="t"><b>Портативный паяльник с дисплеем</b><span>пайка проводки и разъёмов — в том числе на выезде</span></div></div><div class="eqp"><picture><source type="image/webp" srcset="/assets/img/ob/fen-fnirsi.webp"><img width="720" height="720" src="/assets/img/ob/fen-fnirsi.jpg" alt="Паяльный фен FNIRSI" loading="lazy" decoding="async"></picture><div class="t"><b>Паяльный фен FNIRSI</b><span>Снимаю и ставлю мелкие детали на плате блока: микросхемы, разъёмы, SMD. Греет точно, соседние детали не перегреваются.</span></div></div><div class="eqp"><picture><source type="image/webp" srcset="/assets/img/ob/stend-zapusk-ebu.webp"><img width="720" height="720" src="/assets/img/ob/stend-zapusk-ebu.jpg" alt="Стенд проверки ЭБУ на столе" loading="lazy" decoding="async"></picture><div class="t"><b>Стенд проверки ЭБУ на столе</b><span>проверяю автомобильные компьютеры без машины: питание и зажигание (PWR / IGN)</span></div></div><div class="eqp"><picture><source type="image/webp" srcset="/assets/img/ob/wanptek.webp"><img width="720" height="720" src="/assets/img/ob/wanptek.jpg" alt="Лабораторный блок питания WANPTEK" loading="lazy" decoding="async"></picture><div class="t"><b>Лабораторный блок питания WANPTEK</b><span>Ровные 12–14 В с ограничением по току. Запитываю блок на столе и держу напряжение при прошивке и кодировании, чтобы блок не умер от просадки. По току сразу видно, не коротит ли плата.</span></div></div></div>
   </div></details>
   <p class="muted"><span aria-hidden="true">🔧</span> Плюс оборудование для ремонта и восстановления плат ЭБУ.</p>
+  <h3>Приборы в деле</h3>
+  <ul>
+    <li><b>Сканер.</b> <a href="/novosti-i-rekomendatsii/hy7e2l4n41-hyundai-elantra-posle-dtp-ne-rabotal-rul-i-tpms-oborvan-provod-datchika">Hyundai Elantra после ДТП</a>: ошибки в четырёх блоках, а оборван один провод датчика колеса.</li>
+    <li><b>Мультиметр.</b> <a href="/novosti-i-rekomendatsii/lg3s9k6t71-lexus-gs300-razryazhaetsya-akkumulyator-utechka-toka-190-ma">Lexus GS300</a>: аккумулятор садился, потому что 190 мА тянула магнитола.</li>
+    <li><b>Тестер аккумулятора.</b> <a href="/novosti-i-rekomendatsii/kk5v8d3r61-kia-k5-ne-zavoditsya-akkumulyator-4-5-volta">Kia K5</a>: на клеммах 4,5 В, поэтому машина перестала отвечать даже на брелок.</li>
+    <li><b>Сканер на грузовом моторе.</b> <a href="/novosti-i-rekomendatsii/emmpi3h4t1-cummins-troit-i-ne-zavoditsya-nashyol-bo">Cummins</a>: больше двадцати ошибок, а причина — болтающийся разъём блока управления.</li>
+  </ul>
   <p><a class="mini" href="/servis">Все услуги и цены →</a> &nbsp; <a class="mini" href="/nashi-raboty">Примеры моих работ →</a> &nbsp; <a class="mini" href="/kursy-avtoelektrika-almaty">Курсы автоэлектрика →</a></p>
 </div></section>
 <section class="sec" id="kontakty">

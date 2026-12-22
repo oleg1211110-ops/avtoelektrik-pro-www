@@ -527,6 +527,7 @@ html.splash-seen #aep-splash{display:none}
 .aep-dl{left:40.6%;top:66%;width:18.8%;height:1.1cqw;border-radius:1cqw;background:#18202a;overflow:hidden}
 .aep-dl b{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,#FFA500,#ffc25a)}
 .aep-cap{font:600 11px ui-monospace,monospace;color:#8b949c;letter-spacing:2px;margin-top:-4px}
+#aep-splash [data-t]::before{content:attr(data-t)}
 .aep-lines{width:100%;max-width:300px;display:flex;flex-direction:column;gap:7px;font:600 13.5px ui-monospace,monospace}
 .aep-line{display:flex;align-items:center;gap:10px;color:#b9c6d2;opacity:0;transform:translateX(-8px)}
 .aep-line.show{opacity:1;transform:none;transition:opacity .4s ease,transform .4s ease}
@@ -627,15 +628,15 @@ a.tel-in{cursor:pointer}h1 a.tel-in,h2 a.tel-in,h3 a.tel-in,h4 a.tel-in{color:in
 <div id="aep-splash" role="status" aria-label="Запуск диагностики">
   <div class="aep-brand"><span class="l">⚡</span>Автоэлектрик Олег</div>
   <div class="aep-sch" id="aepSch"><i class="aep-im"></i><i class="aep-im"></i><i class="aep-lm" style="left:15.83%;top:74.67%;background-position:12.04% 81.62%"></i><i class="aep-lm" style="left:26.39%;top:74.67%;background-position:23.77% 81.62%"></i><i class="aep-lm" style="left:50.00%;top:90.33%;background-position:50.00% 101.71%"></i><i class="aep-lm" style="left:73.61%;top:74.67%;background-position:76.23% 81.62%"></i><i class="aep-lm" style="left:84.17%;top:74.33%;background-position:87.96% 81.20%"></i><i class="aep-tr" style="left:21.11%;top:52%"></i><i class="aep-nd" style="left:21.11%;top:52%"></i><i class="aep-hb" style="left:21.11%;top:52%"></i><i class="aep-tr" style="left:78.89%;top:52%"></i><i class="aep-nd" style="left:78.89%;top:52%"></i><i class="aep-hb" style="left:78.89%;top:52%"></i><div class="aep-val" id="aepVal">0</div><i class="aep-dl"><b id="aepBar"></b></i></div>
-  <div class="aep-cap">ДИАГНОСТИКА · ДЕМО</div>
+  <div class="aep-cap" data-t="ДИАГНОСТИКА · ДЕМО"></div>
   <div class="aep-lines" id="aepLines">
-    <div class="aep-line"><span class="mk">›</span><span>Подключение к ЭБУ…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Опрос датчиков…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Проверка цепей питания…</span></div>
-    <div class="aep-line"><span class="mk">›</span><span>Чтение кодов ошибок — не найдено</span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Подключение к ЭБУ…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Опрос датчиков…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Проверка цепей питания…"></span></div>
+    <div class="aep-line"><span class="mk" data-t="›"></span><span data-t="Чтение кодов ошибок — не найдено"></span></div>
   </div>
   <div class="aep-kn" id="aepKn" aria-hidden="true"></div>
-  <div class="aep-status" id="aepStatus">✓ СИСТЕМА В НОРМЕ</div>
+  <div class="aep-status" id="aepStatus" data-t="✓ СИСТЕМА В НОРМЕ"></div>
   <button class="aep-skip" id="aepSkip" type="button">пропустить ›</button>
 </div>
 <script>
@@ -766,6 +767,12 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <p>Буква в начале кода подсказывает, где искать: <b>P</b> — двигатель и коробка, <b>U</b> — связь между блоками, <b>C</b> — шасси (ABS, ESP), <b>B</b> — кузовная электроника. Но и она только направление, не диагноз.</p>
 
 <!--SVCCODES-->
+
+<h2 class="wp-block-heading">🗂️ Случаи с диагностики: что показал прибор и что оказалось на деле</h2>
+
+<ul class="wp-block-list"><li><b>Ошибки в четырёх блоках, а причина одна.</b> <a href="/novosti-i-rekomendatsii/hy7e2l4n41-hyundai-elantra-posle-dtp-ne-rabotal-rul-i-tpms-oborvan-provod-datchika">Hyundai Elantra после ДТП</a>: не работали усилитель руля и контроль давления в шинах. Оборван был один провод датчика колеса.</li><li><b>Винили новый аккумулятор.</b> <a href="/novosti-i-rekomendatsii/bx5g8w2n41-bmw-x5-posle-zameny-akkumulyatora-oborvan-remen-generatora">BMW X5 перестала ехать после замены аккумулятора</a>. На деле оборвался ремень генератора, и машина ехала только на аккумуляторе.</li><li><b>Код назвал цилиндр, но не деталь.</b> <a href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat">Kia Rio троит, P0300 и P0304</a>. Сигнал от блока на катушку приходил, а сама катушка не работала.</li><li><b>Заводится и глохнет.</b> <a href="/novosti-i-rekomendatsii/au4d6v2k61-audi-2-6-v6-zavoditsya-i-glohnet-migaet-immobilaizer-klyuch-v-obhodchike">Audi 2.6, P1570 и 01176</a>: дело было не в бензине и свечах, а в слабом сигнале ключа.</li><li><b>Ошибок нет, а машина не заводится.</b> <a href="/novosti-i-rekomendatsii/pc7x2k9m41-porsche-cayenne-2016-ne-zavoditsya-posle-moyki-blokirovka-rulya">Porsche Cayenne после мойки</a>: все 14 блоков в порядке, а не срабатывала защёлка блокировки руля.</li></ul>
+
+<div class="phrow"><figure><picture><source type="image/webp" srcset="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch.webp"><img width="1600" height="900" loading="lazy" decoding="async" src="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch.jpg" alt="Hyundai Elantra после ДТП: предупреждения на панели и сканер Launch" loading="lazy"></picture><figcaption>Hyundai Elantra после ДТП — предупреждения на панели и сканер.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/bmw-x5-f15-salon-skaner-launch-diagnostika.webp"><img width="1400" height="1867" loading="lazy" decoding="async" src="/assets/img/bmw-x5-f15-salon-skaner-launch-diagnostika.jpg" alt="Салон BMW X5 и сканер Launch во время диагностики" loading="lazy"></picture><figcaption>BMW X5 — диагностика на выезде.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/audi-oshibka-01176-klyuch-nizkii-signal.webp"><img width="1000" height="1064" loading="lazy" decoding="async" src="/assets/img/audi-oshibka-01176-klyuch-nizkii-signal.jpg" alt="Экран сканера: в блоке иммобилайзера Audi ошибка 01176, слабый сигнал ключа" loading="lazy"></picture><figcaption>Audi 2.6 — ключ, слишком низкий сигнал.</figcaption></figure></div>
 
 <h2 class="wp-block-heading">🧭 Компьютерная диагностика по системам: что смотрю</h2>
 
