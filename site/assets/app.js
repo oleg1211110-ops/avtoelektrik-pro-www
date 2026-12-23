@@ -558,7 +558,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='92ddd27a', AK=null, AKP=null, AKC={};
+  var AKV='ee86713a', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
