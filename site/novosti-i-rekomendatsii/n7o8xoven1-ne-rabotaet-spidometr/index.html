@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=1d7d70a5">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ae6493cb">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Не работает спидометр: датчик скорости, ABS или щиток</title>
 <meta name="description" content="Не работает спидометр или стрелка скачет? Откуда машина берёт скорость, что проверить самому — лампы, предохранитель, провод датчика ABS — и когда нужен сканер.">
@@ -734,7 +734,7 @@ details[open]::details-content{block-size:auto}
 
 <p><strong>На большинстве современных легковых — от датчиков ABS на колёсах.</strong> Каждый датчик считает обороты своего колеса. Блок ABS вычисляет скорость и передаёт её щитку, блоку двигателя и коробке — по отдельному проводу импульсами или по общей шине CAN. В руководствах по ремонту Toyota это описано так: блок ABS превращает сигналы датчиков колёс в импульсы — 4 импульса на один оборот колеса — и отправляет их на щиток. На части моделей сам спидометр работает по данным из шины CAN.</p>
 
-<p><strong>На старых машинах и части современных — от датчика скорости на коробке.</strong> Он считает обороты выходного вала коробки. На автомате тот же сигнал нужен и самой коробке, поэтому при его потере она тоже начинает «чудить».</p>
+<p><strong>На старых машинах и части современных — от датчика скорости на коробке.</strong> Он считает обороты выходного вала коробки. На автомате тот же сигнал нужен и самой коробке, поэтому при его потере она тоже начинает сбоить.</p>
 
 <p><strong>На грузовиках по-разному.</strong> На многих европейских тахограф сам передаёт скорость в общую шину CAN: в стандарте шины грузовиков есть отдельное сообщение тахографа со скоростью. Тахографами Олег не занимается — с ними к профильной мастерской.</p>
 
@@ -953,7 +953,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=1d7d70a5" defer></script>
+<script src="/assets/app.js?v=ae6493cb" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

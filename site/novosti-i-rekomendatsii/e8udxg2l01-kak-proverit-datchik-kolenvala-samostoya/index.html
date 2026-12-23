@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=1d7d70a5">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ae6493cb">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Датчик коленвала: где находится и как проверить</title>
 <meta name="description" content="Как проверить датчик коленвала самому: осмотр разъёма и проводки, мультиметр для 2-контактного датчика, питание у 3-контактного и ошибка P0335 по сканеру.">
@@ -797,6 +797,8 @@ if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.le
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
 function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Прозвонка</p><h2 class="wp-block-heading">Способы проверки датчика коленвала</h2>
 
+<div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:28%}</style><table><caption>Датчик коленвала: сначала посчитайте контакты</caption><thead><tr><th>Какой</th><th>Чем проверять</th><th>Что помнить</th></tr></thead><tbody><tr><td>Два контакта, катушка</td><td>Сопро&shy;тивление и переменное напряжение при прокрутке</td><td>Питание ему не нужно</td></tr><tr><td>Три контакта, чаще Холл</td><td>Питание, масса, импульсы сигнала</td><td>Бывает индуктивный с экраном: сверьте тип по каталогу</td></tr><tr><td>Любой</td><td>Обороты на сканере при прокрутке</td><td>Ноль — сигнала нет, ищите провод и датчик</td></tr></tbody></table></div>
+
 <h3 class="wp-block-heading">1. Визуальный осмотр</h3>
 
 <p>Начните с простого:</p>
@@ -913,7 +915,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Не верьте ни советам «без этого датчика машина точно не заведётся», ни «заведётся всегда» — всё зависит от машины. Что известно по заводским мануалам и практике:</p>
 
-<p>🛑 <strong>многие глохнут и не заводятся</strong> — например, ВАЗ на блоках «Январь» и Bosch M7.9.7, VW Polo, Audi A3 1.9 TDI, Hyundai Elantra и Tucson последних поколений, Ford Focus;<br>🔁 <strong>часть машин заводится по датчику распредвала</strong> и едет в аварийном режиме — например, Škoda Octavia 1.4 и BMW с мотором V8 N62. Пуск дольше, тяга меньше;<br>🚚 <strong>грузовики</strong>, по моей практике, почти все заводятся на одном датчике — коленвала или распредвала: крутят чуть дольше, работают, мощность немного падает;<br>🚙 <strong>Range Rover Evoque 2.0</strong>, который я чинил, с оборванным проводом датчика заводился только с нажатой педалью газа. Это случай одной машины: по заводскому мануалу Evoque без датчика вообще не должен заводиться.</p>
+<p>🛑 <strong>многие глохнут и не заводятся</strong> — например, ВАЗ на блоках «Январь» и <a href="/remont-ebu-bosch">Bosch M7.9.7</a>, VW Polo, Audi A3 1.9 TDI, Hyundai Elantra и Tucson последних поколений, Ford Focus;<br>🔁 <strong>часть машин заводится по датчику распредвала</strong> и едет в аварийном режиме — например, Škoda Octavia 1.4 и BMW с мотором V8 N62. Пуск дольше, тяга меньше;<br>🚚 <strong>грузовики</strong>, по моей практике, почти все заводятся на одном датчике — коленвала или распредвала: крутят чуть дольше, работают, мощность немного падает;<br>🚙 <strong>Range Rover Evoque 2.0</strong>, который я чинил, с оборванным проводом датчика заводился только с нажатой педалью газа. Это случай одной машины: по заводскому мануалу Evoque без датчика вообще не должен заводиться.</p>
 
 <p>⚠️ Поэтому «давить газ в пол» при пуске как общий совет не даю: на многих машинах педаль в пол при прокрутке — это режим продувки, и блок вообще отключает топливо.</p>
 
@@ -967,6 +969,10 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 </ul>
 
 <p>Поэтому не спешите менять датчик — сначала проверьте всё по шагам.</p>
+
+<h2 class="wp-block-heading"><span aria-hidden="true">🔢</span> Соседние коды датчика коленвала</h2>
+
+<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0337/" target="_blank" rel="noopener">P0337</a> — слабый сигнал;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0315/" target="_blank" rel="noopener">P0315</a> — не выучены зубья венца.</p>
 
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
@@ -1116,7 +1122,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=1d7d70a5" defer></script>
+<script src="/assets/app.js?v=ae6493cb" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
