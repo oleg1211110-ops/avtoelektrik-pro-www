@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=10efc343">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Haval 2023 — ошибки полного привода после бездорожья, ремонт разъёма муфты Haldex</title>
 <meta name="description" content="Выполнена полная компьютерная диагностика Haval 2023 после появления многочисленных ошибок после езды по бездорожью.">
@@ -314,6 +314,7 @@ main p a:not([class]),main li a:not([class]),main .muted a:not([class]),main det
 .prose table{width:100%;border-collapse:collapse;margin:14px 0}
 .prose th,.prose td{border:1px solid var(--ln);padding:8px 10px;text-align:left}
 .cover{width:100%;max-height:420px;object-fit:cover;border-radius:16px;border:1px solid var(--ln);margin:0 0 10px}
+.two-col .cover{height:auto;max-height:640px;object-fit:contain;background:var(--panel2)}   /* 25.12: обложка статьи целиком */
 picture{display:contents}
 .abyline{font-size:13px;color:var(--mut);margin:6px 0 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .abyline a{color:var(--acc);text-decoration:none}
@@ -455,7 +456,8 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
-@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
+@media(min-width:821px){body:has(.two-col .lipko){overflow-x:clip}   /* 25.12: иначе position:sticky не работает — ни заявка справа, ни шапка; главные без этого блока не меняются */
+.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -1067,7 +1069,7 @@ details[open]::details-content{block-size:auto}
   </div>
 </div>
 
-<script src="/assets/app.js?v=00cce8d4" defer></script>
+<script src="/assets/app.js?v=10efc343" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

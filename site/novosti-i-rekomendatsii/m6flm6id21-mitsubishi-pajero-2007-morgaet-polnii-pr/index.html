@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=10efc343">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Mitsubishi Pajero 2007 моргает полный привод — диагностика клапанов 4WD</title>
 <meta name="description" content="Выездная диагностика Mitsubishi Pajero 2007 с пробегом 150 186 км. Обнаружена ошибка 35 F/W ENGAGE. Проверены разъёмы клапанов и вакуумная система полного…">
@@ -314,6 +314,7 @@ main p a:not([class]),main li a:not([class]),main .muted a:not([class]),main det
 .prose table{width:100%;border-collapse:collapse;margin:14px 0}
 .prose th,.prose td{border:1px solid var(--ln);padding:8px 10px;text-align:left}
 .cover{width:100%;max-height:420px;object-fit:cover;border-radius:16px;border:1px solid var(--ln);margin:0 0 10px}
+.two-col .cover{height:auto;max-height:640px;object-fit:contain;background:var(--panel2)}   /* 25.12: обложка статьи целиком */
 picture{display:contents}
 .abyline{font-size:13px;color:var(--mut);margin:6px 0 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .abyline a{color:var(--acc);text-decoration:none}
@@ -455,7 +456,8 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
-@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
+@media(min-width:821px){body:has(.two-col .lipko){overflow-x:clip}   /* 25.12: иначе position:sticky не работает — ни заявка справа, ни шапка; главные без этого блока не меняются */
+.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -852,7 +854,7 @@ details[open]::details-content{block-size:auto}
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/n5urttnms1-mitsubishi-pajero-2016-obsluzhivanie-top" data-cat="promyvka-forsunok"><picture><source type="image/webp" srcset="/assets/img/cbd91ca728c5249fe3e4-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/cbd91ca728c5249fe3e4.jpg" alt="Mitsubishi Pajero 2016 — обслуживание топливной системы" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Mitsubishi Pajero 2016 — обслуживание топливной системы</div><div class="d">📅 2026-09-24</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/ppnoh1s4r3-mitsubishi-outlander-2007-check-engine-o" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/4443dad5c731d391a68a-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/4443dad5c731d391a68a.jpeg" alt="Mitsubishi Outlander 2007 — Check Engine, ошибки P0421 и P0431" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Mitsubishi Outlander 2007 — Check Engine, ошибки P0421 и P0431</div><div class="d">📅 2026-10-21</div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/0xj0yhzyu1-kak-proverit-parktronik-prostaya-diagnos" data-cat="101-oshibka"><img width="297" height="170" src="/assets/img/326126a2d893dd8055d8.jpg" alt="Как проверить парктроник — простая диагностика своими руками" loading="lazy" decoding="async"><div class="b"><div class="t">Как проверить парктроник — простая диагностика своими руками</div><div class="d">📅 2026-03-19</div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/91nh1oian1-mitsubishi-delica-1996-troit-i-glohnet" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/4d3a5af9d92a3130aadd-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/4d3a5af9d92a3130aadd.jpg" alt="Mitsubishi Delica 1996 троит и глохнет" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Mitsubishi Delica 1996 троит и глохнет</div><div class="d">📅 2026-10-10</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/hy7e2l4n41-hyundai-elantra-posle-dtp-ne-rabotal-rul-i-tpms-oborvan-provod-datchika" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch.jpg" alt="Hyundai Elantra после ДТП: отказали электроусилитель руля и TPMS — обрыв провода" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Hyundai Elantra после ДТП: отказали электроусилитель руля и TPMS — обрыв провода</div><div class="d">📅 2026-12-21</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/au4d6v2k61-audi-2-6-v6-zavoditsya-i-glohnet-migaet-immobilaizer-klyuch-v-obhodchike" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/audi-oshibka-01176-klyuch-nizkii-signal-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/audi-oshibka-01176-klyuch-nizkii-signal.jpg" alt="Audi 2.6 V6 — заводится и глохнет, мигает иммобилайзер: родной ключ был в обходчике сигнализации" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Audi 2.6 V6 — заводится и глохнет, мигает иммобилайзер: родной ключ был в обходчике сигнализации</div><div class="d">📅 2026-12-20</div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/ev7k3m9q51-range-rover-evoque-shaiba-akpp-ne-provorachivaetsya-remont-bloka-selektora" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/evoque-konsol-selektor-akpp-shaiba-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/evoque-konsol-selektor-akpp-shaiba.jpg" alt="Range Rover Evoque — шайба АКПП выезжает, а дальше не проворачивается: ремонт блока селектора" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Range Rover Evoque — шайба АКПП выезжает, а дальше не проворачивается: ремонт блока селектора</div><div class="d">📅 2026-12-19</div></div></a>
@@ -959,7 +961,7 @@ details[open]::details-content{block-size:auto}
   </div>
 </div>
 
-<script src="/assets/app.js?v=00cce8d4" defer></script>
+<script src="/assets/app.js?v=10efc343" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
