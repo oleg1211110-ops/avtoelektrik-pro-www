@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик КамАЗ — 5490, 65115</title>
 <meta name="description" content="Автоэлектрик КамАЗ (24 В): диагностика, две АКБ и запуск, генератор и стартёр, подогрев, ABS/EBS, SCR и мочевина. Сервис и выезд. Олег.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -714,7 +719,7 @@ if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.le
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
 function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
     <div class="abyline"><span aria-hidden="true">🔧</span> Автор: <a href="/ob-avtore">Олег Дмитриев</a> · автоэлектрик, стаж 26 лет</div>
-    <p class="lead">Автоэлектрик КамАЗ (24 В): диагностика, две АКБ и запуск, генератор и стартёр, подогрев, ABS/EBS, SCR и мочевина. Сервис и выезд. Олег.</p>
+    <p class="lead">Автоэлектрик КамАЗ (24 В): диагностика, две АКБ и запуск, генератор и стартёр, подогрев, ABS/EBS, SCR и мочевина. Сервис и выезд.</p>
     <div class="cta">
       <a class="btn primary" href="tel:+77011211110">📞 +7 701 121 11 10</a>
       <a class="btn wa" href="https://wa.me/77011211110" target="_blank" rel="noopener">WhatsApp</a>
@@ -739,19 +744,19 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Грузовик обычным легковым сканером нормально не посмотреть — нужен грузовой протокол. Считываю двигатель, тормоза (ABS/EBS), SCR и другие блоки, смотрю живые данные и ищу первопричину, а не просто стираю ошибку.</p>
 
-<p>Что проверить самому:<br>🔎 обе батареи и их заряд — на 24 В слабая одна роняет весь запуск;<br>🔎 массы на раму и двигатель — у грузовика это частая причина;<br>🔎 что писала панель и какая лампа горит (двигатель, ABS, мочевина);<br>🔎 после чего началось — мороз, мойка, ремонт, доустановка.<br>Если не помогло — звоните Олегу, приеду с грузовым оборудованием.</p>
+<p>Что проверить самому:<br>🔎 обе батареи и их заряд — на 24 В слабая одна роняет весь запуск;<br>🔎 массы на раму и двигатель — у грузовика это частая причина;<br>🔎 что писала панель и какая лампа горит (двигатель, ABS, мочевина);<br>🔎 после чего началось — мороз, мойка, ремонт, доустановка.<br>Если не помогло — звоните, приеду с грузовым оборудованием.</p>
 
 <h2 class="wp-block-heading">🚨 КамАЗ не заводится</h2>
 
 <p>На КамАЗ запуск завязан на две батареи 24 В, массу, стартёр и цепь разрешения запуска. Если не крутит или крутит вяло — чаще дело в батареях, массе или силовых проводах, реже в самом стартёре или цепи управления.</p>
 
-<p>Что проверить самому:<br>🔎 напряжение на каждой батарее и на обеих вместе (должно быть около 24 В);<br>🔎 клеммы и массу — без окисления, затянуты;<br>🔎 есть ли щелчок, крутит ли стартёр;<br>🔎 не сработала ли защита или выключатель массы.<br>Если батареи и массы в порядке, а старта нет — ищу по цепи запуска. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 напряжение на каждой батарее (12,6–12,9 В) и на обеих вместе (25,2–25,8 В);<br>🔎 клеммы и массу — без окисления, затянуты;<br>🔎 есть ли щелчок, крутит ли стартёр;<br>🔎 не отключён ли выключатель массы, не сгорел ли предохранитель.<br>Если батареи и массы в порядке, а старта нет — ищу по цепи запуска. Звоните мне.</p>
 
 <h2 class="wp-block-heading">🔋 Аккумуляторы и зарядка КамАЗ (24 В)</h2>
 
 <p>На КамАЗ две батареи, соединённые на 24 В. Если одна слабая или они разные по состоянию — страдает весь запуск и зарядка. Проверяю обе батареи, зарядку от генератора, выключатель массы и силовые соединения.</p>
 
-<p>Что проверить самому:<br>🔎 состояние и возраст обеих батарей — лучше менять парой;<br>🔎 напряжение зарядки на заведённом (27,2–28,8 В на 24-вольтовой системе);<br>🔎 клеммы, перемычку между батареями, массу;<br>🔎 не разряжается ли за ночь — возможна утечка.<br>Если быстро садится — проверю утечку тока и генератор. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 состояние и возраст обеих батарей — лучше менять парой;<br>🔎 напряжение зарядки на заведённом (27,2–28,8 В на 24-вольтовой системе);<br>🔎 клеммы, перемычку между батареями, массу;<br>🔎 не разряжается ли за ночь — возможна утечка.<br>Если быстро садится — проверю утечку тока и генератор. Звоните мне.</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Грузовой автоэлектрик: бортсеть 24В, две АКБ по 12В последовательно"><img src="/assets/video/usluga-vn_g24.webp?v=018678" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_g24.mp4?v=6b33ae"></video></div><p class="kn-t">Бортсеть грузовика 24 В: две АКБ, 12 В + 12 В</p>
@@ -760,13 +765,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Горит лампа зарядки или напряжение низкое — проверяю генератор 24 В: напряжение, регулятор, щётки, подшипники, ремень, силовые провода и массу. Часто помогает ремонт, а не замена.</p>
 
-<p>Что проверить самому:<br>🔎 состояние и натяжение ремня;<br>🔎 посторонний звук из генератора;<br>🔎 напряжение зарядки на заведённом;<br>🔎 затяжку и состояние силового провода и массы.<br>Если не помогло — звоните Олегу, приеду и посмотрю на месте.</p>
+<p>Что проверить самому:<br>🔎 состояние и натяжение ремня;<br>🔎 посторонний звук из генератора;<br>🔎 напряжение зарядки на заведённом;<br>🔎 затяжку и состояние силового провода и массы.<br>Если не помогло — звоните, приеду и посмотрю на месте.</p>
 
 <h2 class="wp-block-heading">🔧 Стартер КамАЗ</h2>
 
 <p>Стартёр 24 В щёлкает, крутит вяло или молчит — проверяю сам стартёр, втягивающее, силовые провода, массу и цепь управления. На грузовике длинные силовые провода и масса особенно важны.</p>
 
-<p>Что проверить самому:<br>🔎 заряд обеих батарей — вялый старт часто из-за них;<br>🔎 есть ли щелчок втягивающего;<br>🔎 силовые клеммы и массу на двигатель и раму.<br>Если питание в норме, а старта нет — ищу по стартёру и цепи. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 заряд обеих батарей — вялый старт часто из-за них;<br>🔎 есть ли щелчок втягивающего;<br>🔎 силовые клеммы и массу на двигатель и раму.<br>Если питание в норме, а старта нет — ищу по стартёру и цепи. Звоните мне.</p>
 
 <div class="kn kn-v" role="img" aria-label="Грузовой автоэлектрик: стартер крутит двигатель, генератор заряжает 24В"><img src="/assets/video/usluga-vn_gpusk.webp?v=e8db09" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gpusk.mp4?v=caf558"></video></div><p class="kn-t">Стартер крутит мотор, генератор заряжает 24 В — 2 АКБ</p>
 
@@ -774,13 +779,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Зимой у грузовика добавляются свои сложности: густое топливо, слабеющие на холоде батареи, предпусковой подогреватель. Проверяю электрику подогревателя, свечи и реле накала, цепи запуска в мороз.</p>
 
-<p>Что проверить самому:<br>🔎 заряжены ли батареи — на холоде они слабеют;<br>🔎 работает ли подогреватель, нет ли ошибок по нему;<br>🔎 зимнее ли топливо — на летнем дизель густеет;<br>🔎 не крутите стартёр подолгу — сажаете батареи.<br>Если подогрев или запуск в мороз барахлит — звоните Олегу, разберёмся.</p>
+<p>Что проверить самому:<br>🔎 заряжены ли батареи — на холоде они слабеют;<br>🔎 работает ли подогреватель, нет ли ошибок по нему;<br>🔎 зимнее ли топливо — на летнем дизель густеет;<br>🔎 не крутите стартёр подолгу — сажаете батареи.<br>Если подогрев или запуск в мороз барахлит — звоните, разберёмся.</p>
 
 <h2 class="wp-block-heading">🔌 Проводка, массы и мультиплекс КамАЗ</h2>
 
 <p>Много «мистики» на грузовике — это проводка и массы: окисление, перетёртые провода, плохая масса, следы влаги. На новых КамАЗ с мультиплексной проводкой добавляется обмен по шине между блоками. Нахожу обрывы, замыкания и слабые массы.</p>
 
-<p>Что проверить самому:<br>🔎 не пропадает ли что-то на кочках, в сырую погоду, после мойки;<br>🔎 состояние масс на раму и двигатель;<br>🔎 что доустанавливали — частый источник проблем;<br>🔎 какие блоки «пропадают» по сканеру.<br>Если плавает и не ловится — звоните Олегу, найду под нагрузкой.</p>
+<p>Что проверить самому:<br>🔎 не пропадает ли что-то на кочках, в сырую погоду, после мойки;<br>🔎 состояние масс на раму и двигатель;<br>🔎 что доустанавливали — частый источник проблем;<br>🔎 какие блоки «пропадают» по сканеру.<br>Если плавает и не ловится — звоните, найду под нагрузкой.</p>
 
 <div class="kn kn-v" role="img" aria-label="Грузовой автоэлектрик: мультиметр ищет обрыв и плохую массу на раме грузовика"><img src="/assets/video/usluga-vn_gmassa.webp?v=87b7e3" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gmassa.mp4?v=8271de"></video></div><p class="kn-t">Проводка и масса рамы: обрыв, нет контакта — плохая масса найдена. 0,2 Ом — масса в норме</p>
 
@@ -788,19 +793,19 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Горит ABS или EBS (электронные тормоза) — читаю коды, проверяю датчики колёс, модуляторы, проводку и питание блоков. Тормоза на грузовике — безопасность, тут важна честная диагностика, а не стирание ошибки.</p>
 
-<p>Что проверить самому:<br>🔎 после чего загорелось — ремонт, замена колеса, прицеп;<br>🔎 горит постоянно или временами, на тягаче или с прицепом;<br>🔎 целы ли разъёмы датчиков колёс и проводка к ним.<br>Ошибки тормозов без причины не стираю — сначала диагностика. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 после чего загорелось — ремонт, замена колеса, прицеп;<br>🔎 горит постоянно или временами, на тягаче или с прицепом;<br>🔎 целы ли разъёмы датчиков колёс и проводка к ним.<br>Ошибки тормозов без причины не стираю — сначала диагностика. Звоните мне.</p>
 
 <h2 class="wp-block-heading">💨 SCR и мочевина (AdBlue) — диагностика КамАЗ</h2>
 
 <p>По системе нейтрализации SCR читаю ошибки сканером: NOx-датчики до и после, модуль дозирования, качество мочевины, насос и подогрев бачка. Сначала стараюсь восстановить систему как задумано — проверить дозатор, датчики, качество реагента, а не калечить технику.</p>
 
-<p>Что проверить самому:<br>🔎 уровень и качество мочевины в бачке;<br>🔎 какая именно ошибка горит (датчик, дозирование, уровень);<br>🔎 не было ли заправки «левой» мочевиной или водой;<br>🔎 не замёрз ли бачок зимой.<br>По результату диагностики честно скажу, что с SCR. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 уровень и качество мочевины в бачке;<br>🔎 какая именно ошибка горит (датчик, дозирование, уровень);<br>🔎 не было ли заправки «левой» мочевиной или водой;<br>🔎 не замёрз ли бачок зимой.<br>По результату диагностики честно скажу, что с SCR. Звоните мне.</p>
 
 <h2 class="wp-block-heading">🛠️ Двигатели КамАЗ — КамАЗ-740 и Cummins</h2>
 
-<p>На КамАЗ стоят разные двигатели: собственный КамАЗ-740 и его развитие, а на части моделей (5490, 65115 и др.) — Cummins ISB и ISL. Диагностика идёт по марке двигателя: по Cummins читаю ошибки своим оборудованием (SPN/FMI), проверяю датчики, питание и проводку.</p>
+<p>На КамАЗ стоят разные двигатели: собственный КамАЗ-740 и его развитие, а на части моделей (например, 65115) — Cummins ISB и ISL. На 5490 бывает Mercedes-Benz OM 457LA. Диагностика идёт по марке двигателя: по Cummins читаю ошибки своим оборудованием (SPN/FMI), проверяю датчики, питание и проводку.</p>
 
-<p>Что проверить самому:<br>🔎 какой двигатель на машине — от этого зависит подход;<br>🔎 какая лампа и какое поведение (тяга, дым, обороты);<br>🔎 после чего началось.<br>Диагностирую двигатель по его протоколу. Звоните Олегу, приеду с оборудованием.</p>
+<p>Что проверить самому:<br>🔎 какой двигатель на машине — от этого зависит подход;<br>🔎 какая лампа и какое поведение (тяга, дым, обороты);<br>🔎 после чего началось.<br>Диагностирую двигатель по его протоколу. Звоните, приеду с оборудованием.</p>
 
 <h2><span aria-hidden="true">📸</span> Из практики: диагностика КАМАЗа</h2>
 <p>Подключаюсь к грузовику сканером прямо на месте — смотрю ошибки, живые данные и проводку.</p>
@@ -814,11 +819,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🧭</span> Автоэлектрик КамАЗ: что проверяют до разборки</h2>
 
-<p>Электрика КамАЗ отличается от легковой не только напряжением 24 В: у грузовика длинные жгуты, много масс по раме и кабине, и для мастера по электрике КамАЗ это главный источник «плавающих» неисправностей.</p>
+<p>Электрика КамАЗ отличается от легковой не только напряжением 24 В: у грузовика длинные жгуты, много масс по раме и кабине, и это главный источник «плавающих» неисправностей.</p>
 
 <p>Порядок проверки электрики КамАЗа:<br>🔹 питание 24 В: оба аккумулятора, клеммы, перемычки между ними, состояние масс на раме и кабине;<br>🔹 предохранители и реле в блоках кабины и у двигателя: окисление и перегрев контактов;<br>🔹 разъёмы и жгуты в местах изгиба, у двигателя и около рамы: перетирание изоляции и влага;<br>🔹 ошибки блоков двигателя и коробки: чтение по грузовому протоколу, живые параметры.<br>Только после этого переходят к блокам и датчикам. Это общее правило для грузовиков любой марки.</p>
 
-<p>Мастеру по электрике КамАЗ важно знать, что именно стоит на машине: по данным открытых источников, на КамАЗ-5490 ставили восьмицилиндровый дизель КамАЗ-740.75 мощностью 440 л. с. с роботизированной коробкой ZF AS-Tronic или шестицилиндровый дизель Mercedes-Benz OM 457LA с коробкой ZF; блоки управления у этих версий разные.</p>
+<p>Важно знать, какой мотор стоит на машине: по данным открытых источников, на КамАЗ-5490 ставили восьмицилиндровый дизель КамАЗ-740.75 мощностью 440 л. с. с роботизированной коробкой ZF AS-Tronic или шестицилиндровый дизель Mercedes-Benz OM 457LA с коробкой ZF; блоки управления у этих версий разные.</p>
 
 <div class="vtab" data-v17b="54"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Порядок проверки электрики КамАЗ</caption><thead><tr><th>Шаг</th><th>Что смотрят</th></tr></thead><tbody><tr><td>Питание 24 В</td><td>оба аккумулятора, клеммы, перемычки между ними, состояние масс на раме и кабине</td></tr><tr><td>Предохранители и реле</td><td>в блоках кабины и у двигателя: окисление и перегрев контактов</td></tr><tr><td>Разъёмы и жгуты</td><td>в местах изгиба, у двигателя и около рамы: перетирание изоляции и влага</td></tr><tr><td>Блоки двигателя и коробки</td><td>чтение ошибок по грузовому протоколу, живые параметры</td></tr></tbody></table></div>
 
@@ -828,9 +833,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что уточняют до приезда:<br>🔹 модель и год: 5490, 65115 и другие; тип двигателя (КамАЗ-740 или импортный) и коробки;<br>🔹 что случилось: не заводится, глохнет, ошибки по SCR и мочевине, не работает подогрев или <a href="/remont-avtopechek-almaty">печка</a>, ABS и EBS;<br>🔹 что делали с машиной: замена аккумуляторов, ремонт кабины, подключение допоборудования;<br>🔹 есть ли свободный доступ к жгутам и блокам в кабине и на раме.<br>Эти сведения ускоряют поиск. Для блоков двигателя на грузовых смотрите <a href="/remont-ebu-bosch">ремонт ЭБУ Bosch</a> (грузовые версии EDC7 и EDC17CV) и <a href="/remont-avtokompyutera">ремонт ЭБУ</a>, а общую диагностику — <a href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">компьютерная диагностика грузовых</a>.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">📚</span> Реальные случаи с КамАЗ</h2>
+<div class="vtab" data-v17b="55"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что уточняют до приезда по КамАЗ</caption><thead><tr><th>Вопрос</th><th>Что именно</th></tr></thead><tbody><tr><td>Модель и год</td><td>5490, 65115 и другие; тип двигателя (КамАЗ-740 или импортный) и коробки</td></tr><tr><td>Что случилось</td><td>не заводится, глохнет, не работает подогрев или печка, ABS и EBS</td></tr><tr><td>Что делали с машиной</td><td>замена аккумуляторов, ремонт кабины, подключение допоборудования</td></tr><tr><td>Доступ</td><td>есть ли свободный доступ к жгутам и блокам в кабине и на раме</td></tr></tbody></table></div>
 
-<p>Разборы из практики показывают, как идёт поиск причины на конкретных машинах.</p>
+<h2 class="wp-block-heading"><span aria-hidden="true">📚</span> Реальные случаи с КамАЗ</h2>
 
 <p>Случаи:<br>🔹 <a href="/novosti-i-rekomendatsii/ovnd3ykh31-kamaz-2023-ne-rabotaet-pechka-korotkoe-z">КамАЗ 2023 — не работает печка, короткое замыкание</a>;<br>🔹 <a href="/novosti-i-rekomendatsii/cl8sfalzi1-kamaz-2023-ne-vklyuchalas-termomufta">КамАЗ 2023 — не включалась термомуфта</a>;<br>🔹 <a href="/novosti-i-rekomendatsii/s2dppfb091-kamaz-mercedes-glohnet-na-1200-oborotah">КамАЗ с двигателем Mercedes — глохнет на 1200 оборотах</a>;<br>🔹 <a href="/novosti-i-rekomendatsii/a8dd1du9j1-diagnostika-kamaz-2020-posle-remonta">Диагностика КамАЗ 2020 после ремонта</a>.<br>Больше материалов по грузовой электрике — на странице <a href="/gruzovoy-avtoelektrik">грузовой автоэлектрик</a>.</p>
 
@@ -843,7 +848,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.faqx .fg{font-size:17px;font-weight:700;color:var(--acc,#ffa500);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln,#2a2f36);display:flex;align-items:center;gap:8px;letter-spacing:.2px}.faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}.faqx details.q summary{font-weight:600}</style>
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔧</span> Запуск, питание и диагностика</div>
-<details class="q" open><summary><span aria-hidden="true">🔎</span> Чем диагностируешь грузовик — обычным сканером можно?</summary><div class="a">Нет, нужен грузовой протокол (24 В). Считываю двигатель, ABS/EBS, SCR и другие блоки грузовым оборудованием. Легковой сканер тут толком не поможет.</div></details>
+<details class="q" open><summary><span aria-hidden="true">🔎</span> Чем диагностируете грузовик — обычным сканером можно?</summary><div class="a">Нет, нужен грузовой протокол (24 В). Считываю двигатель, ABS/EBS, SCR и другие блоки грузовым оборудованием. Легковой сканер тут толком не поможет.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔋</span> КамАЗ не заводится — с чего начать самому?</summary><div class="a">Проверьте обе батареи и их заряд, массы на раму и двигатель, клеммы и перемычку. На 24 В слабая одна батарея роняет весь запуск. Если питание в порядке — ищу по стартёру и цепи.</div></details>
 <details class="q"><summary><span aria-hidden="true">🛡️</span> Ошибки ABS и EBS на КамАЗ — что чаще?</summary><div class="a">Чаще датчики колёс, их разъёмы и проводка, реже модулятор или питание блока. Читаю коды и нахожу причину — тормоза без диагностики не трогаю.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔌</span> Почему у КамАЗ чаще всего «плавают» неисправности?</summary><div class="a">Из-за длинных жгутов, масс на раме и влаги в разъёмах: контакт то есть, то нет. Поэтому сначала проверяют питание 24 В, массы и разъёмы, а потом блоки.</div></details>
@@ -858,13 +863,12 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <details class="q"><summary><span aria-hidden="true">🧾</span> После ремонта КамАЗа в блоке осталось много ошибок. Все исправлять?</summary><div class="a">Нет. Пока мотор разобран, отключали разъёмы — блок записал каждый. Ошибки сохраняют, стирают, заводят машину и читают снова. Работают с теми, что вернулись на заведённой. Остальные остаются в распечатке как история.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "🔎 Чем диагностируешь грузовик — обычным сканером можно?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, нужен грузовой протокол (24 В). Считываю двигатель, ABS/EBS, SCR и другие блоки грузовым оборудованием. Легковой сканер тут толком не поможет."}}, {"@type": "Question", "name": "🔋 КамАЗ не заводится — с чего начать самому?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте обе батареи и их заряд, массы на раму и двигатель, клеммы и перемычку. На 24 В слабая одна батарея роняет весь запуск. Если питание в порядке — ищу по стартёру и цепи."}}, {"@type": "Question", "name": "🛡️ Ошибки ABS и EBS на КамАЗ — что чаще?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще датчики колёс, их разъёмы и проводка, реже модулятор или питание блока. Читаю коды и нахожу причину — тормоза без диагностики не трогаю."}}, {"@type": "Question", "name": "💨 Делаете диагностику AdBlue и SCR?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Читаю ошибки SCR — NOx-датчики, модуль дозирования, качество мочевины, подогрев бачка. Сначала стараюсь восстановить систему как задумано."}}, {"@type": "Question", "name": "❓ На КамАЗ горит лампа неисправности — что смотреть?", "acceptedAnswer": {"@type": "Answer", "text": "Нужно прочитать, какой блок её зажёг — двигатель, тормоза, SCR. По коду и живым данным нахожу причину, а не стираю лампу."}}, {"@type": "Question", "name": "❓ Делаете ремонт ЭБУ КамАЗ?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сначала диагностика: иногда дело не в самом блоке, а в питании, массе или проводке. Что можно — чиню, не меняя лишнего."}}, {"@type": "Question", "name": "🚚 С какими КамАЗ работаете?", "acceptedAnswer": {"@type": "Answer", "text": "Бортовые, самосвалы, тягачи, в том числе новые 5490 и 65115 с мультиплексной проводкой; двигатели КамАЗ-740 и Cummins. Сервис и выезд по Алматы и области."}}, {"@type": "Question", "name": "🔌 Почему у КамАЗ чаще всего «плавают» неисправности?", "acceptedAnswer": {"@type": "Answer", "text": "Из-за длинных жгутов, масс на раме и влаги в разъёмах: контакт то есть, то нет. Поэтому сначала проверяют питание 24 В, массы и разъёмы, а потом блоки."}}, {"@type": "Question", "name": "📋 Что сообщить мастеру до приезда?", "acceptedAnswer": {"@type": "Answer", "text": "Модель, год, тип двигателя и коробки, как проявляется неисправность и что делали с машиной в последнее время. Если есть фото этикеток блоков, пришлите."}}, {"@type": "Question", "name": "🔥 На КамАЗ сразу сгорает предохранитель печки. Поставить побольше?", "acceptedAnswer": {"@type": "Answer", "text": "Нельзя: провод рассчитан на этот номинал и при коротком замыкании загорится раньше предохранителя. Отключите оба вентилятора и поставьте такой же новый. Сгорел опять — замкнула проводка, а не мотор. Место ищут там, где провода зажаты корпусом или трутся о металл."}}, {"@type": "Question", "name": "⚙️ КамАЗ глохнет на одних и тех же оборотах. Это топливо или датчик?", "acceptedAnswer": {"@type": "Answer", "text": "Если обороты каждый раз одинаковые, первым проверяют датчик коленвала и зубья, по которым он считает. Сломанный или загнутый зуб сбивает сигнал на своей частоте. Топливо так точно «по цифре» не ведёт себя: там мотор слабеет под нагрузкой. Вспомните, что снимали у маховика перед этим."}}, {"@type": "Question", "name": "🧾 После ремонта КамАЗа в блоке осталось много ошибок. Все исправлять?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Пока мотор разобран, отключали разъёмы — блок записал каждый. Ошибки сохраняют, стирают, заводят машину и читают снова. Работают с теми, что вернулись на заведённой. Остальные остаются в распечатке как история."}}]}</script>
-
-<div class="vtab" data-v17b="55"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что уточняют до приезда по КамАЗ</caption><thead><tr><th>Вопрос</th><th>Что именно</th></tr></thead><tbody><tr><td>Модель и год</td><td>5490, 65115 и другие; тип двигателя (КамАЗ-740 или импортный) и коробки</td></tr><tr><td>Что случилось</td><td>не заводится, глохнет, не работает подогрев или печка, ABS и EBS</td></tr><tr><td>Что делали с машиной</td><td>замена аккумуляторов, ремонт кабины, подключение допоборудования</td></tr><tr><td>Доступ</td><td>есть ли свободный доступ к жгутам и блокам в кабине и на раме</td></tr></tbody></table></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем диагностируете грузовик — обычным сканером можно?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, нужен грузовой протокол (24 В). Считываю двигатель, ABS/EBS, SCR и другие блоки грузовым оборудованием. Легковой сканер тут толком не поможет."}}, {"@type": "Question", "name": "🔋 КамАЗ не заводится — с чего начать самому?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте обе батареи и их заряд, массы на раму и двигатель, клеммы и перемычку. На 24 В слабая одна батарея роняет весь запуск. Если питание в порядке — ищу по стартёру и цепи."}}, {"@type": "Question", "name": "🛡️ Ошибки ABS и EBS на КамАЗ — что чаще?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще датчики колёс, их разъёмы и проводка, реже модулятор или питание блока. Читаю коды и нахожу причину — тормоза без диагностики не трогаю."}}, {"@type": "Question", "name": "💨 Делаете диагностику AdBlue и SCR?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Читаю ошибки SCR — NOx-датчики, модуль дозирования, качество мочевины, подогрев бачка. Сначала стараюсь восстановить систему как задумано."}}, {"@type": "Question", "name": "❓ На КамАЗ горит лампа неисправности — что смотреть?", "acceptedAnswer": {"@type": "Answer", "text": "Нужно прочитать, какой блок её зажёг — двигатель, тормоза, SCR. По коду и живым данным нахожу причину, а не стираю лампу."}}, {"@type": "Question", "name": "❓ Делаете ремонт ЭБУ КамАЗ?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сначала диагностика: иногда дело не в самом блоке, а в питании, массе или проводке. Что можно — чиню, не меняя лишнего."}}, {"@type": "Question", "name": "🚚 С какими КамАЗ работаете?", "acceptedAnswer": {"@type": "Answer", "text": "Бортовые, самосвалы, тягачи, в том числе новые 5490 и 65115 с мультиплексной проводкой; двигатели КамАЗ-740 и Cummins. Сервис и выезд по Алматы и области."}}, {"@type": "Question", "name": "🔌 Почему у КамАЗ чаще всего «плавают» неисправности?", "acceptedAnswer": {"@type": "Answer", "text": "Из-за длинных жгутов, масс на раме и влаги в разъёмах: контакт то есть, то нет. Поэтому сначала проверяют питание 24 В, массы и разъёмы, а потом блоки."}}, {"@type": "Question", "name": "📋 Что сообщить мастеру до приезда?", "acceptedAnswer": {"@type": "Answer", "text": "Модель, год, тип двигателя и коробки, как проявляется неисправность и что делали с машиной в последнее время. Если есть фото этикеток блоков, пришлите."}}, {"@type": "Question", "name": "🔥 На КамАЗ сразу сгорает предохранитель печки. Поставить побольше?", "acceptedAnswer": {"@type": "Answer", "text": "Нельзя: провод рассчитан на этот номинал и при коротком замыкании загорится раньше предохранителя. Отключите оба вентилятора и поставьте такой же новый. Сгорел опять — замкнула проводка, а не мотор. Место ищут там, где провода зажаты корпусом или трутся о металл."}}, {"@type": "Question", "name": "⚙️ КамАЗ глохнет на одних и тех же оборотах. Это топливо или датчик?", "acceptedAnswer": {"@type": "Answer", "text": "Если обороты каждый раз одинаковые, первым проверяют датчик коленвала и зубья, по которым он считает. Сломанный или загнутый зуб сбивает сигнал на своей частоте. Топливо так точно «по цифре» не ведёт себя: там мотор слабеет под нагрузкой. Вспомните, что снимали у маховика перед этим."}}, {"@type": "Question", "name": "🧾 После ремонта КамАЗа в блоке осталось много ошибок. Все исправлять?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Пока мотор разобран, отключали разъёмы — блок записал каждый. Ошибки сохраняют, стирают, заводят машину и читают снова. Работают с теми, что вернулись на заведённой. Остальные остаются в распечатке как история."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Автоэлектрик КамАЗ — Олег" data-sh-u="https://avtoelektrik-pro.kz/avtoelektrik-kamaz">Поделиться</button></div>
     </div>
     <aside>
       
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -878,6 +882,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1076,7 +1081,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

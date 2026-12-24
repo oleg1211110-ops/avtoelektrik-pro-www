@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Диагностика авто перед покупкой Алматы 8(701)121-11-10 Олег</title>
 <meta name="description" content="Диагностика авто перед покупкой в Алматы с выездом. Проверка ошибок по блокам, VIN, компрессия, форсунки, толщиномер ЛКП, пробег. Официально, гарантия.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -736,7 +741,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Большинство машин в Алматы — вторичка с возрастом, и скрытый риск обычно в электрике.</p>
 
-<p>Что проверить самому:<br>🔎 попросите завести машину на холодную, а не на прогретой;<br>🔎 посмотрите, не горят ли ошибки на панели после запуска;<br>🔎 проверьте стеклоподъёмники, печку, свет, центральный замок;<br>🔎 если продавец не даёт завести холодную или значки загораются сразу — это повод для диагностики.<br>Остальное, что глазом не увидеть, проверю прибором. Звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a> — договоримся о времени.</p>
+<p>Что проверить самому:<br>🔎 попросите завести машину на холодную, а не на прогретой;<br>🔎 посмотрите, не горят ли ошибки на панели после запуска;<br>🔎 проверьте стеклоподъёмники, печку, свет, центральный замок;<br>🔎 если продавец не даёт завести холодную или значки загораются сразу — это повод для диагностики.<br>Остальное, что глазом не увидеть, проверю прибором. Звоните мне: <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, договоримся о времени.</p>
 
 <h2 class="wp-block-heading">🔎 Полная диагностика авто перед покупкой в Алматы: что входит</h2>
 
@@ -774,7 +779,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🧮</span> Пробег: как его сверяют по блокам</h2>
 
-<p>Цифра на панели — не единственная. На многих машинах пробег или моточасы дублируются в других блоках: двигателя, коробки, ABS, кузова, иногда в ключе. Если в одном блоке 120 тысяч, а в другом 260 — пробег правили. Но у этой проверки есть пределы, и о них лучше знать:<br>🔹 не все блоки хранят пробег — на части машин сравнить почти не с чем;<br>🔹 блок могли поставить с другой машины — тогда расхождение есть, а скрутки нет; это видно по другим признакам;<br>🔹 аккуратную правку делают во всех блоках сразу — тогда помогают косвенные признаки: износ педалей, руля и сидений, история обслуживания.</p>
+<p>Цифра на панели — не единственная. На многих машинах пробег или моточасы дублируются в других блоках: двигателя, коробки, ABS, кузова, иногда в ключе. Если в одном блоке 120 тысяч, а в другом 260 — пробег, скорее всего, правили. Но у этой проверки есть пределы, и о них лучше знать:<br>🔹 не все блоки хранят пробег — на части машин сравнить почти не с чем;<br>🔹 блок могли поставить с другой машины — тогда расхождение есть, а скрутки нет; это видно по другим признакам;<br>🔹 аккуратную правку делают во всех блоках сразу — тогда помогают косвенные признаки: износ педалей, руля и сидений, история обслуживания.</p>
 
 <p>Поэтому вывод делают по совокупности, а не по одной цифре. Подробнее — в статье <a href="/novosti-i-rekomendatsii/lucuegh0n1-kak-proverit-realnii-probeg-avto">как проверить реальный пробег автомобиля</a>.</p>
 
@@ -784,7 +789,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Электрика хорошо помнит, что случилось с машиной:<br>🔹 <strong>затопление</strong> — зелень и окислы на разъёмах под сиденьями и в багажнике, запах сырости, ржавые болты массы в салоне, ошибки сразу по нескольким блокам;<br>🔹 <strong>ДТП</strong> — ошибки подушек и преднатяжителей, другой VIN или другая дата на блоках, следы вскрытия торпедо; пример — разбор кода <a href="https://help.avtoelektrik-pro.kz/kody/b1367/" target="_blank" rel="noopener">B1367</a> (преднатяжитель ремня пассажира);<br>🔹 <strong>сигнализация с автозапуском</strong> — врезки в проводку замка и иммобилайзера; при неаккуратной установке это частая причина плавающих проблем с запуском;<br>🔹 <strong>газовое оборудование</strong> — оно вмешивается в управление двигателем, поэтому его электронику тоже смотрят: <a href="/remont-gbo-almaty">ремонт ГБО</a>;<br>🔹 <strong>Check Engine и ошибки по лямбда-зондам</strong> — с ними машина может не пройти эко-проверку выхлопа: <a href="/podgotovka-k-tehosmotru-almaty">подготовка к техосмотру</a>.</p>
 
-<p>Ни одна находка сама по себе не повод отказаться, но каждая — повод задать продавцу вопрос и, возможно, поторговаться.</p>
+<p>Одна находка ещё не приговор, но каждая — повод задать продавцу вопрос. С какими машинами лучше не связываться, сказано ниже, в «стоп-находках».</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🌍</span> Машина из-за границы</h2>
 
@@ -816,13 +821,15 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Сканер отвечает на вопрос об электронике, но часть признаков видна ещё до него. Поэтому проверка начинается с короткого осмотра на 10–15 минут, и он экономит время на всё остальное.</p>
 
-<p>Что смотрят первым делом:<br>🔹 сверка VIN: на кузове, в табличке и в данных блока управления, которые читает сканер; расхождение — повод остановиться и разобраться, а не торговаться;<br>🔹 лампы при включении зажигания: Check Engine, ABS, подушка безопасности и другие должны загореться на пару секунд и погаснуть; лампа, которая не загорается вовсе, иногда означает, что её отключили, чтобы скрыть ошибку;<br>🔹 разъём диагностики: чистый, без свежих царапин и чужих адаптеров, без торчащих проводов;<br>🔹 холодный пуск: если мотор уже прогрет к вашему приходу, часть проблем скрыта, поэтому попросите не заводить машину до встречи;<br>🔹 напряжение аккумулятора: в покое около 12,4–12,7 В, на работающем моторе 13,5–14,8 В (идеально 13,8–14,2);<br>🔹 работа кнопок и функций: стёкла, замки, зеркала, климат, подогревы, парктроник, камера; сбои кузовной электроники — частая скрытая статья расходов.<br>Всё замеченное запишите или снимите на телефон: по этим заметкам удобно сверять осмотр со сканером.</p>
+<p>Что смотрят первым делом:<br>🔹 сверка VIN: на кузове, в табличке и в данных блока управления, которые читает сканер; расхождение — повод остановиться и разобраться, а не торговаться;<br>🔹 лампы при включении зажигания: Check Engine, ABS, подушка безопасности и другие должны загореться на пару секунд и погаснуть; лампа, которая не загорается вовсе, иногда означает, что её отключили, чтобы скрыть ошибку;<br>🔹 разъём диагностики: чистый, без свежих царапин и чужих адаптеров, без торчащих проводов;<br>🔹 холодный пуск: если мотор уже прогрет к вашему приходу, часть проблем скрыта, поэтому попросите не заводить машину до встречи;<br>🔹 напряжение аккумулятора: в покое 12,6–12,9 В, на работающем моторе 13,5–14,8 В (идеально 13,8–14,2);<br>🔹 работа кнопок и функций: стёкла, замки, зеркала, климат, подогревы, парктроник, камера; сбои кузовной электроники — частая скрытая статья расходов.<br>Всё замеченное запишите или снимите на телефон: по этим заметкам удобно сверять осмотр со сканером.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📑</span> Как читать отчёт сканера: активные, сохранённые и «стёртые» ошибки</h2>
 
 <p>У одной и той же ошибки в отчёте бывает разный статус, и от него зависит вывод. Один код без статуса почти ничего не говорит.</p>
 
 <p>Основные статусы:<br>🔹 активная: неисправность есть сейчас, лампа обычно горит; это первое, что обсуждают с продавцом;<br>🔹 сохранённая, то есть история: ошибка была и пропала сама; машина ведёт себя нормально, но повторение вероятно, особенно если причина в контакте или проводке;<br>🔹 ожидающая: система заподозрила проблему, но ещё не подтвердила; лампы нет, а код уже записан;<br>🔹 ошибок нет, но самодиагностика не завершена: так бывает после недавнего стирания памяти или отключения аккумулятора; сколько ездить до готовности, зависит от машины.<br>Следы свежего сброса — не обвинение, а повод спросить, почему и зачем стирали ошибки. Нормальный ответ: «менял аккумулятор». Настораживает, когда ответа нет, а машина «идеальная». Если сканер показывает потерю связи с блоком, начните с питания и разъёма: <a href="https://help.avtoelektrik-pro.kz/kody/u0100/" target="_blank" rel="noopener">разбор кода U0100 — нет связи с блоком двигателя</a>.</p>
+
+<div class="vtab" data-v17="88"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Статусы ошибок в отчёте</caption><thead><tr><th>Статус</th><th>Что значит</th></tr></thead><tbody><tr><td>Активная</td><td>Неисправность есть сейчас, лампа обычно горит</td></tr><tr><td>Сохранённая</td><td>Была и пропала; повторение вероятно</td></tr><tr><td>Ожидающая</td><td>Проблема заподозрена, не подтверждена, лампы нет</td></tr><tr><td>Ошибок нет, самодиагностика не завершена</td><td>Бывает после стирания памяти или отключения аккумулятора</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💬</span> Что делать с результатом: торг, ремонт или отказ</h2>
 
@@ -832,13 +839,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading">🔢 Коды, которые важно увидеть до покупки — разбор</h2>
 
-<div class="vtab" data-v17="88"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Статусы ошибок в отчёте</caption><thead><tr><th>Статус</th><th>Что значит</th></tr></thead><tbody><tr><td>Активная</td><td>Неисправность есть сейчас, лампа обычно горит</td></tr><tr><td>Сохранённая</td><td>Была и пропала; повторение вероятно</td></tr><tr><td>Ожидающая</td><td>Проблема заподозрена, не подтверждена, лампы нет</td></tr><tr><td>Ошибок нет, самодиагностика не завершена</td><td>Бывает после стирания памяти или отключения аккумулятора</td></tr></tbody></table></div>
-
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0420" target="_blank" rel="noopener">P0420</a> — катализатор: эффективность ниже нормы;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0016" target="_blank" rel="noopener">P0016</a> — рассогласование коленвала и распредвала;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0128" target="_blank" rel="noopener">P0128</a> — мотор не прогревается до рабочей температуры: термостат;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0700" target="_blank" rel="noopener">P0700</a> — ошибка в системе управления АКПП;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания в нескольких цилиндрах;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a> — бедная смесь: подсос воздуха или топливо;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0335/" target="_blank" rel="noopener">P0335</a> — цепь датчика коленвала: машина может глохнуть или не заводиться.</p>
 
 <p>Ещё четыре записи, которые дорого пропустить: <a href="https://help.avtoelektrik-pro.kz/kody/p0a80/" target="_blank" rel="noopener">P0A80</a> — гибрид просит заменить тяговую батарею; <a href="https://help.avtoelektrik-pro.kz/kody/p0018/" target="_blank" rel="noopener">P0018</a> — коленвал и распредвал второго ряда разошлись; <a href="https://help.avtoelektrik-pro.kz/kody/p0422/" target="_blank" rel="noopener">P0422</a> — катализатор работает хуже нормы; лампа <a href="https://help.avtoelektrik-pro.kz/znachki/podushki-bezopasnosti/" target="_blank" rel="noopener">подушек безопасности</a>. Увидели одну из них — сначала разбор причины, потом разговор о цене.</p>
 
-<p>Четыре проверки с разным итогом: от отказа до торга.</p>
+<p>Четыре проверки с разным итогом, от отказа до торга. Все четыре — грузовики, но смотрят на легковой то же самое: пробег в блоках, VIN и память ошибок.</p>
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка до сделки: что узнали покупатели</caption><thead><tr><th>Что было</th><th>Чем закончилось</th></tr></thead><tbody><tr><td>Заявлено 400 000 км</td><td>В блоках больше миллиона, покупатель отказался: <a href="/novosti-i-rekomendatsii/rkyctenl41-daf-106-pered-pokupkoi-diagnostika-viyav">DAF 106</a></td></tr><tr><td>Грузовику год, 3 500 км</td><td>Пробег в блоках совпал со щитком, VIN тоже: <a href="/novosti-i-rekomendatsii/oilsorvlj1-sinotruk-2025-diagnostika-pered-pokupkoi">Sinotruk 2025</a></td></tr><tr><td>Едет хорошо, лампа AdBlue не гаснет</td><td>Ремонт учли в цене, стороны договорились: <a href="/novosti-i-rekomendatsii/8h99v8hxc1-sinotruk-2018-diagnostika-pered-pokupkoi">Sinotruk 2018</a></td></tr><tr><td>Несколько старых ошибок</td><td>После сброса и запуска не вернулись: <a href="/novosti-i-rekomendatsii/5kcfohkl01-diagnostika-daf-2021-pered-pokupkoi-prov">DAF 2021</a></td></tr></tbody></table></div>
 
@@ -886,6 +891,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="price-row"><span>Гарантия на работу</span><span class="p pt">входит в стоимость</span></div>
       <p class="muted" style="margin:12px 0 0">Точную цену называю до начала работ. Консультация по телефону — бесплатно.</p>
     </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -899,6 +905,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1081,7 +1088,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

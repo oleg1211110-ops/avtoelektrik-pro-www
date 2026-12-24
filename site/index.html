@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Алматы +7(701)121-11-10 Олег, стаж 26 лет</title>
 <meta name="description" content="Автоэлектрик Олег в Алматы, стаж 26 лет. Компьютерная диагностика, ремонт ЭБУ, иммобилайзеры, проводка. Выезд 24/7, честные цены, гарантия.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -1137,7 +1142,7 @@ function d(){setTimeout(go,0)}document.readyState=='complete'?d():addEventListen
 </div>
 
 <script src="/assets/snow.js" defer></script>
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

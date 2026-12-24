@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Датчик коленвала: где находится и как проверить</title>
 <meta name="description" content="Как проверить датчик коленвала самому: осмотр разъёма и проводки, мультиметр для 2-контактного датчика, питание у 3-контактного и ошибка P0335 по сканеру.">
@@ -182,9 +182,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -194,6 +194,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -451,6 +455,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -795,7 +800,7 @@ function go(){if(st)return;if(document.readyState=='loading'){document.addEventL
 if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
 ['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
-function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Прозвонка</p><h2 class="wp-block-heading">Способы проверки датчика коленвала</h2>
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Прозвонка провода: ищем обрыв</p><h2 class="wp-block-heading">Способы проверки датчика коленвала</h2>
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:28%}</style><table><caption>Датчик коленвала: сначала посчитайте контакты</caption><thead><tr><th>Какой</th><th>Чем проверять</th><th>Что помнить</th></tr></thead><tbody><tr><td>Два контакта, катушка</td><td>Сопро&shy;тивление и переменное напряжение при прокрутке</td><td>Питание ему не нужно</td></tr><tr><td>Три контакта, чаще Холл</td><td>Питание, масса, импульсы сигнала</td><td>Бывает индуктивный с экраном: сверьте тип по каталогу</td></tr><tr><td>Любой</td><td>Обороты на сканере при прокрутке</td><td>Ноль — сигнала нет, ищите провод и датчик</td></tr></tbody></table></div>
 
@@ -861,7 +866,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <li>Если стартер крутит, но двигатель «мертвый» — часто дело в ДПКВ</li>
 </ul>
 
-<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">P0300 пропуски · P0171 смесь · U0100 CAN · P0420 катализатор · OBD-II • СКАН</p><h3 class="wp-block-heading">4. Проверка через диагностику</h3>
+<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Сканер через OBD-II: P0300 — пропуски, P0171 — смесь, U0100 — CAN, P0420 — катализатор</p><h3 class="wp-block-heading">4. Проверка через диагностику</h3>
 
 <p>Самый точный способ — компьютерная диагностика:</p>
 
@@ -903,7 +908,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Бывает и трёхконтактный индуктивный датчик — третий провод у него экран. Поэтому тип своего датчика уточняйте по каталогу или схеме, а не по числу контактов. И не подавайте питание наугад: перепутаете контакты — можно сжечь датчик.</p>
 
-<div class="kn kn-v" role="img" aria-label="Живые параметры датчиков: на экране в реальном времени меняются обороты, температура и напряжение"><img src="/assets/video/usluga-vn_param.webp?v=e6ca50" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_param.mp4?v=ce1012"></video></div><p class="kn-t">Живые данные · Обороты · Темп. · Напряж.</p><h2 class="wp-block-heading">🧰 Как проверить, не снимая датчик</h2>
+<div class="kn kn-v" role="img" aria-label="Живые параметры датчиков: на экране в реальном времени меняются обороты, температура и напряжение"><img src="/assets/video/usluga-vn_param.webp?v=e6ca50" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_param.mp4?v=ce1012"></video></div><p class="kn-t">Живые данные: обороты, температура, напряжение</p><h2 class="wp-block-heading">🧰 Как проверить, не снимая датчик</h2>
 
 <p>Снимать датчик часто не нужно:</p>
 
@@ -919,7 +924,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>⚠️ Поэтому «давить газ в пол» при пуске как общий совет не даю: на многих машинах педаль в пол при прокрутке — это режим продувки, и блок вообще отключает топливо.</p>
 
-<div class="kn kn-v" role="img" aria-label="Ремонт проводки: чистка окисленных контактов разъёма"><img src="/assets/video/usluga-vn_kontakt.webp?v=6209b9" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_kontakt.mp4?v=81c191"></video></div><p class="kn-t">Контакт</p><h2><span aria-hidden="true">📸</span> Из практики: на Evoque дело было не в датчике, а в проводке</h2>
+<div class="kn kn-v" role="img" aria-label="Ремонт проводки: чистка окисленных контактов разъёма"><img src="/assets/video/usluga-vn_kontakt.webp?v=6209b9" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_kontakt.mp4?v=81c191"></video></div><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p><h2><span aria-hidden="true">📸</span> Из практики: на Evoque дело было не в датчике, а в проводке</h2>
 <p>Тот самый Range Rover Evoque 2.0: горел P0335, коробка-автомат пинала при переключениях, мотор заводился только с нажатой педалью газа. Датчик менять не пришлось — проводку к нему намотало на передний правый привод и вырвало провода из разъёма. Восстановил проводку — удары ушли, коробка переключается чётко.</p>
 <p>Проводка и разъём датчика коленвала могут подвести на любой машине — марка тут ни при чём. Прежде чем менять датчик, осмотрите их: перетёртый провод, провод, намотанный на привод или ремень, окисленный или выдавленный контакт, разболтанный разъём. А то, как вёл себя Evoque без сигнала — заводился только с педалью газа, коробка пинала, — случай этой машины: другие без датчика коленвала часто не заводятся вовсе.</p>
 <div class="phrow"><figure><picture><source type="image/webp" srcset="/assets/img/foto/evoque-dpkv-razem-vyrvany-provoda.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/evoque-dpkv-razem-vyrvany-provoda.jpg" alt="Разъём датчика коленвала Range Rover Evoque: два провода вырваны, остался один зелёный" width="900" height="900"></picture><figcaption>Разъём датчика коленвала: два провода вырваны, остался один зелёный.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/evoque-dpkv-u-shkiva.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/evoque-dpkv-u-shkiva.jpg" alt="Датчик коленвала у шкива коленвала на моторе 2.0 Range Rover Evoque" width="900" height="506"></picture><figcaption>Датчик коленвала стоит у шкива коленвала (мотор 2.0).</figcaption></figure></div>
@@ -1001,7 +1006,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Как проверить датчик коленвала самостоятельно" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/e8udxg2l01-kak-proverit-datchik-kolenvala-samostoya">Поделиться</button></div>
     </article>
     <aside>
-      <div class="aside reveal">
+      <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">🔢 P0300 — пропуски зажигания в нескольких цилиндрах → разбор</a>
@@ -1009,7 +1014,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=engine" target="_blank" rel="noopener">🟡 Значок «Check Engine» — можно ли ехать</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%A2%D1%80%D0%BE%D0%B8%D1%82%20%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B8%D0%BB%D0%B8%20%D0%BD%D0%B5%D1%82%20%D0%B8%D1%81%D0%BA%D1%80%D1%8B%20%E2%80%94%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Троит двигатель или нет искры — с чего начать?»</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
-      </div>
+      </div></div>
     </aside>
   </div>
 </section>
@@ -1122,7 +1127,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

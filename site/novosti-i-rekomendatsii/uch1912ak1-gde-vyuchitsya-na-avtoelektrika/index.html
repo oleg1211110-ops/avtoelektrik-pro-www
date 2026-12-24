@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Где выучиться на автоэлектрика: колледж, курсы или самому</title>
 <meta name="description" content="Где учиться на автоэлектрика в Казахстане: колледж после 9 и 11 класса, курсы или самостоятельно. Сроки, документы, поступление — сверено 19.12.2026.">
@@ -182,9 +182,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -194,6 +194,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -451,6 +455,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -743,7 +748,7 @@ function go(){if(st)return;if(document.readyState=='loading'){document.addEventL
 if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
 ['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
-function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Проводка · Ключ · Датчики · Старт-ген · АКБ · Нахожу и чиню</p><h2 class="wp-block-heading"><span aria-hidden="true">🎓</span> Колледж: как называется специальность</h2>
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p><h2 class="wp-block-heading"><span aria-hidden="true">🎓</span> Колледж: как называется специальность</h2>
 
 <p>Слова «автоэлектрик» в списке специальностей вы не найдёте, и из-за этого многие решают, что на него нигде не учат. Учат. В государственном классификаторе есть специальность <strong>07161300 «Техническое обслуживание, ремонт и эксплуатация автомобильного транспорта»</strong>, а внутри неё — отдельная квалификация <strong>«Электрик по ремонту автомобильного электрооборудования»</strong>, код 3W07161302. Это и есть наш автоэлектрик. Рядом стоят слесарь по ремонту автомобилей, мастер по ремонту автотранспорта и техник-механик.</p>
 
@@ -775,7 +780,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Ограничение тоже есть, и оно не в обиду колледжам: программа общая, а машины меняются быстро. Сколько часов вы проведёте со сканером, осциллографом и живой проводкой, зависит от конкретной мастерской. Поэтому на дне открытых дверей просите показать не актовый зал, а бокс: какие там машины, есть ли сканер и сколько человек на один стенд.</p>
 
-<div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">P0xxx · U0xxx · B1xxx · Под любую марку · CAN · UDS · K-Line · OBD · все протоколы</p><h2 class="wp-block-heading"><span aria-hidden="true">⚡</span> Курсы: от пяти дней до полугода</h2>
+<div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p><h2 class="wp-block-heading"><span aria-hidden="true">⚡</span> Курсы: от пяти дней до полугода</h2>
 
 <p>Курсы выбирают те, кому нужен навык, а не годы учёбы. Разброс большой: интенсив на пять дней у стенда, дистанционная программа на несколько месяцев, уроки в телефоне. По открытым ценам — от 30 000 до 300 000 ₸; что за эти деньги предлагают, разложил на странице <a href="/kursy-avtoelektrika-almaty#ceny">сколько стоят курсы автоэлектрика</a>.</p>
 
@@ -795,7 +800,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>У меня теория онлайн, первые уроки открыты всем, поэтому проверить можно за вечер: <a href="https://help.avtoelektrik-pro.kz/kursy/avtoelektrik/" target="_blank" rel="noopener">курс автоэлектрика в приложении</a>. Документ государственного образца я не выдаю — только сертификат с номером после платного курса. Нужен именно диплом — вам в колледж.</p>
 
-<div class="kn kn-v" role="img" aria-label="Устройство генератора: ротор вращается в статоре, щётки подают ток в обмотку, диодный мост превращает переменный ток в постоянный"><img src="/assets/video/usluga-generator.webp?v=1addc6" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-generator.mp4?v=2c1f9c"></video></div><p class="kn-t">Ротор в статоре · Щётки · ~ переменный · Диодный мост · = постоянный</p><h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Самостоятельно: реально ли</h2>
+<div class="kn kn-v" role="img" aria-label="Устройство генератора: ротор вращается в статоре, щётки подают ток в обмотку, диодный мост превращает переменный ток в постоянный"><img src="/assets/video/scena-generator-shetki.webp?v=ab265a" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-generator-shetki.mp4?v=40ec5c"></video></div><p class="kn-t">Ротор вращается в статоре, щётки подают ток в обмотку, диодный мост делает из переменного тока постоянный</p><h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Самостоятельно: реально ли</h2>
 
 <p>Автоэлектрике можно научиться самому: электричество подчиняется простым законам, а мультиметр стоит недорого. Труднее другое — никто не скажет, что вы ошиблись, пока не запахнет горелой изоляцией. Поэтому порядок важнее скорости:</p>
 
@@ -857,13 +862,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Где выучиться на автоэлектрика: колледж, курсы или самому" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/uch1912ak1-gde-vyuchitsya-na-avtoelektrika">Поделиться</button></div>
     </article>
     <aside>
-      <div class="aside reveal">
+      <div class="lipko"><div class="aside reveal">
         <b>Сначала сам</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Бесплатные инструменты, чтобы разобраться без мастера:</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a>
-      </div>
+      </div></div>
     </aside>
   </div>
 </section>
@@ -976,7 +981,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

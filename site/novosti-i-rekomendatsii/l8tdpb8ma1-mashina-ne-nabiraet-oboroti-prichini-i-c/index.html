@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Машина не набирает обороты — причины и что делать</title>
 <meta name="description" content="Почему автомобиль не набирает обороты: основные причины, диагностика и способы решения проблемы. Когда можно ехать, а когда срочно нужен автоэлектрик.">
@@ -182,9 +182,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -194,6 +194,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -451,6 +455,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -769,7 +774,7 @@ details[open]::details-content{block-size:auto}
 <p>👉 Нужно читать ошибки</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Чистка дроссельной заслонки: нагар и кокс по краям заслонки"><img src="/assets/video/usluga-drossel.webp?v=f38517" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-drossel.mp4?v=31c0b1"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Чистка дроссельной заслонки: нагар и кокс по краям заслонки"><img src="/assets/video/scena-drossel-nagar.webp?v=802216" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-drossel-nagar.mp4?v=f513d0"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
 function all(){K.forEach(pl)}
 function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
@@ -777,7 +782,7 @@ function go(){if(st)return;if(document.readyState=='loading'){document.addEventL
 if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
 ['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
-function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Нагар</p><h2 class="wp-block-heading">2. Проблема с дроссельной заслонкой</h2>
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Нагар по краям заслонки</p><h2 class="wp-block-heading">2. Проблема с дроссельной заслонкой</h2>
 
 <p>Если дроссель:</p>
 
@@ -877,7 +882,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Это ориентиры, а не приговор: подтверждают их сканер и замер давления топлива.</p>
 
-<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">P0300 пропуски · P0171 смесь · U0100 CAN · P0420 катализатор · OBD-II • СКАН</p><h2 class="wp-block-heading">📱 Коды, которые встречаются чаще всего</h2>
+<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Сканер через OBD-II: P0300 — пропуски, P0171 — смесь, U0100 — CAN, P0420 — катализатор</p><h2 class="wp-block-heading">📱 Коды, которые встречаются чаще всего</h2>
 
 <p><a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a> — бедная смесь: подсос воздуха, слабый насос, грязный ДМРВ;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0101" target="_blank" rel="noopener">P0101</a> — ДМРВ;<br><a href="https://help.avtoelektrik-pro.kz/kody/p2135/" target="_blank" rel="noopener">P2135</a> — датчики дросселя;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0087" target="_blank" rel="noopener">P0087</a> — низкое давление в топливной рампе;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0420" target="_blank" rel="noopener">P0420</a> — катализатор.</p>
 
@@ -947,13 +952,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Быстрые признаки<br>🔹 горит Check Engine или есть другие значки — читайте ошибки, начните с <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>;<br>🔹 тяга пропадает при нажатии педали, а на холостом всё ровно — проблема в воздухе, топливе или педали;<br>🔹 мощность «падает» после прогрева — датчик температуры, катализатор, свечи или катушки;<br>🔹 стук, дым, запах бензина или масла — не ездите, это механика.</p>
 
-<div class="tpcar" role="img" aria-label="Топливная система, расход топлива: бак, насос, магистраль и рампа, манометр показывает норму и низкое давление топлива"><style>.tpcar{position:relative;background:radial-gradient(130% 100% at 72% 0%,rgba(255,165,0,.12),transparent 55%),linear-gradient(165deg,#161b21,#0c0f12);border:1px solid #2a2f36;border-radius:16px;padding:16px;overflow:hidden;margin:4px 0 10px}.tpcar svg{width:100%;height:auto;display:block}.tp-body{fill:url(#tpbody);stroke:#39434e;stroke-width:1.2}.tp-glass{fill:url(#tpglass)}.tp-t{font:600 12px Arial,sans-serif;fill:#b9c3cd}.tp-b{font:700 14px Arial,sans-serif}.tp-tank{fill:#1d2a35;stroke:#6f8798;stroke-width:1.6}.tp-lvl{fill:#4d6b80;opacity:.7}.tp-pump{fill:#13181e;stroke:#ffb63a;stroke-width:2}.tp-pg{fill:url(#tpglow);opacity:.8}.tp-pipe{fill:none;stroke:#2a3944;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.tp-flow{fill:none;stroke:#9fc3dd;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3 13}.tp-rail{fill:#1d2a35;stroke:#6f8798;stroke-width:1.6}.tp-rg{fill:url(#tpfuel);opacity:.9}.tp-gauge{fill:#10161c;stroke:#54606d;stroke-width:2}.tp-needle{transform:rotate(15deg)}.tp-ok{fill:#7fd1a0;opacity:1}.tp-low{fill:#ff8a4a;opacity:0}@media (prefers-reduced-motion:no-preference){.tp-flow{animation:tp-dash 1s linear infinite}.tp-flowwrap{animation:tp-flowdim 6s ease-in-out infinite}.tp-pg{animation:tp-pulse 1.6s ease-in-out infinite}.tp-rg{animation:tp-rail 6s ease-in-out infinite}.tp-needle{animation:tp-sweep 6s ease-in-out infinite}.tp-ok{animation:tp-okk 6s ease-in-out infinite}.tp-low{animation:tp-lowk 6s ease-in-out infinite}}@keyframes tp-dash{to{stroke-dashoffset:-32}}@keyframes tp-flowdim{0%,44%{opacity:1}52%,94%{opacity:.3}100%{opacity:1}}@keyframes tp-pulse{0%,100%{opacity:.4}50%{opacity:.9}}@keyframes tp-rail{0%,44%{opacity:.9}52%,94%{opacity:.15}100%{opacity:.9}}@keyframes tp-sweep{0%,44%{transform:rotate(15deg)}52%,94%{transform:rotate(-80deg)}100%{transform:rotate(15deg)}}@keyframes tp-okk{0%,44%{opacity:1}50%,94%{opacity:0}100%{opacity:1}}@keyframes tp-lowk{0%,44%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}</style><svg viewBox="0 0 700 300" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="tpbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36424f"/><stop offset=".42" stop-color="#232e39"/><stop offset="1" stop-color="#12181f"/></linearGradient><linearGradient id="tpglass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3c4d"/><stop offset="1" stop-color="#1a2531"/></linearGradient><radialGradient id="tpglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff9a2e" stop-opacity=".6"/><stop offset=".6" stop-color="#ff9a2e" stop-opacity=".24"/><stop offset="1" stop-color="#ff9a2e" stop-opacity="0"/></radialGradient><radialGradient id="tpfuel" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9fc3dd" stop-opacity=".6"/><stop offset=".6" stop-color="#9fc3dd" stop-opacity=".24"/><stop offset="1" stop-color="#9fc3dd" stop-opacity="0"/></radialGradient><g id="tpwheel"><circle r="52" fill="#0a0d10" stroke="#1b2127" stroke-width="2"/><circle r="34" fill="#171d23" stroke="#3c4650" stroke-width="2"/><circle r="21" fill="#0e1317" stroke="#2a333c" stroke-width="1.5"/><g stroke="#aeb8c2" stroke-width="3.4" stroke-linecap="round"><line x1="0" y1="8" x2="0" y2="31"/><line x1="6.7" y1="2.2" x2="29.5" y2="9.6"/><line x1="-6.7" y1="2.2" x2="-29.5" y2="9.6"/><line x1="-4.1" y1="-5.7" x2="-18.2" y2="-25.1"/><line x1="4.1" y1="-5.7" x2="18.2" y2="-25.1"/></g><circle r="7.5" fill="#2b343d" stroke="#444f59" stroke-width="1.5"/></g></defs><ellipse cx="360" cy="288" rx="290" ry="11" fill="#000" opacity=".4"/><path class="tp-body" d="M72,230 L67,206 Q67,189 88,182 L122,176 C168,172 216,150 258,120 Q266,112 288,111 L356,110 Q384,111 400,125 L472,166 L612,182 Q636,186 638,203 L636,217 L620,230 L574,230 A52,52 0 0,0 466,230 L239,230 A52,52 0 0,0 131,230 Z"/><path class="tp-glass" d="M270,120 Q276,114 290,114 L354,113 Q376,114 389,128 L430,160 L250,152 Q258,132 270,120 Z"/><use href="#tpwheel" transform="translate(185,236)"/><use href="#tpwheel" transform="translate(520,236)"/><rect class="tp-tank" x="252" y="198" width="70" height="26" rx="8"/><rect class="tp-lvl" x="258" y="210" width="58" height="9" rx="4"/><ellipse class="tp-pg" cx="340" cy="211" rx="34" ry="24"/><path class="tp-pipe" d="M350,211 L450,211 L450,152 L512,152"/><path class="tp-pipe" d="M322,211 L332,211"/><g class="tp-flowwrap"><path class="tp-flow" d="M350,211 L450,211 L450,152 L512,152"/></g><circle class="tp-pump" cx="340" cy="211" r="10"/><path d="M335,211 H345 M340,206 V216" stroke="#ffb63a" stroke-width="2" stroke-linecap="round"/><ellipse class="tp-rg" cx="562" cy="152" rx="70" ry="30"/><rect class="tp-rail" x="512" y="140" width="100" height="24" rx="6"/><g fill="#6f8798"><rect x="524" y="164" width="8" height="7" rx="2"/><rect x="548" y="164" width="8" height="7" rx="2"/><rect x="572" y="164" width="8" height="7" rx="2"/><rect x="596" y="164" width="8" height="7" rx="2"/></g><text class="tp-t" x="287" y="248" text-anchor="middle">Бак</text><text class="tp-t" x="340" y="248" text-anchor="middle">Насос</text><text class="tp-t" x="562" y="130" text-anchor="middle">Рампа</text><g transform="translate(110,74)"><circle class="tp-gauge" r="44"/><path d="M-26,15 A30,30 0 0,1 -19.3,-23" stroke="#ff8a4a" stroke-width="5" fill="none"/><path d="M-19.3,-23 A30,30 0 0,1 23,-19.3" stroke="#7fd1a0" stroke-width="5" fill="none"/><path d="M23,-19.3 A30,30 0 0,1 26,15" stroke="#54606d" stroke-width="5" fill="none"/><g class="tp-needle"><path d="M0,0 L0,-26" stroke="#ffb63a" stroke-width="3" stroke-linecap="round"/></g><circle r="5" fill="#2b343d" stroke="#ffb63a" stroke-width="1.5"/><text class="tp-t" y="32" text-anchor="middle">бар</text></g><g><text class="tp-b tp-ok" x="172" y="64">Норма: давление есть</text><text class="tp-b tp-low" x="172" y="64">Низкое давление</text><text class="tp-t" x="172" y="86">Насос слабый — смесь бедная</text></g></svg></div><h2 class="wp-block-heading"><span aria-hidden="true">⛽</span> Топливо: хватает ли давления</h2>
+<div class="kn kn-v" role="img" aria-label="Топливная система, расход топлива: бак, насос, магистраль и рампа, манометр показывает норму и низкое давление топлива"><img src="/assets/video/scena-rashod-davlenie.webp?v=fe1a02" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-rashod-davlenie.mp4?v=9de690"></video></div><p class="kn-t">Бак → насос → рампа. Норма: давление есть. Давление низкое: насос слабый, смесь бедная</p><h2 class="wp-block-heading"><span aria-hidden="true">⛽</span> Топливо: хватает ли давления</h2>
 
 <p>Если бензонасос или фильтр не дают нужное давление, двигатель проседает на нагрузке: на холостом хватает, на разгоне — нет. Проверяют манометром или по параметру давления в рейке на сканере (на дизеле — Common Rail). Подробнее о датчике — <a href="/novosti-i-rekomendatsii/gy8oda6gx1-kak-proverit-datchik-davleniya-topliva">как проверить датчик давления топлива</a>.</p>
 
 <p>Дизелю помимо давления нужен воздух без подсосов, исправный клапан ТНВД или регулятор давления. Если воздух попал в систему, мотор может не набирать обороты и глохнуть. Порядок прокачки — <a href="/novosti-i-rekomendatsii/hh8g86rzu1-kak-prokachat-toplivnuyu-sistemu">как прокачать топливную систему</a>.</p>
 
-<div class="kn kn-v" role="img" aria-label="Проверка подсоса воздуха: через трещину во впуске заходит лишний воздух, смесь бедная, обороты плавают"><img src="/assets/video/usluga-podsos.webp?v=d95601" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-podsos.mp4?v=b56c5a"></video></div><p class="kn-t">Лишний воздух · Бедная смесь · Фильтр · Обороты плавают</p><h2 class="wp-block-heading"><span aria-hidden="true">🌬️</span> Воздух и выхлоп: подсос, ДМРВ, катализатор</h2>
+<div class="kn kn-v" role="img" aria-label="Проверка подсоса воздуха: через трещину во впуске заходит лишний воздух, смесь бедная, обороты плавают"><img src="/assets/video/usluga-podsos.webp?v=d95601" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-podsos.mp4?v=b56c5a"></video></div><p class="kn-t">Лишний воздух мимо фильтра — смесь бедная, обороты плавают</p><h2 class="wp-block-heading"><span aria-hidden="true">🌬️</span> Воздух и выхлоп: подсос, ДМРВ, катализатор</h2>
 
 <p>Подсос воздуха на холостом даёт плавающие обороты, под нагрузкой — тупую тягу. Проверяют дымом или распылением безопасного состава, а не пламенем: <a href="/proverka-podsosa-vozduha">проверка подсоса воздуха</a>. Загрязнённый или неисправный ДМРВ врёт блоку по количеству воздуха, и смесь получается неправильной.</p>
 
@@ -986,7 +991,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Машина не набирает обороты — причины и что делать" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/l8tdpb8ma1-mashina-ne-nabiraet-oboroti-prichini-i-c">Поделиться</button></div>
     </article>
     <aside>
-      <div class="aside reveal">
+      <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">🔢 P0300 — пропуски зажигания в нескольких цилиндрах → разбор</a>
@@ -994,7 +999,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=engine" target="_blank" rel="noopener">🟡 Значок «Check Engine» — можно ли ехать</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%9F%D0%BB%D0%B0%D0%B2%D0%B0%D1%8E%D1%82%20%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82%D1%8B%2C%20%D0%B3%D1%80%D1%8F%D0%B7%D0%BD%D1%8B%D0%B9%20%D0%B4%D1%80%D0%BE%D1%81%D1%81%D0%B5%D0%BB%D1%8C%20%E2%80%94%20%D1%87%D1%82%D0%BE%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BC%D1%83%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Плавают обороты, грязный дроссель — что сделать самому?»</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
-      </div>
+      </div></div>
     </aside>
   </div>
 </section>
@@ -1107,7 +1112,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

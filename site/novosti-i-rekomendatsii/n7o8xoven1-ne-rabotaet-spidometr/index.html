@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Не работает спидометр: датчик скорости, ABS или щиток</title>
 <meta name="description" content="Не работает спидометр или стрелка скачет? Откуда машина берёт скорость, что проверить самому — лампы, предохранитель, провод датчика ABS — и когда нужен сканер.">
@@ -182,9 +182,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -194,6 +194,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -451,6 +455,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -730,7 +735,16 @@ details[open]::details-content{block-size:auto}
 
 <p>Тянуть с ремонтом не стоит и по закону. По Перечню неисправностей к ПДД Казахстана машину с неработающим спидометром эксплуатировать запрещено. Штраф — 5 МРП: 21 625 ₸ в 2026 году и 23 465 ₸ с 2027 года.</p>
 
-<div class="slcar" role="img" aria-label="Сигнал датчика скорости на экране осциллографа: при неисправном разъёме или проводе — ровная линия, после ремонта — ровные прямоугольные импульсы, частота которых растёт со скоростью"><style>.slcar{position:relative;background:radial-gradient(130% 100% at 72% 0%,rgba(255,165,0,.12),transparent 55%),linear-gradient(165deg,#161b21,#0c0f12);border:1px solid #2a2f36;border-radius:16px;padding:14px;overflow:hidden;margin:4px 0 14px}.slcar svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}.slcar .sl-ok{opacity:1}.slcar .sl-bad{opacity:0}@media (prefers-reduced-motion:no-preference){.slcar .sl-ok{animation:sl-ok 8s ease-in-out infinite}.slcar .sl-bad{animation:sl-bad 8s ease-in-out infinite}}@keyframes sl-ok{0%,44%{opacity:0}52%,92%{opacity:1}100%{opacity:0}}@keyframes sl-bad{0%,40%{opacity:1}48%,100%{opacity:0}}.slcar .sl-w{stroke-dasharray:100;stroke-dashoffset:0}@media (prefers-reduced-motion:no-preference){.slcar .sl-w{animation:sl-draw 8s linear infinite}.slcar .sl-g{animation:sl-spin 3s linear infinite;transform-origin:70px 146px}}@keyframes sl-draw{0%,48%{stroke-dashoffset:100}72%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}@keyframes sl-spin{to{transform:rotate(360deg)}}</style><svg viewBox="0 0 420 272" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><text x="16" y="26" font-size="16" font-weight="700" fill="#ffcf6b">Датчик скорости: сигнал на осциллографе</text><g class="sl-g"><circle cx="70" cy="146" r="38" fill="none" stroke="#8c97a3" stroke-width="10" stroke-dasharray="7 6"/></g><circle cx="70" cy="146" r="14" fill="#23272b" stroke="#54606d" stroke-width="2"/><rect x="96" y="86" width="22" height="30" rx="4" fill="#23272b" stroke="#f2f2f2" stroke-width="1.5"/><path d="M118 100 C134 100 136 120 152 120" stroke="#8c97a3" stroke-width="3" fill="none"/><text x="70" y="206" text-anchor="middle" font-size="12" fill="#9aa6b2">датчик и колесо</text><rect x="150" y="54" width="250" height="150" rx="12" fill="#0b0f13" stroke="#39434e" stroke-width="2"/><line x1="190" y1="58" x2="190" y2="200" stroke="#1d252d"/><line x1="220" y1="58" x2="220" y2="200" stroke="#1d252d"/><line x1="250" y1="58" x2="250" y2="200" stroke="#1d252d"/><line x1="280" y1="58" x2="280" y2="200" stroke="#1d252d"/><line x1="310" y1="58" x2="310" y2="200" stroke="#1d252d"/><line x1="340" y1="58" x2="340" y2="200" stroke="#1d252d"/><line x1="370" y1="58" x2="370" y2="200" stroke="#1d252d"/><line x1="152" y1="88" x2="398" y2="88" stroke="#1d252d"/><line x1="152" y1="128" x2="398" y2="128" stroke="#1d252d"/><line x1="152" y1="168" x2="398" y2="168" stroke="#1d252d"/><g class="sl-bad"><path d="M162 168 H388" stroke="#ff6b5a" stroke-width="3"/><text x="210" y="240" text-anchor="middle" font-size="14" fill="#ff6b5a">ровная линия: сигнала нет —</text><text x="210" y="260" text-anchor="middle" font-size="14" fill="#ff6b5a">разъём, провод или зазор датчика</text></g><g class="sl-ok"><path class="sl-w" pathLength="100" d="M162 168 h14 v-40 h14 v40 h14 v-40 h14 v40 h14 v-40 h14 v40 h14 v-40 h14 v40 h14 v-40 h14 v40 h14 v-40 h14 v40 h14 v-40 h14 v40 h14 v-40 h14 v40" stroke="#7fe0c0" stroke-width="3" fill="none"/><text x="210" y="240" text-anchor="middle" font-size="14" fill="#7fe0c0">импульсы ровные — с ростом скорости</text><text x="210" y="260" text-anchor="middle" font-size="14" fill="#7fe0c0">они идут всё чаще</text></g></svg></div><h2 class="wp-block-heading"><span aria-hidden="true">📡</span> Откуда спидометр берёт скорость</h2>
+<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Сигнал датчика скорости на экране осциллографа: при неисправном разъёме или проводе — ровная линия, после ремонта — ровные прямоугольные импульсы, частота которых растёт со скоростью"><img src="/assets/video/scena-skorost-datchik.webp?v=afca38" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-skorost-datchik.mp4?v=ec948b"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Ровная линия — сигнала нет: разъём, провод или зазор датчика. Исправный датчик: импульсы ровные, с ростом скорости идут чаще</p><h2 class="wp-block-heading"><span aria-hidden="true">📡</span> Откуда спидометр берёт скорость</h2>
 
 <p><strong>На большинстве современных легковых — от датчиков ABS на колёсах.</strong> Каждый датчик считает обороты своего колеса. Блок ABS вычисляет скорость и передаёт её щитку, блоку двигателя и коробке — по отдельному проводу импульсами или по общей шине CAN. В руководствах по ремонту Toyota это описано так: блок ABS превращает сигналы датчиков колёс в импульсы — 4 импульса на один оборот колеса — и отправляет их на щиток. На части моделей сам спидометр работает по данным из шины CAN.</p>
 
@@ -754,16 +768,7 @@ details[open]::details-content{block-size:auto}
 
 <p>🔧 <strong>Пропал после ремонта ходовой, замены ступицы или подшипника.</strong> Датчик не встал на место, провод задели или зажали, разъём не защёлкнули. Начинают с того места, где работали.</p>
 
-<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
-function all(){K.forEach(pl)}
-function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
-[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
-if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
-['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
-var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
-function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Прозвонка</p><h2 class="wp-block-heading"><span aria-hidden="true">✅</span> Что проверить самому — по порядку</h2>
+<div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><p class="kn-t">Прозвонка провода: ищем обрыв</p><h2 class="wp-block-heading"><span aria-hidden="true">✅</span> Что проверить самому — по порядку</h2>
 
 <ol class="wp-block-list">
 <li><strong>Какие лампы горят.</strong> ABS, ESP, Check Engine, значок коробки — запишите. Это половина диагноза.</li>
@@ -789,7 +794,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <li>не ремонтируйте провод у колеса скруткой: в грязи и соли она быстро окислится.</li>
 </ul>
 
-<div class="skcar" role="img" aria-label="Колёса другого размера: на щитке 90 километров в час, а по GPS 93 — в блоке старый размер колеса; после ввода нового размера щиток, ограничитель и GPS показывают одинаково"><style>.skcar{position:relative;background:radial-gradient(130% 100% at 72% 0%,rgba(255,165,0,.12),transparent 55%),linear-gradient(165deg,#161b21,#0c0f12);border:1px solid #2a2f36;border-radius:16px;padding:14px;overflow:hidden;margin:4px 0 14px}.skcar svg{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}.skcar .sk-ok{opacity:1}.skcar .sk-bad{opacity:0}@media (prefers-reduced-motion:no-preference){.skcar .sk-ok{animation:sk-ok 8s ease-in-out infinite}.skcar .sk-bad{animation:sk-bad 8s ease-in-out infinite}}@keyframes sk-ok{0%,44%{opacity:0}52%,92%{opacity:1}100%{opacity:0}}@keyframes sk-bad{0%,40%{opacity:1}48%,100%{opacity:0}}</style><svg viewBox="0 0 420 278" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><text x="16" y="26" font-size="17" font-weight="700" fill="#ffcf6b">Шины другого размера: было → стало</text><circle cx="100" cy="128" r="66" fill="#0b0f13" stroke="#39434e" stroke-width="2"/><g transform="rotate(-135 100 128)"><line x1="100" y1="62" x2="100" y2="72" stroke="#54606d" stroke-width="3"/></g><g transform="rotate(-90 100 128)"><line x1="100" y1="62" x2="100" y2="72" stroke="#54606d" stroke-width="3"/></g><g transform="rotate(-45 100 128)"><line x1="100" y1="62" x2="100" y2="72" stroke="#54606d" stroke-width="3"/></g><g transform="rotate(0 100 128)"><line x1="100" y1="62" x2="100" y2="72" stroke="#54606d" stroke-width="3"/></g><g transform="rotate(45 100 128)"><line x1="100" y1="62" x2="100" y2="72" stroke="#54606d" stroke-width="3"/></g><g transform="rotate(90 100 128)"><line x1="100" y1="62" x2="100" y2="72" stroke="#54606d" stroke-width="3"/></g><g transform="rotate(135 100 128)"><line x1="100" y1="62" x2="100" y2="72" stroke="#54606d" stroke-width="3"/></g><text x="100" y="90" text-anchor="middle" font-size="12" fill="#9aa6b2">60</text><text x="66" y="170" text-anchor="middle" font-size="12" fill="#9aa6b2">0</text><text x="134" y="170" text-anchor="middle" font-size="12" fill="#9aa6b2">120</text><g transform="translate(100,128) rotate(67.5)"><line x1="0" y1="8" x2="0" y2="-50" stroke="#FFA500" stroke-width="4" stroke-linecap="round"/></g><circle cx="100" cy="128" r="7" fill="#f2f2f2"/><text x="100" y="218" text-anchor="middle" font-size="14" fill="#f2f2f2">на щитке 90</text><rect x="210" y="72" width="186" height="104" rx="14" fill="#1b2129" stroke="#39434e" stroke-width="2"/><text x="303" y="100" text-anchor="middle" font-size="14" fill="#9aa6b2">по GPS</text><g class="sk-bad"><text x="303" y="148" text-anchor="middle" font-size="30" font-weight="700" fill="#ff6b5a">93 км/ч</text><text x="210" y="246" text-anchor="middle" font-size="14" fill="#ff6b5a">в блоке старый размер колеса —</text><text x="210" y="266" text-anchor="middle" font-size="14" fill="#ff6b5a">машина едет быстрее, чем на щитке</text></g><g class="sk-ok"><text x="303" y="148" text-anchor="middle" font-size="30" font-weight="700" fill="#7fe0c0">90 км/ч</text><text x="210" y="246" text-anchor="middle" font-size="14" fill="#7fe0c0">в блок вписан новый размер —</text><text x="210" y="266" text-anchor="middle" font-size="14" fill="#7fe0c0">щиток, ограничитель и GPS совпадают</text></g></svg></div><h2 class="wp-block-heading"><span aria-hidden="true">🛞</span> Спидометр работает, но «врёт» после смены колёс</h2>
+<div class="kn kn-v" role="img" aria-label="Колёса другого размера: на щитке 90 километров в час, а по GPS 93 — в блоке старый размер колеса; после ввода нового размера щиток, ограничитель и GPS показывают одинаково"><img src="/assets/video/scena-skorost-koleso.webp?v=bf0450" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-skorost-koleso.mp4?v=d373be"></video></div><p class="kn-t">На щитке 90, а по GPS 93 км/ч: в блоке старый размер колеса. Вписан новый размер — щиток, ограничитель и GPS совпадают</p><h2 class="wp-block-heading"><span aria-hidden="true">🛞</span> Спидометр работает, но «врёт» после смены колёс</h2>
 
 <p>Это не поломка, но вопрос частый. Спидометр считает скорость по оборотам колеса и «думает», что колёса у машины заводского размера. Поставили колёса больше по диаметру — за один оборот машина проезжает больше, а спидометр показывает меньше настоящей скорости. Поставили меньше — наоборот, завышает.</p>
 
@@ -834,13 +839,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Не работает спидометр" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/n7o8xoven1-ne-rabotaet-spidometr">Поделиться</button></div>
     </article>
     <aside>
-      <div class="aside reveal">
+      <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kod=P0500" target="_blank" rel="noopener">🔢 P0500 — датчик скорости автомобиля → разбор в приложении</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=engine" target="_blank" rel="noopener">🟡 Значок «Check Engine» — можно ли ехать</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
-      </div>
+      </div></div>
     </aside>
   </div>
 </section>
@@ -953,7 +958,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

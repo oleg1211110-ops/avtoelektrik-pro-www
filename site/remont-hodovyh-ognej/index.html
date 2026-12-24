@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Ремонт ходовых огней (ДХО) и LED-фар Алматы +7(747)965-69-80 Дамир</title>
 <meta name="description" content="Ремонт ходовых огней (ДХО) в Алматы. Диагностика, ремонт LED-модулей, драйверов, проводки, восстановление фар. Мастер Дамир, звонок и WhatsApp.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -725,7 +730,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <section class="sec">
   <div class="wrap two-col">
     <div>
-      <div class="prose reveal"><p>Ремонт ходовых огней ДХО и LED-фар в Алматы: ДХО — это дневные ходовые огни. Где-то это отдельные светодиодные модули, где-то — функция штатных фар или поворотников. Не горят, моргают, светят тускло или на панели появилась ошибка — чаще всего причина простая: предохранитель, масса или окислившийся разъём. Если светят не так, как раньше — найду, что именно, и починю только это. Диагностика — от 10 000 ₸, ремонт ДХО — от 40 000 ₸.</p>
+      <div class="prose reveal"><p>Ремонт ходовых огней ДХО и LED-фар в Алматы: ДХО — это дневные ходовые огни. Где-то это отдельные светодиодные модули, где-то — функция штатных фар или поворотников. Не горят, моргают, светят тускло или на панели появилась ошибка — чаще всего причина простая: лампа или светодиод, предохранитель, масса или окислившийся разъём. Если светят не так, как раньше — найду, что именно, и починю только это. Диагностика — от 10 000 ₸, ремонт ДХО — от 40 000 ₸.</p>
 
 <div class="wp-block-buttons">
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="tel:+77479656980">Заказать</a></div>
@@ -792,7 +797,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading">🔎 Что проверить самому</h2>
 
-<p>Прежде чем ехать, потратьте десять минут. Проверьте предохранитель — схема на крышке блока. Посмотрите, не перегорела ли лампа: если не горит одна сторона, это самая вероятная причина. Пошевелите разъём — вдруг огонь включится. Гляньте массу: нет ли окисления и зелёного налёта. Если всё цело, а ДХО так и не горят — тогда звоните мне, разберёмся.</p>
+<p>Прежде чем ехать, потратьте десять минут. Проверьте предохранитель — схема на крышке блока. Посмотрите, не перегорела ли лампа: если не горит одна сторона, это самая вероятная причина. Пошевелите разъём — вдруг огонь включится. Гляньте массу: нет ли окисления и зелёного налёта. Если всё цело, а ДХО так и не горят — тогда звоните Дамиру, он разберётся.</p>
 
 <div class="kn kn-v" role="img" aria-label="Ремонт ходовых огней ДХО: в полосе одной фары вспыхнул и сгорел светодиод, вместе с ним погасла вся его секция, остальные светят"><img src="/assets/video/scena-dho-sekciya.webp?v=618b0c" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-dho-sekciya.mp4?v=a9fbdc"></video></div><p class="kn-t">Секция ДХО не светит: часть LED-диодов погасла</p>
 
@@ -822,7 +827,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому за пять минут: верните на место штатную лампу. Ошибка пропала — значит, дело не в проводке, а в самой LED-переделке: нужна обманка (резистор) или кодирование под светодиод, иначе панель так и будет ругаться. Ошибка осталась и со штатной лампой — тогда ищите предохранитель, массу и разъём, как описано выше.</p>
 
-<p>Если нужна обманка под конкретную машину или кодирование через диагностику — это ко мне: подберу решение, чтобы LED светил и панель не ругалась. Что делать самому — выше, а если не выходит, звоните Дамиру.</p>
+<p>Если нужна обманка под конкретную машину или кодирование через диагностику — это ко мне: подберу решение, чтобы LED светил и панель не ругалась. Что делать самому — выше, а если не выходит, звоните: <a class="tel-in" href="tel:+77479656980">+7 747 965-69-80</a>, Дамир.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔁</span> Замена лампы ДХО и ремонт модуля: что можно сделать самому</h2>
 
@@ -832,19 +837,19 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📏</span> Как должны работать ДХО</h2>
 
-<p>Дневные ходовые огни нужны, чтобы машину было видно днём. На машинах с заводскими ДХО они включаются вместе с зажиганием и гаснут или приглушаются, когда включают ближний свет. Накладные ДХО, которые ставят дополнительно, подключают так же — через реле или модуль, который выключает их вместе с фарами, иначе вечером они слепят встречных и сливаются с поворотниками.</p>
+<p>Дневные ходовые огни нужны, чтобы машину было видно днём. Заводские ДХО включаются сами: на одних машинах вместе с зажиганием, на других после запуска двигателя или снятия ручника. Когда включают ближний свет, они гаснут или приглушаются. Накладные ДХО, которые ставят дополнительно, подключают так же — через реле или модуль, который выключает их вместе с фарами, иначе вечером они слепят встречных и сливаются с поворотниками.</p>
 
 <p>Что проверить у накладных ДХО:<br>🔹 гаснут ли они при включении ближнего света;<br>🔹 не горят ли при выключенном зажигании — иначе за ночь посадят аккумулятор;<br>🔹 не мерцают ли и не греются ли провода — признак дешёвого блока питания или плохого контакта.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚗</span> Фара, поворотник и ДХО — часто одна цепь</h2>
 
-<p>На многих современных машинах ДХО — не отдельный огонь, а режим фары или поворотника: тот же светодиодный модуль днём горит вполсилы, а как габарит или указатель поворота — в полную силу. Поэтому, когда «не горит ДХО», нередко не работает и габарит или поворотник на той же стороне. Это подсказка: дело в общем модуле, его разъёме или питании от блока кузова.</p>
+<p>На многих современных машинах ДХО — не отдельный огонь, а режим фары или поворотника: тот же светодиодный модуль днём светит в полную силу, а как габарит горит приглушённо. Поэтому, когда «не горит ДХО», нередко не работает и габарит или поворотник на той же стороне. Это подсказка: дело в общем модуле, его разъёме или питании от блока кузова.</p>
 
 <p>Светодиодный модуль внутри фары на многих машинах отдельно не продаётся — производитель предлагает фару целиком. Тогда восстанавливают сам модуль: меняют выгоревшие светодиоды или драйвер, если конструкция это позволяет. Если в фаре конденсат, сначала ищут, откуда заходит влага, — трещина, сапун, уплотнитель крышки, — иначе отремонтированный модуль долго не проживёт. Как ищут обрыв и плохой контакт — <a href="/remont-provodki-avto">ремонт проводки</a>; если ошибка по свету горит вместе с другими — <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🌨️</span> Зима, снег и конденсат</h2>
 
-<p>Светодиоды почти не греются, поэтому на светодиодных фарах и ДХО зимой налипают снег и наледь: свет есть, а его не видно. Очищайте фары перед поездкой — на машинах с омывателем фар он помогает и тут. Перепады температуры — вечером тёплый гараж, утром мороз — дают конденсат внутри фары. Если он не уходит за полчаса езды с включённым светом, герметичность фары нарушена, и влага рано или поздно доберётся до модуля.</p>
+<p>Светодиоды почти не греют стекло фары, поэтому зимой на него налипают снег и наледь: свет есть, а его не видно. Очищайте фары перед поездкой — на машинах с омывателем фар он помогает и тут. Перепады температуры — вечером тёплый гараж, утром мороз — дают конденсат внутри фары. Если он не уходит за полчаса езды с включённым светом, герметичность фары нарушена, и влага рано или поздно доберётся до модуля.</p>
 
 <div class="vtab" data-v17="39"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Признак — что проверить</caption><thead><tr><th>Признак</th><th>Что дальше</th></tr></thead><tbody><tr><td>Ошибка лампы после яркого LED</td><td>Вернуть штатную лампу</td></tr><tr><td>Ошибка пропала со штатной лампой</td><td>Нужна обманка (резистор) или кодирование под светодиод</td></tr><tr><td>Ошибка осталась</td><td>Искать предохранитель, массу и разъём</td></tr><tr><td>Не горит ДХО и габарит или поворотник на той же стороне</td><td>Общий модуль, его разъём или питание от блока кузова</td></tr><tr><td>Конденсат не уходит за полчаса езды</td><td>Нарушена герметичность фары</td></tr></tbody></table></div>
 
@@ -866,6 +871,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Порядок проверки:<br>🔹 найдите по схеме и проверьте предохранитель и реле ДХО; на многих машинах они общие с другими огнями;<br>🔹 сравните левую и правую стороны: горит одна — причина в её фаре или проводе, не горят обе — общий предохранитель, реле или блок;<br>🔹 посмотрите, при каких условиях ДХО должны гореть: на некоторых машинах после снятия ручника или запуска двигателя;<br>🔹 проверьте, не гаснут ли они при включении габаритов: на многих машинах это норма;<br>🔹 осмотрите фару на конденсат: влага внутри и потемнение разъёма указывают на течь.<br>Если схема не найдена, лучше не лезть в проводку: сначала проверка сканером и осмотр, о которых рассказано на странице <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерной диагностики</a>.</p>
 
+<div class="vtab" data-v17="40"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка без разборки фары</caption><thead><tr><th>Шаг</th><th>Что делают</th></tr></thead><tbody><tr><td>Предохранитель и реле</td><td>Найти по схеме и проверить; часто общие с другими огнями</td></tr><tr><td>Левая и правая стороны</td><td>Горит одна — фара или провод; обе не горят — предохранитель, реле или блок</td></tr><tr><td>Условия включения</td><td>На некоторых машинах после снятия ручника или запуска двигателя</td></tr><tr><td>Габариты</td><td>Гаснут при включении габаритов — на многих машинах норма</td></tr><tr><td>Фара и разъём</td><td>Конденсат и потемнение разъёма указывают на течь</td></tr></tbody></table></div>
+
 <h2 class="wp-block-heading"><span aria-hidden="true">🌓</span> Автоматический свет и ДХО: нормальные режимы</h2>
 
 <p>Логика ходовых огней у разных машин отличается, поэтому поведение, которое выглядит неисправностью, иногда нормально.</p>
@@ -873,8 +880,6 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <p>Что считается нормой:<br>🔹 ДХО гаснут, когда включены габариты или ближний свет, а вместо них горит основной свет;<br>🔹 в части автомобилей ДХО работают с пониженной яркостью ближнего света;<br>🔹 при автоматическом включении света в сумерках ДХО переходят на габариты и ближний;<br>🔹 после запуска двигателя ДХО загораются не мгновенно, а через небольшую паузу.<br>О неисправности говорит, когда ДХО не горят там, где должны, мерцают, перегреваются или горят вместе с лампами ошибки на панели. Тогда нужна проверка сканером и осмотр цепи. Пример из практики — <a href="/novosti-i-rekomendatsii/sdfizrozf1-ne-rabotayut-hodovie-ogni">не работают ходовые огни</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔢</span> Коды по свету и связи блоков — разбор</h2>
-
-<div class="vtab" data-v17="40"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка без разборки фары</caption><thead><tr><th>Шаг</th><th>Что делают</th></tr></thead><tbody><tr><td>Предохранитель и реле</td><td>Найти по схеме и проверить; часто общие с другими огнями</td></tr><tr><td>Левая и правая стороны</td><td>Горит одна — фара или провод; обе не горят — предохранитель, реле или блок</td></tr><tr><td>Условия включения</td><td>На некоторых машинах после снятия ручника или запуска двигателя</td></tr><tr><td>Габариты</td><td>Гаснут при включении габаритов — на многих машинах норма</td></tr><tr><td>Фара и разъём</td><td>Конденсат и потемнение разъёма указывают на течь</td></tr></tbody></table></div>
 
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/u0431/" target="_blank" rel="noopener">U0431</a> — блок кузовной электроники передаёт неверные данные;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0005/" target="_blank" rel="noopener">U0005</a> — шина CAN: высокое напряжение на линии CAN-H;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0156/" target="_blank" rel="noopener">U0156</a> — нет связи с информационным дисплеем.<br>Разбор по теме: <a href="/novosti-i-rekomendatsii/sdfizrozf1-ne-rabotayut-hodovie-ogni">не работают ходовые огни — причины и диагностика</a>.</p>
 
@@ -922,6 +927,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="price-row"><span>Гарантия на работу</span><span class="p pt">входит в стоимость</span></div>
       <p class="muted" style="margin:12px 0 0">Точную цену называю до начала работ. Консультация по телефону — бесплатно.</p>
     </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -935,6 +941,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1097,7 +1104,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 </div>
 
 <script>window.__SITE_TEL="+77479656980";window.__SITE_WA="77479656980";</script>
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

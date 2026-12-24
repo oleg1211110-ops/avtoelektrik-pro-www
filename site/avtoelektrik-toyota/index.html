@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Toyota — Camry, RAV4, Land Cruiser, Prado</title>
 <meta name="description" content="Автоэлектрик Toyota (Тойота): диагностика Тойоты, Smart Key и иммобилайзер, запуск, аккумулятор, генератор, стартёр, VSC/TRAC/ABS, гибриды Prius. Сервис и выезд, стаж 26 лет. Олег.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -714,18 +719,18 @@ if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.le
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
 function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
     <div class="abyline"><span aria-hidden="true">🔧</span> Автор: <a href="/ob-avtore">Олег Дмитриев</a> · автоэлектрик, стаж 26 лет</div>
-    <p class="lead">Автоэлектрик Toyota (Тойота): диагностика Тойоты, Smart Key и иммобилайзер, запуск, аккумулятор, генератор, стартёр, VSC/TRAC/ABS, гибриды Prius. Сервис и выезд, стаж 26 лет. Олег.</p>
+    <p class="lead">Автоэлектрик Toyota (Тойота): диагностика Тойоты, Smart Key и иммобилайзер, запуск, аккумулятор, генератор, стартёр, VSC/TRAC/ABS, гибриды Prius. Сервис и выезд, стаж 26 лет.</p>
     <div class="cta">
       <a class="btn primary" href="tel:+77011211110">📞 +7 701 121 11 10</a>
       <a class="btn wa" href="https://wa.me/77011211110" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </div>
 </section>
-<div class="wrap" style="margin-top:18px"><picture><source type="image/webp" srcset="/assets/img/f72c075f1d6bc625d7d2-c800.webp 800w, /assets/img/f72c075f1d6bc625d7d2.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/f72c075f1d6bc625d7d2.jpg" alt="Автоэлектрик Toyota — Олег" loading="eager" decoding="async"></picture></div>
 <section class="sec" style="padding:18px 0 0"><div class="wrap"><div class="askblock"><div class="askblock-txt"><b><span aria-hidden="true">🧭</span> Что беспокоит с вашей машиной?</b><span>Опишите проблему — подскажу, что проверить самому, а где уже нужен я.</span></div><button type="button" class="pbot-open askblock-btn" data-intro="Разберёмся вместе — опишите, что беспокоит и после чего началось. Подскажу, что проверить самому, а где уже нужен я." data-chips="Не заводится|Горит Check|Плавают обороты|Не работает электрика|После ремонта|Нужна диагностика">💬 Разобрать с помощником</button></div></div></section>
 <section class="sec">
   <div class="wrap two-col">
     <div>
+<div style="margin:0 0 18px"><picture><source type="image/webp" srcset="/assets/img/f72c075f1d6bc625d7d2-c800.webp 800w, /assets/img/f72c075f1d6bc625d7d2.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" style="max-height:none;height:auto" src="/assets/img/f72c075f1d6bc625d7d2.jpg" alt="Автоэлектрик Toyota — Олег" loading="eager" decoding="async"></picture></div>
       <div class="prose reveal"><p>Автоэлектрик Toyota в Алматы. Компьютерная диагностика и ремонт электрики Toyota Camry, Corolla, RAV4, Land Cruiser, Prado, Hilux, Highlander, Alphard. Smart Key и иммобилайзер, запуск, аккумулятор и зарядка, генератор и стартёр, проводка, Check Engine, VSC/TRAC/ABS, гибриды — в сервисе и с выездом.</p>
 
 <h2 class="wp-block-heading">🚗 Автоэлектрик Toyota в Алматы — диагностика и ремонт электрики</h2>
@@ -742,7 +747,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Многие уверены, что Toyota видит только родной сканер. На деле хорошим мультимарочным оборудованием читаются все доступные системы — двигатель, АКПП, ABS, подушки, кузов, иммобилайзер. Считываю ошибки и живые данные, сравниваю с симптомами и ищу первопричину, а не просто стираю код.</p>
 
-<p>Что проверить самому:<br>🔎 напряжение аккумулятора — слабая батарея даёт кучу несвязанных ошибок;<br>🔎 что недавно ставили: сигнализацию, магнитолу, камеру, свет;<br>🔎 постоянна ли ошибка или появляется в сырую погоду и после мойки;<br>🔎 запишите, что писала панель.<br>Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Что проверить самому:<br>🔎 напряжение аккумулятора — слабая батарея даёт кучу несвязанных ошибок;<br>🔎 что недавно ставили: сигнализацию, магнитолу, камеру, свет;<br>🔎 постоянна ли ошибка или появляется в сырую погоду и после мойки;<br>🔎 запишите, что писала панель.<br>Если не помогло — звоните, приеду и разберусь на месте.</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
@@ -751,37 +756,37 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>На Toyota с кнопкой Start запуск завязан на Smart Key и иммобилайзер, на моделях с ключом — на метку в замке. Если стартёр молчит или щёлкает, мигает значок ключа или «не видит ключ» — причина чаще в батарейке ключа, слабом аккумуляторе или системе доступа.</p>
 
-<p>Что проверить самому:<br>🔎 на кнопке Start поднесите ключ вплотную к ней и попробуйте так (на случай севшей батарейки в ключе);<br>🔎 проверьте запасной ключ;<br>🔎 напряжение аккумулятора — при слабом запуск часто не проходит;<br>🔎 есть ли щелчок, крутит ли стартёр.<br>Если и с исправным аккумулятором не заводится — ищу по цепи запуска и иммобилайзеру. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 на кнопке Start поднесите ключ вплотную к ней и попробуйте так (на случай севшей батарейки в ключе);<br>🔎 проверьте запасной ключ;<br>🔎 напряжение аккумулятора — при слабом запуск часто не проходит;<br>🔎 есть ли щелчок, крутит ли стартёр.<br>Если и с исправным аккумулятором не заводится — ищу по цепи запуска и иммобилайзеру. Звоните мне.</p>
 
 <h2 class="wp-block-heading">🔑 Smart Key и иммобилайзер Toyota</h2>
 
 <p>Toyota встречается с обычным ключом с транспондером и с Smart Entry. Слабая 12-вольтовая батарея на машинах с бесключевым доступом может давать ошибку ключа, хотя причина в питании. Диагностирую систему доступа, прописываю ключи, проверяю антенны и приёмник, восстанавливаю запуск.</p>
 
-<p>Проверьте сами:<br>🔎 напряжение 12-вольтовой батареи: слабая батарея может мешать распознаванию ключа;<br>🔎 батарейка в брелоке;<br>🔎 запасной ключ и положение брелока у кнопки.<br>Новые ключи привязывают сканером после проверки состояния системы. Прописку ключей и восстановление Smart Key делаю оборудованием на месте. Если не помогло — звоните Олегу.</p>
+<p>Проверьте сами:<br>🔎 напряжение 12-вольтовой батареи: слабая батарея может мешать распознаванию ключа;<br>🔎 батарейка в брелоке;<br>🔎 запасной ключ и положение брелока у кнопки.<br>Новые ключи привязывают сканером после проверки состояния системы. Прописку ключей и восстановление Smart Key делаю оборудованием на месте. Если не помогло — звоните.</p>
 
 <h2 class="wp-block-heading">🔋 Аккумулятор и зарядка Toyota</h2>
 
 <p>На Toyota 12-вольтовая батарея определяет работу бесключевого доступа, блоков и в гибридах — запуск системы. Поэтому её состоянию уделяют отдельное внимание. Проверяю состояние батареи, зарядку и клеммы.</p>
 
-<p>Проверьте сами:<br>🔎 напряжение в покое и при пуске;<br>🔎 клеммы: затяжка и отсутствие окислов;<br>🔎 расположение батареи: на части гибридов она в багажнике, а не под капотом.<br>Для гибридов батарею подбирают по каталогу. Звоните Олегу.</p>
+<p>Проверьте сами:<br>🔎 напряжение в покое и при пуске;<br>🔎 клеммы: затяжка и отсутствие окислов;<br>🔎 расположение батареи: на части гибридов она в багажнике, а не под капотом.<br>Для гибрида батарею берите по каталогу под свою модель. Зарядку и клеммы проверю, звоните.</p>
 
 <h2 class="wp-block-heading">⚡ Генератор Toyota</h2>
 
-<p>Генератор Toyota подвержен загрязнению маслом и износу подшипника. Проверка напряжения под нагрузкой быстро показывает, нужен ли ремонт. Горит значок зарядки или напряжение нестабильно — проверяю генератор: напряжение, регулятор, щётки, ремень, силовые провода и массу.</p>
+<p>С пробегом на генератор Toyota может попадать масло, изнашивается подшипник. Проверка напряжения под нагрузкой быстро показывает, нужен ли ремонт. Горит значок зарядки или напряжение нестабильно — проверяю генератор: напряжение, регулятор, щётки, ремень, силовые провода и массу.</p>
 
-<p>Проверьте сами:<br>🔎 напряжение на клеммах под нагрузкой;<br>🔎 посторонний шум из-под капота;<br>🔎 ремень и натяжитель: износ.<br>На гибридах зарядку 12-вольтовой цепи обеспечивает преобразователь, а не классический генератор. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Проверьте сами:<br>🔎 напряжение на клеммах под нагрузкой;<br>🔎 посторонний шум из-под капота;<br>🔎 ремень и натяжитель: износ.<br>На гибридах зарядку 12-вольтовой цепи обеспечивает преобразователь, а не классический генератор. Если не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading">🔧 Стартер Toyota</h2>
 
 <p>Стартёр щёлкает, крутит вяло или молчит — проверяю сам стартёр, втягивающее, силовые провода и массу, питание с замка или кнопки. На рамных Land Cruiser, Prado и Hilux добавляются длинные массы и силовые разъёмы, которые любят окисляться.</p>
 
-<p>Проверьте сами:<br>🔎 состояние батареи и клемм;<br>🔎 щелчок реле при попытке пуска;<br>🔎 масса двигателя и силовые провода.<br>Если батарея исправна, а стартёр не тянет, его снимают для проверки. Если аккумулятор в порядке, а старта нет — ищу по цепи стартёра. Звоните Олегу.</p>
+<p>Проверьте сами:<br>🔎 состояние батареи и клемм;<br>🔎 щелчок реле при попытке пуска;<br>🔎 масса двигателя и силовые провода.<br>Если батарея исправна, а стартёр не тянет, его снимают для проверки. Если аккумулятор в порядке, а старта нет — ищу по цепи стартёра. Звоните мне.</p>
 
 <h2 class="wp-block-heading">🔌 Проводка и массы Toyota</h2>
 
 <p>Часть «мистики» на Toyota — это проводка и массы: окисление, перетёртые провода, следы влаги. Нахожу обрывы и замыкания, восстанавливаю разъёмы и массы.</p>
 
-<p>Проверьте сами:<br>🔎 следы скруток и изоленты у блоков и сигнализации;<br>🔎 влага в нишах и под коврами;<br>🔎 массы на кузове и двигателе.<br>Проводка — общее правило для любой машины. Если плавает и не ловится — звоните Олегу, найду под нагрузкой.</p>
+<p>Проверьте сами:<br>🔎 следы скруток и изоленты у блоков и сигнализации;<br>🔎 влага в нишах и под коврами;<br>🔎 массы на кузове и двигателе.<br>Проводку осматривают первой на любой машине. Если плавает и не ловится — звоните, найду под нагрузкой.</p>
 
 <div class="kn kn-v" role="img" aria-label="Электрика автоэлектрик по вашей марке: проводка, ключ и иммобилайзер, датчики, стартер и генератор, АКБ по очереди подсвечиваются, нахожу и чиню"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><p class="kn-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p>
 
@@ -791,25 +796,25 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Toyota использует CAN для связи блоков, и потеря связи часто связана с питанием блока. Ошибки U-группы читают в порядке появления. Проверяю линию связи, питание и массы блоков.</p>
 
-<p>Проверьте сами:<br>🔎 какая ошибка появилась первой;<br>🔎 что делали с машиной до сбоя;<br>🔎 не пропали ли одновременно несколько систем.<br>Системы, вышедшие из строя вместе, указывают на общую ветку питания. Звоните Олегу, приеду с оборудованием.</p>
+<p>Проверьте сами:<br>🔎 какая ошибка появилась первой;<br>🔎 что делали с машиной до сбоя;<br>🔎 не пропали ли одновременно несколько систем.<br>Системы, вышедшие из строя вместе, указывают на общую ветку питания. Звоните, приеду с оборудованием.</p>
 
 <h2 class="wp-block-heading">🛡️ Check Engine, VSC, TRAC и ABS Toyota</h2>
 
 <p>Знакомая картина на Toyota: разом загораются Check Engine, VSC, TRAC и ABS. Чаще это не «всё сломалось», а одна первопричина — датчик, проводка или питание, из-за которой системы отключают друг друга по цепочке. Читаю коды и нахожу корень, а не стираю всё подряд.</p>
 
-<p>Что проверить самому:<br>🔎 после чего загорелось — заправка, мойка, ремонт, замена колеса;<br>🔎 горит постоянно или временами;<br>🔎 не открыта ли крышка бака неплотно (бывает Check Engine от этого).<br>SRS и тормозные системы без причины не стираю — сначала диагностика. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 после чего загорелось — заправка, мойка, ремонт, замена колеса;<br>🔎 горит постоянно или временами;<br>🔎 плотно ли закрыта крышка бака (бывает Check Engine от этого).<br>Ошибки SRS и тормозов без причины не стираю — сначала диагностика. Звоните мне.</p>
 
 <h2 class="wp-block-heading">🔋 Гибриды Toyota — Prius, Camry, RAV4</h2>
 
 <p>По гибридам Toyota (Prius, Camry Hybrid, RAV4 Hybrid, Highlander Hybrid) делаю компьютерную диагностику: читаю ошибки высоковольтной части, системы запуска и управления, оцениваю состояние по данным блоков. С высоким напряжением работаю аккуратно и по технике безопасности.</p>
 
-<p>Что проверить самому:<br>🔎 какие сообщения выдаёт борт (значок гибрида, «проверьте гибридную систему»);<br>🔎 как ведёт себя машина — не заводится, падает тяга, не держит заряд;<br>🔎 после чего началось.<br>По результату честно скажу, что с системой. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 какие сообщения выдаёт борт (значок гибрида, «проверьте гибридную систему»);<br>🔎 как ведёт себя машина — не заводится, падает тяга, не держит заряд;<br>🔎 после чего началось.<br>По результату честно скажу, что с системой. Звоните мне.</p>
 
 <h2 class="wp-block-heading">🚙 Land Cruiser, Prado и Hilux — рамные и дизель</h2>
 
 <p>Land Cruiser 100 и 200, Prado 120 и 150, Hilux — рамные, часто дизельные, со своей электрикой: подогрев и свечи накала, раздатка, длинные массы, у многих пневмоподвеска или регулировка высоты. По ним частые темы — запуск в мороз, питание и окисление разъёмов по кузову и раме.</p>
 
-<p>Что проверить самому:<br>🔎 на дизеле — как ведут себя свечи накала, не долго ли крутит в мороз;<br>🔎 не изменилось ли что-то после бездорожья, воды, мойки;<br>🔎 состояние разъёмов и масс в районе рамы.<br>Диагностирую электрику прибором, в сервисе и на выезде. Звоните Олегу.</p>
+<p>Что проверить самому:<br>🔎 на дизеле — как ведут себя свечи накала, не долго ли крутит в мороз;<br>🔎 не изменилось ли что-то после бездорожья, воды, мойки;<br>🔎 состояние разъёмов и масс в районе рамы.<br>Диагностирую электрику прибором, в сервисе и на выезде. Звоните мне.</p>
 
 <div class="kn kn-v" role="img" aria-label="Выезд и сервис автоэлектрик по вашей марке: приеду на место или сделаю в сервисе"><img src="/assets/video/gde1.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/gde1.mp4"></video></div><p class="kn-t">Приеду на место или сделаю в сервисе</p>
 
@@ -819,7 +824,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Отдельно по гибридам (Prius, Camry, RAV4): на панели не должно быть предупреждений по гибридной системе, а разгон — ровный, без провалов. Усталая высоковольтная батарея — главный скрытый расход на таких машинах, и на глаз его не видно: напряжение по блокам показывает только сканер. На Land Cruiser, Prado и Hilux с дизелем проверьте, как работает подогрев (свечи накала) на холодную и нет ли ошибок по электрике.</p>
 
-<p>Пригнанную Toyota лучше прогнать сканером до оплаты — приеду на <a href="/diagnostika-avto-pered-pokupkoy-almaty">диагностику перед покупкой</a>, прочитаю все блоки, гибрид и живые данные и скажу честно, что внутри. По конкретной машине звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>.</p>
+<p>Пригнанную Toyota лучше прогнать сканером до оплаты — приеду на <a href="/diagnostika-avto-pered-pokupkoy-almaty">диагностику перед покупкой</a>, прочитаю все блоки, гибрид и живые данные и скажу честно, что внутри. По конкретной машине звоните: <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>.</p>
 
 <div class="vtab" data-v17b="16"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Б/у Toyota: что смотрят до покупки</caption><thead><tr><th>Что смотрят</th><th>Почему</th></tr></thead><tbody><tr><td>Лампы подушек, ABS или VSC не светятся вообще</td><td>возможно, их отключили, чтобы скрыть неисправность</td></tr><tr><td>Оба Smart Key</td><td>прописывать потерянный ключ на Toyota дорого</td></tr><tr><td>Гибриды: предупреждения на панели, ровный разгон</td><td>усталая высоковольтная батарея — главный скрытый расход; напряжение по блокам показывает только сканер</td></tr><tr><td>Land Cruiser, Prado, Hilux с дизелем</td><td>работа подогрева (свечи накала) на холодную, ошибки по электрике</td></tr></tbody></table></div>
 
@@ -837,7 +842,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Ниже типичные картины с реальными случаями из практики: по ссылкам видно, как шла проверка на конкретных машинах.</p>
 
-<p>Симптом → что проверить:<br>🔹 не заводится, вы подозреваете ключ: батарейка и запасной ключ, напряжение аккумулятора; пример <a href="/novosti-i-rekomendatsii/l434h7s6u1-toyota-rav4-2008-ne-zavoditsya-diagnosti">Toyota RAV4 2008 — не заводится</a>;<br>🔹 ABS и стабилизация горят вместе после работ с колёсами: датчики колёс и их разъёмы, затем блок; пример <a href="/novosti-i-rekomendatsii/z2xxpucil1-toyota-prado-150-oshibka-abs-c1414-posle">Toyota Prado 150 — ошибка ABS C1414</a>;<br>🔹 рывки двигателя на Land Cruiser 100: питание и массы, катушки и датчики; пример <a href="/novosti-i-rekomendatsii/l65eaolh41-toyota-land-cruiser-100-rivki-dvigatelya">Toyota Land Cruiser 100 — рывки двигателя</a>;<br>🔹 после установки сигнализации сгорела проводка или пропал запуск: подключение к штатной проводке; пример <a href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya">Toyota Camry 2018 — сгорела проводка</a>.<br>Если простые проверки (клеммы, предохранители, запасной ключ) не помогли, нужна <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>. При плавающих сбоях осмотрите жгуты: <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
+<p>Симптом → что проверить:<br>🔹 не заводится: сначала батарейка ключа, запасной ключ и напряжение аккумулятора, потом бензонасос и его питание; пример <a href="/novosti-i-rekomendatsii/l434h7s6u1-toyota-rav4-2008-ne-zavoditsya-diagnosti">Toyota RAV4 2008 — не заводится</a>;<br>🔹 ABS и стабилизация горят вместе после работ с колёсами: датчики колёс и их разъёмы, затем блок; пример <a href="/novosti-i-rekomendatsii/z2xxpucil1-toyota-prado-150-oshibka-abs-c1414-posle">Toyota Prado 150 — ошибка ABS C1414</a>;<br>🔹 рывки двигателя на Land Cruiser 100: питание и массы, катушки и датчики; пример <a href="/novosti-i-rekomendatsii/l65eaolh41-toyota-land-cruiser-100-rivki-dvigatelya">Toyota Land Cruiser 100 — рывки двигателя</a>;<br>🔹 после установки сигнализации сгорела проводка или пропал запуск: подключение к штатной проводке; пример <a href="/novosti-i-rekomendatsii/3f1ktupp21-toyota-camry-2018-sgorela-provodka-signalizatsiya">Toyota Camry 2018 — сгорела проводка</a>.<br>Если простые проверки (клеммы, предохранители, запасной ключ) не помогли, нужна <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>. При плавающих сбоях осмотрите жгуты: <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
 
 <div class="vtab" data-v17b="18"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Случаи по Toyota: симптом → проверка</caption><thead><tr><th>Симптом</th><th>Что проверить</th></tr></thead><tbody><tr><td>Не заводится, подозрение на ключ</td><td>батарейка и запасной ключ, напряжение аккумулятора</td></tr><tr><td>ABS и стабилизация горят вместе после работ с колёсами</td><td>датчики колёс и их разъёмы, затем блок</td></tr><tr><td>Рывки двигателя на Land Cruiser 100</td><td>питание и массы, катушки и датчики</td></tr><tr><td>После установки сигнализации сгорела проводка или пропал запуск</td><td>подключение к штатной проводке</td></tr></tbody></table></div>
 
@@ -858,7 +863,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔧</span> Запуск, ключи и диагностика</div>
 <details class="q" open><summary><span aria-hidden="true">🛡️</span> Разом горят VSC, TRAC и ABS — что это?</summary><div class="a">Чаще одна первопричина — датчик, проводка или питание, из-за которой системы отключаются по цепочке. Читаю коды и нахожу корень, а не стираю всё подряд.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔑</span> Мигает значок ключа, машина «не видит» ключ?</summary><div class="a">Сначала замените батарейку в ключе и попробуйте запасной. Если не помогло — диагностирую Smart Key и иммобилайзер, прописываю ключи. Звоните Олегу.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔑</span> Мигает значок ключа, машина «не видит» ключ?</summary><div class="a">Сначала замените батарейку в ключе и попробуйте запасной. Если не помогло — диагностирую Smart Key и иммобилайзер, прописываю ключи. Звоните мне.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔧</span> Toyota не заводится, стартёр молчит или щёлкает?</summary><div class="a">Проверьте заряд аккумулятора, клеммы и массу, запасной ключ. Если аккумулятор в порядке — ищу по цепи стартёра и запуска.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Почему Toyota не видит ключ даже с новой батарейкой?</summary><div class="a">Кроме батарейки в ключе причиной бывает слабый аккумулятор в машине, окисленные клеммы, антенна системы доступа или блок. Сначала проверьте напряжение и клеммы, потом запасной ключ.</div></details>
 <div class="fg"><span aria-hidden="true">🛠️</span> Сканер, ЭБУ и модели</div>
@@ -873,11 +878,12 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <details class="q"><summary><span aria-hidden="true">🔧</span> После замены масла Toyota переключается с рывками. Масло не то?</summary><div class="a">Сначала сверьте марку и уровень масла. Если всё верно и ошибок по коробке нет, помогает сброс адаптации и обучение: коробка заново подбирает давление под новое масло. Так было на Camry 2021 года. Рывки остались после обучения — тогда проверяют соленоиды и механику. Подробнее — <a href="/adaptatsiya-akpp">адаптация АКПП</a>.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "🛡️ Разом горят VSC, TRAC и ABS — что это?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще одна первопричина — датчик, проводка или питание, из-за которой системы отключаются по цепочке. Читаю коды и нахожу корень, а не стираю всё подряд."}}, {"@type": "Question", "name": "🔑 Мигает значок ключа, машина «не видит» ключ?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала замените батарейку в ключе и попробуйте запасной. Если не помогло — диагностирую Smart Key и иммобилайзер, прописываю ключи. Звоните Олегу."}}, {"@type": "Question", "name": "🔧 Toyota не заводится, стартёр молчит или щёлкает?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте заряд аккумулятора, клеммы и массу, запасной ключ. Если аккумулятор в порядке — ищу по цепи стартёра и запуска."}}, {"@type": "Question", "name": "❓ Загорелся Check Engine — можно ехать?", "acceptedAnswer": {"@type": "Answer", "text": "Если машина едет ровно — доехать до диагностики можно, но тянуть не стоит. Если дёргается, падает тяга или значок мигает — лучше не ездить. Прочитаю причину."}}, {"@type": "Question", "name": "❓ Нужен ли родной сканер для Toyota?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Хорошим мультимарочным оборудованием читаются все доступные системы Toyota — двигатель, АКПП, ABS, подушки, иммобилайзер."}}, {"@type": "Question", "name": "❓ Делаете ремонт ЭБУ Toyota?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сначала диагностика питания и проводки; ремонт блока — после исключения других причин. Что можно — чиню, не меняя лишнего."}}, {"@type": "Question", "name": "🚙 С какими Toyota работаете?", "acceptedAnswer": {"@type": "Answer", "text": "Camry, Corolla, RAV4, Highlander, Land Cruiser 100/200, Prado, Hilux, Alphard, гибриды Prius и Camry/RAV4 Hybrid. Легковые и рамные, сервис и выезд по Алматы и области."}}, {"@type": "Question", "name": "💰 Сколько стоит диагностика Тойоты?", "acceptedAnswer": {"@type": "Answer", "text": "Компьютерная диагностика Тойоты — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все блоки: двигатель и Check Engine, VSC/TRAC/ABS, Smart Key и иммобилайзер, гибридную систему. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ."}}, {"@type": "Question", "name": "🔑 Почему Toyota не видит ключ даже с новой батарейкой?", "acceptedAnswer": {"@type": "Answer", "text": "Кроме батарейки в ключе причиной бывает слабый аккумулятор в машине, окисленные клеммы, антенна системы доступа или блок. Сначала проверьте напряжение и клеммы, потом запасной ключ."}}, {"@type": "Question", "name": "🔋 Гибрид Toyota не включается: это тяговая батарея?", "acceptedAnswer": {"@type": "Answer", "text": "Часто нет: у гибрида есть отдельная 12-вольтовая батарея, без которой система не стартует. Проверьте её напряжение и клеммы, а сообщения на панели запишите. Тяговую батарею оценивают отдельно, диагностическим прибором."}}, {"@type": "Question", "name": "🔑 Села батарейка в ключе Toyota с кнопкой — как завести?", "acceptedAnswer": {"@type": "Answer", "text": "По инструкции Toyota: селектор в P, нажать тормоз и приложить ключ прямо к кнопке запуска. Раздастся сигнал, кнопка включит зажигание — тогда нажмите её ещё раз, не отпуская тормоз. Дверь открывают механическим ключом из корпуса брелока. Батарейку потом замените сразу. Если машина и так не отвечает, проверьте напряжение аккумулятора."}}, {"@type": "Question", "name": "⛽ Включаю зажигание, а бензонасос Toyota не слышно. Он сгорел?", "acceptedAnswer": {"@type": "Answer", "text": "Не обязательно. На Corolla 2014 года из случая выше насос включается только тогда, когда крутит стартер, и тишина при включённом зажигании — норма. Поэтому питание на насосе меряют во время прокрутки. Если при прокрутке напряжения нет, смотрят предохранитель, реле и блокировку сигнализации."}}, {"@type": "Question", "name": "🔧 После замены масла Toyota переключается с рывками. Масло не то?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала сверьте марку и уровень масла. Если всё верно и ошибок по коробке нет, помогает сброс адаптации и обучение: коробка заново подбирает давление под новое масло. Так было на Camry 2021 года. Рывки остались после обучения — тогда проверяют соленоиды и механику. Подробнее — адаптация АКПП."}}]}</script></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "🛡️ Разом горят VSC, TRAC и ABS — что это?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще одна первопричина — датчик, проводка или питание, из-за которой системы отключаются по цепочке. Читаю коды и нахожу корень, а не стираю всё подряд."}}, {"@type": "Question", "name": "Мигает значок ключа, машина «не видит» ключ?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала замените батарейку в ключе и попробуйте запасной. Если не помогло — диагностирую Smart Key и иммобилайзер, прописываю ключи. Звоните мне."}}, {"@type": "Question", "name": "🔧 Toyota не заводится, стартёр молчит или щёлкает?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте заряд аккумулятора, клеммы и массу, запасной ключ. Если аккумулятор в порядке — ищу по цепи стартёра и запуска."}}, {"@type": "Question", "name": "❓ Загорелся Check Engine — можно ехать?", "acceptedAnswer": {"@type": "Answer", "text": "Если машина едет ровно — доехать до диагностики можно, но тянуть не стоит. Если дёргается, падает тяга или значок мигает — лучше не ездить. Прочитаю причину."}}, {"@type": "Question", "name": "❓ Нужен ли родной сканер для Toyota?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Хорошим мультимарочным оборудованием читаются все доступные системы Toyota — двигатель, АКПП, ABS, подушки, иммобилайзер."}}, {"@type": "Question", "name": "❓ Делаете ремонт ЭБУ Toyota?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сначала диагностика питания и проводки; ремонт блока — после исключения других причин. Что можно — чиню, не меняя лишнего."}}, {"@type": "Question", "name": "🚙 С какими Toyota работаете?", "acceptedAnswer": {"@type": "Answer", "text": "Camry, Corolla, RAV4, Highlander, Land Cruiser 100/200, Prado, Hilux, Alphard, гибриды Prius и Camry/RAV4 Hybrid. Легковые и рамные, сервис и выезд по Алматы и области."}}, {"@type": "Question", "name": "💰 Сколько стоит диагностика Тойоты?", "acceptedAnswer": {"@type": "Answer", "text": "Компьютерная диагностика Тойоты — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все блоки: двигатель и Check Engine, VSC/TRAC/ABS, Smart Key и иммобилайзер, гибридную систему. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ."}}, {"@type": "Question", "name": "🔑 Почему Toyota не видит ключ даже с новой батарейкой?", "acceptedAnswer": {"@type": "Answer", "text": "Кроме батарейки в ключе причиной бывает слабый аккумулятор в машине, окисленные клеммы, антенна системы доступа или блок. Сначала проверьте напряжение и клеммы, потом запасной ключ."}}, {"@type": "Question", "name": "🔋 Гибрид Toyota не включается: это тяговая батарея?", "acceptedAnswer": {"@type": "Answer", "text": "Часто нет: у гибрида есть отдельная 12-вольтовая батарея, без которой система не стартует. Проверьте её напряжение и клеммы, а сообщения на панели запишите. Тяговую батарею оценивают отдельно, диагностическим прибором."}}, {"@type": "Question", "name": "🔑 Села батарейка в ключе Toyota с кнопкой — как завести?", "acceptedAnswer": {"@type": "Answer", "text": "По инструкции Toyota: селектор в P, нажать тормоз и приложить ключ прямо к кнопке запуска. Раздастся сигнал, кнопка включит зажигание — тогда нажмите её ещё раз, не отпуская тормоз. Дверь открывают механическим ключом из корпуса брелока. Батарейку потом замените сразу. Если машина и так не отвечает, проверьте напряжение аккумулятора."}}, {"@type": "Question", "name": "⛽ Включаю зажигание, а бензонасос Toyota не слышно. Он сгорел?", "acceptedAnswer": {"@type": "Answer", "text": "Не обязательно. На Corolla 2014 года из случая выше насос включается только тогда, когда крутит стартер, и тишина при включённом зажигании — норма. Поэтому питание на насосе меряют во время прокрутки. Если при прокрутке напряжения нет, смотрят предохранитель, реле и блокировку сигнализации."}}, {"@type": "Question", "name": "🔧 После замены масла Toyota переключается с рывками. Масло не то?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала сверьте марку и уровень масла. Если всё верно и ошибок по коробке нет, помогает сброс адаптации и обучение: коробка заново подбирает давление под новое масло. Так было на Camry 2021 года. Рывки остались после обучения — тогда проверяют соленоиды и механику. Подробнее — адаптация АКПП."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Автоэлектрик Toyota — Олег" data-sh-u="https://avtoelektrik-pro.kz/avtoelektrik-toyota">Поделиться</button></div>
     </div>
     <aside>
       
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -891,6 +897,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1089,7 +1096,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

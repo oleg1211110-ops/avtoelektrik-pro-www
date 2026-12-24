@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Снятие ограничения скорости Алматы 8(701)121 1110 Олег</title>
 <meta name="description" content="Снятие ограничения скорости на грузовых автомобилях в Алматы. Диагностика электронных систем, проверка параметров и настройка блока управления.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -721,11 +726,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     </div>
   </div>
 </section>
-<div class="wrap" style="margin-top:18px"><picture><source type="image/webp" srcset="/assets/img/a9946aac2dbce9f317a9-c800.webp 800w, /assets/img/a9946aac2dbce9f317a9.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/a9946aac2dbce9f317a9.jpg" alt="Снятие ограничения скорости на грузовых в Алматы 8(701)121 1110 Олег" loading="eager" decoding="async"></picture></div>
 <section class="sec" style="padding:18px 0 0"><div class="wrap"><div class="askblock"><div class="askblock-txt"><b><span aria-hidden="true">🧭</span> Что с ограничением скорости?</b><span>Опишите проблему — подскажу, что проверить самому, а где уже нужен я.</span></div><button type="button" class="pbot-open askblock-btn" data-intro="Разберёмся вместе: опишите, о каком ограничении речь (машина не едет быстрее, режим ограничения мощности), подскажу, что проверить самому, а где уже нужен я." data-chips="Грузовик/ЭБУ|Горит Check|Нужна диагностика|Дизель/AdBlue">💬 Разобрать с помощником</button></div></div></section>
 <section class="sec">
   <div class="wrap two-col">
     <div>
+<div style="margin:0 0 18px"><picture><source type="image/webp" srcset="/assets/img/a9946aac2dbce9f317a9-c800.webp 800w, /assets/img/a9946aac2dbce9f317a9.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" style="max-height:none;height:auto" src="/assets/img/a9946aac2dbce9f317a9.jpg" alt="Снятие ограничения скорости на грузовых в Алматы 8(701)121 1110 Олег" loading="eager" decoding="async"></picture></div>
       <div class="prose reveal"><p>Выполняю диагностику и работы по снятию или изменению ограничения скорости грузовых автомобилей. Перед выполнением работ проводится компьютерная диагностика, определяется источник ограничения и проверяется конфигурация электронных блоков.</p>
 
 <p><strong>Снятие / изменение ограничения скорости грузовых — от 70 000 ₸.</strong> Точную цену называю после диагностики.</p>
@@ -744,31 +749,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading">🔍 Диагностика ограничения скорости</h2>
 
-<p>Специализированная помощь в решении проблем с ограничением скорости грузовых автомобилей в Алматы. Олег - ваш эксперт.</p>
+<p>Ограничение бывает настройкой, а бывает следствием поломки. Сначала выясняю, что у вас.</p>
 
-<h3 class="wp-block-heading">Снижение максимальной скорости</h3>
+<h3 class="wp-block-heading">С чем обращаются</h3>
 
-<p>Если ваш грузовой автомобиль перестал развивать привычную максимальную скорость, требуется профессиональная диагностика для выявления и устранения причин.</p>
-
-<h3 class="wp-block-heading">Стабильное ограничение скорости</h3>
-
-<p>Если автомобиль стабильно ограничивает скорость на определённом значении, это может указывать на неисправность или некорректные настройки, требующие вмешательства специалиста.</p>
-
-<h3 class="wp-block-heading">Проблемы после ремонта</h3>
-
-<p>После ремонта или перепрошивки блок управления может начать работать с ограничением скорости. Требуется проверка и корректировка настроек.</p>
-
-<h3 class="wp-block-heading">Изменённые параметры блока управления</h3>
-
-<p>Если параметры блока управления были изменены, необходима диагностика для восстановления корректной работы системы ограничения скорости.</p>
-
-<h3 class="wp-block-heading">Ошибки электронных систем</h3>
-
-<p>Появление ошибок, связанных с электронными системами автомобиля, является прямым показанием для обращения к специалисту для проведения диагностики.</p>
-
-<h3 class="wp-block-heading">Проверка перед эксплуатацией</h3>
-
-<p>Перед дальнейшей эксплуатацией грузового автомобиля рекомендуется провести проверку настроек системы ограничения скорости для обеспечения безопасности и эффективности.</p>
+<p>🔹 Грузовик перестал набирать прежнюю скорость. Ищу, из-за чего блок её режет: неисправность, аварийный режим или настройка.<br>🔹 Стабильно упирается в одну и ту же цифру. Чаще это заданный предел или сбитые параметры, поэтому первым делом читаю, что записано в блоке.<br>🔹 Началось после ремонта или перепрошивки. Проверяю настройки блока управления и возвращаю правильные.<br>🔹 Параметры блока кто-то уже менял. Сверяю их и восстанавливаю нормальную работу ограничителя.<br>🔹 Горят ошибки электронных систем. Сначала устраняю причину, настройку до этого не трогаю.<br>🔹 Собираетесь в рейс. Проверю настройки ограничителя заранее, на стоянке это проще, чем в дороге.</p>
 
 <h2 class="wp-block-heading">🔍 Компьютерная диагностика грузовых автомобилей</h2>
 
@@ -786,10 +771,10 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Грузовик может не ехать быстрее определённой скорости по разным причинам, и решаются они по-разному. Перед любыми изменениями важно понять, какой это случай:</p>
 
-<p>Четыре случая:<br>🔹 заводская настройка: в блоке управления задана максимальная скорость, машина ровно «упирается» в неё на любой передаче и с любой нагрузкой, ошибок в памяти нет;<br>🔹 аварийный режим: блок сам снижает мощность и скорость из-за неисправности — системы мочевины, давления масла, перегрева, датчиков; на панели горят ошибки, а ограничение появилось внезапно;<br>🔹 неверный сигнал скорости: после замены шин, моста или датчика блок считает скорость неправильно, и ограничитель срабатывает раньше или позже, чем должен; спидометр при этом тоже врёт;<br>🔹 водительский ограничитель или круиз-контроль: на многих грузовиках значение выставляют кнопками на руле, и оно может «зависнуть» из-за неисправного переключателя или выключателя педали.</p>
+<p>Четыре случая:<br>🔹 заводская настройка: в блоке управления задана максимальная скорость, машина ровно «упирается» в одну и ту же скорость, с грузом и без груза, ошибок в памяти нет;<br>🔹 аварийный режим: блок сам снижает мощность и скорость из-за неисправности — системы мочевины, давления масла, перегрева, датчиков; на панели горят ошибки, а ограничение появилось внезапно;<br>🔹 неверный сигнал скорости: после замены шин, моста или датчика блок считает скорость неправильно, и ограничитель срабатывает раньше или позже, чем должен; спидометр при этом тоже врёт;<br>🔹 водительский ограничитель или круиз-контроль: на многих грузовиках значение выставляют кнопками на руле, и оно может «зависнуть» из-за неисправного переключателя или выключателя педали.</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Компьютерная диагностика грузовых: сканер 24В читает коды SPN/FMI через разъём"><img src="/assets/video/usluga-vn_gskan.webp?v=40b16e" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gskan.mp4?v=4c0135"></video></div><p class="kn-t">Сканер 24 В, J1939: SPN 157 / FMI 3 — давление топлива, обрыв; SPN 110 / FMI 0 — температура ОЖ высокая; SPN 3216 / FMI 2 — датчик NOx, нет данных</p>
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Компьютерная диагностика грузовых: сканер 24В читает коды SPN/FMI через разъём"><img src="/assets/video/usluga-vn_gskan.webp?v=40b16e" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gskan.mp4?v=4c0135"></video></div><p class="kn-t">Сканер 24 В, J1939: SPN 157 / FMI 3 — давление топлива, напряжение датчика выше нормы; SPN 110 / FMI 0 — температура ОЖ высокая; SPN 3216 / FMI 2 — датчик NOx, сигнал скачет</p>
 
 <p>Первые два случая сразу различаются по ошибкам в памяти блоков, поэтому начинают всегда с <a href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">чтения ошибок всех блоков грузовика</a>. Аварийное ограничение до 20 км/ч из-за мочевины — частая история: такой выезд разобран в статье <a href="/novosti-i-rekomendatsii/h7zspoo881-daf-xf-106-2022-ogranichenie-20-kmch-osh">DAF XF 106: грузовик не ехал быстрее 20 км/ч</a>. В этом случае менять настройку бесполезно — нужно устранить причину, и ограничение уйдёт само.</p>
 
@@ -861,53 +846,51 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <li>🔩 трансмиссии в целом.</li>
 </ul>
 
-<p>Особенно заметно это может проявляться на автомобилях, которые длительное время эксплуатируются на высоких оборотах при движении по трассе.</p>
-
 <p>Одна из причин обращения владельцев грузовых автомобилей — повышенный расход топлива при длительном движении.<br>Если передаточные отношения трансмиссии, размер колёс, настройки блока управления и фактический скоростной режим не соответствуют условиям эксплуатации автомобиля, двигатель может продолжительное время работать на неоптимальных оборотах.<br>При высокой скорости и повышенных оборотах возрастает расход топлива, а постоянная нагрузка на силовой агрегат и трансмиссию может увеличивать эксплуатационный износ.<br>Поэтому перед изменением ограничения скорости рекомендую сначала провести <strong>компьютерную диагностику</strong> и проверить реальные параметры автомобиля.</p>
 
 <h3 class="wp-block-heading">Нагрузка на коробку, мосты и ретардер</h3>
 
-<p>У грузового автомобиля вся трансмиссия рассчитана на определённые режимы работы. Коробка передач, ведущие мосты, карданная передача и ретардер работают как единая система.<br>При длительной эксплуатации на повышенной скорости увеличиваются тепловые и механические нагрузки. Это особенно важно для тяжёлых автопоездов, которые ежедневно проходят большие расстояния с грузом.<br>Поэтому задача специалиста заключается не просто в том, чтобы изменить установленное значение скорости, а в том, чтобы <strong>проверить автомобиль и его электронные системы и определить допустимые параметры для конкретной техники</strong>.</p>
+<p>У грузового автомобиля вся трансмиссия рассчитана на определённые режимы работы. Коробка передач, ведущие мосты, карданная передача и ретардер работают как единая система.<br>При длительной эксплуатации на повышенной скорости увеличиваются тепловые и механические нагрузки. Это особенно важно для тяжёлых автопоездов, которые ежедневно проходят большие расстояния с грузом.<br>Поэтому я не просто меняю цифру, а сначала проверяю машину <strong>и её электронику и смотрю, какие параметры допустимы именно для неё.</strong></p>
 
 <p>Я выполняю <strong>диагностику, проверку и настройку параметров ограничения скорости грузовых автомобилей в Алматы</strong>. В зависимости от конкретной модели может потребоваться изменение программных параметров блока управления, проверка конфигурации электронных блоков или восстановление корректных настроек.<br>При этом важно понимать, что <strong>снятие электронного ограничения не означает разрешение превышать скорость, установленную ПДД, дорожными знаками или техническими характеристиками автомобиля</strong>. В Казахстане превышение установленной скорости на 10–20 км/ч предусматривает штраф 5 МРП; в 2026 году это 21 625 тенге, с 2027 года — 23 465 тенге.</p>
 
-<details class="wp-block-details"><summary>Снятие ограничения скорости с грузовика</summary>
-<p>Ограничение скорости с грузовика можно снять, но сначала необходимо определить тип ограничения и конфигурацию автомобиля. В некоторых случаях ограничение задаётся электронными параметрами блока управления и технически может быть изменено.</p>
+<details class="wp-block-details"><summary>Можно ли снять ограничение скорости с грузовика?</summary>
+<p>Можно, но сначала нужно понять, чем оно задано. Если это настройка в блоке управления, её технически можно изменить. Если причина в неисправности, сначала устраняют её.</p>
 </details>
 
-<details class="wp-block-details"><summary>Причины, по которым грузовик не развивает скорость</summary>
-<p>Необходимо провести компьютерную диагностику и проверить ошибки, параметры двигателя, электронные блоки и настройки, связанные с ограничением скорости. Проблема может быть вызвана неисправностью или аварийным режимом.</p>
+<details class="wp-block-details"><summary>Почему грузовик не развивает скорость?</summary>
+<p>Либо это предел, заданный в блоке, либо неисправность и аварийный режим. Что именно, видно по ошибкам, параметрам двигателя и настройкам блоков.</p>
 </details>
 
-<details class="wp-block-details"><summary>Необходимость приезда на СТО для диагностики</summary>
-<p>Не всегда необходимо приезжать на СТО. В зависимости от автомобиля и характера проблемы диагностика может выполняться с выездом автоэлектрика.</p>
+<details class="wp-block-details"><summary>Обязательно ли приезжать на СТО?</summary>
+<p>Не всегда. Зависит от автомобиля и характера проблемы: диагностику можно сделать и с выездом.</p>
 </details>
 
-<details class="wp-block-details"><summary>Возможность снятия ограничения скорости без диагностики</summary>
-<p>Не рекомендуется снимать ограничение скорости без диагностики. Ограничение может быть следствием неисправности или аварийного режима, а не отдельной программной настройкой.</p>
+<details class="wp-block-details"><summary>Можно ли снять ограничение без диагностики?</summary>
+<p>Не советую. Ограничение может быть следствием неисправности или аварийного режима, а не отдельной настройкой.</p>
 </details>
 
-<details class="wp-block-details"><summary>Какие грузовые автомобили можно диагностировать</summary>
-<p>Возможность выполнения работ зависит от конкретной марки, модели, года выпуска и установленного блока управления.</p>
+<details class="wp-block-details"><summary>Какие грузовые автомобили можно диагностировать?</summary>
+<p>Зависит от марки, модели, года выпуска и блока управления. Список марок есть выше.</p>
 </details>
 
-<details class="wp-block-details"><summary>Что нужно сообщить перед обращением</summary>
-<p>Перед обращением необходимо сообщить марку, модель, год выпуска, двигатель и желательно VIN автомобиля. Также полезно сообщить максимальную скорость, до которой разгоняется грузовик.</p>
+<details class="wp-block-details"><summary>Что сообщить при звонке?</summary>
+<p>Марку, модель, год выпуска, двигатель и желательно VIN. Ещё скажите, до какой скорости грузовик разгоняется.</p>
 </details>
 
-<details class="wp-block-details"><summary>Может ли ограничение появиться из-за неисправности</summary>
-<p>Да, некоторые неисправности электронных систем могут привести к ограничению мощности и скорости автомобиля.</p>
+<details class="wp-block-details"><summary>Может ли ограничение появиться из-за неисправности?</summary>
+<p>Да, некоторые неисправности электронных систем ограничивают мощность и скорость.</p>
 </details>
 
-<details class="wp-block-details"><summary>Проверка ограничителя компьютерной диагностикой</summary>
-<p>Да, компьютерная диагностика позволяет проверить ошибки и доступные параметры электронных блоков автомобиля.</p>
+<details class="wp-block-details"><summary>Покажет ли диагностика, что дело в ограничителе?</summary>
+<p>Да, она позволяет проверить ошибки и доступные параметры электронных блоков.</p>
 </details>
 
 <h2 class="wp-block-heading">🔍 Что понять и проверить самому до снятия ограничителя</h2>
 
 <p>Ограничитель скорости на грузовике — это чаще не поломка, а заводская настройка в ЭБУ: она привязана к размеру колёс и передаточным числам, а на части китайских машин «зашита» прямо в прошивку. Поэтому прежде чем что-то снимать, стоит понять — это настройка или машина режет скорость из-за неисправности.</p>
 
-<p>Что можно понять и проверить самому:<br>🔎 после чего появилось ограничение — меняли колёса, ставили резину нестандартного размера, мосты? Нештатные шины врут скорость, и электроника начинает считать неверно.<br>🔎 горит ли ошибка по датчику скорости или ABS — тогда это неисправность, а не настройка, и дешевле починить причину.<br>🔎 ограничение было с завода или появилось внезапно — внезапное чаще говорит о неисправности.<br>🔎 для китайского грузовика уточните модель и год: у многих ограничение именно в заводской конфигурации.<br>Если это неисправность (датчик, провод, масса) — лечим причину, настройку трогать не нужно. Если нужно именно изменить заводскую конфигурацию — это диагностика и работа с ЭБУ. Сами не разобрались — звоните Олегу.</p>
+<p>Что можно понять и проверить самому:<br>🔎 после чего появилось ограничение — меняли колёса, ставили резину нестандартного размера, мосты? С нештатными шинами блок считает скорость неверно.<br>🔎 горит ли ошибка по датчику скорости или ABS — тогда это неисправность, а не настройка, и дешевле починить причину.<br>🔎 ограничение было с завода или появилось внезапно — внезапное чаще говорит о неисправности.<br>🔎 для китайского грузовика уточните модель и год: у многих ограничение именно в заводской конфигурации.<br>Если это неисправность (датчик, провод, масса) — лечим причину, настройку трогать не нужно. Если нужно именно изменить заводскую конфигурацию — это диагностика и работа с ЭБУ. Сами не разобрались — звоните, разберёмся.</p>
 
 <div class="vtab" data-v17b="68"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что понять до снятия ограничителя</caption><thead><tr><th>Вопрос</th><th>О чём говорит</th></tr></thead><tbody><tr><td>После чего появилось ограничение</td><td>меняли колёса, резину нестандартного размера, мосты: нештатные шины врут скорость</td></tr><tr><td>Ошибка по датчику скорости или ABS</td><td>неисправность, а не настройка</td></tr><tr><td>С завода или внезапно</td><td>внезапное чаще говорит о неисправности</td></tr><tr><td>Китайский грузовик</td><td>уточнить модель и год: у многих ограничение в заводской конфигурации</td></tr></tbody></table></div>
 
@@ -928,6 +911,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <div class="kn kn-v" role="img" aria-label="Сигнал датчика скорости на экране осциллографа: при неисправном разъёме или проводе — ровная линия, после ремонта — ровные прямоугольные импульсы, частота которых растёт со скоростью"><img src="/assets/video/scena-skorost-datchik.webp?v=afca38" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-skorost-datchik.mp4?v=ec948b"></video></div><p class="kn-t">Ровная линия — сигнала нет: разъём, провод или зазор датчика. Исправный датчик: импульсы ровные, с ростом скорости идут чаще</p>
 
 <p>Что проверяют по порядку:<br>🔹 коды в памяти: на грузовиках с протоколом J1939 — <a href="https://help.avtoelektrik-pro.kz/kody/spn-84/" target="_blank" rel="noopener">SPN 84, скорость автомобиля</a>, на машинах с кодами OBD — например, <a href="https://help.avtoelektrik-pro.kz/kody/p0723/" target="_blank" rel="noopener">P0723, пропадает сигнал датчика скорости выходного вала</a>;<br>🔹 питание датчика и его массу: при слабом питании сигнал появляется и пропадает; напряжение по ключу блок пишет в параметр <a href="https://help.avtoelektrik-pro.kz/kody/spn-158/" target="_blank" rel="noopener">SPN 158</a>;<br>🔹 форму сигнала: осциллографом или мультиметром в режиме частоты — импульсы должны быть ровными и учащаться с ростом скорости;<br>🔹 выключатели педалей тормоза и сцепления: по их сигналу блок отключает круиз-контроль, и неисправный выключатель путают с ограничителем — <a href="https://help.avtoelektrik-pro.kz/kody/spn-598/" target="_blank" rel="noopener">SPN 598</a> и <a href="https://help.avtoelektrik-pro.kz/kody/p0504/" target="_blank" rel="noopener">P0504</a>;<br>🔹 приборную панель: если в блоке скорость верная, а на щитке нет, причина в самой панели или её связи с блоками.<br>Восстановить разъём и участок жгута — это <a href="/remont-provodki-avto">ремонт проводки</a>; когда пропадает связь между блоками или неисправен сам блок — <a href="/remont-avtokompyutera">ремонт ЭБУ</a>; если врёт только щиток — <a href="/remont-cifrovyh-schitkov-priborov-almaty">ремонт цифровой приборной панели</a>. Откуда спидометр берёт скорость на разных машинах, подробно разобрано в статье <a href="/novosti-i-rekomendatsii/n7o8xoven1-ne-rabotaet-spidometr">не работает спидометр: датчик скорости, ABS или щиток</a>.</p>
+
+<div class="vtab" data-v17b="69"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Датчик скорости: что проверяют по порядку</caption><thead><tr><th>Что</th><th>Что смотрят</th></tr></thead><tbody><tr><td>Коды в памяти</td><td>SPN 84, скорость автомобиля (J1939); P0723, пропадает сигнал датчика скорости выходного вала</td></tr><tr><td>Питание датчика и масса</td><td>при слабом питании сигнал появляется и пропадает; напряжение по ключу — параметр SPN 158</td></tr><tr><td>Форма сигнала</td><td>импульсы ровные и учащаются с ростом скорости</td></tr><tr><td>Выключатели педалей тормоза и сцепления</td><td>по их сигналу блок отключает круиз-контроль; SPN 598 и P0504</td></tr><tr><td>Приборная панель</td><td>в блоке скорость верная, на щитке нет — причина в панели или её связи с блоками</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📜</span> Что говорит закон (проверено 17.12.2026)</h2>
 
@@ -961,9 +946,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <!--FEED:otvyazka-skorosti:12-->
 
-<p><a href="/novosti-i-rekomendatsii?c=otvyazka-skorosti">Все статьи рубрики «Отвязка скорости» →</a></p>
-
-<div class="vtab" data-v17b="69"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Датчик скорости: что проверяют по порядку</caption><thead><tr><th>Что</th><th>Что смотрят</th></tr></thead><tbody><tr><td>Коды в памяти</td><td>SPN 84, скорость автомобиля (J1939); P0723, пропадает сигнал датчика скорости выходного вала</td></tr><tr><td>Питание датчика и масса</td><td>при слабом питании сигнал появляется и пропадает; напряжение по ключу — параметр SPN 158</td></tr><tr><td>Форма сигнала</td><td>импульсы ровные и учащаются с ростом скорости</td></tr><tr><td>Выключатели педалей тормоза и сцепления</td><td>по их сигналу блок отключает круиз-контроль; SPN 598 и P0504</td></tr><tr><td>Приборная панель</td><td>в блоке скорость верная, на щитке нет — причина в панели или её связи с блоками</td></tr></tbody></table></div></div>
+<p><a href="/novosti-i-rekomendatsii?c=otvyazka-skorosti">Все статьи рубрики «Отвязка скорости» →</a></p></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Снятие ограничения скорости на грузовых в Алматы 8(701)121 1110 Олег" data-sh-u="https://avtoelektrik-pro.kz/snyatie-ogranicheniya-skorosti-almaty">Поделиться</button></div>
     </div>
     <aside>
@@ -975,6 +958,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="price-row"><span>Гарантия на работу</span><span class="p pt">входит в стоимость</span></div>
       <p class="muted" style="margin:12px 0 0">Точную цену называю до начала работ. Консультация по телефону — бесплатно.</p>
     </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -988,6 +972,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1173,7 +1158,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

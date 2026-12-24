@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Вскрытие авто Алматы 8(701)121 1110 Олег</title>
 <meta name="description" content="Захлопнулась машина или ключи остались в салоне? Открою авто в Алматы без повреждений: приезд от 30 минут, круглосуточно, цена от 20 000 ₸. Любые марки.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -721,11 +726,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     </div>
   </div>
 </section>
-<div class="wrap" style="margin-top:18px"><picture><source type="image/webp" srcset="/assets/img/79209e49756e4cefe2d6-c800.webp 800w, /assets/img/79209e49756e4cefe2d6.webp 1680w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1680" height="1344" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/79209e49756e4cefe2d6.jpg" alt="Вскрытие авто Алматы 8(701)121 1110 Олег" loading="eager" decoding="async"></picture></div>
 <section class="sec" style="padding:18px 0 0"><div class="wrap"><div class="askblock"><div class="askblock-txt"><b><span aria-hidden="true">🧭</span> Закрыли ключи в машине?</b><span>Опишите проблему — подскажу, что проверить самому, а где уже нужен я.</span></div><button type="button" class="pbot-open askblock-btn" data-intro="Разберёмся вместе: опишите, что случилось (ключи внутри, не открывается, села АКБ, сломан замок), подскажу, что можно попробовать самому, а когда лучше позвонить мне." data-chips="Иммобилайзер/ключ|Садится АКБ|Не заводится|Нужна диагностика">💬 Разобрать с помощником</button></div></div></section>
 <section class="sec">
   <div class="wrap two-col">
     <div>
+<div style="margin:0 0 18px"><picture><source type="image/webp" srcset="/assets/img/79209e49756e4cefe2d6-c800.webp 800w, /assets/img/79209e49756e4cefe2d6.webp 1680w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1680" height="1344" data-sp="1" fetchpriority="high" class="cover" style="max-height:none;height:auto" src="/assets/img/79209e49756e4cefe2d6.jpg" alt="Вскрытие авто Алматы 8(701)121 1110 Олег" loading="eager" decoding="async"></picture></div>
       <div class="prose reveal"><p><strong>Захлопнулась машина или ключи остались в салоне? Открою авто в Алматы без повреждений — приезд от 30 минут, круглосуточно. Цена — от 20 000 ₸.</strong></p>
 
 <div class="wp-block-buttons">
@@ -742,7 +747,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🔐 <strong>Аварийное вскрытие автомобилей</strong></p>
 
-<p>🚗 <strong>Открытие захлопнувшейся машины</strong><br>🔑 <strong>Ключи остались в салоне</strong><br>🔧 <strong>Неисправность замка автомобиля</strong><br>🔋 <strong>Автомобиль не открывается из-за разряженного аккумулятора</strong><br>🚨 <strong>Проблемы с центральным замком</strong><br>🛠️ <strong>Ремонт автомобильных замков</strong><br>📍 <strong>Выезд по Алматы</strong><br><strong>Работаю круглосуточно: приезжаю на место от 30 минут в любой район города.</strong></p>
+<p>🚗 <strong>Открытие захлопнувшейся машины</strong><br>🔑 <strong>Ключи остались в салоне</strong><br>🔧 <strong>Неисправность замка автомобиля</strong><br>🔋 <strong>Автомобиль не открывается из-за разряженного аккумулятора</strong><br>🚨 <strong>Проблемы с центральным замком</strong><br>🛠️ <strong>Ремонт автомобильных замков</strong><br>📍 <strong>Выезд по Алматы</strong></p>
 
 <p><strong>🔑 Когда нужно открыть машину без ключа?</strong><br>Наиболее распространённые ситуации:<br>🔐 ключи остались внутри автомобиля;<br>🔑 потерян или сломан ключ;<br>🚗 машина захлопнулась;<br>🔒 заклинил замок двери;<br>⚡ перестал работать центральный замок;<br>🔋 полностью разрядился аккумулятор;<br>🚪 дверь не открывается с ключа или кнопки;<br>🛠️ неисправен механизм автомобильного замка.<br>В такой ситуации лучше не пытаться открывать автомобиль самостоятельно подручными предметами. Можно повредить уплотнители, стекло, механизм замка или элементы двери.</p>
 
@@ -766,7 +771,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>🔋 Вскрытие авто при разряженном аккумуляторе</strong></p>
 
-<p>Иногда проблема заключается не в замке.<br>Например, аккумулятор полностью разряжен, и автомобиль:<br>⚡ не реагирует на брелок;<br>🔒 не открывается центральный замок;<br>🚪 кнопки не работают;<br>🔑 штатная система доступа не реагирует.<br>В такой ситуации необходимо учитывать конструкцию конкретной модели и возможность штатного аварийного доступа.<br>После открытия можно дополнительно проверить аккумулятор и систему электропитания.</p>
+<p>Иногда проблема заключается не в замке.<br>Например, аккумулятор полностью разряжен, и автомобиль:<br>⚡ не реагирует на брелок;<br>🔒 не открывается центральный замок;<br>🚪 кнопки не работают;<br>🔑 штатная система доступа не реагирует.<br>Чаще всего выручает механический ключ, спрятанный в брелоке. Где он и где личинка замка, показано ниже.<br>После открытия можно дополнительно проверить аккумулятор и систему электропитания.</p>
 
 <p><strong>🔧 Если заклинил замок автомобиля</strong></p>
 
@@ -796,7 +801,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>📍 Вскрытие авто во всех районах Алматы</strong></p>
 
-<p>Вызов специалиста может потребоваться в разных частях города:<br>📍 Алмалинский район<br>📍 Ауэзовский район<br>📍 Бостандыкский район<br>📍 Алатауский район<br>📍 Жетысуский район<br>📍 Медеуский район<br>📍 Наурызбайский район<br>📍 Турксибский район<br><strong>Выезжаю по всему Алматы и Алматинской области.</strong></p>
+<p>Выезжаю во все районы города:<br>📍 Алмалинский район<br>📍 Ауэзовский район<br>📍 Бостандыкский район<br>📍 Алатауский район<br>📍 Жетысуский район<br>📍 Медеуский район<br>📍 Наурызбайский район<br>📍 Турксибский район<br><strong>Выезжаю по всему Алматы и Алматинской области. По городу обычно от 30 минут, зависит от пробок, за город дорога дольше.</strong></p>
 
 <p><strong>🛠️ Как проходит вскрытие автомобиля?</strong></p>
 
@@ -810,41 +815,20 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Перед вскрытием я могу попросить подтвердить право пользования или владения автомобилем.<br>Например:<br>🪪 удостоверение личности;<br>📄 техпаспорт;<br>📄 документы на автомобиль;<br>📄 документы аренды — если автомобиль арендованный.<br>Такие требования используются для подтверждения законности обращения.</p>
 
-<p><strong>❓ Частые вопросы </strong></p>
+<h2 class="wp-block-heading"><span aria-hidden="true">❓</span> Частые вопросы</h2>
+ 
 
-<p><strong>Можно ли вскрыть машину, если ключ остался внутри?</strong><br>Да, в такой ситуации выполняется аварийное открытие автомобиля.<br><strong>Можно ли открыть автомобиль без повреждения?</strong><br>Во многих случаях возможно аккуратное открытие без повреждений, но результат зависит от конструкции и состояния автомобиля.<br><strong>Что делать, если сел аккумулятор и машина не открывается?</strong><br>Необходимо определить предусмотренный для конкретной модели способ аварийного доступа.<br><strong>Можно ли вскрыть машину ночью?</strong><br>Да, я работаю круглосуточно, без выходных — звоните в любое время.<br><strong>Можно ли открыть Lexus или BMW?</strong><br>Да, способ открытия подбирается с учётом конкретной модели.<br><strong>Что делать, если сломался замок двери?</strong><br>Сначала выполняется открытие автомобиля, после чего можно диагностировать и ремонтировать замок.<br><strong>Можно ли вызвать мастера на парковку?</strong><br>Да, необходимо сообщить точное место нахождения автомобиля.<br><strong>Можно ли вскрыть ГАЗель?</strong><br>Да, открываю и коммерческий транспорт: ГАЗель, микроавтобусы, грузовики.<br><strong>Сколько стоит вскрытие авто?</strong><br>От 20 000 ₸. Точную стоимость назову по телефону до выезда — она зависит от марки, года и типа замка.<br><strong>Можно ли после вскрытия отремонтировать замок?</strong><br>Да, если проблема связана с механизмом замка или его приводом, можно выполнить дальнейший ремонт.</p>
-
-<p><strong>🚨 Нужно срочно открыть машину?</strong><br>Если <strong>ключи остались внутри, автомобиль захлопнулся, потерян ключ, не работает замок или сел аккумулятор</strong>, не пытайтесь открывать машину самостоятельно.<br>🔐 Аварийное вскрытие<br>🚗 Открытие захлопнувшегося авто<br>🔑 Потерянные ключи<br>🔋 Разряженный аккумулятор<br>🔧 Неисправный замок<br>⚡ Проблемы центрального замка<br>📍 Выезд по Алматы<br>🛠️ Ремонт после вскрытия<br><strong>Аварийное открытие автомобилей, ремонт автомобильных замков и помощь при проблемах с доступом к автомобилю.</strong></p>
+<p><strong>Можно ли вскрыть машину, если ключ остался внутри?</strong><br>Да, в такой ситуации выполняется аварийное открытие автомобиля.<br><strong>Можно ли открыть автомобиль без повреждения?</strong><br>Во многих случаях возможно аккуратное открытие без повреждений, но результат зависит от конструкции и состояния автомобиля.<br><strong>Что делать, если сел аккумулятор и машина не открывается?</strong><br>Достаньте из брелока механический ключ и откройте им водительскую дверь. Не вышло — звоните, приеду и открою.<br><strong>Можно ли вскрыть машину ночью?</strong><br>Да, я работаю круглосуточно, без выходных — звоните в любое время.<br><strong>Можно ли открыть Lexus или BMW?</strong><br>Да, способ открытия подбирается с учётом конкретной модели.<br><strong>Что делать, если сломался замок двери?</strong><br>Сначала выполняется открытие автомобиля, после чего можно диагностировать и ремонтировать замок.<br><strong>Можно ли вызвать мастера на парковку?</strong><br>Да, необходимо сообщить точное место нахождения автомобиля.<br><strong>Можно ли вскрыть ГАЗель?</strong><br>Да, открываю и коммерческий транспорт: ГАЗель, микроавтобусы, грузовики.<br><strong>Сколько стоит вскрытие авто?</strong><br>От 20 000 ₸. Точную стоимость назову по телефону до выезда — она зависит от марки, года и типа замка.<br><strong>Можно ли после вскрытия отремонтировать замок?</strong><br>Да, если проблема связана с механизмом замка или его приводом, можно выполнить дальнейший ремонт.</p>
 
 <div class="vtab" data-v17="27"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Порядок работы</caption><thead><tr><th>Шаг</th><th>Что делают</th></tr></thead><tbody><tr><td>Заявка</td><td>Сообщить марку, модель и место</td></tr><tr><td>Ситуация</td><td>Уточнить, где ключи и почему машина не открывается</td></tr><tr><td>Автомобиль</td><td>Определить конструкцию замков и варианты открытия</td></tr><tr><td>Замок после открытия</td><td>Проверить, нормально ли он работает</td></tr><tr><td>Неисправность</td><td>При проблеме замка или электрики — диагностика и ремонт</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading">🔧 Аварийное вскрытие авто в Алматы</h2>
 
-<p>Открываю большинство распространённых марок автомобилей без повреждений.</p>
+<p>Открываю большинство распространённых марок. Способ выбираю по модели и по тому, что с замком: стараюсь открыть так, чтобы замок остался целым, а если без ремонта не обойтись, говорю до начала работы.</p>
 
-<h3 class="wp-block-heading">Toyota, Lexus</h3>
+<h3 class="wp-block-heading">Какие марки открываю</h3>
 
-<p>Быстрое и безопасное вскрытие ваших автомобилей Toyota и Lexus.</p>
-
-<h3 class="wp-block-heading">Hyundai, Kia</h3>
-
-<p>Профессиональное вскрытие автомобилей Hyundai и Kia с сохранением целостности замков.</p>
-
-<h3 class="wp-block-heading">Nissan, Honda, Mazda, Subaru</h3>
-
-<p>Вскрытие автомобилей Nissan, Honda, Mazda, Subaru без царапин и повреждений.</p>
-
-<h3 class="wp-block-heading">Volkswagen, Audi, BMW, Mercedes-Benz</h3>
-
-<p>Аккуратное вскрытие немецких автомобилей Volkswagen, Audi, BMW, Mercedes-Benz.</p>
-
-<h3 class="wp-block-heading">Chevrolet, Ford</h3>
-
-<p>Открываю автомобили Chevrolet и Ford в экстренных ситуациях.</p>
-
-<h3 class="wp-block-heading">Renault, Peugeot, Land Rover</h3>
-
-<p>Вскрытие автомобилей Renault, Peugeot, Land Rover и других марок. Обращайтесь!</p>
+<p>🔹 Toyota, Lexus;<br>🔹 Hyundai, Kia;<br>🔹 Nissan, Honda, Mazda, Subaru;<br>🔹 Volkswagen, Audi, BMW, Mercedes-Benz;<br>🔹 Chevrolet, Ford;<br>🔹 Renault, Peugeot, Land Rover и другие марки: назовите модель и год по телефону, скажу, как буду открывать.</p>
 
 <h2 class="wp-block-heading">🔧 Новости</h2>
 
@@ -858,9 +842,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Зимой в Алматы два частых случая: замок или личинку прихватило морозом, и машина не открывается, хотя ключ рабочий; или сел аккумулятор, и центральный замок не реагирует на брелок. Прежде чем вызывать на вскрытие, пару вещей стоит проверить самому — часто этого хватает.</p>
 
-<p>Что проверить самому: обойдите и подёргайте все двери и багажник — нередко одна осталась открыта. Есть запасной ключ дома или у родных — проще привезти его. В брелоке почти всегда спрятан механический ключ (кнопка-защёлка сбоку) — им открывается водительская дверь, даже когда центральный замок молчит. Замёрзла личинка — отогрейте ключ или подышите в замок тёплым воздухом, лёд не ломайте силой.</p>
+<p>Что проверить самому: обойдите и подёргайте все двери и багажник — нередко одна осталась открыта. Есть запасной ключ дома или у родных — проще привезти его. В брелоке почти всегда спрятан механический ключ (кнопка-защёлка сбоку) — им открывается водительская дверь, даже когда центральный замок молчит. Замёрзла личинка — согрейте ключ в руке или возьмите размораживатель для замков, лёд не ломайте силой.</p>
 
-<p>Ключ потерян, сломался в замке или ничего из этого не помогло — приезжаю от 30 минут круглосуточно, открываю без повреждений. Что попробовать самому — выше, а если не вышло, звоните Олегу.</p>
+<p>Ключ потерян, сломался в замке или ничего из этого не помогло —  звоните в любое время, приеду и открою.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🗝️</span> Где спрятан механический ключ и личинка замка</h2>
 
@@ -936,6 +920,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="price-row"><span>Гарантия на работу</span><span class="p pt">входит в стоимость</span></div>
       <p class="muted" style="margin:12px 0 0">Точную цену называю до начала работ. Консультация по телефону — бесплатно.</p>
     </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -949,6 +934,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1135,7 +1121,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

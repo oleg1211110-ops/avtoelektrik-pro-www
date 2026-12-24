@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Чистка дроссельной заслонки Алматы 8(701)121-1110 Олег</title>
 <meta name="description" content="Чистка дроссельной заслонки в Алматы с выездом. Устранение плавающих оборотов, плохого запуска и ошибок двигателя. Компьютерная диагностика и адаптация.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -721,11 +726,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     </div>
   </div>
 </section>
-<div class="wrap" style="margin-top:18px"><picture><source type="image/webp" srcset="/assets/img/72d6ac12c1faa0731e4f-c800.webp 800w, /assets/img/72d6ac12c1faa0731e4f.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/72d6ac12c1faa0731e4f.jpg" alt="Чистка дроссельной заслонки: руки в перчатках и снятый дроссельный узел, рисунок" loading="eager" decoding="async"></picture></div>
 <section class="sec" style="padding:18px 0 0"><div class="wrap"><div class="askblock"><div class="askblock-txt"><b><span aria-hidden="true">🧭</span> Плавают обороты, глохнет на холостых?</b><span>Опишите проблему — подскажу, что проверить самому, а где уже нужен я.</span></div><button type="button" class="pbot-open askblock-btn" data-intro="Разберёмся вместе: опишите, как ведёт себя машина (плавают обороты, глохнет, тупит на газу), подскажу, что проверить самому, нужна ли чистка и когда уже нужен я." data-chips="Плавают обороты/глохнет|Большой расход|Горит Check|Нужна диагностика">💬 Разобрать с помощником</button></div></div></section>
 <section class="sec">
   <div class="wrap two-col">
     <div>
+<div style="margin:0 0 18px"><picture><source type="image/webp" srcset="/assets/img/72d6ac12c1faa0731e4f-c800.webp 800w, /assets/img/72d6ac12c1faa0731e4f.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" style="max-height:none;height:auto" src="/assets/img/72d6ac12c1faa0731e4f.jpg" alt="Чистка дроссельной заслонки: руки в перчатках и снятый дроссельный узел, рисунок" loading="eager" decoding="async"></picture></div>
       <div class="prose reveal"><p>Чистка дроссельной заслонки в Алматы: подтраивает на холостых, плавают обороты, плохо тянет с места — чищу заслонку и обучаю её после чистки. Цена — от 20 000 ₸. Приеду на выезд по Алматы. Сначала проверю, правда ли дело в дросселе: иногда виноват подсос воздуха или датчик, а чистка не нужна.</p>
 
 <div class="ao-w" data-ao="throttle" data-mode="clean"></div><script defer="" src="https://help.avtoelektrik-pro.kz/widgets/ao-site.js"></script>
@@ -734,7 +739,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Со временем заслонка зарастает нагаром и маслом из вентиляции картера. Воздуху тесно, холостой дрожит, двигатель подтраивает или глохнет на светофоре.</p>
 
-<p>Что проверить самому:<br>🔎 вспомните, когда дроссель чистили в последний раз;<br>🔎 снимите гофру и загляните в горловину — чёрный нагар по кромке заслонки значит, что пора чистить;<br>🔎 послушайте у впуска свист — это подсос, а не дроссель;<br>🔎 у электронного дросселя не крутите заслонку пальцем и не заливайте очиститель в электронику.<br>Не помогло или не уверены — звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, посмотрю и скажу, чистить или искать другую причину.</p>
+<p>Что проверить самому:<br>🔎 вспомните, когда дроссель чистили в последний раз;<br>🔎 снимите гофру и загляните в горловину — чёрный нагар по кромке заслонки значит, что пора чистить;<br>🔎 послушайте у впуска свист — это подсос, а не дроссель;<br>🔎 у электронного дросселя не крутите заслонку пальцем и не заливайте очиститель в электронику.<br>Не помогло или не уверены — звоните мне: <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, посмотрю и скажу, чистить или искать другую причину.</p>
 
 <h2 class="wp-block-heading">🔧 Что делаю при чистке дроссельной заслонки в Алматы</h2>
 
@@ -771,7 +776,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🔌 не включайте зажигание, пока работаете с заслонкой;<br>🧻 очиститель лейте на салфетку, а не в электронику и не в датчик;<br>🚫 не открывайте электронную заслонку пальцем и не скоблите кромку — повредите привод и покрытие;<br>🎓 после установки нужна адаптация: <a href="/novosti-i-rekomendatsii/sfjj3f64s1-kak-sdelat-adaptatsiyu-drosselnoi-zaslon">как сделать её самому</a>.</p>
 
-<p>Не завелось ровно, горит Check или обороты высокие — звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>.</p>
+<p>Не завелось ровно, горит Check или обороты высокие — звоните <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>.</p>
 
 <div class="kn kn-v" role="img" aria-label="Чистка дроссельной заслонки: промывка очистителем смывает нагар до чистого металла"><img src="/assets/video/scena-drossel-promyvka.webp?v=d2a398" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-drossel-promyvka.mp4?v=481751"></video></div><p class="kn-t">Очиститель смывает нагар</p>
 
@@ -779,7 +784,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Выбор состава влияет на ресурс заслонки. На многих дросселях стоит защитное покрытие, и грубая чистка стирает его, после чего заслонка зарастает ещё быстрее.</p>
 
-<p>Что подходит:<br>🔹 специальный очиститель дросселя или карбюратора: он растворяет масляный нагар и испаряется без остатка;<br>🔹 мягкие салфетки и щётки с натуральным или нейлоновым ворсом;<br>🔹 ватные палочки для краёв и углов канала.</p>
+<p>Что подходит:<br>🔹 специальный очиститель дросселя: он растворяет масляный нагар и испаряется без остатка. Очиститель карбюратора берут, только если на баллоне написано, что он годится для дросселя с покрытием;<br>🔹 мягкие салфетки и щётки с натуральным или нейлоновым ворсом;<br>🔹 ватные палочки для краёв и углов канала.</p>
 
 <p>Чего не делают:<br>🔹 не используют наждак, скребки, острые инструменты: царапины на кромке нарушают герметичность в закрытом положении;<br>🔹 не льют растворитель в сам электромотор и в разъём датчика;<br>🔹 не применяют агрессивные средства (ацетон, жёсткие растворители) без уверенности, что покрытие и пластик их выдержат;<br>🔹 не запускают двигатель с мокрой заслонкой: остатки жидкости попадут во впуск.</p>
 
@@ -797,7 +802,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Скорее всего дело в дросселе, если:<br>🔹 обороты плавают, но ошибок по смеси нет, а на заслонке виден чёрный налёт;<br>🔹 мотор глохнет при торможении или включении кондиционера, на прогретом двигателе проблема проявляется ярче;<br>🔹 после прошлой чистки или обслуживания стало лучше, но ненадолго.</p>
 
-<p>Скорее нужно проверить другое, если:<br>🔹 горят коды бедной смеси, например <a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a>, а на впуске слышен свист: это подсос воздуха;<br>🔹 ошибки по положению заслонки (<a href="https://help.avtoelektrik-pro.kz/kody/p0121/" target="_blank" rel="noopener">P0121</a>, <a href="https://help.avtoelektrik-pro.kz/kody/p0122/" target="_blank" rel="noopener">P0122</a>) не пропадают после чистки: смотрят датчики, проводку и разъём;<br>🔹 есть пропуски зажигания, код <a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> или троение, которые не зависят от оборотов: это уже свечи, катушки, форсунки;<br>🔹 холостой неровный только на холодном двигателе: возможно, датчик температуры или прогревочные настройки.</p>
+<p>Скорее нужно проверить другое, если:<br>🔹 горят коды бедной смеси, например <a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a>, а на впуске слышен свист: это подсос воздуха;<br>🔹 ошибки по положению заслонки (<a href="https://help.avtoelektrik-pro.kz/kody/p0121/" target="_blank" rel="noopener">P0121</a>, <a href="https://help.avtoelektrik-pro.kz/kody/p0122/" target="_blank" rel="noopener">P0122</a>) не пропадают после чистки: смотрят датчики, проводку и разъём;<br>🔹 есть пропуски зажигания, код <a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> или троение, которые не зависят от оборотов: это уже свечи, катушки, форсунки;<br>🔹 холостой неровный только на холодном двигателе: сначала смотрят датчик температуры, но бывает и грязный дроссель, как на Kia и Touareg в таблице ниже.</p>
 
 <p>Диагностика сканером занимает немного времени, но позволяет не чистить «на всякий случай». Первый шаг — <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика авто</a>. Если на жгуте, у разъёма дросселя есть следы потёртостей или окислы, то помогает <a href="/remont-provodki-avto">ремонт проводки</a>: обрыв и плохой контакт дают те же симптомы, что и грязь.</p>
 
@@ -813,15 +818,15 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Чистка без измерений — работа вслепую, поэтому до разборки и после обучения снимают одни и те же параметры. Записывают обороты холостого хода, угол открытия заслонки (на холостом он небольшой, порядка единиц процентов, но точное значение у каждого мотора своё), расход воздуха и коррекции топливной смеси.</p>
 
-<p>Как читают результат:<br>🔹 обороты стали ровнее, а угол заслонки на холостом уменьшился при тех же оборотах — нагар действительно мешал воздуху;<br>🔹 параметры почти не изменились, а плавание осталось — дело не в дросселе, и поиск продолжают в другом месте;<br>🔹 коррекции смеси приблизились к нулю — подсоса и грязного узла больше нет; коррекции смотрят на прогретом моторе, на холодном цифры вводят в заблуждение;<br>🔹 обороты проверяют ещё и с включённым кондиционером и вентилятором: нагрузка быстро показывает слабое место.<br>Если угол заслонки на холостом после чистки вырос, а обороты не держатся, обучение не прошло или появился подсос.</p>
+<p>Как читают результат:<br>🔹 обороты стали ровнее, а угол заслонки на холостом уменьшился при тех же оборотах — нагар действительно мешал воздуху;<br>🔹 параметры почти не изменились, а плавание осталось — дело не в дросселе, и поиск продолжают в другом месте;<br>🔹 коррекции смеси приблизились к нулю — подсоса и грязного узла больше нет; коррекции смотрят на прогретом моторе, на холодном цифры вводят в заблуждение;<br>🔹 обороты проверяют ещё и с включённым кондиционером и вентилятором: нагрузка быстро показывает слабое место.<br>Если после чистки угол заслонки гуляет, а обороты не держатся, обучение не прошло или появился подсос.</p>
+
+<div class="vtab" data-v17="45"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Как читают результат</caption><thead><tr><th>Результат</th><th>Вывод</th></tr></thead><tbody><tr><td>Обороты ровнее, угол на холостом меньше</td><td>Нагар действительно мешал воздуху</td></tr><tr><td>Параметры почти не изменились</td><td>Дело не в дросселе</td></tr><tr><td>Коррекции смеси ближе к нулю</td><td>Подсоса и грязного узла нет</td></tr><tr><td>Угол вырос, обороты не держатся</td><td>Обучение не прошло или появился подсос</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚗</span> Первые поездки после чистки</h2>
 
 <p>В первые день-два блок ещё уточняет значения, поэтому стоит понаблюдать за мотором. Холодный пуск должен быть ровным, прогревочные обороты — плавно снижаться по мере нагрева, а при остановке обороты не должны «висеть» выше нормы. Если на светофоре обороты подскакивают и медленно опускаются, чаще всего обучение не закрепилось, и его повторяют. Если мотор глохнет при сбросе газа, проверяют патрубок и хомуты: после разборки подсос появляется чаще всего именно там.</p>
 
 <p>Загоревшуюся лампу Check Engine читают сканером, а не стирают: код подскажет, что именно не так — обучение, разъём или смесь. Если за несколько дней картина не выровнялась, разбираются дальше, а не повторяют чистку. Если вместе с оборотами не снижается и расход топлива, причину ищут шире: <a href="/bolshoy-rashod-topliva">большой расход топлива: что проверить самому и какие коды смотреть</a>.</p>
-
-<div class="vtab" data-v17="45"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Как читают результат</caption><thead><tr><th>Результат</th><th>Вывод</th></tr></thead><tbody><tr><td>Обороты ровнее, угол на холостом меньше</td><td>Нагар действительно мешал воздуху</td></tr><tr><td>Параметры почти не изменились</td><td>Дело не в дросселе</td></tr><tr><td>Коррекции смеси ближе к нулю</td><td>Подсоса и грязного узла нет</td></tr><tr><td>Угол вырос, обороты не держатся</td><td>Обучение не прошло или появился подсос</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading">📸 Из практики</h2>
 
@@ -853,7 +858,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 .ec-note{font-size:12.5px;color:var(--mut);margin:12px 0 0;line-height:1.45}
 </style><section class="ecalc" data-calc="toplivo" id="kalkulyator"><h2>⛽ Сколько вы переплачиваете за топливо</h2><p class="ec-sub">Сравните нынешний расход с тем, что был раньше, — посчитаю переплату в тенге и за сколько окупится диагностика.</p><div class="ec-row"><span class="ec-l">Машина</span><div class="ec-seg" data-k="veh" role="group" aria-label="Машина"><button type="button" data-v="car" aria-pressed="true">Легковой</button><button type="button" data-v="truck" aria-pressed="false">Грузовой</button></div></div><div class="ec-grid"><label class="ec-row"><span class="ec-l">Было (или по паспорту), л/100 км</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="norm" value="9" placeholder=""></label><label class="ec-row"><span class="ec-l">Сейчас, л/100 км</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="fact" value="12" placeholder=""></label></div><div class="ec-grid"><label class="ec-row"><span class="ec-l">Пробег в месяц, км</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="km" value="1500" placeholder=""></label><label class="ec-row"><span class="ec-l">Цена литра, ₸</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="price" value="" placeholder="на вашей заправке"></label></div><div class="ec-out" aria-live="polite"><noscript><p class="ec-hint">Калькулятор работает при включённом JavaScript.</p></noscript></div><p class="ec-note">Как считаю: лишние литры = (сейчас − было) ÷ 100 × пробег. Зимой, на прогреве и в пробках расход и так выше на 10–20% — это не поломка; надёжнее мерить по полному баку на одном маршруте. Диагностика: легковые от 10 000 ₸, грузовые от 20 000 ₸.</p></section><script src="/assets/calc.js" defer></script>
 
-<p>То же коротко, чтобы сравнить со своей машиной:</p>
+<p>Эти и другие случаи коротко, чтобы сравнить со своей машиной:</p>
 
 <div class="vtab" data-v23="10"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что было с машиной и что дала чистка</caption><thead><tr><th>Жалоба</th><th>Что нашли и чем закончилось</th></tr></thead><tbody><tr><td>Плавают обороты (Hyundai Tucson 2018)</td><td>Заслонка загрязнена. После чистки холостой ровный.</td></tr><tr><td>Холодный мотор не держит прогревочные обороты (Kia Sportage 2023)</td><td>Отложения даже на свежей машине. После чистки прогрев идёт как обычно.</td></tr><tr><td>Вяло разгоняется (Land Cruiser 200, 2016)</td><td>Загрязнён дроссель. Почистили — на газ отзывается живее.</td></tr><tr><td>Обороты плавают, пока не прогреется (VW Touareg 2012)</td><td>После чистки холостой стабильный и на прогреве.</td></tr><tr><td>Заводится и сразу глохнет после снятия клеммы (Hyundai Tucson 2018)</td><td>Ошибок нет, дроссель грязный. Почистили и обучили, глохнуть перестала: <a href="/novosti-i-rekomendatsii/ly92b0z2i1-hyundai-tucson-2018-zavoditsya-i-glohnet">Hyundai Tucson</a>.</td></tr><tr><td>После чистки обороты около 1500 (Infiniti QX50 2018)</td><td>Не сделали обучение. После адаптации обороты вернулись к норме: <a href="/novosti-i-rekomendatsii/ezset9z3e1-infiniti-qx50-2018-visokie-oboroti-posle">Infiniti QX50</a>.</td></tr></tbody></table></div>
 
@@ -914,6 +919,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <p style="margin:8px 0 0">Условия зависят от объёма работ. Каждый случай смотрю индивидуально.</p>
         <p class="muted" style="margin:8px 0 0">Гарантия не покрывает то, что случилось после ремонта не по нашей вине: переполюсовку, попадание влаги и подобное.</p>
       </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -927,6 +933,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1108,7 +1115,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

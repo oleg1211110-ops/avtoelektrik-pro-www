@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Почему машина не заводится после дождя – причины и решение проблем</title>
 <meta name="description" content="Машина не заводится после дождя? Узнайте основные причины и способы устранения неисправности, включая проблемы с электрикой, свечами и стартером.">
@@ -182,9 +182,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -194,6 +194,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -451,6 +455,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -776,7 +781,7 @@ function go(){if(st)return;if(document.readyState=='loading'){document.addEventL
 if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
 ['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
-function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Контакт</p><h3 class="wp-block-heading">2. Окисление контактов и разъёмов</h3>
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p><h3 class="wp-block-heading">2. Окисление контактов и разъёмов</h3>
 
 <p>После дождя влага может попасть в фишки и разъёмы, особенно если есть повреждения изоляции.</p>
 
@@ -888,7 +893,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><em>Источники, сверено 09.12.2026: <a href="https://ownersmanual.kia.com/full_webhelp/TK1/2026/en_GB/topics/t00406.html" target="_blank" rel="nofollow noopener">руководство Kia: если двигатель заглох в воде</a>; <a href="https://owners-manual.mazda.com/gen/en/cx-5/cx-5_8hy2ee19l/contents/04090700.html" target="_blank" rel="nofollow noopener">руководство Mazda CX-5: езда по затопленной дороге</a>; <a href="https://static.nhtsa.gov/odi/tsbs/2017/MC-10133654-9999.pdf" target="_blank" rel="nofollow noopener">Toyota, бюллетень T-SB-0229-12: осмотр машины после затопления (NHTSA)</a>.</em></p>
 
-<div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><p class="kn-t">Прозвонка</p><h2 class="wp-block-heading"><span aria-hidden="true">🌧️</span> Что высушить и осмотреть: порядок</h2>
+<div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><p class="kn-t">Прозвонка провода: ищем обрыв</p><h2 class="wp-block-heading"><span aria-hidden="true">🌧️</span> Что высушить и осмотреть: порядок</h2>
 
 <p>Начинайте с самого вероятного<br>🔹 катушки зажигания, свечные колпачки и (на старых машинах) высоковольтные провода — вытирают насухо и осматривают на трещины;<br>🔹 фишки датчиков коленвала и распредвала, жгут под клапанной крышкой;<br>🔹 блок предохранителей и реле — на следы воды и окиси;<br>🔹 клеммы аккумулятора и массы на кузове и двигателе.</p>
 
@@ -904,7 +909,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Моторный отсек мойте без напора на разъёмы и катушки: аппаратом высокого давления воду загоняют в фишки. Перед сезоном дождей нанесите диэлектрическую смазку на колпачки свечей и фишки датчиков, проверьте, не треснули ли колпачки. Заводите после мойки не сразу, а когда разъёмы просохнут. При повторяющейся проблеме поможет проверка проводки и датчиков (<a href="/remont-provodki-avto">ремонт проводки</a>).</p>
 
-<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">P0300 пропуски · P0171 смесь · U0100 CAN · P0420 катализатор · OBD-II • СКАН</p><h2 class="wp-block-heading"><span aria-hidden="true">🔢</span> Какие коды ошибок чаще всего появляются после влаги</h2>
+<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Сканер через OBD-II: P0300 — пропуски, P0171 — смесь, U0100 — CAN, P0420 — катализатор</p><h2 class="wp-block-heading"><span aria-hidden="true">🔢</span> Какие коды ошибок чаще всего появляются после влаги</h2>
 
 <p>После попадания влаги блок часто записывает пропуски зажигания и ошибки датчика коленвала. Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок; что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания в нескольких цилиндрах;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0351/" target="_blank" rel="noopener">P0351</a> — цепь катушки зажигания;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0335/" target="_blank" rel="noopener">P0335</a> — цепь датчика коленвала.</p>
 
@@ -951,7 +956,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Почему машина не заводится после дождя" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/ni09l86t71-pochemu-mashina-ne-zavoditsya-posle-dozh">Поделиться</button></div>
     </article>
     <aside>
-      <div class="aside reveal">
+      <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">🔢 P0300 — пропуски зажигания в нескольких цилиндрах → разбор</a>
@@ -959,7 +964,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <button type="button" class="mini pbot-open" style="margin-bottom:8px" data-ask="Не заводится после дождя — что проверить самому?">💬 Спросите помощника: «Не заводится после дождя — что проверить самому?»</button>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-driver" target="_blank" rel="noopener">🎓 Курс «Для водителей» — все уроки бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
-      </div>
+      </div></div>
     </aside>
   </div>
 </section>
@@ -1072,7 +1077,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

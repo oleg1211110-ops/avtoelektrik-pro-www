@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Honda — CR-V, Civic, Accord, Fit</title>
 <meta name="description" content="Автоэлектрик Honda (Хонда): диагностика Хонды — CR-V, Accord, Civic, Fit. Иммобилайзер и ключи, датчики, генератор, проводка, электрика комфорта. Выезд 24/7, стаж 26 лет.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -735,7 +740,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🚗 <strong>Автоэлектрик Honda в Алматы</strong> — диагностика и ремонт электрики Honda</p>
 
-<p><strong>Работа с Honda</strong> — диагностика и ремонт электрооборудования Honda. Автомобили марки известны надёжностью, но с возрастом возникают вопросы к ключам, датчикам, генератору, проводке и кузовной электронике. Нужно понять причину до замены деталей.</p>
+<p><strong>Занимаюсь диагностикой</strong> и ремонтом электрики Honda. Автомобили марки известны надёжностью, но с возрастом возникают вопросы к ключам, датчикам, генератору, проводке и кузовной электронике. Нужно понять причину до замены деталей.</p>
 
 <p>🔧 <strong>Что делаю на Honda</strong></p>
 
@@ -747,7 +752,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 напряжение аккумулятора;<br>🔎 что менялось в машине;<br>🔎 постоянны ли ошибки;<br>🔎 появляются ли после дождя или мойки.</p>
 
-<p>Фото панели помогает. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Фото панели помогает. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚨</span> Honda не заводится</h2>
 
@@ -755,7 +760,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 панель включается;<br>🔎 напряжение и клеммы;<br>🔎 значок ключа;<br>🔎 запасной ключ.</p>
 
-<p>Результат подскажет направление поиска. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Результат подскажет направление поиска.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔋</span> Аккумулятор и зарядка: слабая батарея и падение напряжения</h2>
 
@@ -763,7 +768,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 возраст батареи;<br>🔎 клеммы;<br>🔎 что остаётся включённым;<br>🔎 держит ли заряд.</p>
 
-<p>Паразитный ток измеряю, а не угадываем. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Паразитный ток измеряю, а не угадываю. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">⚡</span> Генератор: значок зарядки и плавающее напряжение</h2>
 
@@ -772,9 +777,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 ремень;<br>🔎 звуки;<br>🔎 напряжение;<br>🔎 кабели.</p>
+<p><strong>Что проверить самому:</strong><br>🔎 ремень;<br>🔎 нет ли свиста и гула из-под капота;<br>🔎 напряжение;<br>🔎 кабели.</p>
 
-<p>Часто достаточно ремонта: щётки, регулятор, подшипники. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Часто достаточно ремонта: щётки, регулятор, подшипники. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Стартер Honda</h2>
 
@@ -782,7 +787,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 щелчок;<br>🔎 просадка напряжения;<br>🔎 массы;<br>🔎 холодный и горячий пуск.</p>
 
-<p>Ремонтирую стартер на сервисе. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Ремонтирую стартер в сервисе. Машина не едет — звоните, приеду и проверю на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔑</span> Иммобилайзер и ключи Honda</h2>
 
@@ -790,7 +795,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 батарейка в ключе, если она есть;<br>🔎 запасной ключ;<br>🔎 нет ли рядом других меток;<br>🔎 состояние аккумулятора.</p>
 
-<p>Подробнее: <a href="/remont-immobilayzera">ремонт иммобилайзера</a>, <a href="/remont-zamka-zazhiganiya">замок зажигания</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Подробнее: <a href="/remont-immobilayzera">ремонт иммобилайзера</a>, <a href="/remont-zamka-zazhiganiya">замок зажигания</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Проводка и массы: места излома и окисления</h2>
 
@@ -800,7 +805,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 предохранители;<br>🔎 влага;<br>🔎 места изгиба;<br>🔎 чужие вмешательства.</p>
 
-<p>Подробнее: <a href="/remont-provodki-avto">ремонт проводки авто</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Подробнее: <a href="/remont-provodki-avto">ремонт проводки авто</a>. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📡</span> CAN-шина и связь блоков управления</h2>
 
@@ -808,7 +813,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 несколько функций сразу;<br>🔎 что менялось;<br>🔎 аккумулятор;<br>🔎 недавние устройства.</p>
 
-<p>Дальше нужна диагностика. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Дальше нужна диагностика. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💡</span> Свет и электрика комфорта Honda</h2>
 
@@ -816,7 +821,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 лампа;<br>🔎 предохранитель;<br>🔎 влага;<br>🔎 разъём.</p>
 
-<p>Часто достаточно восстановить контакт. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Часто достаточно восстановить контакт. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Электрика Honda CR-V и Accord</h2>
 
@@ -826,15 +831,15 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 запуск и распознавание ключа;<br>🔎 показания датчиков;<br>🔎 замки и стёкла;<br>🔎 зарядка.</p>
 
-<p>Начните с самых простых проверок, затем — звоните Олегу. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Начните с самых простых проверок. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Электрика Honda Civic и Fit</h2>
 
 <p>Компактные модели: частые вопросы — аккумулятор, датчики, проводка, электрика комфорта.</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 состояние аккумулятора;<br>🔎 датчики на панели;<br>🔎 свет;<br>🔎 замки.</p>
+<p><strong>Что проверить самому:</strong><br>🔎 состояние аккумулятора;<br>🔎 какие лампы горят на панели;<br>🔎 свет;<br>🔎 замки.</p>
 
-<p>Проверьте питание и проводку. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Проверьте питание и проводку. Не вышло самим — звоните, найду причину на месте.</p>
 
 <p>📋 <strong>Как проходит работа</strong></p>
 
@@ -846,7 +851,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading">⚠️ Частые болячки Honda по электрике</h2>
 
-<p>Если Honda заводится утром, а прогретая глохнет или не хочет стартовать, я первым делом смотрю главное реле PGM-FI. Это классика Civic, Accord и CR-V прошлых поколений: внутри реле трескается пайка, контакт пропадает от нагрева и тряски. Вместе с ним пропадает питание бензонасоса и форсунок. Машина крутит стартером, но «не схватывает». Реле не выкидывайте и не покупайте вслепую: сначала убедитесь, что есть искра и слышно жужжание бензонасоса при включении зажигания. Если бензонасос молчит именно в такой момент, неситесь ко мне. Реле я перепаиваю, это быстрее и дешевле нового блока.</p>
+<p>Если Honda заводится утром, а прогретая глохнет или не хочет стартовать, я первым делом смотрю главное реле PGM-FI. Это классика Civic, Accord и CR-V прошлых поколений: внутри реле трескается пайка, контакт пропадает от нагрева и тряски. Вместе с ним пропадает питание бензонасоса и форсунок. Машина крутит стартером, но «не схватывает». Реле не выкидывайте и не покупайте вслепую: сначала убедитесь, что есть искра и слышно жужжание бензонасоса при включении зажигания. Если бензонасос молчит именно в такой момент, звоните мне: приеду и проверю реле. Реле я перепаиваю, это быстрее и дешевле нового блока.</p>
 
 <p>Второе, что вижу постоянно, это капризы зарядки на Accord, CR-V и Civic с датчиком нагрузки генератора (ELD). Горит значок аккумулятора, напряжение плавает, фары мигают при включении обогрева или вентилятора. Нередко дело не в генераторе, а в питании датчика, плохой массе или разъёме. Проверьте сами: напряжение на клеммах при заведённом моторе должно быть стабильным, без скачков. Если скачет, значит, лезть надо глубже: щётки, регулятор и подшипники я проверяю прямо на стенде.</p>
 
@@ -874,6 +879,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Два разбора Honda CR-V 1998</caption><thead><tr><th>Как было</th><th>Что проверили и что дальше</th></tr></thead><tbody><tr><td>Нет искры</td><td>Отказал коммутатор. После самостоятельной замены его плохо закрепили в трамблёре, и сгорел транзистор в блоке двигателя. Блок отремонтировали, коммутатор закрепили — искра появилась: <a href="/novosti-i-rekomendatsii/g12mrg4u71-honda-cr-v-1998-net-iskri">нет искры</a>.</td></tr><tr><td>Прикуривают, а стартер только щёлкает</td><td>Провода были слишком тонкие. С нормальными завелась сразу, зарядка 14 В: <a href="/novosti-i-rekomendatsii/pi627mye81-prikurili-honda-cr-v-1998">тонкие провода</a>.</td></tr></tbody></table></div>
 
+<div class="vtab" data-v17b="29"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Симптом → что проверить</caption><thead><tr><th>Симптом</th><th>Что проверить</th></tr></thead><tbody><tr><td>Горят сразу несколько ламп, пропали стёкла или замки</td><td>напряжение бортсети, массы, предохранители, затем блок кузова</td></tr><tr><td>Не заводится после низкого заряда батареи</td><td>запасной ключ, значок иммобилайзера, клеммы</td></tr><tr><td>Аккумулятор садится за ночь</td><td>ток покоя, поиск потребителя, который не засыпает</td></tr><tr><td>Лампа зарядки при исправном генераторе</td><td>напряжение на клемме, цепь датчика нагрузки, ремень</td></tr></tbody></table></div>
+
 <h2><span aria-hidden="true">🔢</span> Коды ошибок Honda — разбор</h2>
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0796/" target="_blank" rel="noopener">P0796</a> — соленоид давления «C»: не работает или залип выключенным;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0175/" target="_blank" rel="noopener">P0175</a> — богатая смесь (банк 2);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0134/" target="_blank" rel="noopener">P0134</a> — лямбда-зонд до катализатора (банк 1): нет активности;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0335/" target="_blank" rel="noopener">P0335</a> — цепь датчика положения коленвала (ДПКВ);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0351/" target="_blank" rel="noopener">P0351</a> — цепь катушки зажигания A (обычно 1-й цилиндр);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0507/" target="_blank" rel="noopener">P0507</a> — обороты холостого хода выше нормы;<br><a href="https://help.avtoelektrik-pro.kz/kody/c1283/" target="_blank" rel="noopener">C1283</a> — ESC: неисправность датчика рыскания (поворота машины).</p>
 
@@ -882,27 +889,25 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.faqx .fg{font-size:17px;font-weight:700;color:var(--acc,#ffa500);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln,#2a2f36);display:flex;align-items:center;gap:8px;letter-spacing:.2px}.faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}.faqx details.q summary{font-weight:600}</style>
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔧</span> Неисправности и диагностика</div>
-<details class="q" open><summary><span aria-hidden="true">🔧</span> Honda не заводится, что проверить?</summary><div class="a">Панель, напряжение, клеммы, запасной ключ. Если не помогло — звоните Олегу.</div></details>
+<details class="q" open><summary><span aria-hidden="true">🔧</span> Honda не заводится, что проверить?</summary><div class="a">Посмотрите, загорается ли панель и мигает ли значок ключа, замерьте напряжение, проверьте клеммы, попробуйте запасной ключ. Не помогло — звоните, приеду.</div></details>
 <details class="q"><summary><span aria-hidden="true">💰</span> Сколько стоит диагностика Хонды?</summary><div class="a">Зависит от задачи; называю цену по телефону до начала работ. Компьютерная диагностика Хонды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔋</span> Honda: после замены или отключения аккумулятора горит VSA — что делать?</summary><div class="a">Проверьте клеммы и заряд аккумулятора, заведите машину и проедьте немного прямо, не крутя руль до упора. После отключения батареи блоку нужно заново определить нейтраль руля, и часто лампа гаснет сама. Если VSA горит дальше — нужна процедура обучения датчика угла руля сканером. Звоните Олегу: проверю коды и выполню обучение.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔋</span> Honda: обороты холостого плавают после отключения аккумулятора или чистки дросселя — почему?</summary><div class="a">Прогрейте двигатель до рабочей температуры, выключите свет, кондиционер и обогрев и дайте поработать на холостом ходу. После отключения аккумулятора или чистки дросселя блоку нужно заново обучить холостой ход, и сначала обороты могут гулять. Если не выровнялось — нужна процедура обучения сканером и проверка подсоса и датчиков. Звоните Олегу: выполню обучение и найду причину.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔋</span> Honda: после замены или отключения аккумулятора горит VSA — что делать?</summary><div class="a">Проверьте клеммы и заряд аккумулятора, заведите машину и проедьте немного прямо, не крутя руль до упора. После отключения батареи блоку нужно заново определить нейтраль руля, и часто лампа гаснет сама. Если VSA горит дальше — нужна процедура обучения датчика угла руля сканером. Звоните: проверю коды и выполню обучение.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔋</span> Honda: обороты холостого плавают после отключения аккумулятора или чистки дросселя — почему?</summary><div class="a">Прогрейте двигатель до рабочей температуры, выключите свет, кондиционер и обогрев и дайте поработать на холостом ходу. После отключения аккумулятора или чистки дросселя блоку нужно заново обучить холостой ход, и сначала обороты могут гулять. Если не выровнялось — нужна процедура обучения сканером и проверка подсоса и датчиков. Звоните: выполню обучение и найду причину.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔋</span> Что сделать перед отключением аккумулятора на Honda?</summary><div class="a">Записать код магнитолы, если он нужен, и настройки. После подключения проверить часы, стёкла и работу замков. При сложной электронике (гибриды) порядок смотрят по руководству.</div></details>
 <div class="fg"><span aria-hidden="true">🛠️</span> Услуги, ключи и выезд</div>
-<details class="q"><summary><span aria-hidden="true">🔑</span> Не распознаётся ключ, что делать?</summary><div class="a">Замените батарейку, если она есть, попробуйте запасной ключ. Если не помогло — звоните Олегу.</div></details>
-<details class="q"><summary><span aria-hidden="true">❓</span> Работаете ли вы с CR-V?</summary><div class="a">Да, как и с Accord, Civic и Fit.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔑</span> Не распознаётся ключ, что делать?</summary><div class="a">Замените батарейку, если она есть, попробуйте запасной ключ. Если не помогло — звоните.</div></details>
 <details class="q"><summary><span aria-hidden="true">❓</span> Выезжаете ли вы?</summary><div class="a">Да, по Алматы и области 24/7.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Почему Honda «забывает» ключ после того, как села батарея?</summary><div class="a">На части моделей иммобилайзер связан с блоком кузова, и при низком напряжении данные могут нарушиться. Сначала проверяют заряд батареи, клеммы и запасной ключ, затем диагностику иммобилайзера.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Батарейка в брелоке Honda села. Кнопка мигает, что делать?</summary><div class="a">Приложите пульт к самой кнопке ENGINE START/STOP, пока она мигает. После сигнала есть около 10 секунд: нажмите тормоз и кнопку. Порядок взят из инструкции CR-V. Дверь откройте встроенным ключом. Если кнопка не мигает и панель тёмная, сел уже не брелок, а аккумулятор машины.</div></details>
 <details class="q"><summary><span aria-hidden="true">⚡</span> На старой Honda пропала искра. Можно самому поменять коммутатор?</summary><div class="a">Можно, но важны две вещи: чистая посадочная площадка и хорошо притянутый корпус. Через него уходит тепло и идёт масса. На CR-V 1998 года коммутатор закрепили кое-как, и вслед за ним вышел из строя транзистор блока двигателя. Перед заменой проверьте, есть ли управляющий сигнал от блока.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔌</span> Прикуриваю Honda, а стартер щёлкает и не крутит. Почему?</summary><div class="a">Если донор исправен, посмотрите на провода: тонкие греются и не пропускают пусковой ток. Проверьте, на что посажен минус, лучше на двигатель, а не на окисленную клемму. Дайте донору поработать несколько минут. Щелчок остался с хорошими проводами — проверяют массу двигателя и сам стартер.</div></details>
 </div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Honda не заводится, что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Панель, напряжение, клеммы, запасной ключ. Если не помогло — звоните Олегу."}}, {"@type": "Question", "name": "Не распознаётся ключ, что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Замените батарейку, если она есть, попробуйте запасной ключ. Если не помогло — звоните Олегу."}}, {"@type": "Question", "name": "Работаете ли вы с CR-V?", "acceptedAnswer": {"@type": "Answer", "text": "Да, как и с Accord, Civic и Fit."}}, {"@type": "Question", "name": "Сколько стоит диагностика Хонды?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от задачи; называю цену по телефону до начала работ. Компьютерная диагностика Хонды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸."}}, {"@type": "Question", "name": "Выезжаете ли вы?", "acceptedAnswer": {"@type": "Answer", "text": "Да, по Алматы и области 24/7."}}, {"@type": "Question", "name": "Honda: после замены или отключения аккумулятора горит VSA — что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте клеммы и заряд аккумулятора, заведите машину и проедьте немного прямо, не крутя руль до упора. После отключения батареи блоку нужно заново определить нейтраль руля, и часто лампа гаснет сама. Если VSA горит дальше — нужна процедура обучения датчика угла руля сканером. Звоните Олегу: проверю коды и выполню обучение."}}, {"@type": "Question", "name": "Honda: обороты холостого плавают после отключения аккумулятора или чистки дросселя — почему?", "acceptedAnswer": {"@type": "Answer", "text": "Прогрейте двигатель до рабочей температуры, выключите свет, кондиционер и обогрев и дайте поработать на холостом ходу. После отключения аккумулятора или чистки дросселя блоку нужно заново обучить холостой ход, и сначала обороты могут гулять. Если не выровнялось — нужна процедура обучения сканером и проверка подсоса и датчиков. Звоните Олегу: выполню обучение и найду причину."}}, {"@type": "Question", "name": "Почему Honda «забывает» ключ после того, как села батарея?", "acceptedAnswer": {"@type": "Answer", "text": "На части моделей иммобилайзер связан с блоком кузова, и при низком напряжении данные могут нарушиться. Сначала проверяют заряд батареи, клеммы и запасной ключ, затем диагностику иммобилайзера."}}, {"@type": "Question", "name": "Что сделать перед отключением аккумулятора на Honda?", "acceptedAnswer": {"@type": "Answer", "text": "Записать код магнитолы, если он нужен, и настройки. После подключения проверить часы, стёкла и работу замков. При сложной электронике (гибриды) порядок смотрят по руководству."}}, {"@type": "Question", "name": "Батарейка в брелоке Honda села. Кнопка мигает, что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Приложите пульт к самой кнопке ENGINE START/STOP, пока она мигает. После сигнала есть около 10 секунд: нажмите тормоз и кнопку. Порядок взят из инструкции CR-V. Дверь откройте встроенным ключом. Если кнопка не мигает и панель тёмная, сел уже не брелок, а аккумулятор машины."}}, {"@type": "Question", "name": "На старой Honda пропала искра. Можно самому поменять коммутатор?", "acceptedAnswer": {"@type": "Answer", "text": "Можно, но важны две вещи: чистая посадочная площадка и хорошо притянутый корпус. Через него уходит тепло и идёт масса. На CR-V 1998 года коммутатор закрепили кое-как, и вслед за ним вышел из строя транзистор блока двигателя. Перед заменой проверьте, есть ли управляющий сигнал от блока."}}, {"@type": "Question", "name": "Прикуриваю Honda, а стартер щёлкает и не крутит. Почему?", "acceptedAnswer": {"@type": "Answer", "text": "Если донор исправен, посмотрите на провода: тонкие греются и не пропускают пусковой ток. Проверьте, на что посажен минус, лучше на двигатель, а не на окисленную клемму. Дайте донору поработать несколько минут. Щелчок остался с хорошими проводами — проверяют массу двигателя и сам стартер."}}]}</script>
-
-<div class="vtab" data-v17b="29"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Симптом → что проверить</caption><thead><tr><th>Симптом</th><th>Что проверить</th></tr></thead><tbody><tr><td>Горят сразу несколько ламп, пропали стёкла или замки</td><td>напряжение бортсети, массы, предохранители, затем блок кузова</td></tr><tr><td>Не заводится после низкого заряда батареи</td><td>запасной ключ, значок иммобилайзера, клеммы</td></tr><tr><td>Аккумулятор садится за ночь</td><td>ток покоя, поиск потребителя, который не засыпает</td></tr><tr><td>Лампа зарядки при исправном генераторе</td><td>напряжение на клемме, цепь датчика нагрузки, ремень</td></tr></tbody></table></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Honda не заводится, что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Посмотрите, загорается ли панель и мигает ли значок ключа, замерьте напряжение, проверьте клеммы, попробуйте запасной ключ. Не помогло — звоните, приеду."}}, {"@type": "Question", "name": "Не распознаётся ключ, что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Замените батарейку, если она есть, попробуйте запасной ключ. Если не помогло — звоните."}}, {"@type": "Question", "name": "Сколько стоит диагностика Хонды?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от задачи; называю цену по телефону до начала работ. Компьютерная диагностика Хонды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸."}}, {"@type": "Question", "name": "Выезжаете ли вы?", "acceptedAnswer": {"@type": "Answer", "text": "Да, по Алматы и области 24/7."}}, {"@type": "Question", "name": "Honda: после замены или отключения аккумулятора горит VSA — что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте клеммы и заряд аккумулятора, заведите машину и проедьте немного прямо, не крутя руль до упора. После отключения батареи блоку нужно заново определить нейтраль руля, и часто лампа гаснет сама. Если VSA горит дальше — нужна процедура обучения датчика угла руля сканером. Звоните: проверю коды и выполню обучение."}}, {"@type": "Question", "name": "Honda: обороты холостого плавают после отключения аккумулятора или чистки дросселя — почему?", "acceptedAnswer": {"@type": "Answer", "text": "Прогрейте двигатель до рабочей температуры, выключите свет, кондиционер и обогрев и дайте поработать на холостом ходу. После отключения аккумулятора или чистки дросселя блоку нужно заново обучить холостой ход, и сначала обороты могут гулять. Если не выровнялось — нужна процедура обучения сканером и проверка подсоса и датчиков. Звоните: выполню обучение и найду причину."}}, {"@type": "Question", "name": "Почему Honda «забывает» ключ после того, как села батарея?", "acceptedAnswer": {"@type": "Answer", "text": "На части моделей иммобилайзер связан с блоком кузова, и при низком напряжении данные могут нарушиться. Сначала проверяют заряд батареи, клеммы и запасной ключ, затем диагностику иммобилайзера."}}, {"@type": "Question", "name": "Что сделать перед отключением аккумулятора на Honda?", "acceptedAnswer": {"@type": "Answer", "text": "Записать код магнитолы, если он нужен, и настройки. После подключения проверить часы, стёкла и работу замков. При сложной электронике (гибриды) порядок смотрят по руководству."}}, {"@type": "Question", "name": "Батарейка в брелоке Honda села. Кнопка мигает, что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Приложите пульт к самой кнопке ENGINE START/STOP, пока она мигает. После сигнала есть около 10 секунд: нажмите тормоз и кнопку. Порядок взят из инструкции CR-V. Дверь откройте встроенным ключом. Если кнопка не мигает и панель тёмная, сел уже не брелок, а аккумулятор машины."}}, {"@type": "Question", "name": "На старой Honda пропала искра. Можно самому поменять коммутатор?", "acceptedAnswer": {"@type": "Answer", "text": "Можно, но важны две вещи: чистая посадочная площадка и хорошо притянутый корпус. Через него уходит тепло и идёт масса. На CR-V 1998 года коммутатор закрепили кое-как, и вслед за ним вышел из строя транзистор блока двигателя. Перед заменой проверьте, есть ли управляющий сигнал от блока."}}, {"@type": "Question", "name": "Прикуриваю Honda, а стартер щёлкает и не крутит. Почему?", "acceptedAnswer": {"@type": "Answer", "text": "Если донор исправен, посмотрите на провода: тонкие греются и не пропускают пусковой ток. Проверьте, на что посажен минус, лучше на двигатель, а не на окисленную клемму. Дайте донору поработать несколько минут. Щелчок остался с хорошими проводами — проверяют массу двигателя и сам стартер."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Автоэлектрик Honda — Олег" data-sh-u="https://avtoelektrik-pro.kz/avtoelektrik-honda">Поделиться</button></div>
     </div>
     <aside>
       
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -916,6 +921,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1109,7 +1115,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

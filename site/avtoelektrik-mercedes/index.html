@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Mercedes-Benz — Sprinter, E-класс, ML</title>
 <meta name="description" content="Автоэлектрик Mercedes-Benz (Мерседес): диагностика Мерседеса — SAM, EIS и CAN, ремонт проводки, стартера и генератора, Sprinter. Выезд 24/7, стаж 26 лет. Олег. Звоните!">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -735,7 +740,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🚗 <strong>Автоэлектрик Mercedes-Benz в Алматы</strong> — диагностика и ремонт электрики Mercedes-Benz</p>
 
-<p><strong>Работа с Mercedes-Benz</strong> — поиск и устранение неисправностей электрооборудования Mercedes: легковых C- и E-класса, кроссоверов GLK и ML, а также коммерческих Sprinter.</p>
+<p><strong>Ищу</strong> и устраняю неисправности электрики Mercedes: легковые C- и E-класса, кроссоверы GLK и ML, коммерческие Sprinter.</p>
 
 <p>🔧 <strong>Что делаю на Mercedes-Benz</strong></p>
 
@@ -747,23 +752,23 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 не пропало ли напряжение на аккумуляторе — слабая батарея порождает «каскад» разных ошибок;<br>🔎 что делали с машиной в последнее время: меняли аккумулятор, мыли двигатель, ставили сигнализацию или магнитолу;<br>🔎 горят ли ошибки постоянно или появляются только в сырую погоду или на холодную.</p>
 
-<p>Запишите надписи на панели. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Запишите надписи на панели. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚨</span> Mercedes-Benz не заводится</h2>
 
 <p>Если Mercedes не заводится, причина может быть в питании, стартере, иммобилайзере, блоках или проводке. Первое, что нужно понять: стартер не крутит вообще, крутит вяло или крутит, но двигатель не схватывает.</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 включается ли панель приборов и насколько ярко; не гаснет ли она при повороте ключа;<br>🔎 напряжение на аккумуляторе мультиметром — должно быть заметно выше «посаженной» батареи;<br>🔎 клеммы: не окислились, плотно ли затянуты, нет ли белого налёта.</p>
+<p><strong>Что проверить самому:</strong><br>🔎 включается ли панель приборов и насколько ярко; не гаснет ли она при повороте ключа;<br>🔎 напряжение на аккумуляторе мультиметром: у заряженного 12,6–12,9 В;<br>🔎 клеммы: не окислились, плотно ли затянуты, нет ли белого налёта.</p>
 
-<p>Если с запасным ключом заводится, а с основным нет — вероятнее вопрос к ключу или его чипу. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Если с запасным ключом заводится, а с основным нет — вероятнее вопрос к ключу или его чипу.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔋</span> Аккумулятор и зарядка Mercedes-Benz</h2>
 
 <p>Аккумулятор Mercedes — частая причина «странностей»: от капризов электроники до отказа запуска. У ряда моделей есть дополнительная батарея и система энергоменеджмента, которая отключает потребителей при просадке напряжения.</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 дата и состояние основного аккумулятора — если ему несколько лет, начните с проверки его ёмкости;<br>🔎 появляются ли сообщения о низком заряде или отключении потребителей;<br>🔎 не оставляете ли машину на долгий простой, не стоит ли без дела подключённая сигнализация или видеорегистратор.</p>
+<p><strong>Что проверить самому:</strong><br>🔎 дата и состояние основного аккумулятора — если ему несколько лет, начните с проверки его ёмкости;<br>🔎 появляются ли сообщения о низком заряде или отключении потребителей;<br>🔎 не оставляете ли машину на долгий простой, не тянет ли ток на стоянке сигнализация или видеорегистратор.</p>
 
-<p>Разряд «ни с того ни с сего» лучше искать измерением тока в покое, а не заменой батареи. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Разряд «ни с того ни с сего» лучше искать измерением тока в покое, а не заменой батареи. Не вышло самим — звоните, найду причину на месте.</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
@@ -772,9 +777,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Если мигает значок аккумулятора, напряжение в сети нестабильно, а фары тускнеют на холостых оборотах, проводится диагностика генератора и цепи зарядки: напряжение, регулятор, силовой кабель и масса.</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 видимая картина: не слышно ли свиста и гула из-под капота;<br>🔎 состояние и натяжение приводного ремня — нет ли трещин, не проскальзывает ли;<br>🔎 измерьте напряжение на клеммах при работающем двигателе и сравните с остановленным.</p>
+<p><strong>Что проверить самому:</strong><br>🔎 нет ли свиста и гула из-под капота;<br>🔎 состояние и натяжение приводного ремня — нет ли трещин, не проскальзывает ли;<br>🔎 измерьте напряжение на клеммах при работающем двигателе и сравните с остановленным.</p>
 
-<p>Генератор часто ремонтируется. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Генератор часто ремонтируется. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Стартер Mercedes-Benz</h2>
 
@@ -782,7 +787,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 слышен ли щелчок при повороте ключа или нажатии кнопки;<br>🔎 напряжение на аккумуляторе в момент пуска — не просаживается ли сильно;<br>🔎 состояние плюсового кабеля и массы двигателя — нет ли окисления, плотно ли затянуты.</p>
 
-<p>Стартер часто выгоднее отремонтировать. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Стартер часто выгоднее отремонтировать.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔑</span> Иммобилайзер и ключи Mercedes-Benz</h2>
 
@@ -792,7 +797,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <div class="kn kn-v" role="img" aria-label="Электрика автоэлектрик по вашей марке: проводка, ключ и иммобилайзер, датчики, стартер и генератор, АКБ по очереди подсвечиваются, нахожу и чиню"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><p class="kn-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p>
 
-<p>Прошивку ключей и блока лучше доверять человеку с опытом: ошибка здесь стоит дорого. Подробнее — на странице <a href="/remont-immobilayzera">ремонта иммобилайзера</a> и <a href="/remont-zamka-zazhiganiya">замка зажигания</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Прошивку ключей и блока лучше доверять человеку с опытом: ошибка здесь стоит дорого. Подробнее — на странице <a href="/remont-immobilayzera">ремонта иммобилайзера</a> и <a href="/remont-zamka-zazhiganiya">замка зажигания</a>. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Проводка и массы Mercedes-Benz</h2>
 
@@ -800,15 +805,15 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 осмотрите блок предохранителей: не стоят ли «жучки» и не окислены ли контакты;<br>🔎 места, где жгут проходит через порог, двери и багажник;<br>🔎 влага под ковриками и в багажнике — вода легко добирается до блоков.</p>
 
-<p>Поиск обрыва и «плохой массы» — измерением цепи, а не заменой блоков. Подробнее: <a href="/remont-provodki-avto">ремонт проводки авто</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Поиск обрыва и «плохой массы» — измерением цепи, а не заменой блоков. Подробнее: <a href="/remont-provodki-avto">ремонт проводки авто</a>. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📡</span> CAN-шина и блоки Mercedes-Benz</h2>
 
 <p>Блоки Mercedes обмениваются данными по шине, в том числе через блоки SAM. Когда шина или SAM работают неправильно, сразу появляется много ошибок в разных системах, отказывают стёкла, свет, замки, приборка.</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 пропадают ли одновременно несколько функций, не связанных между собой;<br>🔎 стали ли сбои после мойки, ремонта салона или установки дополнительного оборудования;<br>🔎 проверьте напряжение аккумулятора — SAM плохо переносит низкое питание.</p>
+<p><strong>Что проверить самому:</strong><br>🔎 пропадают ли одновременно несколько функций, не связанных между собой;<br>🔎 не начались ли сбои после мойки, ремонта салона или установки дополнительного оборудования;<br>🔎 проверьте напряжение аккумулятора — SAM плохо переносит низкое питание.</p>
 
-<p>Блоки SAM иногда ремонтируются, и не всегда требуют замены. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Блоки SAM иногда ремонтируются, и не всегда требуют замены.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💡</span> Свет и электрика комфорта Mercedes-Benz</h2>
 
@@ -818,7 +823,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 предохранитель нужной цепи — не только его целостность, но и контакт;<br>🔎 лампа и её патрон — нет ли потемнения и окисления;<br>🔎 работает ли функция с кнопки и дистанционно.</p>
 
-<p>Электрика пневмоподвески — только диагностика (компрессор, реле, датчики, питание); ремонт стоек и баллонов — отдельный профиль. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Электрика пневмоподвески — только диагностика (компрессор, реле, датчики, питание); ремонт стоек и баллонов — отдельный профиль. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Автоэлектрик Mercedes C-класс и E-класс (W204, W211, W212)</h2>
 
@@ -852,19 +857,21 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>У Mercedes электроника заметно отличается от поколения к поколению, и порядок проверки зависит от того, какая у вас серия.</p>
 
-<p>Что стоит знать:<br>🔹 блоки SAM (Signal Acquisition Module) на многих моделях делятся на передний (в моторном отсеке) и задний (в багажнике); они собирают сигналы и управляют предохранителями и реле, а влага и окисление контактов часто дают плавающие отказы света, замков и стёкол;<br>🔹 E-класс W211 в 2003 году получил электрогидравлическую тормозную систему SBC; по данным открытых источников, от неё отказались при обновлении 2006 года из-за нареканий к программному обеспечению; при тормозных ошибках на таких машинах сначала смотрят питание и разъёмы блока;<br>🔹 блоки двигателя на дизельных Mercedes часто Bosch: <a href="/remont-ebu-bosch">ремонт ЭБУ Bosch</a>; на ряде машин встречаются и <a href="/remont-ebu-continental">блоки Continental / Siemens</a>, точное семейство видно по этикетке;<br>🔹 иммобилайзер EIS и ключи: при утере ключей и замене блоков нужны процедуры прописки, а не просто новый блок.<br>Конкретный порядок зависит от серии, года и комплектации; его определяют по VIN.</p>
+<p>Что стоит знать:<br>🔹 блоки SAM (Signal Acquisition Module) на многих моделях делятся на передний (в моторном отсеке) и задний (в багажнике); в них стоят предохранители и реле, они собирают сигналы и включают потребителей, а влага и окисление контактов часто дают плавающие отказы света, замков и стёкол;<br>🔹 первые E-класс W211 шли с электрогидравлической тормозной системой SBC, при обновлении 2006 года от неё отказались; при тормозных ошибках на таких машинах сначала смотрят питание и разъёмы блока;<br>🔹 блоки двигателя на дизельных Mercedes часто Bosch: <a href="/remont-ebu-bosch">ремонт ЭБУ Bosch</a>; на ряде машин встречаются и <a href="/remont-ebu-continental">блоки Continental / Siemens</a>, точное семейство видно по этикетке;<br>🔹 иммобилайзер EIS и ключи: при утере ключей и замене блоков нужны процедуры прописки, а не просто новый блок.<br>Конкретный порядок зависит от серии, года и комплектации; его определяют по VIN.</p>
 
-<div class="vtab" data-v17b="40"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что известно по поколениям</caption><thead><tr><th>Узел</th><th>Особенность</th></tr></thead><tbody><tr><td>Блоки SAM</td><td>передний в моторном отсеке и задний в багажнике; влага и окисление контактов дают плавающие отказы света, замков и стёкол</td></tr><tr><td>E-класс W211</td><td>в 2003 году получил электрогидравлическую тормозную систему SBC; при тормозных ошибках сначала смотрят питание и разъёмы блока</td></tr><tr><td>Дизельные блоки двигателя</td><td>часто Bosch, на ряде машин Continental / Siemens</td></tr><tr><td>EIS и ключи</td><td>при утере ключей и замене блоков нужны процедуры прописки</td></tr></tbody></table></div>
+<div class="vtab" data-v17b="40"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что известно по поколениям</caption><thead><tr><th>Узел</th><th>Особенность</th></tr></thead><tbody><tr><td>Блоки SAM</td><td>передний в моторном отсеке и задний в багажнике; влага и окисление контактов дают плавающие отказы света, замков и стёкол</td></tr><tr><td>E-класс W211</td><td>до обновления 2006 года — электрогидравлические тормоза SBC; при тормозных ошибках сначала смотрят питание и разъёмы блока</td></tr><tr><td>Дизельные блоки двигателя</td><td>часто Bosch, на ряде машин Continental / Siemens</td></tr><tr><td>EIS и ключи</td><td>при утере ключей и замене блоков нужны процедуры прописки</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🩺</span> Симптомы Mercedes-Benz и порядок проверки</h2>
 
 <p>Типичные картины, из которых видно, где искать причину сначала.</p>
 
-<p>Симптом → что проверить:<br>🔹 то работает, то нет свет, замки или стёкла: блоки SAM, предохранители, влага в багажнике и под ковриками;<br>🔹 Sprinter глохнет и не заводится: питание блока, топливная система, датчики; случай <a href="/novosti-i-rekomendatsii/oujvat1lm1-mercedes-sprinter-zagloh-i-ne-zavoditsya">Mercedes Sprinter — заглох и не заводится</a>;<br>🔹 ошибка Check Engine на G-классе и других: чтение всех блоков; случай <a href="/novosti-i-rekomendatsii/tk6x5flrl1-mercedes-g-63-amg-2023-check-engine-i-os">Mercedes G 63 AMG 2023 — Check Engine</a>;<br>🔹 Vito не заводится, код ошибки: питание, датчики, блок; случай <a href="/novosti-i-rekomendatsii/2d1198yop1-mercedes-benz-vito-2019-oshibka-p13e400">Mercedes Vito 2019 — ошибка P13E400</a>.<br>Если простое не помогло: <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>. Для плавающих сбоев: <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
+<p>Симптом → что проверить:<br>🔹 то работает, то нет свет, замки или стёкла: блоки SAM, предохранители, влага в багажнике и под ковриками;<br>🔹 Sprinter глохнет и не заводится: питание блока, топливная система, датчики; случай <a href="/novosti-i-rekomendatsii/oujvat1lm1-mercedes-sprinter-zagloh-i-ne-zavoditsya">Mercedes Sprinter — заглох и не заводится</a>;<br>🔹 ошибка Check Engine на G-классе и других: чтение всех блоков; случай <a href="/novosti-i-rekomendatsii/tk6x5flrl1-mercedes-g-63-amg-2023-check-engine-i-os">Mercedes G 63 AMG 2023 — Check Engine</a>;<br>🔹 Vito ограничил мощность, предупреждения по очистке выхлопа: чтение кодов и сервисные тесты системы; случай <a href="/novosti-i-rekomendatsii/2d1198yop1-mercedes-benz-vito-2019-oshibka-p13e400">Mercedes Vito 2019 — ошибка P13E400</a>.<br>Если простое не помогло: <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>. Для плавающих сбоев: <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
 
-<p>В таблице выше — куда смотрят по симптому. Здесь — чем это закончилось на четырёх машинах.</p>
+<p>Выше — куда смотрят по симптому. Здесь — чем это закончилось на четырёх машинах.</p>
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Mercedes: признак и что за ним стояло</caption><thead><tr><th>Как было</th><th>Что проверили и что дальше</th></tr></thead><tbody><tr><td>Горит чек, а едет как обычно. Коды по наддуву</td><td>Начали с воздушных фильтров и заслонки впуска. Турбины менять рано, потеря тяги не подтвердилась: <a href="/novosti-i-rekomendatsii/tk6x5flrl1-mercedes-g-63-amg-2023-check-engine-i-os">G 63 AMG 2023</a>.</td></tr><tr><td>Ограничена мощность, предупреждения по очистке выхлопа</td><td>Проверили систему сервисными тестами, прожгли сажевый фильтр — это заняло 1 час 20 минут, ошибки ушли: <a href="/novosti-i-rekomendatsii/2d1198yop1-mercedes-benz-vito-2019-oshibka-p13e400">Vito 2019</a>.</td></tr><tr><td>Отключили разъём блока двигателя, и мотор больше не заводится</td><td>Сработала защита от угона, а родного ключа не было. Запуск вернули работой с блоком иммобилайзера: <a href="/novosti-i-rekomendatsii/34iymvubz1-mercedes-benz-c-class-1996-blokirovka-im">C-Class 1996</a>.</td></tr><tr><td>Мотор работает неровно, нет прежней тяги</td><td>Проверили топливо и промыли форсунки: <a href="/novosti-i-rekomendatsii/yfc76gmx51-promivka-forsunok-mercedes-e250-2015-god">E250 2015</a>.</td></tr></tbody></table></div>
+
+<div class="vtab" data-v17b="41"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что говорят симптомы</caption><thead><tr><th>Симптом</th><th>Куда смотрят</th></tr></thead><tbody><tr><td>То работает, то нет свет, замки или стёкла</td><td>блоки SAM, предохранители, влага в багажнике и под ковриками</td></tr><tr><td>Sprinter глохнет и не заводится</td><td>питание блока, топливная система, датчики</td></tr><tr><td>Vito ограничил мощность, предупреждения по очистке выхлопа</td><td>коды, сервисные тесты системы, сажевый фильтр</td></tr><tr><td>Check Engine на G-классе</td><td>чтение всех блоков</td></tr></tbody></table></div>
 
 <h2><span aria-hidden="true">🔢</span> Коды ошибок по теме — разбор</h2>
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/u0100/" target="_blank" rel="noopener">U0100</a> — нет связи с блоком управления двигателем;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0641/" target="_blank" rel="noopener">P0641</a> — питание датчиков 5 В, линия A;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0168/" target="_blank" rel="noopener">U0168</a> — нет связи с блоком охранной системы;<br><a href="https://help.avtoelektrik-pro.kz/kody/p2263/" target="_blank" rel="noopener">P2263</a> — система наддува работает неэффективно;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0474/" target="_blank" rel="noopener">P0474</a> — датчик давления выхлопных газов: сигнал пропадает;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0428/" target="_blank" rel="noopener">U0428</a> — датчик угла поворота руля передаёт неверные данные.</p>
@@ -874,13 +881,12 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.faqx .fg{font-size:17px;font-weight:700;color:var(--acc,#ffa500);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln,#2a2f36);display:flex;align-items:center;gap:8px;letter-spacing:.2px}.faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}.faqx details.q summary{font-weight:600}</style>
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔧</span> Неисправности и диагностика</div>
-<details class="q" open><summary><span aria-hidden="true">🔧</span> Mercedes не заводится, что проверить сначала?</summary><div class="a">Посмотрите, горит ли панель и насколько ярко, измерьте напряжение аккумулятора и осмотрите клеммы. Попробуйте запасной ключ. Если не помогло — звоните Олегу.</div></details>
+<details class="q" open><summary><span aria-hidden="true">🔧</span> Mercedes не заводится, что проверить сначала?</summary><div class="a">Посмотрите, горит ли панель и насколько ярко, измерьте напряжение аккумулятора и осмотрите клеммы. Попробуйте запасной ключ. Если не помогло — звоните.</div></details>
 <details class="q"><summary><span aria-hidden="true">💰</span> Сколько стоит диагностика Мерседеса?</summary><div class="a">Назову стоимость по телефону до начала работ. Компьютерная диагностика Мерседеса — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔋</span> На Mercedes появилось сообщение о неисправности дополнительного (резервного) аккумулятора — это опасно?</summary><div class="a">Обычно машина едет и заводится — пуск идёт от основного аккумулятора. Проверьте основной аккумулятор и клеммы: похожие сообщения даёт и слабый основной аккумулятор, и зарядка. Если с основным всё хорошо, проверяют резервный; на E-классе W211 и W212 он есть, его иногда подзаряжают, иногда меняют. Долго ездить с сообщением не стоит: могут отключиться часть функций. Звоните Олегу: проверю оба и цепь зарядки.</div></details>
-<details class="q"><summary><span aria-hidden="true">⚠️</span> После развала-схождения на Mercedes горит ESP — почему?</summary><div class="a">Проверьте, ровно ли стоит руль на прямой дороге: если после регулировки он «косой», датчик угла поворота получает неверный ноль. Заведите, поверните руль до упора в обе стороны, верните в центр и проедьте ровно — иногда лампа гаснет, но не всегда. Если горит дальше — нужна калибровка датчика угла и проверка датчиков колёс и выключателя стоп-сигнала по кодам. Звоните Олегу: прочитаю коды и откалибрую.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔌</span> Блоки SAM на Mercedes: почему на них грешат?</summary><div class="a">В них сходятся сигналы света, замков и других функций, и они чувствительны к влаге и окислению. Поэтому при плавающих отказах сразу нескольких функций проверяют блоки SAM, предохранители и разъёмы.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔋</span> На Mercedes появилось сообщение о неисправности дополнительного (резервного) аккумулятора — это опасно?</summary><div class="a">Обычно машина едет и заводится — пуск идёт от основного аккумулятора. Проверьте основной аккумулятор и клеммы: похожие сообщения даёт и слабый основной аккумулятор, и зарядка. Если с основным всё хорошо, проверяют резервный; на E-классе W211 и W212 он есть, его иногда подзаряжают, иногда меняют. Долго ездить с сообщением не стоит: могут отключиться часть функций. Звоните: проверю оба и цепь зарядки.</div></details>
+<details class="q"><summary><span aria-hidden="true">⚠️</span> После развала-схождения на Mercedes горит ESP — почему?</summary><div class="a">Проверьте, ровно ли стоит руль на прямой дороге: если после регулировки он «косой», датчик угла поворота получает неверный ноль. Заведите, поверните руль до упора в обе стороны, верните в центр и проедьте ровно — иногда лампа гаснет, но не всегда. Если горит дальше — нужна калибровка датчика угла и проверка датчиков колёс и выключателя стоп-сигнала по кодам. Звоните: прочитаю коды и откалибрую.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔌</span> Блоки SAM на Mercedes: почему на них грешат?</summary><div class="a">В них сходятся сигналы света, замков и других функций, и они чувствительны к влаге и окислению. Поэтому при плавающих отказах сразу нескольких функций проверяют блоки SAM, предохранители и разъёмы. Сканером смотрю ошибки и связь блока с шиной.</div></details>
 <div class="fg"><span aria-hidden="true">🛠️</span> Услуги, ключи и выезд</div>
-<details class="q"><summary><span aria-hidden="true">❓</span> Можно ли диагностировать блок SAM?</summary><div class="a">Да, смотрю ошибки и связь блока с шиной. Часто проблема в питании, контакте или влаге, а не в самом блоке.</div></details>
 <details class="q"><summary><span aria-hidden="true">❓</span> Делаете ли вы пневмоподвеску?</summary><div class="a">Диагностирую электрическую часть: питание, реле, датчики, компрессор. Ремонт стоек и баллонов — не мой профиль.</div></details>
 <details class="q"><summary><span aria-hidden="true">🚗</span> Приедете ли вы к Sprinter на базу?</summary><div class="a">Да, выезжаю по Алматы и области круглосуточно, выдаю чек и акт для организаций.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Что нужно после замены блока двигателя на Mercedes?</summary><div class="a">Привязка к иммобилайзеру и ключам и проверка версии программы. Без привязки машина не заведётся, поэтому блок покупают и ставят вместе с процедурой.</div></details>
@@ -888,13 +894,12 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <details class="q"><summary><span aria-hidden="true">🌬️</span> На Mercedes код «низкое давление наддува». Готовиться к замене турбины?</summary><div class="a">Рано. Сначала проверяют воздушные фильтры, шланги и заслонку впуска: если воздуху трудно пройти, код появится и с исправной турбиной. Потом ошибку стирают и ездят. Вернулась — меряют давление на ходу. На G 63 2023 года владелец не заметил ни потери тяги, ни расхода, поэтому начали именно с простого.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔌</span> Можно ли снимать разъём с блока двигателя на старом Mercedes?</summary><div class="a">Без причины не стоит, а клемму аккумулятора перед этим снимают обязательно. На машинах девяностых защита может заблокировать запуск после отключения блока. На C-Class 1996 года так и вышло, а родного ключа с инфракрасным пультом у владельца не было. Прежде чем трогать блок, убедитесь, что ключ рабочий и он у вас.</div></details>
 </div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mercedes не заводится, что проверить сначала?", "acceptedAnswer": {"@type": "Answer", "text": "Посмотрите, горит ли панель и насколько ярко, измерьте напряжение аккумулятора и осмотрите клеммы. Попробуйте запасной ключ. Если не помогло — звоните Олегу."}}, {"@type": "Question", "name": "Можно ли диагностировать блок SAM?", "acceptedAnswer": {"@type": "Answer", "text": "Да, смотрю ошибки и связь блока с шиной. Часто проблема в питании, контакте или влаге, а не в самом блоке."}}, {"@type": "Question", "name": "Делаете ли вы пневмоподвеску?", "acceptedAnswer": {"@type": "Answer", "text": "Диагностирую электрическую часть: питание, реле, датчики, компрессор. Ремонт стоек и баллонов — не мой профиль."}}, {"@type": "Question", "name": "Приедете ли вы к Sprinter на базу?", "acceptedAnswer": {"@type": "Answer", "text": "Да, выезжаю по Алматы и области круглосуточно, выдаю чек и акт для организаций."}}, {"@type": "Question", "name": "Сколько стоит диагностика Мерседеса?", "acceptedAnswer": {"@type": "Answer", "text": "Назову стоимость по телефону до начала работ. Компьютерная диагностика Мерседеса — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸."}}, {"@type": "Question", "name": "На Mercedes появилось сообщение о неисправности дополнительного (резервного) аккумулятора — это опасно?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно машина едет и заводится — пуск идёт от основного аккумулятора. Проверьте основной аккумулятор и клеммы: похожие сообщения даёт и слабый основной аккумулятор, и зарядка. Если с основным всё хорошо, проверяют резервный; на E-классе W211 и W212 он есть, его иногда подзаряжают, иногда меняют. Долго ездить с сообщением не стоит: могут отключиться часть функций. Звоните Олегу: проверю оба и цепь зарядки."}}, {"@type": "Question", "name": "После развала-схождения на Mercedes горит ESP — почему?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте, ровно ли стоит руль на прямой дороге: если после регулировки он «косой», датчик угла поворота получает неверный ноль. Заведите, поверните руль до упора в обе стороны, верните в центр и проедьте ровно — иногда лампа гаснет, но не всегда. Если горит дальше — нужна калибровка датчика угла и проверка датчиков колёс и выключателя стоп-сигнала по кодам. Звоните Олегу: прочитаю коды и откалибрую."}}, {"@type": "Question", "name": "Блоки SAM на Mercedes: почему на них грешат?", "acceptedAnswer": {"@type": "Answer", "text": "В них сходятся сигналы света, замков и других функций, и они чувствительны к влаге и окислению. Поэтому при плавающих отказах сразу нескольких функций проверяют блоки SAM, предохранители и разъёмы."}}, {"@type": "Question", "name": "Что нужно после замены блока двигателя на Mercedes?", "acceptedAnswer": {"@type": "Answer", "text": "Привязка к иммобилайзеру и ключам и проверка версии программы. Без привязки машина не заведётся, поэтому блок покупают и ставят вместе с процедурой."}}, {"@type": "Question", "name": "Mercedes просит положить ключ в отмеченное место. Где оно?", "acceptedAnswer": {"@type": "Answer", "text": "Сообщение «Place the Key in the Marked Space» значит, что машина не слышит ключ по радио. На E-классе W212 нужное место — в отделении центральной консоли. Уберите оттуда вещи, положите ключ без кольца и связки, нажмите тормоз и кнопку. На других моделях место своё, оно показано в инструкции."}}, {"@type": "Question", "name": "На Mercedes код «низкое давление наддува». Готовиться к замене турбины?", "acceptedAnswer": {"@type": "Answer", "text": "Рано. Сначала проверяют воздушные фильтры, шланги и заслонку впуска: если воздуху трудно пройти, код появится и с исправной турбиной. Потом ошибку стирают и ездят. Вернулась — меряют давление на ходу. На G 63 2023 года владелец не заметил ни потери тяги, ни расхода, поэтому начали именно с простого."}}, {"@type": "Question", "name": "Можно ли снимать разъём с блока двигателя на старом Mercedes?", "acceptedAnswer": {"@type": "Answer", "text": "Без причины не стоит, а клемму аккумулятора перед этим снимают обязательно. На машинах девяностых защита может заблокировать запуск после отключения блока. На C-Class 1996 года так и вышло, а родного ключа с инфракрасным пультом у владельца не было. Прежде чем трогать блок, убедитесь, что ключ рабочий и он у вас."}}]}</script>
-
-<div class="vtab" data-v17b="41"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Что говорят симптомы</caption><thead><tr><th>Симптом</th><th>Куда смотрят</th></tr></thead><tbody><tr><td>То работает, то нет свет, замки или стёкла</td><td>блоки SAM, предохранители, влага в багажнике и под ковриками</td></tr><tr><td>Sprinter глохнет и не заводится</td><td>питание блока, топливная система, датчики</td></tr><tr><td>Vito не заводится, код ошибки</td><td>питание, датчики, блок</td></tr><tr><td>Check Engine на G-классе</td><td>чтение всех блоков</td></tr></tbody></table></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mercedes не заводится, что проверить сначала?", "acceptedAnswer": {"@type": "Answer", "text": "Посмотрите, горит ли панель и насколько ярко, измерьте напряжение аккумулятора и осмотрите клеммы. Попробуйте запасной ключ. Если не помогло — звоните."}}, {"@type": "Question", "name": "Делаете ли вы пневмоподвеску?", "acceptedAnswer": {"@type": "Answer", "text": "Диагностирую электрическую часть: питание, реле, датчики, компрессор. Ремонт стоек и баллонов — не мой профиль."}}, {"@type": "Question", "name": "Приедете ли вы к Sprinter на базу?", "acceptedAnswer": {"@type": "Answer", "text": "Да, выезжаю по Алматы и области круглосуточно, выдаю чек и акт для организаций."}}, {"@type": "Question", "name": "Сколько стоит диагностика Мерседеса?", "acceptedAnswer": {"@type": "Answer", "text": "Назову стоимость по телефону до начала работ. Компьютерная диагностика Мерседеса — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸."}}, {"@type": "Question", "name": "На Mercedes появилось сообщение о неисправности дополнительного (резервного) аккумулятора — это опасно?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно машина едет и заводится — пуск идёт от основного аккумулятора. Проверьте основной аккумулятор и клеммы: похожие сообщения даёт и слабый основной аккумулятор, и зарядка. Если с основным всё хорошо, проверяют резервный; на E-классе W211 и W212 он есть, его иногда подзаряжают, иногда меняют. Долго ездить с сообщением не стоит: могут отключиться часть функций. Звоните: проверю оба и цепь зарядки."}}, {"@type": "Question", "name": "После развала-схождения на Mercedes горит ESP — почему?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте, ровно ли стоит руль на прямой дороге: если после регулировки он «косой», датчик угла поворота получает неверный ноль. Заведите, поверните руль до упора в обе стороны, верните в центр и проедьте ровно — иногда лампа гаснет, но не всегда. Если горит дальше — нужна калибровка датчика угла и проверка датчиков колёс и выключателя стоп-сигнала по кодам. Звоните: прочитаю коды и откалибрую."}}, {"@type": "Question", "name": "Блоки SAM на Mercedes: почему на них грешат?", "acceptedAnswer": {"@type": "Answer", "text": "В них сходятся сигналы света, замков и других функций, и они чувствительны к влаге и окислению. Поэтому при плавающих отказах сразу нескольких функций проверяют блоки SAM, предохранители и разъёмы. Сканером смотрю ошибки и связь блока с шиной."}}, {"@type": "Question", "name": "Что нужно после замены блока двигателя на Mercedes?", "acceptedAnswer": {"@type": "Answer", "text": "Привязка к иммобилайзеру и ключам и проверка версии программы. Без привязки машина не заведётся, поэтому блок покупают и ставят вместе с процедурой."}}, {"@type": "Question", "name": "Mercedes просит положить ключ в отмеченное место. Где оно?", "acceptedAnswer": {"@type": "Answer", "text": "Сообщение «Place the Key in the Marked Space» значит, что машина не слышит ключ по радио. На E-классе W212 нужное место — в отделении центральной консоли. Уберите оттуда вещи, положите ключ без кольца и связки, нажмите тормоз и кнопку. На других моделях место своё, оно показано в инструкции."}}, {"@type": "Question", "name": "На Mercedes код «низкое давление наддува». Готовиться к замене турбины?", "acceptedAnswer": {"@type": "Answer", "text": "Рано. Сначала проверяют воздушные фильтры, шланги и заслонку впуска: если воздуху трудно пройти, код появится и с исправной турбиной. Потом ошибку стирают и ездят. Вернулась — меряют давление на ходу. На G 63 2023 года владелец не заметил ни потери тяги, ни расхода, поэтому начали именно с простого."}}, {"@type": "Question", "name": "Можно ли снимать разъём с блока двигателя на старом Mercedes?", "acceptedAnswer": {"@type": "Answer", "text": "Без причины не стоит, а клемму аккумулятора перед этим снимают обязательно. На машинах девяностых защита может заблокировать запуск после отключения блока. На C-Class 1996 года так и вышло, а родного ключа с инфракрасным пультом у владельца не было. Прежде чем трогать блок, убедитесь, что ключ рабочий и он у вас."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Автоэлектрик Mercedes-Benz — Олег" data-sh-u="https://avtoelektrik-pro.kz/avtoelektrik-mercedes">Поделиться</button></div>
     </div>
     <aside>
       
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -908,6 +913,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1106,7 +1112,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

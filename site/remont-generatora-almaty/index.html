@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Ремонт генератора Алматы 8(701)1211110 Олег</title>
 <meta name="description" content="Ремонт генератора в Алматы. Диагностика системы зарядки, замена щеток, подшипников, диодного моста и регулятора напряжения.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -721,11 +726,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     </div>
   </div>
 </section>
-<div class="wrap" style="margin-top:18px"><picture><source type="image/webp" srcset="/assets/img/447b045a45bfa0d3108c-c800.webp 800w, /assets/img/447b045a45bfa0d3108c.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/447b045a45bfa0d3108c.jpg" alt="Автомобильный генератор со шкивом — рисунок к странице о ремонте генератора" loading="eager" decoding="async"></picture></div>
 <section class="sec" style="padding:18px 0 0"><div class="wrap"><div class="askblock"><div class="askblock-txt"><b><span aria-hidden="true">🧭</span> Садится аккумулятор или горит значок зарядки?</b><span>Опишите проблему — подскажу, что проверить самому, а где уже нужен я.</span></div><button type="button" class="pbot-open askblock-btn" data-intro="Разберёмся вместе: опишите симптом (садится аккумулятор, не горит зарядка, гудит, мигает свет), подскажу, что проверить самому, а где уже нужен я." data-chips="Садится АКБ|Не заводится|Не работает электрика|Нужна диагностика">💬 Разобрать с помощником</button></div></div></section>
 <section class="sec">
   <div class="wrap two-col">
     <div>
+<div style="margin:0 0 18px"><picture><source type="image/webp" srcset="/assets/img/447b045a45bfa0d3108c-c800.webp 800w, /assets/img/447b045a45bfa0d3108c.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" style="max-height:none;height:auto" src="/assets/img/447b045a45bfa0d3108c.jpg" alt="Автомобильный генератор со шкивом — рисунок к странице о ремонте генератора" loading="eager" decoding="async"></picture></div>
       <div class="prose reveal"><p>Ремонт генератора в Алматы: диагностика системы зарядки, замена щёток, регулятора напряжения, диодного моста и подшипников. Цена — от 20 000 ₸, это снятие, ремонт и установка. Делаю в сервисе и с выездом по Алматы. Сначала проверю зарядку прибором: часто дело в ремне, клеммах или массе, а генератор снимать не нужно.</p>
 
 <div class="ao-w" data-ao="charge"></div><script defer="" src="https://help.avtoelektrik-pro.kz/widgets/ao-site.js"></script>
@@ -734,7 +739,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Значок значит, что зарядка идёт не как надо. Не обязательно дело в генераторе.</p>
 
-<p>Что проверить самому:<br>🔎 мультиметр на АКБ при заглушенном моторе: 12,6–12,9 В — норма;<br>🔎 тот же замер на заведённом: 13,5–14,8 В (идеально 13,8–14,2) — зарядка работает; заметно ниже или выше — неисправность (кроме AGM и старт-стоп: там блок сам меняет напряжение);<br>🔎 ремень генератора: без трещин, не блестит, не провисает; свист при запуске — признак ослабшего ремня;<br>🔎 клеммы АКБ и разъём на генераторе: окисление и слабые гайки дают такой же значок.<br>Ремень и клеммы целы, а напряжение не в норме — звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>. Не ездите долго: машина живёт на аккумуляторе и встанет.</p>
+<p>Что проверить самому:<br>🔎 мультиметр на АКБ при заглушенном моторе: 12,6–12,9 В — норма;<br>🔎 тот же замер на заведённом: 13,5–14,8 В (идеально 13,8–14,2) — зарядка работает; заметно ниже или выше — неисправность (кроме AGM и старт-стоп: там блок сам меняет напряжение);<br>🔎 ремень генератора: без трещин, не блестит, не провисает; свист при запуске — признак ослабшего ремня;<br>🔎 клеммы АКБ и разъём на генераторе: окисление и слабые гайки дают такой же значок.<br>Ремень и клеммы целы, а напряжение не в норме — звоните мне <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>. Не ездите долго: машина живёт на аккумуляторе и встанет.</p>
 
 <h2 class="wp-block-heading">🔧 Ремонт генераторов легковых и грузовых (12/24 В): что делаю и сколько это стоит</h2>
 
@@ -814,7 +819,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Генераторы, как и стартеры, ремонтирую сам на стенде. После сборки проверяю, что генератор держит напряжение под нагрузкой, и только потом ставлю на машину. На машине ещё раз меряю зарядку — на холостых и с включёнными потребителями.</p>
 
-<p>Что проверить самому до звонка — в статье <a href="/novosti-i-rekomendatsii/o1yapbf9p1-ne-rabotaet-generator-avtomobilya">не работает генератор автомобиля</a>; пример, где дело было не только в генераторе, — <a href="/novosti-i-rekomendatsii/uyg156z9o1-lexus-lx-570-zamena-akkumulyatora-prover">Lexus LX 570: замена аккумулятора, утечка тока и генератор</a>.</p>
+<p>Что проверить самому до звонка — в статье <a href="/novosti-i-rekomendatsii/o1yapbf9p1-ne-rabotaet-generator-avtomobilya">не работает генератор автомобиля</a>; пример, где генератор оказался исправен, а заменили аккумулятор, — <a href="/novosti-i-rekomendatsii/uyg156z9o1-lexus-lx-570-zamena-akkumulyatora-prover">Lexus LX 570: замена аккумулятора, утечка тока и генератор</a>.</p>
 
 <div class="kn kn-v" role="img" aria-label="Зарядка аккумулятора: генератор вырабатывает ток, ток идёт к АКБ, индикатор заряда растёт"><img src="/assets/video/scena-generator-zaryad.webp?v=737221" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-generator-zaryad.mp4?v=3c7719"></video></div><p class="kn-t">Генератор заряжает АКБ</p>
 
@@ -822,7 +827,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🔋 на заведённом моторе зарядка на 24-вольтовой системе — 27,2–28,8 В; заглушенная заряженная пара аккумуляторов — 25,2–25,8 В;<br>🔗 клеммы, перемычка между аккумуляторами и массы на раму — окисленный контакт даёт «недозаряд» при живом генераторе;<br>🔋 одна из двух АКБ подсела — меряйте каждую отдельно, иначе генератор будет греть исправную и не дозаряжать слабую.</p>
 
-<p>Не помогло — звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, приеду к технике.</p>
+<p>Не помогло — звоните <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, приеду к технике.</p>
 
 <h2 class="wp-block-heading">🚚 Грузовые 12 и 24 В</h2>
 
@@ -852,7 +857,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 .ec-act .btn{flex:1 1 150px;justify-content:center;padding:12px 14px;font-size:15px}
 .ec-hint{color:var(--mut);margin:0;font-size:15px}
 .ec-note{font-size:12.5px;color:var(--mut);margin:12px 0 0;line-height:1.45}
-</style><section class="ecalc" data-calc="zaryad" id="kalkulyator"><h2>🔋 Проверьте зарядку сами — калькулятор</h2><p class="ec-sub">Нужен мультиметр или вольтметр в прикуриватель. Впишите, что показал прибор, — подскажу, что с аккумулятором, генератором и стартером.</p><div class="ec-row ec-tabs"><div class="ec-seg" data-k="tab" role="group" aria-label="tab"><button type="button" data-v="v" aria-pressed="true">⚡ Напряжение</button><button type="button" data-v="l" aria-pressed="false">🔌 Утечка тока</button></div></div><div data-pane="v"><div class="ec-row"><span class="ec-l">Бортовая сеть</span><div class="ec-seg" data-k="sys" role="group" aria-label="Бортовая сеть"><button type="button" data-v="12" aria-pressed="true">12 В — легковой</button><button type="button" data-v="24" aria-pressed="false">24 В — грузовой</button></div></div><div class="ec-row"><span class="ec-l">Когда мерили</span><div class="ec-seg" data-k="mode" role="group" aria-label="Когда мерили"><button type="button" data-v="rest" aria-pressed="true">Заглушена 2+ часа</button><button type="button" data-v="run" aria-pressed="false">Двигатель работает</button><button type="button" data-v="crank" aria-pressed="false">Во время пуска</button></div></div><label class="ec-row"><span class="ec-l">Напряжение на клеммах АКБ, В</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="u" value="12,4" placeholder=""></label></div><div data-pane="l" hidden><div class="ec-grid"><label class="ec-row"><span class="ec-l">Ток утечки, мА</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ma" value="40" placeholder=""></label><label class="ec-row"><span class="ec-l">Ёмкость АКБ, А·ч</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ah" value="60" placeholder=""></label></div></div><div class="ec-out" aria-live="polite"><noscript><p class="ec-hint">Калькулятор работает при включённом JavaScript.</p></noscript></div><p class="ec-note">Как считаю: заряд в покое — по напряжению без нагрузки (12,65 В ≈ 100%, 12,45 ≈ 75%, 12,24 ≈ 50%, 12,06 ≈ 25%); норма на работающем двигателе 13,5–14,8 В (идеально 13,8–14,2), при пуске — не ниже 10 В (для 24 В всё вдвое). Утечку меряют мультиметром (режим 10 А) в разрыв минусовой клеммы, когда блоки «уснули» — через 20–40 минут после закрытия машины; стартер с мультиметром в цепи не крутить. Дни до разряда — прикидка: летом заводит, пока АКБ не потерял около половины заряда, в мороз — около трети. У грузовых пишите ёмкость одного аккумулятора. Это подсказка, а не диагноз: точно скажу после проверки.</p></section><script src="/assets/calc.js" defer></script>
+</style><section class="ecalc" data-calc="zaryad" id="kalkulyator"><h2>🔋 Проверьте зарядку сами — калькулятор</h2><p class="ec-sub">Нужен мультиметр или вольтметр в прикуриватель. Впишите, что показал прибор, — подскажу, что с аккумулятором, генератором и стартером.</p><div class="ec-row ec-tabs"><div class="ec-seg" data-k="tab" role="group" aria-label="tab"><button type="button" data-v="v" aria-pressed="true">⚡ Напряжение</button><button type="button" data-v="l" aria-pressed="false">🔌 Утечка тока</button></div></div><div data-pane="v"><div class="ec-row"><span class="ec-l">Бортовая сеть</span><div class="ec-seg" data-k="sys" role="group" aria-label="Бортовая сеть"><button type="button" data-v="12" aria-pressed="true">12 В — легковой</button><button type="button" data-v="24" aria-pressed="false">24 В — грузовой</button></div></div><div class="ec-row"><span class="ec-l">Когда мерили</span><div class="ec-seg" data-k="mode" role="group" aria-label="Когда мерили"><button type="button" data-v="rest" aria-pressed="true">Заглушена 2+ часа</button><button type="button" data-v="run" aria-pressed="false">Двигатель работает</button><button type="button" data-v="crank" aria-pressed="false">Во время пуска</button></div></div><label class="ec-row"><span class="ec-l">Напряжение на клеммах АКБ, В</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="u" value="12,4" placeholder=""></label></div><div data-pane="l" hidden><div class="ec-grid"><label class="ec-row"><span class="ec-l">Ток утечки, мА</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ma" value="40" placeholder=""></label><label class="ec-row"><span class="ec-l">Ёмкость АКБ, А·ч</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ah" value="60" placeholder=""></label></div></div><div class="ec-out" aria-live="polite"><noscript><p class="ec-hint">Калькулятор работает при включённом JavaScript.</p></noscript></div><p class="ec-note">Как считаю: заряд в покое — по напряжению без нагрузки (12,65 В ≈ 100%, 12,45 ≈ 75%, 12,24 ≈ 50%, 12,06 ≈ 25%); норма на работающем двигателе 13,5–14,8 В (идеально 13,8–14,2), при пуске — не ниже 10 В. Для 24 В: на работающем 27,2–28,8 В, при пуске не ниже 20 В. Утечку меряют мультиметром (режим 10 А) в разрыв минусовой клеммы, когда блоки «уснули» — через 20–40 минут после закрытия машины; стартер с мультиметром в цепи не крутить. Дни до разряда — прикидка: летом заводит, пока АКБ не потерял около половины заряда, в мороз — около трети. У грузовых пишите ёмкость одного аккумулятора. Это подсказка, а не диагноз: точно скажу после проверки.</p></section><script src="/assets/calc.js" defer></script>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📏</span> Падение напряжения на проводах зарядки: скрытая причина</h2>
 
@@ -860,19 +865,19 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Как это проверяют:<br>🔹 запускают мотор, включают потребители (свет, обогрев, вентилятор) и замеряют напряжение на выводе генератора и на клеммах аккумулятора; разница в несколько десятых вольта допустима, заметно больше — потери в проводке;<br>🔹 замеряют напряжение между корпусом генератора и минусом аккумулятора: оно должно быть близким к нулю;<br>🔹 осматривают провода и наконечники: потемнение, зелёный налёт, следы нагрева;<br>🔹 прощупывают разъём у генератора и колодку возбуждения: плохой контакт греется.<br>Такие дефекты устраняются без замены генератора: зачисткой, перезажимом или заменой провода — <a href="/remont-provodki-avto">ремонт проводки</a>. Иначе новый генератор снова упрётся в тот же плохой контакт.</p>
 
+<div class="vtab" data-v17="64"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка падения напряжения</caption><thead><tr><th>Шаг</th><th>Что смотрят</th></tr></thead><tbody><tr><td>Замер с потребителями</td><td>Вывод генератора и клеммы АКБ: разница в несколько десятых вольта допустима</td></tr><tr><td>Корпус генератора и минус АКБ</td><td>Напряжение близко к нулю</td></tr><tr><td>Провода и наконечники</td><td>Потемнение, зелёный налёт, следы нагрева</td></tr><tr><td>Разъём и колодка возбуждения</td><td>Плохой контакт греется</td></tr></tbody></table></div>
+
 <h2 class="wp-block-heading"><span aria-hidden="true">🧠</span> Управляемая зарядка: почему напряжение «плавает» и это не всегда поломка</h2>
 
 <p>На многих современных машинах генератором управляет блок двигателя или отдельный модуль. Напряжение зарядки меняется в зависимости от состояния аккумулятора, температуры, нагрузки и режима движения: при торможении оно может подниматься, а при разгоне снижаться.</p>
 
-<p>Что из этого следует:<br>🔹 привычные «13,5–14,8 В» подходят не всем машинам: на управляемых системах значение бывает ниже и меняется по ситуации;<br>🔹 на машинах с системой «старт-стоп» и аккумуляторами AGM зарядка идёт по своим алгоритмам, и замена батареи без регистрации нарушает их работу;<br>🔹 об истинной картине говорят данные блока по зарядному току и напряжению, а не одно измерение мультиметром;<br>🔹 значок аккумулятора на такой машине бывает вызван ошибкой цепи управления, а не слабым генератором.<br>Поэтому после замены аккумулятора важно выполнить регистрацию там, где она нужна, и читать данные сканером, а не только напряжением на клеммах. Подробнее — на странице <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерной диагностики</a>.</p>
-
-<div class="vtab" data-v17="64"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка падения напряжения</caption><thead><tr><th>Шаг</th><th>Что смотрят</th></tr></thead><tbody><tr><td>Замер с потребителями</td><td>Вывод генератора и клеммы АКБ: разница в несколько десятых вольта допустима</td></tr><tr><td>Корпус генератора и минус АКБ</td><td>Напряжение близко к нулю</td></tr><tr><td>Провода и наконечники</td><td>Потемнение, зелёный налёт, следы нагрева</td></tr><tr><td>Разъём и колодка возбуждения</td><td>Плохой контакт греется</td></tr></tbody></table></div>
+<p>Что из этого следует:<br>🔹 привычные «13,5–14,8 В» подходят не всем машинам: на управляемых системах значение бывает ниже и меняется по ситуации;<br>🔹 на машинах с системой «старт-стоп» и аккумуляторами AGM зарядка идёт по своим алгоритмам, и замена батареи без регистрации нарушает их работу;<br>🔹 об истинной картине говорят данные блока по зарядному току и напряжению, а не одно измерение мультиметром;<br>🔹 значок аккумулятора на такой машине бывает вызван ошибкой цепи управления, а не слабым генератором.<br>Поэтому на таких машинах смотрят данные сканером, а не только напряжение на клеммах. Подробнее — на странице <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерной диагностики</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔎</span> Что проверяют на машине до снятия генератора</h2>
 
 <p>Снятие генератора — не первый шаг. Перед ним исключают то, что можно проверить на месте.</p>
 
-<p>Порядок проверки:<br>🔹 ремень, натяжитель и ролик: проскальзывание даёт свист и недозаряд, неровный ход — износ ролика;<br>🔹 шум подшипника: гул растёт с оборотами; по звуку его отличают от ремня;<br>🔹 лампа зарядки при включении зажигания: она должна загореться и погаснуть после пуска; если не загорается, возможен обрыв цепи возбуждения, и генератор не начнёт работать;<br>🔹 предохранитель зарядки и силовой провод: на многих машинах стоит отдельный мощный предохранитель;<br>🔹 клеммы аккумулятора и массы: потеря контакта имитирует неисправность генератора.<br>Только после этого генератор снимают на стенд: проверяют щётки, диодный мост, регулятор и подшипники. Если причина в питании, помогает <a href="/prikurit-avto">прикурить авто</a> на время, но не отменяет поиск причины.</p>
+<p>Порядок проверки:<br>🔹 ремень, натяжитель и ролик: проскальзывание даёт свист и недозаряд, неровный ход — износ ролика;<br>🔹 шум подшипника: гул растёт с оборотами; по звуку его отличают от ремня;<br>🔹 лампа зарядки при включении зажигания: она должна загореться и погаснуть после пуска; если не загорается, возможен обрыв цепи возбуждения, и генератор не начнёт работать;<br>🔹 предохранитель зарядки и силовой провод: на многих машинах стоит отдельный мощный предохранитель;<br>🔹 клеммы аккумулятора и массы: потеря контакта имитирует неисправность генератора.<br>Только после этого генератор снимают на стенд: проверяют щётки, диодный мост, регулятор и подшипники. Если просто сел аккумулятор, можно <a href="/prikurit-avto">прикурить авто</a>, но причину всё равно ищут.</p>
 
 <p>Если хочется разбираться в зарядке самому, от ремня до диодного моста, посмотрите <a href="/kursy-avtoelektrika-almaty">курсы автоэлектрика: программа и цены</a>.</p>
 
@@ -881,6 +886,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <div class="vtab" data-v23="7"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Садится аккумулятор: генератор или нет</caption><thead><tr><th>Как вела себя машина</th><th>Что показал прибор и что дальше</th></tr></thead><tbody><tr><td>Садится и после полной зарядки (Hyundai Santa Fe 2020)</td><td>На стоянке уходило около 14 А. Блоки отключали по очереди — ток тянул сам генератор. Заменили, утечка пропала: <a href="/novosti-i-rekomendatsii/hpmrgeh961-hyundai-santa-fe-2020-povishennii-tok">Santa Fe 2020</a>.</td></tr><tr><td>Новый аккумулятор, а машина не едет (BMW X5, 2017)</td><td>Ошибки почти во всех блоках, напряжение падало с 12,54 до 11,22 В. Оборвался ремень генератора: <a href="/novosti-i-rekomendatsii/bx5g8w2n41-bmw-x5-posle-zameny-akkumulyatora-oborvan-remen-generatora">BMW X5</a>.</td></tr><tr><td>Заглохла в дороге, зарядки нет (Hyundai Santa Fe 2024)</td><td>Предохранитель цепи зарядки раньше паяли, пайка отошла. Контакт восстановили, зарядка вернулась: <a href="/novosti-i-rekomendatsii/e9b605cyt1-hyundai-santa-fe-2024-ne-rabotal-ventily">Santa Fe 2024</a>.</td></tr><tr><td>Аккумулятор разряжен до 3 В (Lexus LX 570)</td><td>Зарядка 14,1 В под нагрузкой, ток на стоянке 0,01 А — норма. Заменили аккумулятор: <a href="/novosti-i-rekomendatsii/uyg156z9o1-lexus-lx-570-zamena-akkumulyatora-prover">Lexus LX 570</a>.</td></tr><tr><td>Не заводится, на клеммах 4,51 В (Kia K5)</td><td>После запуска 14,8 В — генератор исправен, следить за батареей: <a href="/novosti-i-rekomendatsii/kk5v8d3r61-kia-k5-ne-zavoditsya-akkumulyator-4-5-volta">Kia K5</a>.</td></tr></tbody></table></div>
 
 <div class="phrow"><figure><picture><source type="image/webp" srcset="/assets/img/1fccb53ccc65e2f02652.webp"><img loading="lazy" decoding="async" src="/assets/img/1fccb53ccc65e2f02652.jpg" alt="Мультиметр показывает 10,86 А — утечка тока на Hyundai Santa Fe 2020" width="720" height="1280" loading="lazy"></picture><figcaption>Hyundai Santa Fe 2020: один из замеров тока на стоянке. Норма — сотые доли ампера, а на экране больше десяти.</figcaption></figure></div>
+
+<div class="vtab" data-v17="65"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка до снятия генератора</caption><thead><tr><th>Узел</th><th>Что показывает</th></tr></thead><tbody><tr><td>Ремень, натяжитель, ролик</td><td>проскальзывание — свист и недозаряд; неровный ход — износ ролика</td></tr><tr><td>Подшипник</td><td>гул растёт с оборотами</td></tr><tr><td>Лампа зарядки</td><td>должна загореться и погаснуть после пуска; иначе возможен обрыв цепи возбуждения</td></tr><tr><td>Предохранитель и силовой провод</td><td>на многих машинах отдельный мощный предохранитель</td></tr><tr><td>Клеммы аккумулятора и массы</td><td>потеря контакта имитирует неисправность генератора</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📟</span> Что записывают блоки при слабой зарядке</h2>
 
@@ -893,8 +900,6 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0562" target="_blank" rel="noopener">P0562</a> — низкое напряжение бортсети;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0563" target="_blank" rel="noopener">P0563</a> — высокое напряжение бортсети;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0620" target="_blank" rel="noopener">P0620</a> — цепь управления генератором;<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0621" target="_blank" rel="noopener">P0621</a> — цепь лампы генератора (L);<br><a href="https://help.avtoelektrik-pro.kz/#kod=P0622" target="_blank" rel="noopener">P0622</a> — цепь возбуждения генератора (F).</p>
 
 <p>Ещё по теме:<br><a href="https://help.avtoelektrik-pro.kz/kody/p0641/" target="_blank" rel="noopener">P0641</a> — нет питания 5 В у датчиков, линия A;<br><a href="https://help.avtoelektrik-pro.kz/kody/spn-627/" target="_blank" rel="noopener">SPN 627</a> — грузовые: пропадало питание блока двигателя.</p>
-
-<div class="vtab" data-v17="65"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка до снятия генератора</caption><thead><tr><th>Узел</th><th>Что показывает</th></tr></thead><tbody><tr><td>Ремень, натяжитель, ролик</td><td>проскальзывание — свист и недозаряд; неровный ход — износ ролика</td></tr><tr><td>Подшипник</td><td>гул растёт с оборотами</td></tr><tr><td>Лампа зарядки</td><td>должна загореться и погаснуть после пуска; иначе возможен обрыв цепи возбуждения</td></tr><tr><td>Предохранитель и силовой провод</td><td>на многих машинах отдельный мощный предохранитель</td></tr><tr><td>Клеммы аккумулятора и массы</td><td>потеря контакта имитирует неисправность генератора</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading">❓ Частые вопросы</h2>
 
@@ -943,6 +948,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <p style="margin:8px 0 0">Условия зависят от объёма работ. Каждый случай смотрю индивидуально.</p>
         <p class="muted" style="margin:8px 0 0">Гарантия не покрывает то, что случилось после ремонта не по нашей вине: переполюсовку, попадание влаги и подобное.</p>
       </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -956,6 +962,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1140,7 +1147,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

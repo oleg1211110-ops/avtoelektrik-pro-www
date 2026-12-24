@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Компьютерная диагностика Жаркент и Хоргос 8(701)121 1110 Олег</title>
 <meta name="description" content="Выездная компьютерная диагностика грузовиков в Жаркенте и Хоргосе — от 150 000 ₸. Двигатель, топливная система, ABS, EBS, КПП, электрика.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -721,15 +726,15 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     </div>
   </div>
 </section>
-<div class="wrap" style="margin-top:18px"><picture><source type="image/webp" srcset="/assets/img/6846ed43f8b056fbbcf5-c800.webp 800w, /assets/img/6846ed43f8b056fbbcf5.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/6846ed43f8b056fbbcf5.jpg" alt="Компьютерная диагностика Жаркент и Хоргос 8(701)121 1110 Олег" loading="eager" decoding="async"></picture></div>
 <section class="sec" style="padding:18px 0 0"><div class="wrap"><div class="askblock"><div class="askblock-txt"><b><span aria-hidden="true">🧭</span> Что с грузовиком?</b><span>Опишите проблему — подскажу, что проверить самому, а где уже нужен я.</span></div><button type="button" class="pbot-open askblock-btn" data-intro="Разберёмся вместе: опишите, что творится с грузовиком (ошибки, потеря тяги, мочевина, глючит ЭБУ), подскажу, что проверить самому, а где уже нужен я." data-chips="Грузовик/ЭБУ|Горит Check|Дизель/AdBlue|Нужна диагностика">💬 Разобрать с помощником</button></div></div></section>
 <section class="sec">
   <div class="wrap two-col">
     <div>
-      <div class="prose reveal"><p>Автоэлектрик в Жаркенте и на Хоргосе — с выездом из Алматы. Сканер для грузовых приезжает к фуре, а не наоборот: компьютерная диагностика и Хоргос не требуют везти машину в город. Фура встала под Жаркентом или в очереди на Хоргос, а местный мастер развёл руками? Я приеду из Алматы со своими сканерами для грузовых, подключусь к блокам на 24 В и найду, что именно сломалось. Меняю только то, что реально неисправно. Выезд в Жаркент и на Хоргос — от 150 000 ₸: это дальняя дорога в один конец, поэтому цена не как по городу.</p>
+<div style="margin:0 0 18px"><picture><source type="image/webp" srcset="/assets/img/6846ed43f8b056fbbcf5-c800.webp 800w, /assets/img/6846ed43f8b056fbbcf5.webp 1536w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1536" height="1024" data-sp="1" fetchpriority="high" class="cover" style="max-height:none;height:auto" src="/assets/img/6846ed43f8b056fbbcf5.jpg" alt="Компьютерная диагностика Жаркент и Хоргос 8(701)121 1110 Олег" loading="eager" decoding="async"></picture></div>
+      <div class="prose reveal"><p>Автоэлектрик в Жаркенте и на Хоргосе — с выездом из Алматы. Сканер для грузовых приезжает к фуре, а не наоборот: везти машину в город не нужно. Фура встала под Жаркентом или в очереди на Хоргос, а местный мастер развёл руками? Я приеду из Алматы со своими сканерами для грузовых, подключусь к блокам на 24 В и найду, что именно сломалось. Меняю только то, что реально неисправно. Выезд в Жаркент и на Хоргос — от 150 000 ₸: это дальняя дорога в один конец, поэтому цена не как по городу.</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Сканер через OBD-II: P0300 — пропуски, P0171 — смесь, U0100 — CAN, P0420 — катализатор</p>
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика грузовых: живые параметры наддув, температура ОЖ, обороты"><img src="/assets/video/usluga-vn_gparam.webp?v=ee93eb" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gparam.mp4?v=5b27e5"></video></div><p class="kn-t">Живые параметры 24 В: наддув 1,2–2,6 бар, 800–2100 об/мин, ОЖ 88 °C, масло 4,3 бар</p>
 
 <div class="wp-block-buttons">
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="tel:+77011211110">Позвонить Олегу</a></div>
@@ -783,7 +788,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Не заряжается, пропадает питание, глючат приборы. На раме и в кабине проводка вибрирует годами — ищу перетёртое место и разъёмы с окислом.</p>
 
-<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика грузовых: сканер 24В читает коды SPN/FMI через разъём"><img src="/assets/video/usluga-vn_gskan.webp?v=40b16e" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gskan.mp4?v=4c0135"></video></div><p class="kn-t">Сканер 24 В, J1939: SPN 157 / FMI 3 — давление топлива, обрыв; SPN 110 / FMI 0 — температура ОЖ высокая; SPN 3216 / FMI 2 — датчик NOx, нет данных</p>
+<div class="kn kn-v" role="img" aria-label="Компьютерная диагностика грузовых: сканер 24В читает коды SPN/FMI через разъём"><img src="/assets/video/usluga-vn_gskan.webp?v=40b16e" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gskan.mp4?v=4c0135"></video></div><p class="kn-t">Сканер 24 В, J1939: SPN 157 / FMI 3 — давление топлива, напряжение датчика выше нормы; SPN 110 / FMI 0 — температура ОЖ высокая; SPN 3216 / FMI 2 — датчик NOx, сигнал скачет</p>
 
 <h2 class="wp-block-heading">⚡ Автоэлектрик в Жаркенте: что чиню прямо у машины</h2>
 
@@ -795,9 +800,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Очередь на границе может растянуться на сутки и больше, и всё это время машина живёт от аккумуляторов: автономка, свет, зарядка телефонов, холодильник в кабине, инвертор для чайника. К утру пары может не хватить на стартер.</p>
 
-<p>Что помогает:<br>🔹 держите вольтметр под рукой: заряженная пара в покое показывает 25,2–25,8 В, около 24,4 В — это уже примерно половина заряда, и на морозе стартер может не провернуть;<br>🔹 инвертор на 220 В для чайника или плитки — самый прожорливый потребитель: кипятить лучше, когда мотор работает;<br>🔹 автономка при запуске берёт большой ток на свечу, поэтому частые включения-выключения разряжают сильнее, чем ровная работа;<br>🔹 короткий прогрев на холостых аккумуляторы почти не заряжает — если заводились ради подзарядки, дайте мотору поработать подольше;<br>🔹 уходите из кабины надолго — выключайте лишнее, а если автономка не нужна, то и выключатель массы.</p>
+<p>Что помогает:<br>🔹 держите вольтметр под рукой: заряженная пара в покое показывает 25,2–25,8 В, около 24,4 В — это уже примерно половина заряда, и на морозе стартер может не провернуть;<br>🔹 инвертор на 220 В для чайника или плитки — самый прожорливый потребитель: кипятить лучше, когда мотор работает;<br>🔹 автономка при запуске берёт большой ток на свечу, поэтому частые включения-выключения разряжают сильнее, чем ровная работа;<br>🔹 короткий прогрев на холостых аккумуляторы почти не заряжает — если заводились ради подзарядки, дайте мотору поработать подольше;<br>🔹 уходите из кабины надолго — выключайте лишнее. Автономку гасите с пульта, дождитесь конца продувки и только потом выключайте массу.</p>
 
-<p>Сели аккумуляторы или машина не заводится после ночи — позвоните, подскажем по телефону, что проверить, пока решаем с выездом. Про сами отопители — <a href="/remont-avtonomok-almaty">ремонт автономок</a>.</p>
+<p>Сели аккумуляторы или машина не заводится после ночи — позвоните, подскажу по телефону, что проверить, пока решаем с выездом. Про сами отопители — <a href="/remont-avtonomok-almaty">ремонт автономок</a>.</p>
 
 <h2 class="wp-block-heading">🛃 Машина стоит у границы или на стоянке: что подготовить</h2>
 
@@ -812,7 +817,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Вы звоните или пишете в WhatsApp, рассказываете, где стоит машина и что происходит. Если по телефону можно подсказать, что проверить, — подскажу бесплатно. Если нет — согласуем цену до выезда: от 150 000 ₸, окончательную называю до начала работы. Приезжаю, подключаюсь, показываю, что нашёл, и только потом чиню — с вашего согласия.</p>
 
-<p>Не нужно ничего гнать в Алматы и стоять в простое. К тому же, пока машина стоит на месте, вы экономите и на эвакуаторе, и на сутках стоянки.</p>
+<p>Гнать машину в Алматы не нужно: вы экономите и на эвакуаторе, и на сутках простоя.</p>
 
 <style>
 .ecalc{margin:28px 0;padding:18px;border:1px solid var(--ln);border-radius:16px;background:linear-gradient(180deg,var(--panel),var(--grad2))}
@@ -844,9 +849,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>С таким набором многие поломки находятся по телефону. Случаи из практики по тем же поломкам: <a href="/novosti-i-rekomendatsii/irtgf4znz1-diagnostika-foton-chyornii-dim-i-poterya">Foton — чёрный дым и потеря тяги</a>, <a href="/novosti-i-rekomendatsii/2p66pi9s31-daf-xf-105-2012-ne-pereklyuchaet-peredac">DAF XF 105 не переключал передачи</a>. Машину всё-таки дотянули до Алматы — <a href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">компьютерная диагностика грузовых в Алматы</a>.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">🛂</span> Компьютерная диагностика и Хоргос: что сделать до границы</h2>
+<h2 class="wp-block-heading"><span aria-hidden="true">🛂</span> Компьютерная диагностика перед Хоргосом: что сделать до границы</h2>
 
-<p>Компьютерная диагностика и Хоргос связаны просто: фура, которой предстоит долго стоять в очереди, не должна выезжать с неизвестными ошибками. Часть неисправностей на стоянке ухудшается, а ремонт у границы дороже, чем заранее.</p>
+<p>Фуре, которой предстоит долго стоять в очереди на Хоргосе, лучше не выезжать с неизвестными ошибками. Часть неисправностей на стоянке ухудшается, а ремонт у границы дороже, чем заранее.</p>
 
 <p>Что полезно сделать до выезда на границу:<br>🔹 прочитать ошибки всех блоков и убедиться, что активных нет; записи по двигателю, ABS и подогреву лучше устранить заранее;<br>🔹 проверить напряжение обеих батарей в покое и под нагрузкой: долгая стоянка с работающими потребителями садит аккумуляторы;<br>🔹 осмотреть массы и разъёмы у стартёра, генератора и в нишах под кабиной;<br>🔹 проверить подогрев топлива и автономный отопитель, если машина будет стоять зимой;<br>🔹 проверить огни, габариты и розетку прицепа: неработающие сигналы часто видны только при очереди.<br>Для машин с китайской электроникой и нестандартными блоками перед рейсом полезно сохранить текущие данные и список установленного допоборудования: это ускорит поиск, если что-то случится в дороге.</p>
 
@@ -864,11 +869,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что помогает поймать причину:<br>🔹 стоп-кадр ошибки: температура, обороты и нагрузка в момент записи подсказывают условия появления;<br>🔹 осмотр жгутов в местах перегиба у кабины, у рамы и вблизи двигателя: потёртость, подтёки масла на изоляции;<br>🔹 проверка разъёмов датчиков и блоков: окислы, влага, ослабшая защёлка;<br>🔹 запись живых данных в движении и разбор по графику;<br>🔹 повторение условий: нагрузка, холод, мойка, подъём на перевале или остановка на жаре.<br>Если сбой повторяется, запишите, при каких обстоятельствах он появляется, и снимите панель на телефон в момент ошибки: такие заметки сокращают поиск.</p>
 
+<div class="vtab" data-v17="21"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Как поймать сбой в пути</caption><thead><tr><th>Приём</th><th>Что даёт</th></tr></thead><tbody><tr><td>Стоп-кадр ошибки</td><td>Температура, обороты, нагрузка в момент записи</td></tr><tr><td>Осмотр жгутов</td><td>Потёртость у кабины, рамы, двигателя</td></tr><tr><td>Проверка разъёмов</td><td>Окислы, влага, ослабшая защёлка</td></tr><tr><td>Живые данные в движении</td><td>Разбор по графику</td></tr><tr><td>Повтор условий</td><td>Нагрузка, холод, мойка, жара</td></tr></tbody></table></div>
+
 <h2 class="wp-block-heading"><span aria-hidden="true">🇨🇳</span> Грузовики с китайской электроникой: чем отличается диагностика</h2>
 
 <p>На трассе у границы много тягачей китайских марок. Двигатели у них бывают разных производителей, поэтому программа диагностики и перечень кодов зависят от конкретного блока, а не только от марки кабины.</p>
 
-<p>Практическое следствие: на подбор деталей и блоков влияют их номера, а не название модели. Если на панели надписи на китайском, поможет <a href="/rusifikaciya-gruzovyh">русификация грузовых</a>, а при сбоях питания и связи начинают с проводки: <a href="/remont-provodki-avto">ремонт проводки</a>. Пример из практики — <a href="/novosti-i-rekomendatsii/2p66pi9s31-daf-xf-105-2012-ne-pereklyuchaet-peredac">DAF XF 105 не переключает передачи</a>, где причина нашлась по данным, а не по догадке.</p>
+<p>Практическое следствие: на подбор деталей и блоков влияют их номера, а не название модели. Если на панели надписи на китайском, поможет <a href="/rusifikaciya-gruzovyh">русификация грузовых</a>, а при сбоях питания и связи начинают с проводки: <a href="/remont-provodki-avto">ремонт проводки</a>. Тот же порядок и на европейских тягачах, пример — <a href="/novosti-i-rekomendatsii/2p66pi9s31-daf-xf-105-2012-ne-pereklyuchaet-peredac">DAF XF 105 не переключает передачи</a>, где причина нашлась по данным, а не по догадке.</p>
 
 <p>До Жаркента далеко, поэтому сначала звонок. Половину простых причин находят, не выезжая.</p>
 
@@ -923,6 +930,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <p style="margin:8px 0 0">Условия зависят от объёма работ. Каждый случай смотрю индивидуально.</p>
         <p class="muted" style="margin:8px 0 0">Гарантия не покрывает то, что случилось после ремонта не по нашей вине: переполюсовку, попадание влаги и подобное.</p>
       </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -936,6 +944,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1121,7 +1130,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

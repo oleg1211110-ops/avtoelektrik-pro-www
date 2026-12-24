@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Как установить авто сигнализацию самостоятельно — инструкция</title>
 <meta name="description" content="Как поставить сигнализацию самому: питание через предохранитель, масса, концевики, центральный замок и CAN-шина по шагам, 6 проверок после монтажа и ошибки.">
@@ -182,9 +182,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -194,6 +194,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -451,6 +455,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -751,7 +756,7 @@ details[open]::details-content{block-size:auto}
 <p>Современные системы состоят из блока управления, сирены, датчиков и проводки</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Автосигнализация StarLine: сигнал с брелока ставит машину под охрану — мигают поворотники, горит индикатор, включается защита"><img src="/assets/video/usluga-signal.webp?v=e2897d" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-signal.mp4?v=dc4b6d"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Автосигнализация StarLine: сигнал с брелока ставит машину под охрану — мигают поворотники, горит индикатор, включается защита"><img src="/assets/video/scena-signalizaciya-ohrana.webp?v=b34d9d" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-signalizaciya-ohrana.mp4?v=af15c8"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
 function all(){K.forEach(pl)}
 function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
@@ -927,7 +932,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Честно предупрежу до того, как вы снимете обшивку: StarLine разрешает монтаж только обученным специалистам, а в руководстве Pandora сказано, что система подлежит профессиональной установке в сертифицированных центрах. Поставили сами — можете остаться без гарантии на сигнализацию, а за повреждения проводки машины отвечать будете сами. Всё, что ниже, пригодится и тем, кто ставит у мастера: по этим пунктам можно принять работу.</p>
 
-<div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><p class="kn-t">Прозвонка</p><h2 class="wp-block-heading">🔌 Питание, масса и предохранители по инструкции StarLine</h2>
+<div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><p class="kn-t">Прозвонка провода: ищем обрыв</p><h2 class="wp-block-heading">🔌 Питание, масса и предохранители по инструкции StarLine</h2>
 
 <ul class="wp-block-list">
 <li>сначала подключают массу: обжатая клемма под штатный болт, не саморез и не поверх пластика</li>
@@ -977,7 +982,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><em>Источники, сверено 08.12.2026: <a href="https://help.starline.ru/books/instrukciia-po-ustanovke-1Zh" target="_blank" rel="nofollow noopener">инструкция по установке StarLine</a>; <a href="https://alarmtrade.ru/wp-content/uploads/2022/04/Pandora_DX-40_R_RS_manual_v2.0_20250320.pdf" target="_blank" rel="nofollow noopener">руководство Pandora DX-40R/RS</a>; <a href="https://support.starline.ru/uploaded/file/13469/10/153/69a2bee34a6419e9a35042c0082f3432.pdf" target="_blank" rel="nofollow noopener">руководство StarLine A92</a>; <a href="https://support.starline.ru/uploaded/file/13469/9/35988/d8c535d0ff87fa6bda7932e697f6d0a8.pdf" target="_blank" rel="nofollow noopener">пример карты установки StarLine</a>.</em></p>
 
-<div class="kn kn-v" role="img" aria-label="Ремонт проводки: соединение провода гильзой и термоусадкой"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><p class="kn-t">до: голая скрутка · после: гильза + термоусадка · Гильза</p><h2 class="wp-block-heading"><span aria-hidden="true">🔎</span> Как найти нужные провода и не перепутать их</h2>
+<div class="kn kn-v" role="img" aria-label="Ремонт проводки: соединение провода гильзой и термоусадкой"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><p class="kn-t">До: голая скрутка. После: гильза + термоусадка</p><h2 class="wp-block-heading"><span aria-hidden="true">🔎</span> Как найти нужные провода и не перепутать их</h2>
 
 <p>Главная ошибка новичков — подключаться «по цвету» провода из схемы для другой модификации. Цвета на одном и том же автомобиле меняются от года к году. Правильный порядок: найти схему под ваш автомобиль и год, затем проверить провод мультиметром и только потом подключать.</p>
 
@@ -1018,13 +1023,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Как установить авто сигнализацию самостоятельно" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/nu207ovkn1-kak-ustanovit-avto-signalizatsiyu-samost">Поделиться</button></div>
     </article>
     <aside>
-      <div class="aside reveal">
+      <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%9A%D0%B0%D0%BA%D1%83%D1%8E%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8E%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D0%B5%D1%91%20%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B8%D1%82%D1%8C%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Какую сигнализацию поставить и как её подключить?»</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-alarm" target="_blank" rel="noopener">🎓 Курс «Установка автосигнализации» — часть уроков бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
-      </div>
+      </div></div>
     </aside>
   </div>
 </section>
@@ -1137,7 +1142,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

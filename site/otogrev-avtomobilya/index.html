@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Отогрев автомобиля Алматы +7(701)121-11-10 Олег</title>
 <meta name="description" content="Выездной отогрев авто в Алматы. Быстрый и безопасный запуск автомобиля зимой. Отогрев дизеля, бензиновых двигателей, легковых и грузовых машин.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -731,7 +736,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading">🔎 Не завелась на морозе</h2>
 
-<p>Что сделать до моего приезда:<br>🔎 не сажайте АКБ бесконечными попытками — стартёр не дольше 10 секунд за раз;<br>🔎 выключите свет, печку, музыку;<br>🔎 на дизеле, если не схватывает, скорее загустело топливо — его греют, а не мучают стартёром;<br>🔎 если нужен просто запуск от второй машины — это <a href="/prikurit-avto">прикурить авто</a>.<br>Не помогло — звоните Олегу <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, приеду по Алматы.</p>
+<p>Что сделать до моего приезда:<br>🔎 не сажайте АКБ бесконечными попытками — стартер не дольше 10 секунд за раз;<br>🔎 выключите свет, печку, музыку;<br>🔎 на дизеле, если не схватывает, скорее загустело топливо — его греют, а не мучают стартёром;<br>🔎 если нужен просто запуск от второй машины — это <a href="/prikurit-avto">прикурить авто</a>.<br>Не помогло — звоните <a class="tel-in" href="tel:+77011211110">+7 701 121 11 10</a>, приеду по Алматы.</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Прикуривание севшего аккумулятора: провода с зажимами подключены к клеммам плюс и минус, индикатор заряда растёт"><img src="/assets/video/usluga-prikurit.webp?v=311d78" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-prikurit.mp4?v=0dd916"></video></div><p class="kn-t">Провода: красный — плюс, чёрный — минус</p>
@@ -760,7 +765,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading">⛔ Чего не делать на морозе</h2>
 
-<p>🔥 не грейте мотор, бак и фильтр открытым огнём — паяльной лампой, факелом: можно сжечь проводку и машину;<br>💧 не лейте кипяток на мотор и аккумулятор;<br>🔋 не заряжайте и не прикуривайте замёрзший аккумулятор — сначала отогрейте его в тепле;<br>⛽ не добавляйте бензин в солярку — современному дизелю это вредит;<br>🔁 не крутите стартер подряд — по 10 секунд с паузой.<br>Если мотор хотя бы схватывает, а не заводится — возможно, хватит <a href="/prikurit-avto">прикурить</a>. Если молчит или солярка замёрзла — нужен отогрев.</p>
+<p>🔥 не грейте мотор, бак и фильтр открытым огнём — паяльной лампой, факелом: можно сжечь проводку и машину;<br>💧 не лейте кипяток на мотор и аккумулятор;<br>🔋 не заряжайте и не прикуривайте замёрзший аккумулятор — сначала отогрейте его в тепле;<br>⛽ не добавляйте бензин в солярку — современному дизелю это вредит;<br>🔁 не крутите стартер подряд — по 10 секунд с паузой.<br>Стартер только щёлкает или еле крутит — возможно, хватит <a href="/prikurit-avto">прикурить</a>. Крутит бодро, а мотор не схватывает, или замёрзла солярка — нужен отогрев.</p>
 
 <div class="kn kn-v" role="img" aria-label="Запуск двигателя в мороз: нажата кнопка, стартер проворачивает мотор, из выхлопа идёт пар, двигатель завёлся"><img src="/assets/video/scena-moroz-pusk.webp?v=592a20" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-moroz-pusk.mp4?v=528921"></video></div><p class="kn-t">На улице −25°</p>
 
@@ -776,15 +781,15 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Летняя солярка на морозе мутнеет: из неё выпадает парафин, забивает фильтр и трубки — мотор не заводится или глохнет через минуту. Зимнее и арктическое топливо рассчитаны на мороз сильнее, но на трассе и маленьких заправках бывает всякое.</p>
 
-<p>🧴 Антигель работает, только если его залили заранее, до мороза. Когда парафин уже выпал, антигель его не растворит — топливо и фильтр нужно отогреть.<br>🔎 Солярка в фильтре мутная, как кисель, — дело в топливе, а не в форсунках.<br>💨 Стартер крутит, а мотор не схватывает: короткий пшик эфира во впуск на прокрутке помогает. Только чуть-чуть, не у огня и не при работающем подогреве воздуха во впуске.</p>
+<p>🧴 Антигель работает, только если его залили заранее, до мороза. Когда парафин уже выпал, антигель его не растворит — топливо и фильтр нужно отогреть.<br>🔎 Солярка в фильтре мутная, как кисель, — дело в топливе, а не в форсунках.<br>💨 Стартер крутит, а мотор не схватывает: короткий пшик эфира во впуск на прокрутке помогает. Только чуть-чуть, не у огня, не на горячих свечах накала и не при работающем подогреве воздуха во впуске.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Электрика на морозе: клеммы, массы, разъёмы</h2>
 
-<p>Холод вскрывает слабые места проводки. Окислившаяся клемма аккумулятора на тёплом гараже может работать нормально, а на морозе сопротивление растёт — и стартёру не хватает тока. То же с массой на кузове и с толстым проводом к стартёру: ржавчина или слабая затяжка дают нагрев и падение напряжения. Это общее правило для любой машины, марка здесь ничего не меняет.</p>
+<p>Холод вскрывает слабые места проводки. Окислившаяся клемма аккумулятора в тёплом гараже может работать нормально, а на морозе сопротивление растёт — и стартёру не хватает тока. То же с массой на кузове и с толстым проводом к стартёру: ржавчина или слабая затяжка дают нагрев и падение напряжения. Это общее правило для любой машины, марка здесь ничего не меняет.</p>
 
-<p>Что осмотреть, пока машина не заводится:<br>🔹 клеммы аккумулятора: белый или зелёный налёт, свободная посадка, потёртая изоляция у провода;<br>🔹 массу от аккумулятора на кузов и на мотор: чёрные следы, ржавчина под болтом;<br>🔹 разъём и провод у стартёра: расплавленная изоляция, запах гари;<br>🔹 блок предохранителей и реле: влажные, окислившиеся контакты после мойки или таяния снега.<br>Не трогайте провода у стартёра на тёплом двигателе и не замыкайте клеммы отвёрткой. Аккуратная чистка контактов и затяжка нередко возвращают машину к жизни без замены деталей. Если ремонт нужен, это уже работа по странице <a href="/remont-provodki-avto">ремонта проводки</a> или <a href="/remont-startera">стартёра</a>.</p>
+<p>Что осмотреть, пока машина не заводится:<br>🔹 клеммы аккумулятора: белый или зелёный налёт, свободная посадка, потёртая изоляция у провода;<br>🔹 массу от аккумулятора на кузов и на мотор: чёрные следы, ржавчина под болтом;<br>🔹 разъём и провод у стартёра: расплавленная изоляция, запах гари;<br>🔹 блок предохранителей и реле: влажные, окислившиеся контакты после мойки или таяния снега.<br>Прежде чем чистить и подтягивать контакты, снимите минусовую клемму: на толстом проводе стартера всегда плюс аккумулятора. Клеммы отвёрткой не замыкайте. Аккуратная чистка контактов и затяжка нередко возвращают машину к жизни без замены деталей. Если ремонт нужен, это уже работа по странице <a href="/remont-provodki-avto">ремонта проводки</a> или <a href="/remont-startera">стартёра</a>.</p>
 
-<p>Типичный случай из практики сайта — запуск, когда прикуривание не помогло: <a href="/novosti-i-rekomendatsii/73g9lhy551-otogrev-bmw-x6-na-abaya-auezova-prikuriv">отогрев BMW X6 на Абая — Ауэзова</a>. Если же аккумулятор просто сел, смотрите <a href="/novosti-i-rekomendatsii/2sbkh2xhx1-lexus-gx-460-sel-akkumulyator-prikurivan">случай с Lexus GX 460</a>.</p>
+<p>Случай из моей практики, когда прикуривание не помогло: <a href="/novosti-i-rekomendatsii/73g9lhy551-otogrev-bmw-x6-na-abaya-auezova-prikuriv">отогрев BMW X6 на Абая — Ауэзова</a>. Если же аккумулятор просто сел, смотрите <a href="/novosti-i-rekomendatsii/2sbkh2xhx1-lexus-gx-460-sel-akkumulyator-prikurivan">случай с Lexus GX 460</a>.</p>
 
 <div class="vtab" data-v17="73"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Электрика на морозе</caption><thead><tr><th>Что осмотреть</th><th>На что смотреть</th></tr></thead><tbody><tr><td>Клеммы аккумулятора</td><td>Белый или зелёный налёт, свободная посадка</td></tr><tr><td>Масса на кузов и мотор</td><td>Чёрные следы, ржавчина под болтом</td></tr><tr><td>Разъём и провод у стартёра</td><td>Расплавленная изоляция, запах гари</td></tr><tr><td>Предохранители и реле</td><td>Влажные, окислившиеся контакты</td></tr></tbody></table></div>
 
@@ -856,9 +861,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 .ec-act .btn{flex:1 1 150px;justify-content:center;padding:12px 14px;font-size:15px}
 .ec-hint{color:var(--mut);margin:0;font-size:15px}
 .ec-note{font-size:12.5px;color:var(--mut);margin:12px 0 0;line-height:1.45}
-</style><section class="ecalc" data-calc="zaryad" id="kalkulyator"><h2>🔋 Проверьте зарядку сами — калькулятор</h2><p class="ec-sub">Нужен мультиметр или вольтметр в прикуриватель. Впишите, что показал прибор, — подскажу, что с аккумулятором, генератором и стартером.</p><div class="ec-row ec-tabs"><div class="ec-seg" data-k="tab" role="group" aria-label="tab"><button type="button" data-v="v" aria-pressed="true">⚡ Напряжение</button><button type="button" data-v="l" aria-pressed="false">🔌 Утечка тока</button></div></div><div data-pane="v"><div class="ec-row"><span class="ec-l">Бортовая сеть</span><div class="ec-seg" data-k="sys" role="group" aria-label="Бортовая сеть"><button type="button" data-v="12" aria-pressed="true">12 В — легковой</button><button type="button" data-v="24" aria-pressed="false">24 В — грузовой</button></div></div><div class="ec-row"><span class="ec-l">Когда мерили</span><div class="ec-seg" data-k="mode" role="group" aria-label="Когда мерили"><button type="button" data-v="rest" aria-pressed="true">Заглушена 2+ часа</button><button type="button" data-v="run" aria-pressed="false">Двигатель работает</button><button type="button" data-v="crank" aria-pressed="false">Во время пуска</button></div></div><label class="ec-row"><span class="ec-l">Напряжение на клеммах АКБ, В</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="u" value="12,4" placeholder=""></label></div><div data-pane="l" hidden><div class="ec-grid"><label class="ec-row"><span class="ec-l">Ток утечки, мА</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ma" value="40" placeholder=""></label><label class="ec-row"><span class="ec-l">Ёмкость АКБ, А·ч</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ah" value="60" placeholder=""></label></div></div><div class="ec-out" aria-live="polite"><noscript><p class="ec-hint">Калькулятор работает при включённом JavaScript.</p></noscript></div><p class="ec-note">Как считаю: заряд в покое — по напряжению без нагрузки (12,65 В ≈ 100%, 12,45 ≈ 75%, 12,24 ≈ 50%, 12,06 ≈ 25%); норма на работающем двигателе 13,5–14,8 В (идеально 13,8–14,2), при пуске — не ниже 10 В (для 24 В всё вдвое). Утечку меряют мультиметром (режим 10 А) в разрыв минусовой клеммы, когда блоки «уснули» — через 20–40 минут после закрытия машины; стартер с мультиметром в цепи не крутить. Дни до разряда — прикидка: летом заводит, пока АКБ не потерял около половины заряда, в мороз — около трети. У грузовых пишите ёмкость одного аккумулятора. Это подсказка, а не диагноз: точно скажу после проверки.</p></section><script src="/assets/calc.js" defer></script>
+</style><section class="ecalc" data-calc="zaryad" id="kalkulyator"><h2>🔋 Проверьте зарядку сами — калькулятор</h2><p class="ec-sub">Нужен мультиметр или вольтметр в прикуриватель. Впишите, что показал прибор, — подскажу, что с аккумулятором, генератором и стартером.</p><div class="ec-row ec-tabs"><div class="ec-seg" data-k="tab" role="group" aria-label="tab"><button type="button" data-v="v" aria-pressed="true">⚡ Напряжение</button><button type="button" data-v="l" aria-pressed="false">🔌 Утечка тока</button></div></div><div data-pane="v"><div class="ec-row"><span class="ec-l">Бортовая сеть</span><div class="ec-seg" data-k="sys" role="group" aria-label="Бортовая сеть"><button type="button" data-v="12" aria-pressed="true">12 В — легковой</button><button type="button" data-v="24" aria-pressed="false">24 В — грузовой</button></div></div><div class="ec-row"><span class="ec-l">Когда мерили</span><div class="ec-seg" data-k="mode" role="group" aria-label="Когда мерили"><button type="button" data-v="rest" aria-pressed="true">Заглушена 2+ часа</button><button type="button" data-v="run" aria-pressed="false">Двигатель работает</button><button type="button" data-v="crank" aria-pressed="false">Во время пуска</button></div></div><label class="ec-row"><span class="ec-l">Напряжение на клеммах АКБ, В</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="u" value="12,4" placeholder=""></label></div><div data-pane="l" hidden><div class="ec-grid"><label class="ec-row"><span class="ec-l">Ток утечки, мА</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ma" value="40" placeholder=""></label><label class="ec-row"><span class="ec-l">Ёмкость АКБ, А·ч</span><input class="ec-in" type="text" inputmode="decimal" autocomplete="off" data-k="ah" value="60" placeholder=""></label></div></div><div class="ec-out" aria-live="polite"><noscript><p class="ec-hint">Калькулятор работает при включённом JavaScript.</p></noscript></div><p class="ec-note">Как считаю: заряд в покое — по напряжению без нагрузки (12,65 В ≈ 100%, 12,45 ≈ 75%, 12,24 ≈ 50%, 12,06 ≈ 25%); норма на работающем двигателе 13,5–14,8 В (идеально 13,8–14,2), при пуске — не ниже 10 В. Для 24 В: на работающем 27,2–28,8 В, при пуске не ниже 20 В. Утечку меряют мультиметром (режим 10 А) в разрыв минусовой клеммы, когда блоки «уснули» — через 20–40 минут после закрытия машины; стартер с мультиметром в цепи не крутить. Дни до разряда — прикидка: летом заводит, пока АКБ не потерял около половины заряда, в мороз — около трети. У грузовых пишите ёмкость одного аккумулятора. Это подсказка, а не диагноз: точно скажу после проверки.</p></section><script src="/assets/calc.js" defer></script>
 
-<p>Все три машины стояли во дворах Алматы. Заметьте: у каждой к морозу добавилось что-то ещё.</p>
+<p>Ниже три моих зимних выезда. Все машины стояли во дворах Алматы, и у каждой к морозу добавилось что-то ещё.</p>
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Три зимних выезда: почему не завелась и что помогло</caption><thead><tr><th>Как было</th><th>Что проверили и что дальше</th></tr></thead><tbody><tr><td>−15 °C, утро, стартер уже устал</td><td>Хозяин вовремя перестал крутить и не посадил батарею. Мотор прогрели прямо во дворе: <a href="/novosti-i-rekomendatsii/1i8tv8gsv1-otogrev-avtomobilya-v-zhk-auezov-siti-ma">ЖК Ауэзов Сити</a>.</td></tr><tr><td>Долго стояла, батарею посадили попытками</td><td>Понадобилось и тепло, и питание. С одними проводами она бы не завелась: <a href="/novosti-i-rekomendatsii/zbrnl0mom1-otogrev-hyundai-veloster-posle-dolgogo-p">Hyundai Veloster</a>.</td></tr><tr><td>Прикурили, стартер крутит бодро, мотор молчит</td><td>Току хватало, мотор промёрз. После отогрева завёлся, эвакуатор не понадобился: <a href="/novosti-i-rekomendatsii/73g9lhy551-otogrev-bmw-x6-na-abaya-auezova-prikuriv">BMW X6</a>.</td></tr></tbody></table></div>
 
@@ -904,6 +909,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="price-row"><span>Гарантия на работу</span><span class="p pt">входит в стоимость</span></div>
       <p class="muted" style="margin:12px 0 0">Точную цену называю до начала работ. Консультация по телефону — бесплатно.</p>
     </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -917,6 +923,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1100,7 +1107,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

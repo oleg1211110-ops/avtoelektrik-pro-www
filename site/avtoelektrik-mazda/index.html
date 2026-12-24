@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Mazda — CX-5, Mazda 6, Mazda 3, CX-9</title>
 <meta name="description" content="Диагностика и ремонт электрики Mazda (Мазда) с выездом: Mazda 3, 6, CX-5. Не заводится, система i-stop, ключи, ошибки на панели. Круглосуточно, стаж 26 лет.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -735,7 +740,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🚗 <strong>Автоэлектрик Mazda в Алматы</strong> — диагностика и ремонт электрики Mazda</p>
 
-<p><strong>Работа с Mazda</strong> — диагностика и ремонт электрооборудования Mazda: от компактной Mazda 2 и Mazda 3 до Mazda 6 и кроссоверов CX-5, CX-30, CX-9. Машины надёжные, но у них есть своя специфика: система i-stop заметно нагружает аккумулятор и стартер, а в связке с бесключевым доступом любая просадка питания даёт «странные» симптомы. Поэтому разбор всегда начинаю с питания, а потом иду к блокам. Капитальным ремонтом двигателя не занимаюсь — но если причина в электрике, найду её без разборки мотора.</p>
+<p><strong>Занимаюсь диагностикой</strong> и ремонтом электрики Mazda: от компактных Mazda 2 и Mazda 3 до Mazda 6 и кроссоверов CX-5, CX-30, CX-9. Машины надёжные, но у них есть своя специфика: система i-stop заметно нагружает аккумулятор и стартер, а в связке с бесключевым доступом любая просадка питания даёт «странные» симптомы. Поэтому разбор всегда начинаю с питания, а потом иду к блокам. Капитальным ремонтом двигателя не занимаюсь — но если причина в электрике, найду её без разборки мотора.</p>
 
 <p>🔧 <strong>Что делаю на Mazda</strong></p>
 
@@ -747,15 +752,15 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 когда загорелась лампа — после заправки, мойки, дождя или ремонта;<br>🔎 менялся ли аккумулятор, и какой именно поставили;<br>🔎 что ставили в машину: сигнализацию, регистратор, магнитолу, камеру;<br>🔎 постоянна ли ошибка или появляется на холодную.</p>
 
-<p>Запишите, что именно писала панель, — это сильно помогает. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Запишите, что именно писала панель, — это сильно помогает. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚨</span> Mazda не заводится</h2>
 
 <p>Важно понять, что происходит при пуске: панель гаснет, стартер молчит, щёлкает, крутит, но не схватывает, или мигает значок ключа. От этого зависит направление поиска — питание, стартер, ключ или топливо с зажиганием.</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 включите ближний свет — если гаснет или тускнеет при пуске, дело в аккумуляторе или клеммах;<br>🔎 клеммы и масса на кузове — плотные, без белого налёта;<br>🔎 мигает ли на панели значок ключа или замка;<br>🔎 слышно ли жужжание бензонасоса на секунду после включения зажигания;<br>🔎 на Mazda с кнопкой пуска — нажмите её, удерживая тормоз, и приложите брелок к кнопке (способ описан в инструкции).</p>
+<p><strong>Что проверить самому:</strong><br>🔎 включите ближний свет — если гаснет или тускнеет при пуске, дело в аккумуляторе или клеммах;<br>🔎 клеммы и масса на кузове — плотные, без белого налёта;<br>🔎 мигает ли на панели значок ключа или замка;<br>🔎 слышно ли жужжание бензонасоса после включения зажигания (на части машин он слышен только при прокрутке);<br>🔎 на Mazda с кнопкой пуска — держите тормоз, приложите брелок обратной стороной к кнопке и только потом нажмите её (способ описан в инструкции).</p>
 
-<p>Если стартер крутит, но мотор не схватывает, — это топливо, зажигание или датчики; если стартер молчит или щёлкает — питание, стартер или цепь запуска. Не помогло — звоните Олегу, приеду и найду причину на месте.</p>
+<p>Если стартер крутит, но мотор не схватывает, — это топливо, зажигание или датчики; если стартер молчит или щёлкает — питание, стартер или цепь запуска. Не помогло — звоните, приеду и найду причину на месте.</p>
 
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
@@ -766,7 +771,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 напряжение на клеммах заглушенной машины после ночи — у заряженной батареи 12,6–12,9 В;<br>🔎 какой тип батареи стоит и подходит ли она для машины со старт-стопом;<br>🔎 клеммы не проворачиваются рукой и не белые от окиси;<br>🔎 не остаётся ли включённым свет в багажнике, бардачке, зарядка в прикуривателе;<br>🔎 не ставили ли недавно дополнительное оборудование.</p>
 
-<p>Если батарея исправна, а утром машина еле крутит, замеряю ток покоя и по очереди отключаю цепи, пока не найду потребителя, который не «засыпает». Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Если батарея исправна, а утром машина еле крутит, замеряю ток покоя и по очереди отключаю цепи, пока не найду потребителя, который не «засыпает».</p>
 
 <h2 class="wp-block-heading">⏹ Система i-stop и i-ELOOP</h2>
 
@@ -776,7 +781,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 состояние и тип аккумулятора;<br>🔎 прогрет ли двигатель и не включена ли нагрузка климата на максимум;<br>🔎 не горит ли постоянно значок i-stop на панели;<br>🔎 не нажата ли кнопка отключения системы;<br>🔎 клеммы и масса.</p>
 
-<p>Если батарея в порядке, проверяю датчик тока аккумулятора, стартер, датчики и сам блок. Не помогло — звоните Олегу, разберу на месте.</p>
+<p>Если батарея в порядке, проверяю датчик тока аккумулятора, стартер, датчики и сам блок. Не помогло — звоните, разберусь на месте.</p>
 
 <div class="vtab" data-v17b="56"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>i-stop и i-ELOOP на Mazda</caption><thead><tr><th>Элемент</th><th>Как работает</th></tr></thead><tbody><tr><td>i-stop</td><td>старт-стоп: двигатель останавливается на остановке и запускается заново</td></tr><tr><td>Условия включения</td><td>прогретый двигатель, достаточный заряд батареи, нагрузка климата, работа тормоза; если не выполнены — i-stop отключается штатно</td></tr><tr><td>i-ELOOP</td><td>рекуперация энергии торможения в конденсатор; на ряде моделей, например Mazda 6 и CX-5 в некоторых комплектациях</td></tr><tr><td>Если i-stop перестал работать</td><td>участвуют аккумулятор и датчик его тока, датчики положения коленвала, стартер и блок управления</td></tr></tbody></table></div>
 
@@ -786,7 +791,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 приводной ремень — натянут, не визжит, не изношен;<br>🔎 затяжка клемм на генераторе и целостность проводов;<br>🔎 напряжение при работающем двигателе без нагрузки и с включёнными потребителями;<br>🔎 посторонние звуки из-под капота.</p>
 
-<p>Часто достаточно ремонта: щёточный узел, регулятор, подшипники, диодный мост, а не нового генератора. Подробности — на странице <a href="/remont-generatora-almaty">ремонт генератора</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Часто достаточно ремонта: щёточный узел, регулятор, подшипники, диодный мост, а не нового генератора. Подробности — на странице <a href="/remont-generatora-almaty">ремонт генератора</a>. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Стартер Mazda</h2>
 
@@ -794,7 +799,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 один громкий щелчок и тишина — чаще втягивающее реле или плохой контакт на нём;<br>🔎 частые мелкие щелчки — просела батарея;<br>🔎 стартер крутит, но не цепляет маховик — бендикс;<br>🔎 повторяется ли проблема на горячую или на холодную.</p>
 
-<p>Не стучите по стартеру молотком «по-старинке» — можно добить щётки. Ремонт — реле, щётки, бендикс, втулки — делаю на сервисе. Подробно — <a href="/remont-startera">ремонт стартера</a>. Если не помогло — звоните Олегу.</p>
+<p>Не стучите по стартеру молотком «по старинке» — можно добить щётки. Ремонт — реле, щётки, бендикс, втулки — делаю на сервисе. Подробно — <a href="/remont-startera">ремонт стартера</a>. Если не помогло — звоните.</p>
 
 <div class="vtab" data-v17b="57"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Стартер Mazda: признак и вероятная причина</caption><thead><tr><th>Признак</th><th>Что вероятно</th></tr></thead><tbody><tr><td>Один громкий щелчок и тишина</td><td>чаще втягивающее реле или плохой контакт на нём</td></tr><tr><td>Частые мелкие щелчки</td><td>просела батарея</td></tr><tr><td>Крутит, но не цепляет маховик</td><td>бендикс</td></tr><tr><td>Вялый пуск на машине с i-stop</td><td>стартер работает заметно чаще обычного, изнашивается быстрее — не затягивать</td></tr></tbody></table></div>
 
@@ -806,7 +811,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 замените батарейку в брелоке — самая частая причина;<br>🔎 попробуйте запасной ключ;<br>🔎 уберите от ключа другие метки, карты и телефон;<br>🔎 проверьте клеммы аккумулятора — при просадке напряжения система не узнаёт ключ;<br>🔎 нет ли помех от недавно установленного оборудования.</p>
 
-<p>Если не помогло — диагностирую антенну, кузовной блок и сам чип. Выполняю пропись и добавление ключей, ремонт блоков. Подробнее — <a href="/remont-immobilayzera">ремонт иммобилайзера</a>. Дубликат лучше делать заранее, пока есть исправный ключ. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Если не помогло — диагностирую антенну, кузовной блок и сам чип. Прописываю и добавляю ключи, ремонтирую блоки. Подробнее — <a href="/remont-immobilayzera">ремонт иммобилайзера</a>. Дубликат лучше делать заранее, пока есть исправный ключ. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Проводка и массы Mazda</h2>
 
@@ -814,7 +819,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 блоки предохранителей — салонный и моторный;<br>🔎 следы воды под ковриками и в багажнике;<br>🔎 разъёмы и масса рядом с аккумулятором и на кузове;<br>🔎 чужие вмешательства: сигнализация, камеры, магнитола.</p>
 
-<p>Дальше — прозвонка цепи от блока до конкретного потребителя и ремонт жгута. Подробнее — <a href="/remont-provodki-avto">ремонт проводки авто</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Дальше — прозвонка цепи от блока до конкретного потребителя и ремонт жгута. Подробнее — <a href="/remont-provodki-avto">ремонт проводки авто</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📡</span> CAN-шина и блоки Mazda</h2>
 
@@ -822,7 +827,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 пропадают ли сразу несколько функций;<br>🔎 когда начались сбои и что делали с машиной перед этим;<br>🔎 заряд аккумулятора и клеммы;<br>🔎 отключите недавно установленные устройства.</p>
 
-<p>Дальше проверяю шину осциллографом и по узлам, а блоки ремонтирую при необходимости — см. <a href="/remont-avtokompyutera">ремонт автокомпьютера</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Дальше проверяю шину осциллографом и по узлам, а блоки ремонтирую при необходимости — см. <a href="/remont-avtokompyutera">ремонт автокомпьютера</a>. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💡</span> Свет и электрика комфорта Mazda</h2>
 
@@ -830,7 +835,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 лампа и контакты патрона — они подгорают;<br>🔎 предохранитель;<br>🔎 разъём двери или багажника, где жгут постоянно изгибается;<br>🔎 нет ли влаги в фаре или фонаре.</p>
 
-<p>Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Не вышло самим — звоните, найду причину на месте.</p>
 
 <div class="kn kn-v" role="img" aria-label="Выезд и сервис автоэлектрик по вашей марке: приеду на место или сделаю в сервисе"><img src="/assets/video/gde1.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/gde1.mp4"></video></div><p class="kn-t">Приеду на место или сделаю в сервисе</p>
 
@@ -840,7 +845,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 состояние и тип аккумулятора;<br>🔎 батарейка в брелоке и запасной ключ;<br>🔎 работа замков и стёкол;<br>🔎 влага под ковриками.</p>
 
-<p>Нередко проблема решается восстановлением контакта или ремонтом проводки. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Нередко проблема решается восстановлением контакта или ремонтом проводки.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Электрика Mazda 6</h2>
 
@@ -848,7 +853,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 напряжение при работающем двигателе;<br>🔎 ремень и затяжка кабелей;<br>🔎 работа света и поворотников;<br>🔎 сообщения на панели и значок i-stop.</p>
 
-<p>Диагностирую комплексно: питание, шина, блоки. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Диагностирую комплексно: питание, шина, блоки. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Электрика Mazda CX-5, CX-30 и CX-9</h2>
 
@@ -856,7 +861,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 работа замков, багажника и кнопки пуска;<br>🔎 состояние масс на кузове;<br>🔎 поведение панели и мультимедиа после мойки;<br>🔎 аккумулятор, генератор и работа i-stop.</p>
 
-<p>Перед заменой блоков проверяю питание и проводку. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Перед заменой блоков проверяю питание и проводку. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <p>📋 <strong>Как проходит работа</strong></p>
 
@@ -864,29 +869,29 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🔗 Читайте также: <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика авто</a> · <a href="/remont-immobilayzera">ремонт иммобилайзера</a> · <a href="/remont-generatora-almaty">ремонт генератора</a> · <a href="/remont-startera">ремонт стартера</a> · <a href="/diagnostika-avto-pered-pokupkoy-almaty">диагностика перед покупкой</a></p>
 
-<h2><span aria-hidden="true">🔢</span> Коды ошибок Mazda — разбор</h2>
-<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0201/" target="_blank" rel="noopener">P0201</a> — цепь форсунки 1-го цилиндра;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0415/" target="_blank" rel="noopener">U0415</a> — блок ABS передаёт неверные данные;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0524/" target="_blank" rel="noopener">P0524</a> — низкое давление масла;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a> — бедная смесь (банк 1);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания в нескольких цилиндрах;<br><a href="https://help.avtoelektrik-pro.kz/kody/p2261/" target="_blank" rel="noopener">P2261</a> — клапан рециркуляции наддува (перепускной клапан турбины): механическая неисправность.</p>
-
-<p><strong>❓ Частые вопросы</strong></p>
-
 <style>.faqx .fg{font-size:17px;font-weight:700;color:var(--acc,#ffa500);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln,#2a2f36);display:flex;align-items:center;gap:8px;letter-spacing:.2px}.faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}.faqx details.q summary{font-weight:600}</style>
 <div class="vtab" data-v17b="58"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>С чем чаще обращаются по моделям Mazda</caption><thead><tr><th>Модель</th><th>С чем обращаются</th></tr></thead><tbody><tr><td>Mazda 3 и Mazda 2</td><td>ключи и иммобилайзер, аккумулятор в связке со старт-стопом, датчики и электрика кузова</td></tr><tr><td>Mazda 6</td><td>питание и генератор, стартер, проводка в узлах изгиба, свет и блоки кузова; с i-stop или i-ELOOP важен правильный аккумулятор</td></tr><tr><td>CX-5, CX-30 и CX-9</td><td>электрика дверей и багажника, Advanced Keyless, камеры, мультимедиа; у CX-9 больше потребителей</td></tr></tbody></table></div>
 
+<h2><span aria-hidden="true">🔢</span> Коды ошибок Mazda — разбор</h2>
+<p>Нажмите код — откроется разбор: что он значит и что проверить самому.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0201/" target="_blank" rel="noopener">P0201</a> — цепь форсунки 1-го цилиндра;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0415/" target="_blank" rel="noopener">U0415</a> — блок ABS передаёт неверные данные;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0524/" target="_blank" rel="noopener">P0524</a> — низкое давление масла;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a> — бедная смесь (банк 1);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания в нескольких цилиндрах;<br><a href="https://help.avtoelektrik-pro.kz/kody/p2261/" target="_blank" rel="noopener">P2261</a> — клапан рециркуляции наддува (перепускной клапан турбины): механическая неисправность.</p>
+
+<h2 class="wp-block-heading"><span aria-hidden="true">❓</span> Частые вопросы</h2>
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔋</span> Аккумулятор и i-stop</div>
 <details class="q" open><summary><span aria-hidden="true">🔋</span> Почему на Mazda с i-stop быстро садится аккумулятор?</summary><div class="a">Двигатель на остановках глохнет и запускается снова, поэтому батарея работает в режиме частых циклов. Если стоит обычная батарея не для старт-стопа, она изнашивается быстрее. Также проверьте клеммы, генератор и ток утечки.</div></details>
 <details class="q"><summary>⏹ Перестал работать i-stop. Это серьёзно?</summary><div class="a">Чаще всего причина простая: аккумулятор, клеммы или не выполнены условия (непрогретый двигатель, нагрузка климата). Проверьте батарею и клеммы; если не помогло — звоните, найду причину диагностикой.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔧</span> Можно ли поставить обычный аккумулятор вместо рассчитанного на старт-стоп?</summary><div class="a">Лучше ставить тип, рассчитанный на старт-стоп: обычный быстро выходит из строя при частых пусках, а i-stop может отключаться. Подбор типа и проверку питания помогу сделать по телефону.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔧</span> Можно ли поставить обычный аккумулятор вместо рассчитанного на старт-стоп?</summary><div class="a">Лучше ставить тип, рассчитанный на старт-стоп: обычный быстро выходит из строя при частых пусках, а i-stop может отключаться. Нужный тип указан в инструкции к машине, а как проверить питание, подскажу по телефону.</div></details>
 <div class="fg"><span aria-hidden="true">🚗</span> Запуск и ключи</div>
-<details class="q"><summary><span aria-hidden="true">🚨</span> Mazda не заводится, стартер крутит. Что проверить?</summary><div class="a">Посмотрите на значок ключа на панели и уровень топлива, затем предохранители и реле бензонасоса. Если не помогло — это датчики, зажигание или топливо; звоните Олегу, найду причину диагностикой.</div></details>
+<details class="q"><summary><span aria-hidden="true">🚨</span> Mazda не заводится, стартер крутит. Что проверить?</summary><div class="a">Посмотрите на значок ключа на панели и уровень топлива, затем предохранители и реле бензонасоса. Если не помогло — это датчики, зажигание или топливо; звоните, найду причину диагностикой.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔧</span> Mazda щёлкает один раз и молчит. Это стартер?</summary><div class="a">Чаще втягивающее реле или плохой контакт на нём. Частые мелкие щелчки — другое дело: просел аккумулятор. Начните с батареи и клемм. По стартеру не стучите: можно добить щётки. На машинах с i-stop стартер работает чаще обычного, поэтому с вялым пуском не затягивайте.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Можно ли сделать дубликат ключа Mazda или прописать Advanced Keyless?</summary><div class="a">Да, прописываю новые и запасные ключи, восстанавливаю работу иммобилайзера. Сначала диагностика, чтобы понять причину; делать дубликат лучше, пока есть рабочий ключ.</div></details>
 <div class="fg"><span aria-hidden="true">📍</span> Диагностика и выезд</div>
-<details class="q"><summary><span aria-hidden="true">💻</span> Сколько стоит диагностика Мазды?</summary><div class="a">Стоимость зависит от задачи: простое считывание ошибок и полная проверка всех систем с поиском причины — разные объёмы работ. Цену называю до начала работ; прайс — на странице услуги или по телефону. Компьютерная диагностика Мазды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸.</div></details>
+<details class="q"><summary><span aria-hidden="true">💻</span> Сколько стоит диагностика Мазды?</summary><div class="a">Стоимость зависит от задачи: простое считывание ошибок и полная проверка всех систем с поиском причины — разные объёмы работ. Цену называю до начала работ. Компьютерная диагностика Мазды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸.</div></details>
 <details class="q"><summary><span aria-hidden="true">📍</span> Приедете ли вы на место ночью?</summary><div class="a">Да, выезжаю по Алматы и области 24/7. Если нужен стенд или сложный ремонт блока, заберу его на сервис на ул. Мартынова, 39.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Mazda не видит ключ, а кнопка мигает зелёным. Как завести?</summary><div class="a">Держите тормоз и приложите к кнопке обратную сторону ключа. Когда зелёный огонёк перестанет мигать и загорится ровно, нажмите кнопку. Так описано в инструкции CX-5. Уберите от кнопки второй ключ, монеты и телефон: с ними чип читается хуже. Батарейку замените в тот же день.</div></details>
 <details class="q"><summary><span aria-hidden="true">📉</span> На Mazda загорелись сразу несколько ламп после мороза. Это блок?</summary><div class="a">Сначала проверьте аккумулятор. На машинах с i-stop он работает тяжелее, и просадка при пуске даёт записи в разных блоках. Зарядите его полностью, заведите и посмотрите, что останется. Если лампы вернулись на хорошем напряжении, читают ошибки и ищут по конкретной системе.</div></details>
 </div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему на Mazda с i-stop быстро садится аккумулятор?", "acceptedAnswer": {"@type": "Answer", "text": "Двигатель на остановках глохнет и запускается снова, поэтому батарея работает в режиме частых циклов. Если стоит обычная батарея не для старт-стопа, она изнашивается быстрее. Также проверьте клеммы, генератор и ток утечки."}}, {"@type": "Question", "name": "Перестал работать i-stop. Это серьёзно?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего причина простая: аккумулятор, клеммы или не выполнены условия (непрогретый двигатель, нагрузка климата). Проверьте батарею и клеммы; если не помогло — звоните, найду причину диагностикой."}}, {"@type": "Question", "name": "Можно ли поставить обычный аккумулятор вместо рассчитанного на старт-стоп?", "acceptedAnswer": {"@type": "Answer", "text": "Лучше ставить тип, рассчитанный на старт-стоп: обычный быстро выходит из строя при частых пусках, а i-stop может отключаться. Подбор типа и проверку питания помогу сделать по телефону."}}, {"@type": "Question", "name": "Mazda не заводится, стартер крутит. Что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Посмотрите на значок ключа на панели и уровень топлива, затем предохранители и реле бензонасоса. Если не помогло — это датчики, зажигание или топливо; звоните Олегу, найду причину диагностикой."}}, {"@type": "Question", "name": "Можно ли сделать дубликат ключа Mazda или прописать Advanced Keyless?", "acceptedAnswer": {"@type": "Answer", "text": "Да, прописываю новые и запасные ключи, восстанавливаю работу иммобилайзера. Сначала диагностика, чтобы понять причину; делать дубликат лучше, пока есть рабочий ключ."}}, {"@type": "Question", "name": "Сколько стоит диагностика Мазды?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость зависит от задачи: простое считывание ошибок и полная проверка всех систем с поиском причины — разные объёмы работ. Цену называю до начала работ; прайс — на странице услуги или по телефону. Компьютерная диагностика Мазды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸."}}, {"@type": "Question", "name": "Приедете ли вы на место ночью?", "acceptedAnswer": {"@type": "Answer", "text": "Да, выезжаю по Алматы и области 24/7. Если нужен стенд или сложный ремонт блока, заберу его на сервис на ул. Мартынова, 39."}}, {"@type": "Question", "name": "Mazda не видит ключ, а кнопка мигает зелёным. Как завести?", "acceptedAnswer": {"@type": "Answer", "text": "Держите тормоз и приложите к кнопке обратную сторону ключа. Когда зелёный огонёк перестанет мигать и загорится ровно, нажмите кнопку. Так описано в инструкции CX-5. Уберите от кнопки второй ключ, монеты и телефон: с ними чип читается хуже. Батарейку замените в тот же день."}}, {"@type": "Question", "name": "На Mazda загорелись сразу несколько ламп после мороза. Это блок?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала проверьте аккумулятор. На машинах с i-stop он работает тяжелее, и просадка при пуске даёт записи в разных блоках. Зарядите его полностью, заведите и посмотрите, что останется. Если лампы вернулись на хорошем напряжении, читают ошибки и ищут по конкретной системе."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему на Mazda с i-stop быстро садится аккумулятор?", "acceptedAnswer": {"@type": "Answer", "text": "Двигатель на остановках глохнет и запускается снова, поэтому батарея работает в режиме частых циклов. Если стоит обычная батарея не для старт-стопа, она изнашивается быстрее. Также проверьте клеммы, генератор и ток утечки."}}, {"@type": "Question", "name": "Перестал работать i-stop. Это серьёзно?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще всего причина простая: аккумулятор, клеммы или не выполнены условия (непрогретый двигатель, нагрузка климата). Проверьте батарею и клеммы; если не помогло — звоните, найду причину диагностикой."}}, {"@type": "Question", "name": "Можно ли поставить обычный аккумулятор вместо рассчитанного на старт-стоп?", "acceptedAnswer": {"@type": "Answer", "text": "Лучше ставить тип, рассчитанный на старт-стоп: обычный быстро выходит из строя при частых пусках, а i-stop может отключаться. Нужный тип указан в инструкции к машине, а как проверить питание, подскажу по телефону."}}, {"@type": "Question", "name": "Mazda не заводится, стартер крутит. Что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Посмотрите на значок ключа на панели и уровень топлива, затем предохранители и реле бензонасоса. Если не помогло — это датчики, зажигание или топливо; звоните, найду причину диагностикой."}}, {"@type": "Question", "name": "Mazda щёлкает один раз и молчит. Это стартер?", "acceptedAnswer": {"@type": "Answer", "text": "Чаще втягивающее реле или плохой контакт на нём. Частые мелкие щелчки — другое дело: просел аккумулятор. Начните с батареи и клемм. По стартеру не стучите: можно добить щётки. На машинах с i-stop стартер работает чаще обычного, поэтому с вялым пуском не затягивайте."}}, {"@type": "Question", "name": "Можно ли сделать дубликат ключа Mazda или прописать Advanced Keyless?", "acceptedAnswer": {"@type": "Answer", "text": "Да, прописываю новые и запасные ключи, восстанавливаю работу иммобилайзера. Сначала диагностика, чтобы понять причину; делать дубликат лучше, пока есть рабочий ключ."}}, {"@type": "Question", "name": "Сколько стоит диагностика Мазды?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость зависит от задачи: простое считывание ошибок и полная проверка всех систем с поиском причины — разные объёмы работ. Цену называю до начала работ. Компьютерная диагностика Мазды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸."}}, {"@type": "Question", "name": "Приедете ли вы на место ночью?", "acceptedAnswer": {"@type": "Answer", "text": "Да, выезжаю по Алматы и области 24/7. Если нужен стенд или сложный ремонт блока, заберу его на сервис на ул. Мартынова, 39."}}, {"@type": "Question", "name": "Mazda не видит ключ, а кнопка мигает зелёным. Как завести?", "acceptedAnswer": {"@type": "Answer", "text": "Держите тормоз и приложите к кнопке обратную сторону ключа. Когда зелёный огонёк перестанет мигать и загорится ровно, нажмите кнопку. Так описано в инструкции CX-5. Уберите от кнопки второй ключ, монеты и телефон: с ними чип читается хуже. Батарейку замените в тот же день."}}, {"@type": "Question", "name": "На Mazda загорелись сразу несколько ламп после мороза. Это блок?", "acceptedAnswer": {"@type": "Answer", "text": "Сначала проверьте аккумулятор. На машинах с i-stop он работает тяжелее, и просадка при пуске даёт записи в разных блоках. Зарядите его полностью, заведите и посмотрите, что останется. Если лампы вернулись на хорошем напряжении, читают ошибки и ищут по конкретной системе."}}]}</script>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🧠</span> Блок двигателя Mazda: когда нужен ремонт</h2>
 
@@ -895,6 +900,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     </div>
     <aside>
       
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -908,6 +914,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1094,7 +1101,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

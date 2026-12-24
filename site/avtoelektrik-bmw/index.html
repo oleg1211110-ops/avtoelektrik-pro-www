@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик BMW — X5, E60, F10, 3 серии</title>
 <meta name="description" content="Автоэлектрик BMW (БМВ): диагностика БМВ, регистрация аккумулятора, ключи CAS и EWS, модули комфорта, проводка, стартер, генератор. Выезд 24/7, стаж 26 лет. Олег. Звоните!">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -735,7 +740,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🚗 <strong>Автоэлектрик BMW в Алматы</strong> — диагностика и ремонт электрики BMW</p>
 
-<p><strong>Работа с BMW</strong> — диагностика и ремонт электрооборудования BMW: седанов 5 и 3 серии разных поколений и кроссоверов X5. Многие неисправности BMW связаны с питанием: после замены аккумулятора без регистрации машина начинает вести себя странно. Поэтому диагностика обязательно начинается с аккумулятора и напряжения.</p>
+<p><strong>Занимаюсь диагностикой</strong> и ремонтом электрики BMW: седаны 3 и 5 серии разных поколений, кроссоверы X5. Многие неисправности BMW связаны с питанием: после замены аккумулятора без регистрации машина начинает вести себя странно. Поэтому диагностика обязательно начинается с аккумулятора и напряжения.</p>
 
 <p>🔧 <strong>Что делаю на BMW</strong></p>
 
@@ -743,11 +748,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔍</span> Компьютерная диагностика BMW</h2>
 
-<p>У BMW большое число связанных блоков, и многие ошибки — следствие слабого питания или проблемы связи. Считываю все доступные системы, сравниваю с реальными симптомами и ищу первопричину, а не просто стираем код.</p>
+<p>У BMW большое число связанных блоков, и многие ошибки — следствие слабого питания или проблемы связи. Считываю все доступные системы, сравниваю с реальными симптомами и ищу первопричину, а не просто стираю код.</p>
 
 <p><strong>Что проверить самому:</strong><br>🔎 напряжение аккумулятора — слабая батарея на BMW выдаёт десятки несвязанных ошибок;<br>🔎 заменяли ли аккумулятор и регистрировали ли его в системе;<br>🔎 что менялось в машине: магнитола, сигнализация, камера, лампы;<br>🔎 постоянны ли ошибки или появляются после холодного запуска и дождя.</p>
 
-<p>Запишите, что именно сообщала панель, — это сильно помогает. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Запишите, что именно сообщала панель, — это сильно помогает. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚨</span> BMW не заводится</h2>
 
@@ -755,7 +760,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 горит ли панель и видны ли сообщения;<br>🔎 напряжение аккумулятора мультиметром;<br>🔎 клеммы и силовые кабели — плотные, без налёта;<br>🔎 заводится ли с запасным ключом.</p>
 
-<p>Если запуск не удаётся даже с исправным аккумулятором — ищу неисправность по цепи запуска. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Если запуск не удаётся даже с исправным аккумулятором — ищу неисправность по цепи запуска.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔋</span> Аккумулятор и зарядка BMW</h2>
 
@@ -763,7 +768,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 заменён ли аккумулятор недавно, и регистрировался ли он;<br>🔎 тип и размер батареи — подходит ли она по характеристикам;<br>🔎 клеммы и датчик на минусе — нет ли окисления и плотный ли контакт;<br>🔎 не оставляете ли машину надолго без езды.</p>
 
-<p>Регистрацию новой батареи выполняю диагностическим оборудованием на месте. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Регистрацию новой батареи выполняю диагностическим оборудованием на месте. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">⚡</span> Генератор BMW</h2>
 
@@ -774,7 +779,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 состояние приводного ремня;<br>🔎 посторонние звуки из-под капота;<br>🔎 напряжение при работающем двигателе и без нагрузки;<br>🔎 состояние и затяжка кабелей к генератору.</p>
 
-<p>Часто достаточно ремонта генератора — щётки, регулятор, подшипники, а не замены целиком. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Часто достаточно ремонта генератора — щётки, регулятор, подшипники, а не замены целиком. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Стартер BMW</h2>
 
@@ -782,7 +787,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 слышен ли щелчок при пуске;<br>🔎 просаживается ли напряжение аккумулятора в момент пуска;<br>🔎 состояние массы двигателя и силовых кабелей;<br>🔎 повторяется ли проблема на горячую или холодную.</p>
 
-<p>Ремонт стартера — реле, щётки, бендикс — делаю на сервисе. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Ремонт стартера — реле, щётки, бендикс — делаю в сервисе. Машина не едет — звоните, приеду и проверю на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔑</span> Иммобилайзер и ключи BMW</h2>
 
@@ -790,7 +795,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 замените батарейку в ключе;<br>🔎 попробуйте запасной ключ;<br>🔎 уберите телефоны и другие метки рядом с ключом;<br>🔎 убедитесь, что аккумулятор в норме — слабое питание мешает распознаванию.</p>
 
-<p>Работа с ключами и блоками требует опыта, о задаче лучше сначала проконсультироваться. Подробнее — <a href="/remont-immobilayzera">ремонт иммобилайзера</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Работа с ключами и блоками требует опыта, о задаче лучше сначала проконсультироваться. Подробнее — <a href="/remont-immobilayzera">ремонт иммобилайзера</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Проводка и массы BMW</h2>
 
@@ -800,7 +805,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <div class="kn kn-v" role="img" aria-label="Электрика автоэлектрик по вашей марке: проводка, ключ и иммобилайзер, датчики, стартер и генератор, АКБ по очереди подсвечиваются, нахожу и чиню"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><p class="kn-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p>
 
-<p>Цепь проверяется до конкретного потребителя. Подробнее — <a href="/remont-provodki-avto">ремонт проводки авто</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Цепь проверяется до конкретного потребителя. Подробнее — <a href="/remont-provodki-avto">ремонт проводки авто</a>. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📡</span> CAN-шина и блоки BMW</h2>
 
@@ -808,7 +813,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 пропадают ли сразу несколько функций;<br>🔎 когда начались сбои — после чего;<br>🔎 проверьте аккумулятор и клеммы;<br>🔎 отключите недавно установленные устройства.</p>
 
-<p>Дальше необходима диагностика шины и блоков. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Дальше необходима диагностика шины и блоков. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💡</span> Свет и электрика комфорта BMW</h2>
 
@@ -816,7 +821,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 лампа и патрон;<br>🔎 предохранитель;<br>🔎 нет ли влаги в фаре или фонаре;<br>🔎 работает ли функция на других режимах.</p>
 
-<p>FRM и аналогичные модули иногда ремонтируются, а не меняются. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>FRM и аналогичные модули иногда ремонтируются, а не меняются. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Автоэлектрик BMW E60 и E90</h2>
 
@@ -824,7 +829,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 состояние аккумулятора и клемм;<br>🔎 регистрация батареи;<br>🔎 работа замков и стёкол;<br>🔎 влага в багажнике.</p>
 
-<p>Нередко проблема решается восстановлением контакта или проводки. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Нередко проблема решается восстановлением контакта или проводки. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <div class="kn kn-v" role="img" aria-label="Выезд и сервис автоэлектрик по вашей марке: приеду на место или сделаю в сервисе"><img src="/assets/video/gde1.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/gde1.mp4"></video></div><p class="kn-t">Приеду на место или сделаю в сервисе</p>
 
@@ -834,7 +839,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 напряжение аккумулятора;<br>🔎 регистрация новой батареи;<br>🔎 сообщения на панели;<br>🔎 недавние изменения в машине.</p>
 
-<p>Диагностирую систему комплексно. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Диагностирую систему комплексно. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Электрика BMW X5</h2>
 
@@ -842,7 +847,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 работа замков и багажника;<br>🔎 состояние масс на кузове;<br>🔎 поведение панели после мойки;<br>🔎 аккумулятор и генератор.</p>
 
-<p>Перед заменой блоков проверяю питание и проводку. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Перед заменой блоков проверяю питание и проводку. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <p>📋 <strong>Как проходит работа</strong></p>
 
@@ -858,6 +863,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>BMW: два выезда, где дело было не в аккумуляторе</caption><thead><tr><th>Как было</th><th>Что проверили и что дальше</th></tr></thead><tbody><tr><td>Поставили новый аккумулятор, и машина перестала ехать</td><td>Регистрация батареи тут ни при чём. Оборвался ремень генератора: напряжение упало с 12,54 до 11,22 В, и блоки записали десяток ошибок по питанию: <a href="/novosti-i-rekomendatsii/bx5g8w2n41-bmw-x5-posle-zameny-akkumulyatora-oborvan-remen-generatora">X5 F15 2017</a>.</td></tr><tr><td>Прикурили на морозе, стартер крутит, мотор не схватывает</td><td>Тока хватало, мотор промёрз за несколько часов на парковке. Отогрели — завёлся: <a href="/novosti-i-rekomendatsii/73g9lhy551-otogrev-bmw-x6-na-abaya-auezova-prikuriv">X6 на Абая — Ауэзова</a>.</td></tr></tbody></table></div>
 
+<div class="vtab" data-v17b="52"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Электрика F-серии BMW: узел и особенность</caption><thead><tr><th>Узел</th><th>Что важно знать</th></tr></thead><tbody><tr><td>Датчик батареи (IBS)</td><td>на минусовом проводе; после замены батареи её, как правило, регистрируют сканером; порядок зависит от модели и года</td></tr><tr><td>Электрический усилитель руля на F10</td><td>при просадке напряжения может сообщать об ошибке и терять усиление; питание проверяют раньше рейки</td></tr><tr><td>Коробка ZF 8HP на F10</td><td>управляется своим блоком и чувствительна к напряжению и массам</td></tr><tr><td>Ключ и доступ</td><td>связаны с блоком CAS или FEM и блоком двигателя; после замены блока ключи прописывают сканером</td></tr></tbody></table></div>
+
 <h2><span aria-hidden="true">🔢</span> Коды ошибок по теме — разбор</h2>
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0652/" target="_blank" rel="noopener">P0652</a> — питание датчиков 5 В, линия B: низкое напряжение;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0658/" target="_blank" rel="noopener">P0658</a> — питание исполнительных устройств «A» от блока: низкое напряжение;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0633/" target="_blank" rel="noopener">P0633</a> — ключ иммобилайзера не прописан в ECM/PCM;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0013/" target="_blank" rel="noopener">P0013</a> — цепь клапана фаз выпускного распредвала (банк 1);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a> — бедная смесь (банк 1);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0315/" target="_blank" rel="noopener">P0315</a> — не обучена коррекция датчика коленвала;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0415/" target="_blank" rel="noopener">U0415</a> — блок ABS передаёт неверные данные.</p>
 
@@ -866,27 +873,26 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.faqx .fg{font-size:17px;font-weight:700;color:var(--acc,#ffa500);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln,#2a2f36);display:flex;align-items:center;gap:8px;letter-spacing:.2px}.faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}.faqx details.q summary{font-weight:600}</style>
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔧</span> Неисправности и диагностика</div>
-<details class="q" open><summary><span aria-hidden="true">🔧</span> BMW не заводится, что проверить самому?</summary><div class="a">Проверьте панель, напряжение аккумулятора, клеммы, запасной ключ. Если не помогло — звоните Олегу.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔋</span> BMW E60 или E90 разряжается за ночь — что проверить?</summary><div class="a">Снимите всё лишнее: регистратор, усилитель, зарядки, сигнализацию, и проверьте, что двери, багажник и капот закрываются полностью — иначе блоки не засыпают. Бывает, что не засыпает один из блоков (CAS, FRM и другие) или неисправен датчик на минусе аккумулятора. Новая батарея одна проблему не решит. Звоните Олегу: измерю ток покоя после засыпания и найду потребителя.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔋</span> На BMW после разряда аккумулятора появилось сообщение об усилителе руля — что делать?</summary><div class="a">Остановитесь в безопасном месте, заглушите и заведите снова, проверьте заряд аккумулятора и клеммы: просадка напряжения при пуске может снижать усиление руля. Руль остаётся управляемым, но тяжелее — если сообщение не ушло, дальше не ездите. Причину подтверждает чтение кодов, а не догадка. Звоните Олегу: проверю питание, регистрацию батареи и коды блока руля.</div></details>
+<details class="q" open><summary><span aria-hidden="true">🔧</span> BMW не заводится, что проверить самому?</summary><div class="a">Проверьте панель, напряжение аккумулятора, клеммы, запасной ключ. Если не помогло — звоните.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔋</span> BMW E60 или E90 разряжается за ночь — что проверить?</summary><div class="a">Снимите всё лишнее: регистратор, усилитель, зарядки, сигнализацию, и проверьте, что двери, багажник и капот закрываются полностью — иначе блоки не засыпают. Бывает, что не засыпает один из блоков (CAS, FRM и другие) или неисправен датчик на минусе аккумулятора. Новая батарея одна проблему не решит. Звоните: измерю ток покоя после засыпания и найду потребителя.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔋</span> На BMW после разряда аккумулятора появилось сообщение об усилителе руля — что делать?</summary><div class="a">Остановитесь в безопасном месте, заглушите и заведите снова, проверьте заряд аккумулятора и клеммы: просадка напряжения при пуске может снижать усиление руля. Руль остаётся управляемым, но тяжелее — если сообщение не ушло, дальше не ездите. Причину подтверждает чтение кодов, а не догадка. Звоните: проверю питание, регистрацию батареи и коды блока руля.</div></details>
 <div class="fg"><span aria-hidden="true">🛠️</span> Услуги, ключи и выезд</div>
 <details class="q"><summary><span aria-hidden="true">❓</span> Нужно ли регистрировать новый аккумулятор на BMW?</summary><div class="a">Да, рекомендуется: система управления питанием должна «знать» о замене. Регистрацию делаю диагностическим оборудованием: обычный сканер для этого не годится, а порядок зависит от модели и года.</div></details>
 <details class="q"><summary><span aria-hidden="true">❓</span> Можно ли ремонтировать модуль FRM?</summary><div class="a">Зависит от неисправности. Сначала проверяю питание, проводку и контакты; иногда блок ремонтируется.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Работаете ли с ключами CAS и EWS?</summary><div class="a">Да, но сначала проводится диагностика, чтобы понять причину. Стоимость называю после описания задачи.</div></details>
 <details class="q"><summary><span aria-hidden="true">🚗</span> Приедете ли вы на место?</summary><div class="a">Да, выезжаю по Алматы и области 24/7.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> BMW не видит ключ: куда его приложить?</summary><div class="a">На X5 F15 — задней стороной к отметке на рулевой колонке, потом тормоз и кнопка Start/Stop в течение 10 секунд. На старшем X5 E70 ключ вставляют в гнездо. Оба способа из инструкций BMW. Там же есть совет убрать телефон и зарядку: ключ рядом с ними читается хуже.</div></details>
-<details class="q"><summary><span aria-hidden="true">⚡</span> На BMW одновременно пришли ошибки по рулю, подвеске, подушкам и коробке. Всё сломалось?</summary><div class="a">Скорее, просело питание. На X5 2017 года больше десятка блоков записали «пониженное напряжение», а причиной был оборванный ремень генератора. Посмотрите ремень и напряжение на заведённой машине. Если оно ниже 13 В и падает, не уезжайте далеко: мотор работает, пока жива батарея.</div></details>
+<details class="q"><summary><span aria-hidden="true">⚡</span> На BMW одновременно пришли ошибки по рулю, подвеске, подушкам и коробке. Всё сломалось?</summary><div class="a">Скорее, просело питание. На X5 2017 года больше десятка блоков записали «пониженное напряжение», а причиной был оборванный ремень генератора. Посмотрите ремень и напряжение на заведённой машине. Если ремня нет или напряжение ниже 13 В и падает, дальше не ездите: мотор работает, пока жива батарея.</div></details>
 <details class="q"><summary><span aria-hidden="true">❄️</span> BMW не завёлся на морозе даже после прикуривания. Что дальше?</summary><div class="a">Послушайте стартер. Крутит бодро, а мотор не схватывает — тока хватает, и второе прикуривание не поможет. Не крутите подолгу: зальёт свечи. Мотору нужно тепло, это <a href="/otogrev-avtomobilya">отогрев</a>. Если и после прогрева не заводится, проверяют топливо, искру и датчики.</div></details>
-<details class="q"><summary><span aria-hidden="true">💰</span> Сколько стоит диагностика БМВ?</summary><div class="a">Компьютерная диагностика БМВ — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все блоки: иммобилайзер CAS и EWS, модули комфорта, двигатель и шину. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ.</div></details>
-<details class="q"><summary><span aria-hidden="true">🚨</span> Когда на BMW нужно ехать на диагностику, а не ждать?</summary><div class="a">Если на панели несколько сообщений сразу, пропало усиление руля, мигает значок двигателя или появилась ошибка коробки, откладывать не стоит.</div></details>
+<details class="q"><summary><span aria-hidden="true">💰</span> Сколько стоит диагностика БМВ?</summary><div class="a">Компьютерная диагностика БМВ — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все доступные блоки: двигатель, иммобилайзер CAS или EWS, модули комфорта. Видны и сбои связи по шине. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ.</div></details>
+<details class="q"><summary><span aria-hidden="true">🚨</span> Когда на BMW нужно ехать на диагностику, а не ждать?</summary><div class="a">Если на панели несколько сообщений сразу, мигает значок двигателя или появилась ошибка коробки, откладывать не стоит. Пропало усиление руля — дальше не ездите, звоните: приеду на место.</div></details>
 </div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли регистрировать новый аккумулятор на BMW?", "acceptedAnswer": {"@type": "Answer", "text": "Да, рекомендуется: система управления питанием должна «знать» о замене. Регистрацию делаю диагностическим оборудованием: обычный сканер для этого не годится, а порядок зависит от модели и года."}}, {"@type": "Question", "name": "BMW не заводится, что проверить самому?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте панель, напряжение аккумулятора, клеммы, запасной ключ. Если не помогло — звоните Олегу."}}, {"@type": "Question", "name": "Можно ли ремонтировать модуль FRM?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от неисправности. Сначала проверяю питание, проводку и контакты; иногда блок ремонтируется."}}, {"@type": "Question", "name": "Работаете ли с ключами CAS и EWS?", "acceptedAnswer": {"@type": "Answer", "text": "Да, но сначала проводится диагностика, чтобы понять причину. Стоимость называю после описания задачи."}}, {"@type": "Question", "name": "Приедете ли вы на место?", "acceptedAnswer": {"@type": "Answer", "text": "Да, выезжаю по Алматы и области 24/7."}}, {"@type": "Question", "name": "BMW E60 или E90 разряжается за ночь — что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Снимите всё лишнее: регистратор, усилитель, зарядки, сигнализацию, и проверьте, что двери, багажник и капот закрываются полностью — иначе блоки не засыпают. Бывает, что не засыпает один из блоков (CAS, FRM и другие) или неисправен датчик на минусе аккумулятора. Новая батарея одна проблему не решит. Звоните Олегу: измерю ток покоя после засыпания и найду потребителя."}}, {"@type": "Question", "name": "На BMW после разряда аккумулятора появилось сообщение об усилителе руля — что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Остановитесь в безопасном месте, заглушите и заведите снова, проверьте заряд аккумулятора и клеммы: просадка напряжения при пуске может снижать усиление руля. Руль остаётся управляемым, но тяжелее — если сообщение не ушло, дальше не ездите. Причину подтверждает чтение кодов, а не догадка. Звоните Олегу: проверю питание, регистрацию батареи и коды блока руля."}}, {"@type": "Question", "name": "Сколько стоит диагностика БМВ?", "acceptedAnswer": {"@type": "Answer", "text": "Компьютерная диагностика БМВ — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все блоки: иммобилайзер CAS и EWS, модули комфорта, двигатель и шину. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ."}}, {"@type": "Question", "name": "Когда на BMW нужно ехать на диагностику, а не ждать?", "acceptedAnswer": {"@type": "Answer", "text": "Если на панели несколько сообщений сразу, пропало усиление руля, мигает значок двигателя или появилась ошибка коробки, откладывать не стоит."}}, {"@type": "Question", "name": "BMW не видит ключ: куда его приложить?", "acceptedAnswer": {"@type": "Answer", "text": "На X5 F15 — задней стороной к отметке на рулевой колонке, потом тормоз и кнопка Start/Stop в течение 10 секунд. На старшем X5 E70 ключ вставляют в гнездо. Оба способа из инструкций BMW. Там же есть совет убрать телефон и зарядку: ключ рядом с ними читается хуже."}}, {"@type": "Question", "name": "На BMW одновременно пришли ошибки по рулю, подвеске, подушкам и коробке. Всё сломалось?", "acceptedAnswer": {"@type": "Answer", "text": "Скорее, просело питание. На X5 2017 года больше десятка блоков записали «пониженное напряжение», а причиной был оборванный ремень генератора. Посмотрите ремень и напряжение на заведённой машине. Если оно ниже 13 В и падает, не уезжайте далеко: мотор работает, пока жива батарея."}}, {"@type": "Question", "name": "BMW не завёлся на морозе даже после прикуривания. Что дальше?", "acceptedAnswer": {"@type": "Answer", "text": "Послушайте стартер. Крутит бодро, а мотор не схватывает — тока хватает, и второе прикуривание не поможет. Не крутите подолгу: зальёт свечи. Мотору нужно тепло, это отогрев. Если и после прогрева не заводится, проверяют топливо, искру и датчики."}}]}</script>
-
-<div class="vtab" data-v17b="52"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Электрика F-серии BMW: узел и особенность</caption><thead><tr><th>Узел</th><th>Что важно знать</th></tr></thead><tbody><tr><td>Датчик батареи (IBS)</td><td>на минусовом проводе; после замены батареи её, как правило, регистрируют сканером; порядок зависит от модели и года</td></tr><tr><td>Электрический усилитель руля на F10</td><td>при просадке напряжения может сообщать об ошибке и терять усиление; питание проверяют раньше рейки</td></tr><tr><td>Коробка ZF 8HP на F10</td><td>управляется своим блоком и чувствительна к напряжению и массам</td></tr><tr><td>Ключ и доступ</td><td>связаны с блоком CAS или FEM и блоком двигателя; после замены блока ключи прописывают сканером</td></tr></tbody></table></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли регистрировать новый аккумулятор на BMW?", "acceptedAnswer": {"@type": "Answer", "text": "Да, рекомендуется: система управления питанием должна «знать» о замене. Регистрацию делаю диагностическим оборудованием: обычный сканер для этого не годится, а порядок зависит от модели и года."}}, {"@type": "Question", "name": "BMW не заводится, что проверить самому?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте панель, напряжение аккумулятора, клеммы, запасной ключ. Если не помогло — звоните."}}, {"@type": "Question", "name": "Можно ли ремонтировать модуль FRM?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от неисправности. Сначала проверяю питание, проводку и контакты; иногда блок ремонтируется."}}, {"@type": "Question", "name": "Работаете ли с ключами CAS и EWS?", "acceptedAnswer": {"@type": "Answer", "text": "Да, но сначала проводится диагностика, чтобы понять причину. Стоимость называю после описания задачи."}}, {"@type": "Question", "name": "Приедете ли вы на место?", "acceptedAnswer": {"@type": "Answer", "text": "Да, выезжаю по Алматы и области 24/7."}}, {"@type": "Question", "name": "BMW E60 или E90 разряжается за ночь — что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Снимите всё лишнее: регистратор, усилитель, зарядки, сигнализацию, и проверьте, что двери, багажник и капот закрываются полностью — иначе блоки не засыпают. Бывает, что не засыпает один из блоков (CAS, FRM и другие) или неисправен датчик на минусе аккумулятора. Новая батарея одна проблему не решит. Звоните: измерю ток покоя после засыпания и найду потребителя."}}, {"@type": "Question", "name": "На BMW после разряда аккумулятора появилось сообщение об усилителе руля — что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Остановитесь в безопасном месте, заглушите и заведите снова, проверьте заряд аккумулятора и клеммы: просадка напряжения при пуске может снижать усиление руля. Руль остаётся управляемым, но тяжелее — если сообщение не ушло, дальше не ездите. Причину подтверждает чтение кодов, а не догадка. Звоните: проверю питание, регистрацию батареи и коды блока руля."}}, {"@type": "Question", "name": "Сколько стоит диагностика БМВ?", "acceptedAnswer": {"@type": "Answer", "text": "Компьютерная диагностика БМВ — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все доступные блоки: двигатель, иммобилайзер CAS или EWS, модули комфорта. Видны и сбои связи по шине. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ."}}, {"@type": "Question", "name": "Когда на BMW нужно ехать на диагностику, а не ждать?", "acceptedAnswer": {"@type": "Answer", "text": "Если на панели несколько сообщений сразу, мигает значок двигателя или появилась ошибка коробки, откладывать не стоит. Пропало усиление руля — дальше не ездите, звоните: приеду на место."}}, {"@type": "Question", "name": "BMW не видит ключ: куда его приложить?", "acceptedAnswer": {"@type": "Answer", "text": "На X5 F15 — задней стороной к отметке на рулевой колонке, потом тормоз и кнопка Start/Stop в течение 10 секунд. На старшем X5 E70 ключ вставляют в гнездо. Оба способа из инструкций BMW. Там же есть совет убрать телефон и зарядку: ключ рядом с ними читается хуже."}}, {"@type": "Question", "name": "На BMW одновременно пришли ошибки по рулю, подвеске, подушкам и коробке. Всё сломалось?", "acceptedAnswer": {"@type": "Answer", "text": "Скорее, просело питание. На X5 2017 года больше десятка блоков записали «пониженное напряжение», а причиной был оборванный ремень генератора. Посмотрите ремень и напряжение на заведённой машине. Если ремня нет или напряжение ниже 13 В и падает, дальше не ездите: мотор работает, пока жива батарея."}}, {"@type": "Question", "name": "BMW не завёлся на морозе даже после прикуривания. Что дальше?", "acceptedAnswer": {"@type": "Answer", "text": "Послушайте стартер. Крутит бодро, а мотор не схватывает — тока хватает, и второе прикуривание не поможет. Не крутите подолгу: зальёт свечи. Мотору нужно тепло, это отогрев. Если и после прогрева не заводится, проверяют топливо, искру и датчики."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Автоэлектрик BMW — Олег" data-sh-u="https://avtoelektrik-pro.kz/avtoelektrik-bmw">Поделиться</button></div>
     </div>
     <aside>
       
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -900,6 +906,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1092,7 +1099,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

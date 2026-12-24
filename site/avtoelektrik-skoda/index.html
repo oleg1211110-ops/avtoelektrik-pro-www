@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Skoda — Octavia, Rapid, Kodiaq, Superb</title>
 <meta name="description" content="Автоэлектрик Skoda (Шкода): диагностика Шкоды — Octavia, Rapid, Kodiaq, Superb. Иммобилайзер, блок комфорта, катушки, проводка, датчики. Выезд 24/7, стаж 26 лет. Олег. Звоните!">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -735,7 +740,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>🚗 <strong>Автоэлектрик Skoda в Алматы</strong> — диагностика и ремонт электрики Skoda</p>
 
-<p><strong>Работа с Skoda</strong> — диагностика и ремонт электрооборудования Skoda. Машины построены на платформе Volkswagen, поэтому типичные вопросы схожи: иммобилайзер, блок комфорта, катушки, проводка. Рядом стоит заглянуть на страницу <a href="/avtoelektrik-volkswagen">автоэлектрика Volkswagen</a>.</p>
+<p><strong>Занимаюсь диагностикой</strong> и ремонтом электрики Skoda. Машины построены на платформе Volkswagen, поэтому типичные вопросы схожи: иммобилайзер, блок комфорта, катушки, проводка. Загляните и на страницу <a href="/avtoelektrik-volkswagen">автоэлектрика Volkswagen</a>.</p>
 
 <p>🔧 <strong>Что делаю на Skoda</strong></p>
 
@@ -747,7 +752,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 напряжение аккумулятора;<br>🔎 что менялось в машине;<br>🔎 постоянны ли ошибки;<br>🔎 появляются ли сбои после мойки.</p>
 
-<p>Запишите, какие лампы горят на панели. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Запишите, какие лампы горят на панели. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚨</span> Не заводится</h2>
 
@@ -755,7 +760,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 включается ли панель;<br>🔎 напряжение и клеммы;<br>🔎 мигает ли значок ключа;<br>🔎 запасной ключ.</p>
 
-<p>Результат подскажет направление поиска. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Результат подскажет направление поиска.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔋</span> Аккумулятор и зарядка</h2>
 
@@ -763,7 +768,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 возраст батареи;<br>🔎 клеммы;<br>🔎 что остаётся включённым;<br>🔎 держит ли заряд.</p>
 
-<p>Паразитный ток проверяется измерением. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Паразитный ток проверяется измерением. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">⚡</span> Генератор</h2>
 
@@ -772,9 +777,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
 
-<p><strong>Что проверить самому:</strong><br>🔎 ремень;<br>🔎 звуки;<br>🔎 напряжение;<br>🔎 кабели.</p>
+<p><strong>Что проверить самому:</strong><br>🔎 ремень;<br>🔎 нет ли свиста и гула из-под капота;<br>🔎 напряжение;<br>🔎 кабели.</p>
 
-<p>Часто достаточно ремонта. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Часто достаточно ремонта. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Стартер</h2>
 
@@ -782,7 +787,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 щелчок;<br>🔎 просадка напряжения;<br>🔎 массы;<br>🔎 холодный и горячий пуск.</p>
 
-<p>Ремонтирую стартер на сервисе. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Ремонтирую стартер в сервисе. Машина не едет — звоните, приеду и проверю на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔑</span> Иммобилайзер и ключи Skoda</h2>
 
@@ -790,7 +795,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 батарейка в ключе;<br>🔎 запасной ключ;<br>🔎 нет ли рядом других меток;<br>🔎 не менялись ли блоки.</p>
 
-<p>Перед установкой купленного блока позвоните. Подробнее: <a href="/remont-immobilayzera">ремонт иммобилайзера</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Перед установкой купленного блока позвоните. Подробнее: <a href="/remont-immobilayzera">ремонт иммобилайзера</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Проводка и массы</h2>
 
@@ -800,7 +805,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 предохранители;<br>🔎 влага;<br>🔎 места изгиба;<br>🔎 чужие вмешательства.</p>
 
-<p>Подробнее: <a href="/remont-provodki-avto">ремонт проводки авто</a>. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Подробнее: <a href="/remont-provodki-avto">ремонт проводки авто</a>. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📡</span> CAN-шина и связь блоков</h2>
 
@@ -808,7 +813,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 несколько функций сразу;<br>🔎 что менялось;<br>🔎 аккумулятор;<br>🔎 недавние устройства.</p>
 
-<p>Дальше нужна диагностика шины. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Дальше нужна диагностика шины. Не вышло самим — звоните, найду причину на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💡</span> Свет и электрика комфорта</h2>
 
@@ -816,7 +821,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 лампа;<br>🔎 предохранитель;<br>🔎 влага;<br>🔎 разъём.</p>
 
-<p>Часто достаточно восстановить контакт. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Часто достаточно восстановить контакт. Дальше нужен прибор — звоните, приеду и проверю.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Электрика Skoda Octavia и Rapid</h2>
 
@@ -826,7 +831,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 работа двигателя на холостом ходу;<br>🔎 лампа проверки двигателя;<br>🔎 замки и стёкла;<br>🔎 ключи.</p>
 
-<p>Если двигатель троит, проверьте свечи и катушки, затем — звоните Олегу. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Если двигатель троит, проверьте свечи и катушки. Не помогло — звоните, приеду и разберусь на месте.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚙</span> Автоэлектрик Skoda Kodiaq и Superb</h2>
 
@@ -834,7 +839,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Что проверить самому:</strong><br>🔎 сообщения на панели;<br>🔎 работа датчиков;<br>🔎 аккумулятор;<br>🔎 поведение после мойки.</p>
 
-<p>Проверяю питание и проводку до замены блока. Если не помогло — звоните Олегу, приеду и разберусь на месте.</p>
+<p>Проверяю питание и проводку до замены блока. Не вышло самим — звоните, найду причину на месте.</p>
 
 <p>📋 <strong>Как проходит работа</strong></p>
 
@@ -858,11 +863,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Skoda входит в группу VAG, поэтому электроника во многом общая с Volkswagen, но у каждой модели своя платформа, и от неё зависит устройство блоков и шин.</p>
 
-<p>Что полезно знать:<br>🔹 Octavia третьего поколения (A7), Kodiaq и Superb последних лет построены на платформе MQB, где у большинства блоков общая шина и подробная диагностика через шлюз; Octavia второго поколения (A5) устроена по более простой схеме;<br>🔹 Rapid и родственные ему машины опираются на упрощённую платформу компактных моделей, поэтому комфортного электронного набора на них меньше, а привязки и коды проще; перед покупкой запчастей сверяют VIN, а не только модель;<br>🔹 роботизированная коробка DSG с сухим сцеплением (DQ200) встречается на Octavia и других моделях группы с небольшими моторами; в ней блок-мехатроника хранит данные и требует правильной адаптации после ремонта; симптомы рывков и сбоев сначала проверяют по питанию и ошибкам, а не сразу «по механике»;<br>🔹 иммобилайзер и привязка блоков: у машин VAG есть защита компонентов, и блок от другой машины не всегда заводится без разблокировки.<br>Это общие положения, которые зависят от года и комплектации; точный порядок работ берут по VIN.</p>
+<p>Что полезно знать:<br>🔹 Octavia третьего поколения (A7), Kodiaq и Superb последних лет построены на платформе MQB, где шин несколько, а связь между ними и диагностика идут через шлюз; Octavia второго поколения (A5) устроена по более простой схеме;<br>🔹 Rapid и родственные ему машины опираются на упрощённую платформу компактных моделей, поэтому электроники комфорта на них меньше, а привязки проще; перед покупкой запчастей сверяют VIN, а не только модель;<br>🔹 роботизированная коробка DSG с сухим сцеплением (DQ200) встречается на Octavia и других моделях группы с небольшими моторами; в ней блок-мехатроника хранит данные и требует правильной адаптации после ремонта; симптомы рывков и сбоев сначала проверяют по питанию и ошибкам, а не сразу «по механике»;<br>🔹 иммобилайзер и привязка блоков: у машин VAG есть защита компонентов, и блок от другой машины не всегда заработает без разблокировки.<br>Это общие положения, которые зависят от года и комплектации; точный порядок работ берут по VIN.</p>
 
 <p>Если нужен разбор общих узлов группы, загляните на страницы <a href="/avtoelektrik-volkswagen">Volkswagen</a> и <a href="/avtoelektrik-audi">Audi</a>. Блок двигателя бывает <a href="/remont-ebu-bosch">Bosch</a> или <a href="/remont-ebu-continental">Continental</a>.</p>
 
-<div class="vtab" data-v17b="5"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Платформы и узлы</caption><thead><tr><th>Платформа или узел</th><th>Особенность</th></tr></thead><tbody><tr><td>Octavia A7, Kodiaq, Superb</td><td>платформа MQB, общая шина у большинства блоков, диагностика через шлюз</td></tr><tr><td>Octavia A5</td><td>более простая схема</td></tr><tr><td>Rapid</td><td>упрощённая платформа; перед покупкой запчастей сверяют VIN</td></tr><tr><td>DSG DQ200 с сухим сцеплением</td><td>мехатроника хранит данные и требует адаптации после ремонта</td></tr><tr><td>Защита компонентов</td><td>блок от другой машины не всегда заводится без разблокировки</td></tr></tbody></table></div>
+<div class="vtab" data-v17b="5"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Платформы и узлы</caption><thead><tr><th>Платформа или узел</th><th>Особенность</th></tr></thead><tbody><tr><td>Octavia A7, Kodiaq, Superb</td><td>платформа MQB: шин несколько, связь и диагностика через шлюз</td></tr><tr><td>Octavia A5</td><td>более простая схема</td></tr><tr><td>Rapid</td><td>упрощённая платформа; перед покупкой запчастей сверяют VIN</td></tr><tr><td>DSG DQ200 с сухим сцеплением</td><td>мехатроника хранит данные и требует адаптации после ремонта</td></tr><tr><td>Защита компонентов</td><td>блок от другой машины не всегда заводится без разблокировки</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🩺</span> Симптомы Skoda: порядок проверки</h2>
 
@@ -874,6 +879,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Skoda Fabia: заводилась и сразу глохла</caption><thead><tr><th>Шаг</th><th>Как было на этой машине</th></tr></thead><tbody><tr><td>Что видно</td><td>Мотор схватывает и глохнет через секунду-две, горит значок машинки с ключом</td></tr><tr><td>Что показал сканер</td><td>P1570 — мотор заблокирован иммобилайзером, 01176 — слабый сигнал ключа, 01128 — катушка считывания</td></tr><tr><td>Куда привело</td><td>Не ключ и не блок двигателя, а катушка вокруг замка зажигания</td></tr><tr><td>Что сделали</td><td>Заменили катушку, ошибка ушла, заводится с первого раза: <a href="/novosti-i-rekomendatsii/y7oaoxt5a1-skoda-fabia-2012-ne-zapuskalas">весь разбор</a></td></tr></tbody></table></div>
 
+<div class="vtab" data-v17b="6"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Симптом → порядок проверки</caption><thead><tr><th>Симптом</th><th>Что проверить</th></tr></thead><tbody><tr><td>Не крутит стартёр или щёлкает</td><td>клеммы, масса двигателя, реле, затем сам стартёр</td></tr><tr><td>Заводится и сразу глохнет</td><td>иммобилайзер и ключ, питание блока двигателя, подсос воздуха</td></tr><tr><td>После мойки или дождя функции пропадают</td><td>влага в разъёмах блоков и ниш, дренаж</td></tr><tr><td>Рывки коробки и ошибка по мехатронике</td><td>питание и разъём блока, затем адаптация</td></tr></tbody></table></div>
+
 <h2><span aria-hidden="true">🔢</span> Коды ошибок по теме — разбор</h2>
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/p17bf/" target="_blank" rel="noopener">P17BF</a> — DSG7 DQ200: защита гидронасоса (давление не держится);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0337/" target="_blank" rel="noopener">P0337</a> — датчик положения коленвала (ДПКВ): низкий сигнал;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания в нескольких цилиндрах;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a> — бедная смесь (банк 1);<br><a href="https://help.avtoelektrik-pro.kz/kody/u0100/" target="_blank" rel="noopener">U0100</a> — нет связи с блоком управления двигателем.</p>
 
@@ -882,28 +889,26 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.faqx .fg{font-size:17px;font-weight:700;color:var(--acc,#ffa500);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln,#2a2f36);display:flex;align-items:center;gap:8px;letter-spacing:.2px}.faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}.faqx details.q summary{font-weight:600}</style>
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">🔧</span> Неисправности и диагностика</div>
-<details class="q" open><summary><span aria-hidden="true">🔧</span> Skoda не заводится, что проверить?</summary><div class="a">Панель, напряжение, клеммы, запасной ключ. Если не помогло — звоните Олегу.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔧</span> Двигатель троит, что делать?</summary><div class="a">Проверьте свечи и катушки. Если не помогло — нужна диагностика.</div></details>
-<details class="q"><summary><span aria-hidden="true">🚪</span> На Octavia при открывании двери отказывают замки, стёкла или зеркала — в чём причина?</summary><div class="a">Проверьте предохранители и аккуратно осмотрите гофру жгута между кузовом и водительской дверью: нет ли трещин и следов окисления. На Octavia второго поколения (A5, 1Z) владельцы описывают обломанные внутри гофры жилы — отказывают сразу замок, стекло и зеркало. До замены блока двери проверяю жгут. Звоните Олегу: прозвоню провода и восстановлю цепь.</div></details>
+<details class="q" open><summary><span aria-hidden="true">🔧</span> Skoda не заводится, что проверить?</summary><div class="a">Посмотрите, загорается ли панель, замерьте напряжение, проверьте клеммы и попробуйте запасной ключ. Не помогло — звоните, приеду.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔧</span> Двигатель троит, что делать?</summary><div class="a">Проверьте свечи и катушки. Мигает Check Engine — далеко не ездите. Не помогло — звоните, посмотрю сканером, какой цилиндр не работает.</div></details>
+<details class="q"><summary><span aria-hidden="true">🚪</span> На Octavia при открывании двери отказывают замки, стёкла или зеркала — в чём причина?</summary><div class="a">Проверьте предохранители и аккуратно осмотрите гофру жгута между кузовом и водительской дверью: нет ли трещин и следов окисления. На Octavia второго поколения (A5, 1Z) владельцы описывают обломанные внутри гофры жилы — отказывают сразу замок, стекло и зеркало. До замены блока двери проверяю жгут. Звоните: прозвоню провода и восстановлю цепь.</div></details>
 <details class="q"><summary><span aria-hidden="true">⚙️</span> Когда после ремонта коробки DSG нужна адаптация?</summary><div class="a">Если меняли мехатронику, сцепление или обновляли данные блока, адаптацию делают сканером; без неё возможны рывки. Порядок и допуски берут по документации на конкретную коробку.</div></details>
 <div class="fg"><span aria-hidden="true">🛠️</span> Услуги, ключи и выезд</div>
 <details class="q"><summary><span aria-hidden="true">❓</span> Что такое защита компонентов?</summary><div class="a">Привязка блоков к автомобилю; при замене нужны специальные действия.</div></details>
-<details class="q"><summary><span aria-hidden="true">❓</span> Работаете ли вы с Octavia?</summary><div class="a">Да, как и с Rapid, Kodiaq и Superb.</div></details>
 <details class="q"><summary><span aria-hidden="true">❓</span> Выезжаете ли вы?</summary><div class="a">Да, по Алматы и области 24/7.</div></details>
-<details class="q"><summary><span aria-hidden="true">🔋</span> Skoda со старт-стопом: после замены аккумулятора не работает система — нужна ли регистрация?</summary><div class="a">Проверьте тип батареи (для старт-стопа нужна AGM или EFB), клеммы и заряд. На Skoda со старт-стопом, как на других машинах концерна, блок сравнивает новую батарею с запомненными параметрами, и без регистрации система может не включаться, а зарядка идёт неверно. Регистрацию делают диагностическим оборудованием. Звоните Олегу: зарегистрирую батарею и проверю зарядку.</div></details>
-<details class="q"><summary><span aria-hidden="true">💰</span> Сколько стоит диагностика Шкоды?</summary><div class="a">Компьютерная диагностика Шкоды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все блоки: иммобилайзер и защиту компонентов, блок комфорта, катушки зажигания, датчики. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ.</div></details>
+<details class="q"><summary><span aria-hidden="true">🔋</span> Skoda со старт-стопом: после замены аккумулятора не работает система — нужна ли регистрация?</summary><div class="a">Проверьте тип батареи (для старт-стопа нужна AGM или EFB), клеммы и заряд. На Skoda со старт-стопом, как на других машинах концерна, блок сравнивает новую батарею с запомненными параметрами, и без регистрации система может не включаться, а зарядка идёт неверно. Регистрацию делают диагностическим оборудованием. Звоните: зарегистрирую батарею и проверю зарядку.</div></details>
+<details class="q"><summary><span aria-hidden="true">💰</span> Сколько стоит диагностика Шкоды?</summary><div class="a">Компьютерная диагностика Шкоды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все доступные блоки: двигатель, иммобилайзер, блок комфорта. Видны показания датчиков и пропуски зажигания. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ.</div></details>
 <details class="q"><summary><span aria-hidden="true">🚘</span> Skoda и Volkswagen — электроника одинаковая?</summary><div class="a">Во многом общая, потому что обе марки в одной группе и часто используют одни платформы. Но блоки, версии программ и порядок привязки зависят от модели и года, и переносить решение с одной машины на другую нельзя без проверки по VIN.</div></details>
 <details class="q"><summary><span aria-hidden="true">🔑</span> Skoda с KESSY: батарейка в ключе села, кнопка не реагирует. Как завести?</summary><div class="a">Нажмите кнопку и сразу поднесите ключ справа к рулевой колонке — так сказано в инструкциях Superb и Octavia. Чип прочитается вплотную, батарейка для этого не нужна. Не вышло с первого раза — уберите второй ключ и телефон, повторите. Машина закрыта — откройте дверь железным ключом из брелока.</div></details>
 <details class="q"><summary><span aria-hidden="true">🧩</span> P1570 на Skoda — надо менять блок двигателя?</summary><div class="a">Нет, сам код говорит, что мотор остановила защита. Проверяют значок на панели, второй ключ, катушку вокруг замка и связь иммобилайзера с двигателем. На Fabia хватило катушки. Блок меняют, только когда всё это исправно, и после замены его нужно привязать. Подробнее — <a href="/remont-immobilayzera">ремонт иммобилайзера</a>.</div></details>
 <details class="q"><summary><span aria-hidden="true">🌧️</span> После дождя на Skoda пропадают стёкла и замки. Где искать воду?</summary><div class="a">Начните с простого: мокрый ли коврик водителя, сухо ли в нише под лобовым стеклом, не забиты ли стоки. Потом разъёмы в гофре двери. Просушите и посмотрите, вернулось ли. Если в сухую погоду всё работает, а после мойки отказывает, меняют не блок, а убирают воду и окисел.</div></details>
 </div>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Skoda не заводится, что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Панель, напряжение, клеммы, запасной ключ. Если не помогло — звоните Олегу."}}, {"@type": "Question", "name": "Что такое защита компонентов?", "acceptedAnswer": {"@type": "Answer", "text": "Привязка блоков к автомобилю; при замене нужны специальные действия."}}, {"@type": "Question", "name": "Двигатель троит, что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте свечи и катушки. Если не помогло — нужна диагностика."}}, {"@type": "Question", "name": "Работаете ли вы с Octavia?", "acceptedAnswer": {"@type": "Answer", "text": "Да, как и с Rapid, Kodiaq и Superb."}}, {"@type": "Question", "name": "Выезжаете ли вы?", "acceptedAnswer": {"@type": "Answer", "text": "Да, по Алматы и области 24/7."}}, {"@type": "Question", "name": "На Octavia при открывании двери отказывают замки, стёкла или зеркала — в чём причина?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте предохранители и аккуратно осмотрите гофру жгута между кузовом и водительской дверью: нет ли трещин и следов окисления. На Octavia второго поколения (A5, 1Z) владельцы описывают обломанные внутри гофры жилы — отказывают сразу замок, стекло и зеркало. До замены блока двери проверяю жгут. Звоните Олегу: прозвоню провода и восстановлю цепь."}}, {"@type": "Question", "name": "Skoda со старт-стопом: после замены аккумулятора не работает система — нужна ли регистрация?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте тип батареи (для старт-стопа нужна AGM или EFB), клеммы и заряд. На Skoda со старт-стопом, как на других машинах концерна, блок сравнивает новую батарею с запомненными параметрами, и без регистрации система может не включаться, а зарядка идёт неверно. Регистрацию делают диагностическим оборудованием. Звоните Олегу: зарегистрирую батарею и проверю зарядку."}}, {"@type": "Question", "name": "Сколько стоит диагностика Шкоды?", "acceptedAnswer": {"@type": "Answer", "text": "Компьютерная диагностика Шкоды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все блоки: иммобилайзер и защиту компонентов, блок комфорта, катушки зажигания, датчики. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ."}}, {"@type": "Question", "name": "Skoda и Volkswagen — электроника одинаковая?", "acceptedAnswer": {"@type": "Answer", "text": "Во многом общая, потому что обе марки в одной группе и часто используют одни платформы. Но блоки, версии программ и порядок привязки зависят от модели и года, и переносить решение с одной машины на другую нельзя без проверки по VIN."}}, {"@type": "Question", "name": "Когда после ремонта коробки DSG нужна адаптация?", "acceptedAnswer": {"@type": "Answer", "text": "Если меняли мехатронику, сцепление или обновляли данные блока, адаптацию делают сканером; без неё возможны рывки. Порядок и допуски берут по документации на конкретную коробку."}}, {"@type": "Question", "name": "Skoda с KESSY: батарейка в ключе села, кнопка не реагирует. Как завести?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите кнопку и сразу поднесите ключ справа к рулевой колонке — так сказано в инструкциях Superb и Octavia. Чип прочитается вплотную, батарейка для этого не нужна. Не вышло с первого раза — уберите второй ключ и телефон, повторите. Машина закрыта — откройте дверь железным ключом из брелока."}}, {"@type": "Question", "name": "P1570 на Skoda — надо менять блок двигателя?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, сам код говорит, что мотор остановила защита. Проверяют значок на панели, второй ключ, катушку вокруг замка и связь иммобилайзера с двигателем. На Fabia хватило катушки. Блок меняют, только когда всё это исправно, и после замены его нужно привязать. Подробнее — ремонт иммобилайзера."}}, {"@type": "Question", "name": "После дождя на Skoda пропадают стёкла и замки. Где искать воду?", "acceptedAnswer": {"@type": "Answer", "text": "Начните с простого: мокрый ли коврик водителя, сухо ли в нише под лобовым стеклом, не забиты ли стоки. Потом разъёмы в гофре двери. Просушите и посмотрите, вернулось ли. Если в сухую погоду всё работает, а после мойки отказывает, меняют не блок, а убирают воду и окисел."}}]}</script>
-
-<div class="vtab" data-v17b="6"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Симптом → порядок проверки</caption><thead><tr><th>Симптом</th><th>Что проверить</th></tr></thead><tbody><tr><td>Не крутит стартёр или щёлкает</td><td>клеммы, масса двигателя, реле, затем сам стартёр</td></tr><tr><td>Заводится и сразу глохнет</td><td>иммобилайзер и ключ, питание блока двигателя, подсос воздуха</td></tr><tr><td>После мойки или дождя функции пропадают</td><td>влага в разъёмах блоков и ниш, дренаж</td></tr><tr><td>Рывки коробки и ошибка по мехатронике</td><td>питание и разъём блока, затем адаптация</td></tr></tbody></table></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Skoda не заводится, что проверить?", "acceptedAnswer": {"@type": "Answer", "text": "Посмотрите, загорается ли панель, замерьте напряжение, проверьте клеммы и попробуйте запасной ключ. Не помогло — звоните, приеду."}}, {"@type": "Question", "name": "Что такое защита компонентов?", "acceptedAnswer": {"@type": "Answer", "text": "Привязка блоков к автомобилю; при замене нужны специальные действия."}}, {"@type": "Question", "name": "Двигатель троит, что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте свечи и катушки. Мигает Check Engine — далеко не ездите. Не помогло — звоните, посмотрю сканером, какой цилиндр не работает."}}, {"@type": "Question", "name": "Выезжаете ли вы?", "acceptedAnswer": {"@type": "Answer", "text": "Да, по Алматы и области 24/7."}}, {"@type": "Question", "name": "На Octavia при открывании двери отказывают замки, стёкла или зеркала — в чём причина?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте предохранители и аккуратно осмотрите гофру жгута между кузовом и водительской дверью: нет ли трещин и следов окисления. На Octavia второго поколения (A5, 1Z) владельцы описывают обломанные внутри гофры жилы — отказывают сразу замок, стекло и зеркало. До замены блока двери проверяю жгут. Звоните: прозвоню провода и восстановлю цепь."}}, {"@type": "Question", "name": "Skoda со старт-стопом: после замены аккумулятора не работает система — нужна ли регистрация?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте тип батареи (для старт-стопа нужна AGM или EFB), клеммы и заряд. На Skoda со старт-стопом, как на других машинах концерна, блок сравнивает новую батарею с запомненными параметрами, и без регистрации система может не включаться, а зарядка идёт неверно. Регистрацию делают диагностическим оборудованием. Звоните: зарегистрирую батарею и проверю зарядку."}}, {"@type": "Question", "name": "Сколько стоит диагностика Шкоды?", "acceptedAnswer": {"@type": "Answer", "text": "Компьютерная диагностика Шкоды — в сервисе от 10 000 ₸, с выездом по Алматы от 15 000 ₸, как и у других марок. Сканер опрашивает все доступные блоки: двигатель, иммобилайзер, блок комфорта. Видны показания датчиков и пропуски зажигания. После проверки — список ошибок с объяснением и что действительно нужно ремонтировать; точная сумма — до начала работ."}}, {"@type": "Question", "name": "Skoda и Volkswagen — электроника одинаковая?", "acceptedAnswer": {"@type": "Answer", "text": "Во многом общая, потому что обе марки в одной группе и часто используют одни платформы. Но блоки, версии программ и порядок привязки зависят от модели и года, и переносить решение с одной машины на другую нельзя без проверки по VIN."}}, {"@type": "Question", "name": "Когда после ремонта коробки DSG нужна адаптация?", "acceptedAnswer": {"@type": "Answer", "text": "Если меняли мехатронику, сцепление или обновляли данные блока, адаптацию делают сканером; без неё возможны рывки. Порядок и допуски берут по документации на конкретную коробку."}}, {"@type": "Question", "name": "Skoda с KESSY: батарейка в ключе села, кнопка не реагирует. Как завести?", "acceptedAnswer": {"@type": "Answer", "text": "Нажмите кнопку и сразу поднесите ключ справа к рулевой колонке — так сказано в инструкциях Superb и Octavia. Чип прочитается вплотную, батарейка для этого не нужна. Не вышло с первого раза — уберите второй ключ и телефон, повторите. Машина закрыта — откройте дверь железным ключом из брелока."}}, {"@type": "Question", "name": "P1570 на Skoda — надо менять блок двигателя?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, сам код говорит, что мотор остановила защита. Проверяют значок на панели, второй ключ, катушку вокруг замка и связь иммобилайзера с двигателем. На Fabia хватило катушки. Блок меняют, только когда всё это исправно, и после замены его нужно привязать. Подробнее — ремонт иммобилайзера."}}, {"@type": "Question", "name": "После дождя на Skoda пропадают стёкла и замки. Где искать воду?", "acceptedAnswer": {"@type": "Answer", "text": "Начните с простого: мокрый ли коврик водителя, сухо ли в нише под лобовым стеклом, не забиты ли стоки. Потом разъёмы в гофре двери. Просушите и посмотрите, вернулось ли. Если в сухую погоду всё работает, а после мойки отказывает, меняют не блок, а убирают воду и окисел."}}]}</script></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Автоэлектрик Skoda — Олег" data-sh-u="https://avtoelektrik-pro.kz/avtoelektrik-skoda">Поделиться</button></div>
     </div>
     <aside>
       
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -917,6 +922,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1103,7 +1109,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

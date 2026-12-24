@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Ремонт мониторов и электроники сельхозтехники Алматы +7(701)121-11-10 Олег</title>
 <meta name="description" content="Ремонт мониторов, дисплеев и блоков управления сельхозтехники в Алматы — от 120 000 ₸. John Deere, CLAAS, Fendt, New Holland, CASE IH.">
@@ -186,9 +186,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -198,6 +198,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -455,6 +459,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -734,7 +739,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
 .kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Электроника комбайна: датчик зерна в бункере показывает норму, а стрелка оборотов барабана лежит на нуле — провод датчика оборван; концы соединили гильзой с термоусадкой, стрелка оборотов поднялась"><img src="/assets/video/scena-selhoz-obryv.webp?v=7879e2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-selhoz-obryv.mp4?v=726891"></video></div><p class="kn-t">Уровень зерна — норма, оборотов барабана нет: нашёл обрыв провода. Проводка, датчики, ЭБУ</p>
 
-<p>В сезон простой стоит дорого, а новый терминал стоит в разы дороже ремонта. Что сделать самому:<br>🔎 запишите марку, модель, год и что именно не так: чёрный экран, пропали показания, ошибка, не реагирует на кнопки;<br>🔎 проверьте предохранители и клеммы АКБ;<br>🔎 осмотрите разъёмы монитора — нет ли влаги, налёта, окислов;<br>🔎 сфотографируйте шильдик с номером детали (G…, RE…, AT…).<br>Не помогло — звоните Олегу, с этими данными разберёмся быстрее. Смежная электрика — на странице <a href="/gruzovoy-avtoelektrik">грузовой автоэлектрик</a>.</p>
+<p>В сезон простой стоит дорого, а новый терминал стоит в разы дороже ремонта. Что сделать самому:<br>🔎 запишите марку, модель, год и что именно не так: чёрный экран, пропали показания, ошибка, не реагирует на кнопки;<br>🔎 проверьте предохранители и клеммы АКБ;<br>🔎 осмотрите разъёмы монитора — нет ли влаги, налёта, окислов;<br>🔎 сфотографируйте шильдик с номером детали (G…, RE…, AT…).<br>Не помогло — звоните, с этими данными разберёмся быстрее. Смежная электрика — на странице <a href="/gruzovoy-avtoelektrik">грузовой автоэлектрик</a>.</p>
 
 <figure class="wp-block-image size-large"><picture><source type="image/webp" srcset="/assets/img/b5735afca4e93e0b23f9.webp"><img width="1536" height="1024" loading="lazy" decoding="async" src="/assets/img/b5735afca4e93e0b23f9.jpg" alt="Ремонт мониторов и электроники сельхозтехники в Алматы: мониторы и джойстики"/></picture></figure>
 
@@ -750,11 +755,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <div class="kn kn-v" role="img" aria-label="Монитор в кабине комбайна: на чёрном экране цветные полосы; плату достали и пропаяли треснувший контакт разъёма, экран ожил — обороты, площадь и карта урожайности на месте"><img src="/assets/video/scena-selhoz-monitor.webp?v=90f449" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-selhoz-monitor.mp4?v=80cb83"></video></div><p class="kn-t">Было: чёрный экран, полосы. Починен: обороты, площадь, урожай — данные на месте</p>
 
-<p>Вашей детали в списке нет — не страшно: пришлите фото шильдика, скажу, берусь или нет. Примеры из практики — в разделе <a href="/servis">сервис</a>; тот же подход, что и для ЭБУ, — в статье <a href="/remont-avtokompyutera">ремонт автокомпьютеров</a>.</p>
+<p>Вашей детали в списке нет — не страшно: пришлите фото шильдика, скажу, берусь или нет. Другие работы — в разделе <a href="/servis">сервис</a>; тот же подход, что и для ЭБУ, — в статье <a href="/remont-avtokompyutera">ремонт автокомпьютеров</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Почему отказывают мониторы и блоки на технике</h2>
 
-<p>Электроника сельхозтехники живёт в тяжёлых условиях: пыль, вибрация, влага, утренний холод и жара в кабине. Чаще всего отказ готовят несколько вещей:<br>🔹 просадки и всплески напряжения — пуск от другой техники, слабая или разряженная АКБ, плохая масса, генератор с неисправным регулятором;<br>🔹 влага и окислы в разъёмах — после мойки под давлением, дождя или конденсата в межсезонье;<br>🔹 вибрация — от неё трескается пайка у разъёмов и тяжёлых деталей на плате;<br>🔹 перегрев — экран целый день стоит под солнцем, а пыль забивает вентиляцию корпуса;<br>🔹 сварка на технике без отключения аккумулятора и блоков;<br>🔹 грызуны в проводке после зимней стоянки.</p>
+<p>Электроника сельхозтехники живёт в тяжёлых условиях: пыль, вибрация, влага, утренний холод и жара в кабине. Чаще всего отказ готовят несколько вещей:<br>🔹 просадки и всплески напряжения — пуск от другой техники, слабая или разряженная АКБ, плохая масса, генератор с неисправным регулятором;<br>🔹 влага и окислы в разъёмах — после мойки под давлением, дождя или конденсата в межсезонье: плата окисляется, экран мутнеет;<br>🔹 вибрация — от неё трескается пайка у разъёмов и тяжёлых деталей на плате, экран пропадает при ударах, а у перебитого кабеля джойстика связь пропадает в определённых положениях;<br>🔹 перегрев — экран целый день стоит под солнцем, а пыль забивает вентиляцию корпуса;<br>🔹 сварка на технике без отключения аккумулятора и блоков;<br>🔹 грызуны в проводке после зимней стоянки.</p>
 
 <p>Многие из этих причин видно ещё до вскрытия блока. Поэтому сначала проверяют питание, массу и разъёмы — и только потом плату. Иногда монитор «оживает» после зачистки окисленного разъёма или замены перетёртого провода, и ремонт платы не нужен вовсе. Смежная проверка проводки — та же, что и на машинах: <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
 
@@ -780,11 +785,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Последний случай важен: монитор нередко везут в ремонт, хотя он исправен. Поэтому сначала проверяют, приходят ли на разъём питание, масса и сигнал связи, и только потом вскрывают корпус. Ремонт мониторов сельхозтехники обходится в разы дешевле нового терминала, но смысл в нём есть, только когда неисправен действительно монитор.</p>
 
+<div class="vtab" data-v17="6"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Симптом — вероятная причина</caption><thead><tr><th>Симптом</th><th>Что чаще неисправно</th></tr></thead><tbody><tr><td>Экран тёмный, монитор живой</td><td>Подсветка или её питание</td></tr><tr><td>Сенсор не реагирует</td><td>Износ, расслоение панели, влага под рамкой</td></tr><tr><td>Зависание на заставке</td><td>Сбой памяти, просадка питания, блок питания</td></tr><tr><td>Не видит блоки, GPS, навесное</td><td>Линия CAN или ISOBUS, разъём, проводка</td></tr></tbody></table></div>
+
 <h2 class="wp-block-heading"><span aria-hidden="true">🕹️</span> Джойстики и блоки управления: что в них выходит из строя</h2>
 
 <p><strong>Джойстик</strong> — рабочий инструмент, его двигают тысячи раз за смену:<br>🔹 в старых джойстиках стоят потенциометры: дорожка вытирается, сигнал начинает скакать, гидравлика дёргается, а блок пишет ошибку «сигнал вне диапазона»;<br>🔹 в новых — бесконтактные датчики Холла: служат дольше, но боятся влаги и обрыва проводов в гибком месте под рукояткой;<br>🔹 кнопки на рукоятке отказывают из-за окисленного контакта или переломленного провода внутри рукоятки.</p>
-
-<div class="vtab" data-v17="6"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Симптом — вероятная причина</caption><thead><tr><th>Симптом</th><th>Что чаще неисправно</th></tr></thead><tbody><tr><td>Экран тёмный, монитор живой</td><td>Подсветка или её питание</td></tr><tr><td>Сенсор не реагирует</td><td>Износ, расслоение панели, влага под рамкой</td></tr><tr><td>Зависание на заставке</td><td>Сбой памяти, просадка питания, блок питания</td></tr><tr><td>Не видит блоки, GPS, навесное</td><td>Линия CAN или ISOBUS, разъём, проводка</td></tr></tbody></table></div>
 
 <p><strong>Блоки управления</strong> — трансмиссии, гидравлики, двигателя — чаще всего горят не сами по себе:<br>🔹 выходной каскад, который управляет клапаном, сгорает при замыкании в катушке клапана или в проводке к ней;<br>🔹 микросхема связи CAN выходит из строя после всплеска напряжения, и блок пропадает из сети;<br>🔹 стабилизатор питания на плате страдает от сварки на технике без отключения аккумулятора и от пуска «от соседа» с перепутанными проводами.</p>
 
@@ -808,23 +813,23 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Монитор и блоки управления на тракторах и комбайнах работают от бортовой сети, которая сильно «шумит»: стартёр, гидравлика и реле создают броски и просадки. Многие сбои, которые выглядят как смерть монитора, приходят из питания.</p>
 
-<p>Что проверяют первым:<br>🔹 аккумуляторы и клеммы: после зимней стоянки батарея сдаёт, и монитор перезагружается при пуске;<br>🔹 массы на раме и на кабине: окислившаяся или ослабшая масса даёт нестабильный экран и ошибки связи;<br>🔹 предохранители и реле питания блоков: контакты окисляются и дают плавающее напряжение;<br>🔹 генератор и регулятор: слишком низкое или слишком высокое напряжение вредит платам; выбор — <a href="/remont-generatora-almaty">ремонт генератора</a>;<br>🔹 проводка у шарниров и в местах перегиба: жгуты на технике подвижны и ломаются раньше.<br>Сварка на технике опасна для электроники: перед ней отключают массу и блоки, иначе импульс выжигает платы. Если проблема в питании, помогает <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
+<p>Что проверяют первым:<br>🔹 аккумуляторы и клеммы: после зимней стоянки батарея сдаёт, и монитор перезагружается при пуске;<br>🔹 массы на раме и на кабине: окислившаяся или ослабшая масса даёт нестабильный экран и ошибки связи;<br>🔹 предохранители и реле питания блоков: контакты окисляются и дают плавающее напряжение;<br>🔹 генератор и регулятор: слишком низкое или слишком высокое напряжение вредит платам; если дело в нём, нужен <a href="/remont-generatora-almaty">ремонт генератора</a>;<br>🔹 проводка у шарниров и в местах перегиба: жгуты на технике подвижны и ломаются раньше.<br>Сварка на технике опасна для электроники: перед ней отключают массу и блоки, иначе импульс выжигает платы. Если проблема в питании, помогает <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
+
+<div class="vtab" data-v17="8"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка питания техники</caption><thead><tr><th>Что проверяют</th><th>Почему</th></tr></thead><tbody><tr><td>Аккумуляторы и клеммы</td><td>После зимней стоянки батарея сдаёт</td></tr><tr><td>Массы на раме и кабине</td><td>Нестабильный экран, ошибки связи</td></tr><tr><td>Предохранители и реле</td><td>Окисленные контакты, плавающее напряжение</td></tr><tr><td>Генератор и регулятор</td><td>Низкое или высокое напряжение вредит платам</td></tr><tr><td>Проводка у шарниров</td><td>Жгуты ломаются раньше</td></tr></tbody></table></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💦</span> Влага, пыль и вибрация: почему мониторы выходят из строя</h2>
 
 <p>На полях и в хозяйстве мониторы работают в тяжёлых условиях: пыль, мойка, перепады температуры и вибрация. Это даёт типичные поломки.</p>
 
-<p>Типичные картины:<br>🔹 конденсат внутри после мороза и тёплой кабины: плата окисляется, экран мутнеет;<br>🔹 вода от мойки на разъёмах: окислы на контактах, плавающие ошибки;<br>🔹 пыль на плате и радиаторе: перегрев, зависания, отключения на жаре;<br>🔹 вибрация: трескаются пайки и разъёмы, экран пропадает при ударах;<br>🔹 перебитый кабель у джойстика или монитора: пропадает связь в определённых положениях.<br>Не мойте монитор и разъёмы напором воды, а при попадании влаги отключите питание и не включайте до просушки. Подробнее о том, что делать, — в разделе вопросов ниже.</p>
+<p>Не мойте монитор и разъёмы напором воды, а при попадании влаги отключите питание и не включайте, пока монитор не осмотрят. Подробнее о том, что делать, — в разделе вопросов ниже.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📝</span> Подготовка к ремонту: что записать и сохранить</h2>
 
 <p>Перед снятием монитора или блока важно сохранить информацию, потому что после замены или ремонта она бывает потеряна.</p>
 
-<p>Что сделать до снятия:<br>🔹 записать модель, серийный номер и номер детали с шильдика;<br>🔹 сфотографировать разъёмы и подключение до отсоединения;<br>🔹 по возможности сохранить настройки и калибровки: на ряде машин они хранятся в мониторе или блоке и пропадают при замене;<br>🔹 записать, при каких условиях проявляется сбой: холод, жара, вибрация, влага;<br>🔹 не вскрывать блок самостоятельно: платы боятся статики и грязи.<br>Когда блок сильно повреждён, иногда проще заменить его, но решение принимают после проверки платы. Если неисправность в проводке или связи, помогает <a href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">диагностика грузовых и спецтехники</a>. Пример из практики — <a href="/novosti-i-rekomendatsii/ceiyhgb2c1-kombain-fendt-2023-ne-nabiral-oboroti">комбайн Fendt не набирал обороты</a>.</p>
+<p>Как снять и упаковать блок, написано выше. До снятия стоит сделать ещё две вещи:<br>🔹 по возможности сохранить настройки и калибровки: на ряде машин они хранятся в мониторе или блоке и пропадают при замене;<br>🔹 записать, при каких условиях проявляется сбой: холод, жара, вибрация, влага.<br>Когда блок сильно повреждён, иногда проще заменить его, но решение принимают после проверки платы. Если неисправность в проводке или связи, помогает <a href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">диагностика грузовых и спецтехники</a>. Пример из практики — <a href="/novosti-i-rekomendatsii/ceiyhgb2c1-kombain-fendt-2023-ne-nabiral-oboroti">комбайн Fendt не набирал обороты</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔢</span> Коды по питанию и связи блоков — разбор</h2>
-
-<div class="vtab" data-v17="8"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>Проверка питания техники</caption><thead><tr><th>Что проверяют</th><th>Почему</th></tr></thead><tbody><tr><td>Аккумуляторы и клеммы</td><td>После зимней стоянки батарея сдаёт</td></tr><tr><td>Массы на раме и кабине</td><td>Нестабильный экран, ошибки связи</td></tr><tr><td>Предохранители и реле</td><td>Окисленные контакты, плавающее напряжение</td></tr><tr><td>Генератор и регулятор</td><td>Низкое или высокое напряжение вредит платам</td></tr><tr><td>Проводка у шарниров</td><td>Жгуты ломаются раньше</td></tr></tbody></table></div>
 
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды SPN пишут двигатели многих тракторов и комбайнов, как и у грузовиков.<br><a href="https://help.avtoelektrik-pro.kz/kody/spn-627/" target="_blank" rel="noopener">SPN 627</a> — питание блока двигателя;<br><a href="https://help.avtoelektrik-pro.kz/kody/spn-158/" target="_blank" rel="noopener">SPN 158</a> — напряжение от замка зажигания;<br><a href="https://help.avtoelektrik-pro.kz/kody/spn-629/" target="_blank" rel="noopener">SPN 629</a> — блок управления двигателем (ЭБУ);<br><a href="https://help.avtoelektrik-pro.kz/kody/u0100/" target="_blank" rel="noopener">U0100</a> — нет связи с блоком управления двигателем.</p>
 
@@ -868,6 +873,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="price-row"><span>Гарантия на работу</span><span class="p pt">входит в стоимость</span></div>
       <p class="muted" style="margin:12px 0 0">Точную цену называю до начала работ. Консультация по телефону — бесплатно.</p>
     </div>
+      <div class="lipko">
       <div class="aside reveal" style="margin-top:14px">
         <b>Быстрая заявка</b>
         <form class="form" style="margin-top:12px" novalidate>
@@ -881,6 +887,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
         <b>Полезное</b>
         <a class="mini" style="margin:8px 0 8px" href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок — расшифровка</a>
         <a class="mini" href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a>
+      </div>
       </div>
     </aside>
   </div>
@@ -1067,7 +1074,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

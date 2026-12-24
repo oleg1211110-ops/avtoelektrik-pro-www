@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ab34a64e">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=00cce8d4">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Как восстановить иммобилайзер самостоятельно — причины неисправности и способы ремонта</title>
 <meta name="description" content="Подробная инструкция по восстановлению иммобилайзера своими руками. Причины неисправности, проверка ключа, антенны, проводки и блока управления.">
@@ -182,9 +182,9 @@ a.svc{color:var(--tx)}
 .vid{aspect-ratio:9/16;background:linear-gradient(135deg,var(--grad1),var(--heroA));border:1px solid var(--ln);border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--mut);padding:14px}
 .vid .play{width:52px;height:52px;border-radius:50%;background:var(--acc);color:#111;display:grid;place-items:center;font-size:22px;margin:0 auto 8px}
 details.q{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:0;margin:0 0 10px;overflow:hidden}
-details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.q summary{cursor:pointer;font-weight:700;padding:15px 18px;list-style:none;display:flex;justify-content:flex-start;gap:12px}
 details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px}
+details.q summary::after{content:"+";color:var(--acc);font-weight:800;font-size:20px;margin-left:auto}
 details.q[open] summary::after{content:"–"}
 details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* Пара «Позвонить мастеру + Написать в WhatsApp» внутри виджетов help (ao-site.js: ctas(); w-car, w-engine — своя) не
@@ -194,6 +194,10 @@ details.q .a{padding:0 18px 16px;color:var(--tx2);font-size:14.5px}
 /* 17.12: заголовок карточки виджета help на 821 px не влезал («Грузовик: бортсеть 24 В…» — 121 px в 112 px):
    шрифт тянется от ширины экрана, длинное слово переносится, а не вылезает. Правило гейта «поплывший текст». */
 .ao-w .aox .card h3{font-size:clamp(17px,calc(1.4vw + 8px),22px);overflow-wrap:break-word;hyphens:auto}
+/* 25.12: заголовок сцены в колонке статьи не помещался и уходил под карточку; на планшете сцена — в одну колонку. */
+.ao-w .aox h2{font-size:clamp(24px,calc(1.1vw + 15px),32px);overflow-wrap:break-word;hyphens:auto}
+@media(min-width:821px) and (max-width:1100px){.ao-w .aox{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:1101px){.ao-w .w-dpf .rd .v{font-size:16px}}
 .faqx .fg{font-size:17px;font-weight:700;color:var(--acc);margin:24px 0 10px;padding-top:12px;border-top:1px solid var(--ln);display:flex;align-items:center;gap:8px;letter-spacing:.2px}
 .faqx .fg:first-of-type{border-top:0;padding-top:0;margin-top:4px}
 .faqx details.q summary{font-weight:600}
@@ -451,6 +455,7 @@ footer .foot-official .fo-txt b{color:var(--tx);font-weight:700}
 }
 label.burger{user-select:none}
 .two-col{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+@media(min-width:821px){.two-col>aside{align-self:stretch}.two-col>aside>.lipko{position:sticky;top:78px}}
 /* заметный блок помощника (оранжевый) */
 .helper-band{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#1a1206}
 .helper-band .wrap{padding-block:26px}
@@ -855,7 +860,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <li>Попробуйте запустить двигатель</li>
 </ol>
 
-<div class="klcar" role="img" aria-label="Прописка ключей: программатор записывает новые ключи в блок иммобилизатора, ключи подтверждаются по очереди"><style>.klcar{position:relative;background:radial-gradient(130% 100% at 72% 0%,rgba(255,165,0,.12),transparent 55%),linear-gradient(165deg,#161b21,#0c0f12);border:1px solid #2a2f36;border-radius:16px;padding:16px;overflow:hidden;margin:4px 0 10px}.klcar svg{width:100%;height:auto;display:block}.kl-body{fill:url(#klbody);stroke:#39434e;stroke-width:1.2}.kl-glass{fill:url(#klglass)}.kl-panel{fill:#10151a;stroke:#2a333c;stroke-width:1.5}.kl-key{fill:#18212b;stroke:#54606d;stroke-width:1.6;opacity:.9}.kl-keyb{fill:#54606d}.kl-ok{fill:#13181e;stroke:#4cd37b;stroke-width:2;opacity:.95}.kl-tick{fill:none;stroke:#4cd37b;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.95}.kl-bar{fill:#ffb63a;transform-box:fill-box;transform-origin:left center}.kl-cable{fill:none;stroke:#ffb63a;stroke-width:2.4;stroke-dasharray:6 6;stroke-linecap:round}.kl-ecu{fill:#18212b;stroke:#ffb63a;stroke-width:1.6}.kl-glow{fill:url(#klglow)}@media (prefers-reduced-motion:no-preference){.kl-cable{animation:kl-flow 1.2s linear infinite}.kl-glow{animation:kl-pulse 2.4s ease-in-out infinite}.kl-bar{animation:kl-fill 6s ease-in-out infinite}.kl-c1{animation:kl-c1 6s ease-in-out infinite}.kl-c2{animation:kl-c2 6s ease-in-out infinite}.kl-c3{animation:kl-c3 6s ease-in-out infinite}.kl-k1{animation:kl-c1 6s ease-in-out infinite}.kl-k2{animation:kl-c2 6s ease-in-out infinite}.kl-k3{animation:kl-c3 6s ease-in-out infinite}}@keyframes kl-flow{to{stroke-dashoffset:-24}}@keyframes kl-pulse{0%,100%{opacity:.25}50%{opacity:1}}@keyframes kl-fill{0%{transform:scaleX(.03)}80%,100%{transform:scaleX(1)}}@keyframes kl-c1{0%,10%{opacity:.2}22%,92%{opacity:1}100%{opacity:.2}}@keyframes kl-c2{0%,34%{opacity:.2}46%,92%{opacity:1}100%{opacity:.2}}@keyframes kl-c3{0%,58%{opacity:.2}70%,92%{opacity:1}100%{opacity:.2}}</style><svg viewBox="0 0 700 300" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="klbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36424f"/><stop offset=".42" stop-color="#232e39"/><stop offset="1" stop-color="#12181f"/></linearGradient><linearGradient id="klglass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3c4d"/><stop offset="1" stop-color="#1a2531"/></linearGradient><radialGradient id="klglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb63a" stop-opacity=".6"/><stop offset=".6" stop-color="#ffb63a" stop-opacity=".22"/><stop offset="1" stop-color="#ffb63a" stop-opacity="0"/></radialGradient><g id="klwheel"><circle r="52" fill="#0a0d10" stroke="#1b2127" stroke-width="2"/><circle r="34" fill="#171d23" stroke="#3c4650" stroke-width="2"/><circle r="21" fill="#0e1317" stroke="#2a333c" stroke-width="1.5"/><g stroke="#aeb8c2" stroke-width="3.4" stroke-linecap="round"><line x1="0" y1="8" x2="0" y2="31"/><line x1="6.7" y1="2.2" x2="29.5" y2="9.6"/><line x1="-6.7" y1="2.2" x2="-29.5" y2="9.6"/><line x1="-4.1" y1="-5.7" x2="-18.2" y2="-25.1"/><line x1="4.1" y1="-5.7" x2="18.2" y2="-25.1"/></g><circle r="7.5" fill="#2b343d" stroke="#444f59" stroke-width="1.5"/></g></defs><ellipse cx="360" cy="288" rx="290" ry="11" fill="#000" opacity=".4"/><path class="kl-body" d="M72,230 L67,206 Q67,189 88,182 L122,176 C168,172 216,150 258,120 Q266,112 288,111 L356,110 Q384,111 400,125 L472,166 L612,182 Q636,186 638,203 L636,217 L620,230 L574,230 A52,52 0 0,0 466,230 L239,230 A52,52 0 0,0 131,230 Z"/><path class="kl-glass" d="M270,120 Q276,114 290,114 L354,113 Q376,114 389,128 L430,160 L250,152 Q258,132 270,120 Z"/><ellipse class="kl-glow" cx="325" cy="146" rx="46" ry="26"/><rect class="kl-ecu" x="311" y="138" width="28" height="16" rx="3"/><rect x="316" y="143" width="18" height="2.4" fill="#54606d"/><rect x="316" y="148" width="12" height="2.4" fill="#54606d"/><use href="#klwheel" transform="translate(185,236)"/><use href="#klwheel" transform="translate(520,236)"/><path class="kl-cable" d="M339,146 C380,150 420,140 450,112"/><rect class="kl-panel" x="440" y="12" width="232" height="100" rx="12"/><g transform="translate(470,0)"><g class="kl-k1"><circle class="kl-key" cx="14" cy="34" r="11"/><rect class="kl-keyb" x="12" y="43" width="4" height="14" rx="1.5"/><rect class="kl-keyb" x="16" y="49" width="6" height="3" rx="1"/></g><g class="kl-c1"><circle class="kl-ok" cx="14" cy="72" r="9"/><path class="kl-tick" d="M9.5 72 L13 75.5 L19 68.5"/></g></g><g transform="translate(540,0)"><g class="kl-k2"><circle class="kl-key" cx="14" cy="34" r="11"/><rect class="kl-keyb" x="12" y="43" width="4" height="14" rx="1.5"/><rect class="kl-keyb" x="16" y="49" width="6" height="3" rx="1"/></g><g class="kl-c2"><circle class="kl-ok" cx="14" cy="72" r="9"/><path class="kl-tick" d="M9.5 72 L13 75.5 L19 68.5"/></g></g><g transform="translate(610,0)"><g class="kl-k3"><circle class="kl-key" cx="14" cy="34" r="11"/><rect class="kl-keyb" x="12" y="43" width="4" height="14" rx="1.5"/><rect class="kl-keyb" x="16" y="49" width="6" height="3" rx="1"/></g><g class="kl-c3"><circle class="kl-ok" cx="14" cy="72" r="9"/><path class="kl-tick" d="M9.5 72 L13 75.5 L19 68.5"/></g></g><rect x="460" y="94" width="192" height="6" rx="3" fill="#1b2430"/><rect class="kl-bar" x="460" y="94" width="192" height="6" rx="3"/></svg></div><h3 class="wp-block-heading">Шаг 6. Повторная синхронизация ключа</h3>
+<div class="kn kn-v" role="img" aria-label="Прописка ключей: программатор записывает новые ключи в блок иммобилизатора, ключи подтверждаются по очереди"><img src="/assets/video/scena-immo-propiska.webp?v=1f013a" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-immo-propiska.mp4?v=93f496"></video></div><h3 class="wp-block-heading">Шаг 6. Повторная синхронизация ключа</h3>
 
 <p>На некоторых авто помогает:</p>
 
@@ -883,7 +888,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Если ошибка всё равно возвращается — нужно проверять антенну, ключ и блок на оборудовании. Ключи прописываю — подробнее в статье «<a href="/novosti-i-rekomendatsii/oxoajvos61-kak-propisat-klyuch-v-immobilaizer">как прописать ключ в иммобилайзер</a>».</p>
 
-<div class="kn kn-v" role="img" aria-label="Ремонт проводки: чистка окисленных контактов разъёма"><img src="/assets/video/usluga-vn_kontakt.webp?v=6209b9" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_kontakt.mp4?v=81c191"></video></div><p class="kn-t">Контакт</p><h2 class="wp-block-heading">🔘 Кольцо иммобилайзера: что с ним бывает</h2>
+<div class="kn kn-v" role="img" aria-label="Ремонт проводки: чистка окисленных контактов разъёма"><img src="/assets/video/usluga-vn_kontakt.webp?v=6209b9" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_kontakt.mp4?v=81c191"></video></div><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p><h2 class="wp-block-heading">🔘 Кольцо иммобилайзера: что с ним бывает</h2>
 
 <p>Кольцо — это антенна: катушка вокруг личинки замка зажигания. На машинах с кнопкой Start/Stop антенна спрятана рядом с кнопкой или в салоне. Она читает чип в ключе.</p>
 
@@ -986,14 +991,14 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Как восстановить иммобилайзер" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/uvu4or8kl1-kak-vosstanovit-immobilaizer">Поделиться</button></div>
     </article>
     <aside>
-      <div class="aside reveal">
+      <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Горит значок на панели? В приложении — что он значит, можно ли ехать и что проверить самому.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=immo" target="_blank" rel="noopener">🟡 Значок «иммобилайзер» — можно ли ехать</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%B0%20%D0%BD%D0%B5%20%D0%B2%D0%B8%D0%B4%D0%B8%D1%82%20%D0%BA%D0%BB%D1%8E%D1%87%20%E2%80%94%20%D1%87%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Машина не видит ключ — что проверить?»</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-driver" target="_blank" rel="noopener">🎓 Курс «Для водителей» — все уроки бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
-      </div>
+      </div></div>
     </aside>
   </div>
 </section>
@@ -1106,7 +1111,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=ab34a64e" defer></script>
+<script src="/assets/app.js?v=00cce8d4" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
