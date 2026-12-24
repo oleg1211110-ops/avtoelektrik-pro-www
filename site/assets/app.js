@@ -92,11 +92,14 @@ if(counters.length){
     }
     return false;
   }
-  els.forEach(function(el){
-    var r=el.getBoundingClientRect();
-    if(r.top < vh || r.height > vh*0.7 || inHScroll(el)){ show(el); }
-    else { vo.observe(el); }
-  });
+  // Скорость 24.12: сначала все замеры, потом классы — вперемешку браузер пересчитывал раскладку на каждой карточке;
+  // пока поверх страницы вступление (html.vs-1), меряем после его первого кадра.
+  function init(){
+    if(document.documentElement.classList.contains('vs-1')){ setTimeout(init,30); return; }
+    els.map(function(el){ var r=el.getBoundingClientRect(); return r.top < vh || r.height > vh*0.7 || inHScroll(el); })
+      .forEach(function(on,i){ if(on) show(els[i]); else vo.observe(els[i]); });
+  }
+  init();
   // Страховка от невидимого текста: показываем по скроллу напрямую (не только через IO), и через 2.5с — всё оставшееся.
   function sweep(){ var h=window.innerHeight||0; for(var i=0;i<els.length;i++){ var e=els[i]; if(!e.classList.contains('shown') && e.getBoundingClientRect().top < h*0.95) show(e); } }
   var _t=false; function _onSc(){ if(_t)return; _t=true; requestAnimationFrame(function(){_t=false;sweep();}); }
@@ -558,7 +561,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='4bb8f5cd', AK=null, AKP=null, AKC={};
+  var AKV='32492f8f', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
