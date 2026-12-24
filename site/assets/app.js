@@ -560,14 +560,14 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   var ZN=[];
   function znMatch(t,last){var n=norm(t);for(var i=0;i<ZN.length;i++){if(!ZN[i].last===!last&&ZN[i].re.test(n))return ZN[i];}return null;}
   /* тема ведёт на готовый совет приложения (go) — на эталоне показываем тот же совет целиком из общей базы; нет базы — короткий ответ темы */
-  function znGo(z,t){if(z.g&&AKV&&!z.partner){akLoad().then(function(){if(AK&&AK.n[z.g])znReply(z,t);else akGo(z.g,t,function(){znReply(z,t);});});}else znReply(z,t);}
+  function znGo(z,t){if(z.g&&AKV&&!z.partner){akLoad().then(function(){if(AK&&AK.n[z.g]&&AK.n[z.g].q!==z.a[0])znReply(z,t);else akGo(z.g,t,function(){znReply(z,t);});});}else znReply(z,t);}
   function znReply(z,t){for(var i=0;i<z.a.length;i++)addBot(z.a[i]);if(EAP){if(z.pro)addBot(z.pro);if(z.tel)telBtn(z.tel[0],z.tel[1]);if(z.l)linkBtn(z.l[0],z.l[1]);}if(z.les){addBot('📚 Есть урок по этой теме:');linkBtn('«'+z.les[0]+'»',z.les[1]);}else lesBtn(z.u);if(z.o&&z.o.length){addBot(z.oh);akChips(z.o,t);}if(!(EAP&&z.partner))waBtn(t,z.t);}
 
   /* Общая база с приложением — «один мозг, два окна» (Олег 17.12.2026: «нам нежелательно сильно далеко отпускать»): правила,
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='703aaf4a', AK=null, AKP=null, AKC={};
+  var AKV='463c5db8', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
@@ -585,7 +585,19 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     if(AKC[id])return Promise.resolve(AKC[id]);
     return fetch('/assets/pbot/r/'+id+'.json?v='+AKV).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(c){AKC[id]=c;return c;});
   }
+  /* 24.12.2026 (Олег): большой расход — сначала «быстро ли греется мотор?». Ответ своими словами на пяти таких вопросах; norm — куда ведёт «греется нормально» */
+  function fuelQ(norm){
+    return [[/не\s*(знаю|уверен|замечал|обращал|смотрел|помню)|(^|\s)нет\s*стрелк|стрелки\s*нет|как\s*(это\s*)?(проверить|узнать|понять)|not\s*sure|don\s*t\s*know|no\s*(idea|gauge)|how\s*(do|can|to)|білмей|қалай/, 'R_z_fuel_check'],
+      [/^(?!.*(не\s*(долго|пада)|недолго|кип|перегр|красн|overheat|boil|қайна|қызып\s*кет))(?=.*((^|\s)(долг[оаи]|дольше|плохо|медлен[а-я]*|слабо|еле|едва)(\s|$)|не\s*(про|на)?гре|холодн|чуть\s*тепл|полчаса|[3-6]0\s*мин|мин[а-я]*\s*[3-6]0|пада|опуска|^нет$|slow|long|forever|barely|cold|drop|never|half\s*an\s*hour|ұзақ|узак|баяу|әрең|нашар|суық|қызбай|түс|^жоқ$|^no$))/, 'R_z_fuel_cold'],
+      [/^(?!.*(не\s*(завод|крут|едет|тян|работа)|глох|троит|дым|запах|start|stall|smok|smell|от\s*алмай|сөн|түтін|иіс))(?=.*(после|помен|замен|менял|ремонт|чинил|after|since|repla|repair|ауыстыр|жөнде|кейін))/, 'R_z_fuel_after'],
+      [/^(?!.*(ненорм|не\s*норм|кип|перегр|красн|overheat|boil))(?=.*(норм|хорошо|быстро|обычно|в\s*порядке|не\s*долго|недолго|^да$|^(за\s*)?(5|7|8|10|15)\s*мин|fine|normal|quick|fast|^yes$|^ok$|дұрыс|жақсы|тез|^иә$))/, norm]];
+  }
+  var AKQ='';   /* вопрос о прогреве, на который ждём ответ */
+  function akAns(t){var id=AKQ;AKQ='';if(!id||!AK||!AK.n[id]||PRICE.test(norm(t)))return '';
+    var n=norm(t).replace(/[^a-zа-яәғқңөұүһі0-9]+/g,' ').trim(),o=AK.n[id].o,h,i,j;if(n.length>60)return '';
+    h=fuelQ(o[1][1]);for(i=0;i<h.length;i++)if(h[i][0].test(n))for(j=0;j<o.length;j++)if(o[j][1]===h[i][1])return h[i][1];return '';}
   function akGo(id,t,fb){
+    AKQ=/^fuel_q/.test(id)?id:'';
     if(AK&&AK.n[id]){addBot(AK.n[id].q);akChips(AK.n[id].o,t);return;}
     akCard(id).then(function(c){akShow(c,t,id);}).catch(function(){if(fb)fb();else{addBot(FALLBACK);waBtn(t,null);}});
   }
@@ -617,7 +629,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   var FALLBACK='Понял вас. Опишите своими словами, что происходит и после чего началось — что недавно делали с машиной (ремонт, мойка, замена аккумулятора, сигнализация). Так подскажу, что проверить самому.\n\nЕсть код ошибки — просто напишите его. А можно сразу отправить вопрос Олегу — ответит лично.';
   var HEXQ=false;
   function respond(t){
-    var sf=safeMatch(t);
+    var aq=akAns(t),sf=safeMatch(t);
     if(sf){rxReply(sf,t);return;}
     var code=findCode(t);
     if(code){codeReply(code,t);return;}
@@ -627,6 +639,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     if(bx.ok.length){bmwReply(bx.ok,t,bx.pos);return;}
     var pr=preMatch(t);
     if(pr){rxReply(pr,t);return;}
+    if(aq){akGo(aq,t);return;}
     akLoad().then(function(){   /* на эталоне темы знания приходят вместе с общей базой; у клонов — уже в app.js */
       var z=znMatch(t);
       if(z){znGo(z,t);return;}
