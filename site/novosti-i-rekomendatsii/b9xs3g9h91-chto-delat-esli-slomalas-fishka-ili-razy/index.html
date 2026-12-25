@@ -768,7 +768,16 @@ details[open]::details-content{block-size:auto}
 <li>окислены ли контакты;</li>
 
 <li>оборваны ли провода.</li>
-</ul>
+</ul><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/usluga-vn_kontakt.webp?v=6209b9" alt="Разъём с зелёным налётом на контактах, после чистки контакты блестят и ток проходит" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_kontakt.mp4?v=81c191"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Зелень на контактах видно сразу, если разъединить фишку</p>
 
 <p><strong>2. Безопасность прежде всего</strong></p>
 
@@ -806,7 +815,7 @@ details[open]::details-content{block-size:auto}
 
 <p>После ремонта подключите разъём и проверьте работу системы. Если проблема осталась, возможно, повреждён сам провод или модуль, тогда потребуется диагностика автоэлектрика.</p>
 
-<p>По моей практике, код ошибки или «нет связи с блоком» ещё не значит, что сам блок неисправен: сначала фишка и разъём. И часто один 5-вольтовый датчик, который замкнуло, роняет общее питание, и связь пропадает сразу у нескольких блоков.</p>
+<p>По моей практике, код ошибки или «нет связи с блоком» ещё не значит, что сам блок неисправен: сначала фишка и разъём. И часто один 5-вольтовый датчик, который замкнуло, роняет общее питание, и связь пропадает сразу у нескольких блоков.</p><div class="kn kn-v"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="Мультиметр и жёлтый провод: место обрыва нашли и соединили" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><p class="kn-t">Сначала проверяют фишку и провод до блока, а уже потом сам блок</p>
 
 <p><strong>5. Когда вызывать специалиста</strong></p>
 
@@ -824,7 +833,7 @@ details[open]::details-content{block-size:auto}
 <li>избегайте резких рывков <a href="/remont-provodki-avto">проводки</a> при ремонте.</li>
 </ul>
 
-<p>Фишки промывают контактными средствами; WD-40 подходит не всегда. Исключение — разъёмы кислородных датчиков (лямбда-зондов): Saab требует держать разъём датчика и колодку жгута свободными от смазки и грязи и не наносить на них контактный очиститель и другие материалы — они могут попасть внутрь датчика. Так же осторожно со смазкой в других разъёмах: сначала узнайте, что допустимо для вашей машины.</p>
+<p>Фишки промывают контактными средствами; WD-40 подходит не всегда. Исключение — разъёмы кислородных датчиков (лямбда-зондов): Saab требует держать разъём датчика и колодку жгута свободными от смазки и грязи и не наносить на них контактный очиститель и другие материалы — они могут попасть внутрь датчика. Так же осторожно со смазкой в других разъёмах: сначала узнайте, что допустимо для вашей машины.</p><div class="kn kn-v"><img src="/assets/video/vnutri-gruz_rozetka.webp?v=2989d7" alt="Розетка прицепа с зелёными контактами: контакты очистили, огни горят" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-gruz_rozetka.mp4?v=382b8e"></video></div><p class="kn-t">Окисленные контакты промывают контактным средством</p>
 
 <p><em>Источники, сверено 09.12.2026: <a href="https://saabwisonline.com/9-4x/2011/0-general/general/location-of-components/heated-oxygen-and-oxygen-sensor-caution" target="_blank" rel="nofollow noopener">Saab WIS 9-4x — кислородные датчики</a>.</em></p>
 

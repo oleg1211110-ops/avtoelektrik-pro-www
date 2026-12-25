@@ -760,7 +760,16 @@ details[open]::details-content{block-size:auto}
 
 <p>Проще говоря: блок управления двигателем (ЭБУ) сравнивает сигналы от этих датчиков и проверяет, совпадают ли они по фазам. Если сигналы «не сходятся» — появляется ошибка корреляции.</p>
 
-<h2 class="wp-block-heading">Какие датчики участвуют</h2>
+<h2 class="wp-block-heading">Какие датчики участвуют</h2><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/scena-skorost-datchik.webp?v=afca38" alt="Датчик у зубчатого колеса: на экране ровная линия, потом чёткие импульсы" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-skorost-datchik.mp4?v=ec948b"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Датчик считает метки на вращающемся валу и отправляет сигнал блоку</p>
 
 <p>В большинстве случаев речь идёт о двух основных датчиках:</p>
 
@@ -840,7 +849,7 @@ details[open]::details-content{block-size:auto}
 <li>Ошибки при замене цепи</li>
 </ul>
 
-<h3 class="wp-block-heading">Какие коды показывает сканер</h3>
+<h3 class="wp-block-heading">Какие коды показывает сканер</h3><div class="kn kn-v"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="Щиток приборов с горящим Check Engine и подключённый сканер" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Код расхождения не называет неисправную деталь, поэтому начинают с проверки</p>
 
 <p>Корреляцию распредвала с коленвалом проверяет блок управления, и при расхождении записывает коды <strong>P0016</strong> и <strong>P0017</strong> — это первый ряд цилиндров, датчики A и B (обычно впускной и выпускной распредвалы). На V-образных моторах второй ряд даёт P0018 и P0019.</p>
 
@@ -848,7 +857,7 @@ details[open]::details-content{block-size:auto}
 
 <p><em>Источники, сверено 09.12.2026: <a href="https://obdeleven.com/p0016" target="_blank" rel="nofollow noopener">OBDeleven — P0016, причины</a>.</em></p>
 
-<h2 class="wp-block-heading">Как проверить корреляцию датчиков</h2>
+<h2 class="wp-block-heading">Как проверить корреляцию датчиков</h2><div class="kn kn-v"><img src="/assets/video/scena-parametry-poryadok.webp?v=5470a2" alt="Сканер подключён к мотору, на экране строка за строкой идут показания датчиков" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-parametry-poryadok.mp4?v=0b4e75"></video></div><p class="kn-t">Фазы и синхронизацию смотрят сканером на работающем моторе</p>
 
 <p>Даже без сложного оборудования можно сделать базовую проверку:</p>
 

@@ -756,7 +756,16 @@ details[open]::details-content{block-size:auto}
       <picture><source type="image/webp" srcset="/assets/img/b754167850053dacc75e-c800.webp 800w, /assets/img/b754167850053dacc75e.webp 1408w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1408" height="880" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/b754167850053dacc75e.jpg" alt="Автоэлектрик в Турксибском районе" loading="eager" decoding="async"></picture>
       <div class="prose"><p>Турксибский район — промышленный и транспортный: проспект Суюнбая, улица Алтай, Ухтомского и вокзал Алматы-1. Здесь работают грузовики, фургоны, <a href="/avtoelektrik-gazel">Газели</a> и коммерческие микроавтобусы, а простой для них — это убытки. Поэтому приезжаю с грузовым и легковым сканером, на 12 и 24 В.</p>
 
-<h3 class="wp-block-heading">Для кого я здесь чаще всего нужен</h3>
+<h3 class="wp-block-heading">Для кого я здесь чаще всего нужен</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/usluga-vn_g24.webp?v=018678" alt="Два аккумулятора тягача: заряд растёт, фары грузовика загораются" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_g24.mp4?v=6b33ae"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">На грузовиках два аккумулятора и 24 вольта: клеммы и кабели проверяют под нагрузкой</p>
 
 <ul class="wp-block-list">
 <li><strong>водитель грузовика у базы или стоянки возле Алматы-1</strong> — не заводится ночью, на панели ни одной лампы: проверяю массу, клеммы, реле стартера и питание ЭБУ;</li>
@@ -786,7 +795,7 @@ details[open]::details-content{block-size:auto}
 
 <p>По теме: <a href="https://avtoelektrik-pro.kz/gruzovoy-avtoelektrik">грузовой автоэлектрик</a>, <a href="https://avtoelektrik-pro.kz/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">диагностика грузовых</a>, <a href="https://avtoelektrik-pro.kz/remont-provodki-avto">ремонт проводки</a>.</p>
 
-<h3 class="wp-block-heading">Типичный разбор: Газель с пропадающим пуском</h3>
+<h3 class="wp-block-heading">Типичный разбор: Газель с пропадающим пуском</h3><div class="kn kn-v"><img src="/assets/video/usluga-vn_gmassa.webp?v=87b7e3" alt="Ржавая клемма массы на раме: её зачистили, мультиметр показывает норму" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gmassa.mp4?v=8271de"></video></div><p class="kn-t">Масса на раме окислилась, и запуск то есть, то нет</p>
 
 <p>Бус на Суюнбая то заводится, то нет, через день проблема уходит сама. Это почти всегда контакт: окисленная клемма, потёртый кабель стартера или ненадёжная масса на раме. На месте проверяю падение напряжения на каждом участке цепи — от АКБ до стартера и обратно, — и нахожу слабое место. Заодно считываю ошибки по CAN-шине, чтобы не пропустить второй дефект, который проявится позже.</p>
 
@@ -804,7 +813,7 @@ details[open]::details-content{block-size:auto}
 <li>если стоит дополнительное оборудование, попробуйте отключить его и завестись.</li>
 </ul>
 
-<h3 class="wp-block-heading">Особенности работы с грузовым транспортом</h3>
+<h3 class="wp-block-heading">Особенности работы с грузовым транспортом</h3><div class="kn kn-v"><img src="/assets/video/usluga-vn_gpusk.webp?v=e8db09" alt="Мотор грузовика с генератором, стартером и двумя аккумуляторами" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gpusk.mp4?v=caf558"></video></div><p class="kn-t">Сначала смотрят, не проседает ли питание, потом читают ошибки</p>
 
 <p>Для грузовиков на Суюнбая и у вокзала у меня отдельный подход. Сначала смотрю, нет ли просадки напряжения по цепи 24 В, потом снимаю ошибки блока двигателя и приборной панели. Только после этого решаю, что именно менять: реле, датчик, стартер или кабель. Простой машины стоит денег, поэтому стараюсь закрыть задачу за один приезд и всегда называю цену до начала работ.</p>
 

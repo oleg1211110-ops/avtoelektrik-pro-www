@@ -759,7 +759,16 @@ details[open]::details-content{block-size:auto}
 
 <p>На тяжёлых Foton (Auman) стоит двигатель Cummins ISG, на лёгких (Aumark) — Cummins ISF. Диагностика по Cummins (J1939 SPN/FMI); часть версий идёт вообще без SCR (Euro III) — смотрю по году и комплектации.</p>
 
-<p>Качество реагента проверяю прибором, а не на глаз — видно, настоящий AdBlue или разбавленный/старый (бывает, старую мочевину просто сливают и доливают что попало). Сами ошибки мочевины читаю на <a href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">компьютерной диагностике грузовых</a>, а если причина в блоке управления — делаю <a href="/remont-avtokompyutera">ремонт ЭБУ</a>. Рядом по теме — <a href="/prozhig-sazhevogo-filtra-dpf">прожиг сажевого фильтра (DPF)</a>.</p>
+<p>Качество реагента проверяю прибором, а не на глаз — видно, настоящий AdBlue или разбавленный/старый (бывает, старую мочевину просто сливают и доливают что попало). Сами ошибки мочевины читаю на <a href="/kompyuternaya-diagnostika-gruzovykh-avto-v-almaty">компьютерной диагностике грузовых</a>, а если причина в блоке управления — делаю <a href="/remont-avtokompyutera">ремонт ЭБУ</a>. Рядом по теме — <a href="/prozhig-sazhevogo-filtra-dpf">прожиг сажевого фильтра (DPF)</a>.</p><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><picture><source type="image/webp" srcset="/assets/img/foto/adblue-modul-datchik-niz.webp"><img width="900" height="736" src="/assets/img/foto/adblue-modul-datchik-niz.jpg" alt="Датчик на модуле бака мочевины, вид снизу" style="object-position:50% 50%" loading="lazy" decoding="async"></picture></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Датчик в баке мочевины следит за уровнем и качеством реагента</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🚛</span> Отключение AdBlue мочевины на Foton</h2>
 
@@ -769,7 +778,7 @@ details[open]::details-content{block-size:auto}
 
 <p>Несмотря на экологическую функцию, в реальных условиях эксплуатации система часто становится причиной ошибок и простоев техники.</p>
 
-<h3 class="wp-block-heading">Частые проблемы AdBlue на Foton</h3>
+<h3 class="wp-block-heading">Частые проблемы AdBlue на Foton</h3><div class="kn kn-v"><picture><source type="image/webp" srcset="/assets/img/foto/adblue-modul-zmeevik-podogreva.webp"><img width="900" height="1200" src="/assets/img/foto/adblue-modul-zmeevik-podogreva.jpg" alt="Модуль бака мочевины со змеевиком подогрева в руках мастера" style="object-position:50% 50%" loading="lazy" decoding="async"></picture></div><p class="kn-t">Змеевик подогрева: зимой мочевина без него замерзает</p>
 
 <p>Владельцы Foton часто сталкиваются с такими неисправностями:</p>
 

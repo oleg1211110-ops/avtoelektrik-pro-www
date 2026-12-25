@@ -760,7 +760,16 @@ details[open]::details-content{block-size:auto}
 
 <p>Автомобиль находился <strong>в горах</strong>, поэтому диагностика проводилась с выездом на место.</p>
 
-<h3 class="wp-block-heading">Первые признаки неисправности</h3>
+<h3 class="wp-block-heading">Первые признаки неисправности</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/vnutri-et_immo.webp?v=c239ce" alt="Ключ с чипом у замка зажигания, красный замок мигает, потом становится зелёным" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-et_immo.mp4?v=0e123f"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Мигает Security: система не получает данные от блока двигателя</p>
 
 <p>После включения зажигания сразу появились признаки, которые указывали, что проблема может быть значительно шире неисправности бензонасоса.</p>
 
@@ -774,7 +783,7 @@ details[open]::details-content{block-size:auto}
 
 <p>Мигание индикатора Security в данном случае сопровождалось отсутствием связи с ЭБУ двигателя — система не получала необходимые данные от блока управления.</p>
 
-<h3 class="wp-block-heading">Что показала компьютерная диагностика</h3>
+<h3 class="wp-block-heading">Что показала компьютерная диагностика</h3><div class="kn kn-v"><picture><source type="image/webp" srcset="/assets/img/foto/svyaz-blokov-can-pomehi-na-ekrane.webp"><img width="1280" height="800" src="/assets/img/foto/svyaz-blokov-can-pomehi-na-ekrane.jpg" alt="Электронные блоки, соединённые шиной, и прибор с рваным красным сигналом" style="object-position:50% 50%" loading="lazy" decoding="async"></picture></div><p class="kn-t">Остальные блоки на связи, а блок двигателя молчит</p>
 
 <p>При подключении диагностического оборудования остальные доступные электронные блоки автомобиля выходили на связь.</p>
 
@@ -798,7 +807,7 @@ details[open]::details-content{block-size:auto}
 
 <p>При этом связь с блоком управления двигателем не восстановилась.</p>
 
-<h3 class="wp-block-heading">Что рекомендовано</h3>
+<h3 class="wp-block-heading">Что рекомендовано</h3><div class="kn kn-v"><picture><source type="image/webp" srcset="/assets/img/foto/stend-proverki-ebu-mst-9000.webp"><img width="1400" height="1050" src="/assets/img/foto/stend-proverki-ebu-mst-9000.jpg" alt="Стенд для проверки блоков управления на рабочем столе" style="object-position:50% 50%" loading="lazy" decoding="async"></picture></div><p class="kn-t">В сервисе блок двигателя можно проверить на стенде</p>
 
 <p>Для дальнейшего поиска неисправности владельцу было рекомендовано <strong>доставить Nissan Armada в сервис</strong>, где можно продолжить углублённую проверку.</p>
 

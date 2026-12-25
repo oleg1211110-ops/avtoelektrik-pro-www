@@ -786,15 +786,24 @@ details[open]::details-content{block-size:auto}
 
 <p>Подробнее о работах — <a href="https://avtoelektrik-pro.kz/servis">Услуги и цены</a> и <a href="https://avtoelektrik-pro.kz/remont-provodki-avto">ремонт проводки</a>.</p>
 
-<h3 class="wp-block-heading">Типичный разбор: после установки камеры</h3>
+<h3 class="wp-block-heading">Типичный разбор: после установки камеры</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/scena-ao-alarm-drain.webp?v=097fff" alt="Машина ночью на стоянке: сигнализация берёт ток от аккумулятора" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-ao-alarm-drain.mp4?v=c87a8b"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Камера висит на постоянном плюсе и всю ночь тянет ток</p>
 
 <p>В Калкамане и на Шугыле часто ставят видеорегистратор или камеру «по месту», подключая питание напрямую к постоянному плюсу. Через неделю-две АКБ перестаёт держать заряд. Я нахожу такие подключения, перекидываю питание через предохранитель и контакт «зажигание», проверяю ток покоя и убираю разряд. Заодно проверяю, не пострадала ли штатная проводка при установке.</p>
 
-<h3 class="wp-block-heading">Ещё одна ситуация: перегрев и мигание ламп по дороге в центр</h3>
+<h3 class="wp-block-heading">Ещё одна ситуация: перегрев и мигание ламп по дороге в центр</h3><div class="kn kn-v"><img src="/assets/video/scena-generator-shetki.webp?v=ab265a" alt="Генератор в разрезе: щётки стёрлись, лампы и аккумулятор остаются без тока" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-generator-shetki.mp4?v=40ec5c"></video></div><p class="kn-t">Щётки генератора износились: напряжение проседает, лампы мигают</p>
 
 <p>На подъезде от Шугылы и Калкамана до Райымбека машина проходит длинный путь без остановок. Если генератор уже изношен, напряжение просаживается, мигают лампы, на дисплее появляются ошибки электроники. Я измеряю напряжение на ходу, проверяю ремень и состояние щёток генератора, и при необходимости меняю деталь на месте.</p>
 
-<h3 class="wp-block-heading">Разбор глубже: как нахожу причину</h3>
+<h3 class="wp-block-heading">Разбор глубже: как нахожу причину</h3><div class="kn kn-v"><img src="/assets/video/vnutri-et_remen.webp?v=1a9a8b" alt="Генератор с ремнём и вольтметр: ремень натянули, стрелка поднялась" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-et_remen.mp4?v=2d8852"></video></div><p class="kn-t">Прибор, ремень, генератор: причину ищут по порядку</p>
 
 <p>Ток покоя замеряю мультиметром с зажимом в разрыв цепи после того, как машина «заснула», и по очереди вынимаю предохранители, пока ток не упадёт до нормы. Для проводки использую прозвонку и осмотр под обшивкой, чтобы не менять жгут целиком. Это быстрее и дешевле, чем искать неисправность «вслепую».</p>
 
