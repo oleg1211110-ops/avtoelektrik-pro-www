@@ -1,0 +1,3 @@
+(function(){var b=document.currentScript.dataset,s=0,a=Date.now(),t;function g(n){try{ym(108500613,'reachGoal',n,{novost:b.id,gruppa:b.g})}catch(e){}}
+['scroll','pointermove','touchstart','keydown','click'].forEach(function(e){addEventListener(e,function(){a=Date.now()},{passive:true})});
+t=setInterval(function(){if(document.visibilityState!=='visible'||Date.now()-a>45000)return;s++;if(s===60)g('novost_1min');if(s===180){g('novost_3min');clearInterval(t)}},1000)})();
