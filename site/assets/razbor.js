@@ -45,9 +45,10 @@ function init(el){
       var t=D.test.tochki.filter(function(x){return x[0]===d.p})[0],v=fault[2][d.p];
       paint({svet:D.test.svet,ton:'',txt:t[2],pok:[['Прибор на точке «'+t[1]+'»',v],['Должно быть',t[3]]]})}
     else if(d.v&&fault){
+      if(!n){Q('.mr-t').textContent='Сначала замерьте: нажмите на точку на машине.';return}
       if(d.v===fault[0]){b.classList.add('da');A('[data-v]').forEach(function(x){x.disabled=true});once('razbor_nashel');
-        paint(Object.assign({},D.test.gotovo,{ton:'ok',txt:'Верно. '+fault[3]+(n?' Замеров понадобилось: '+n+'.':'')}));Q('.mr-snova').hidden=false}
-      else{b.classList.add('net');b.disabled=true;Q('.mr-t').textContent=n?'Нет, показания другие. Проверьте ещё точку и сравните с нормой.':'Сначала замерьте: нажмите на точку на машине.'}
+        paint(Object.assign({},D.test.gotovo,{ton:'ok',txt:'Верно. '+fault[3]+' Замеров понадобилось: '+n+'.'}));Q('.mr-snova').hidden=false}
+      else{b.classList.add('net');b.disabled=true;Q('.mr-t').textContent='Нет, показания другие. Проверьте ещё точку и сравните с нормой.'}
     }
     else if(b.classList.contains('mr-snova'))start();
   });
