@@ -361,6 +361,12 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
    {re:[/^\s*((на|у)?\s*(акб|аккумулятор[а-я]*|клемм[а-я]*|батаре[а-я]*|напряжени[а-я]*|вольтметр|тестер|мультиметр|показывает|вольтаж|замерил[а-я]*|там|где-?то|около|примерно|все|это)[\s,:—-]*)*12[.,][6-9]\d?\s*(в|v|вольт[а-я]*)?[\s.!?]*$/],t:'аккумулятор 12,6–12,9 В',
     a:['12,6–12,9 В в покое — аккумулятор заряжен. Теперь посмотрите, сколько остаётся, пока крутит стартер: норма — не ниже 9,5–10 В.','• Проседает сильнее или гаснет щиток — клеммы, масса или сам аккумулятор: под нагрузкой он может быть слабым.\n• Держится, а стартер щёлкает и молчит — толстый провод на стартере, втягивающее реле или сам стартер.']}
   );
+  /* Живые обращения 25.12.2026: одно число, год, «понятно» — это не новая беда */
+  if(EAP)PRE.push(
+   {re:[/^\s*(19[89]\d|20[0-3]\d)\s*(г|год[а-я]*|г\.\s*в\.?)?[\s.!]*$/],t:'год выпуска',w:0,a:['Год записал. Что происходит с машиной и после чего началось? Напишите одной фразой, вместе с маркой — подскажу, что проверить.']},
+   {re:[/^\s*(ок(ей)?|понял[аи]?|понятно|ясно|хорошо|ладно|угу|ага|добро|буду\s*(пробовать|проверять)|попробую|проверю|сделаю)[\s,.!)]*(проверю|попробую|сделаю|посмотрю)?[\s,.!)]*$/],t:'понятно',w:0,a:['Хорошо. Проверите — напишите, что получилось, и пойдём дальше.']},
+   {re:[/^\s*[-+]?\d{1,4}([.,]\d{1,3})?[\s.!?]*$/],t:'число без единицы',w:0,a:['Что это за число: давление, вольты, температура, ток или строка со сканера? Напишите название и единицу рядом — например, «давление топлива 3 бар» или «зарядка 13,9 В».']}
+  );
   if(EAP)PRE.push(
    {re:[/^(?!.*(предохран|датчик|реле|блок|номер|бачок|фильтр|разъем|клапан|те[хк][\s.-]*осм))(?:.*(где\s*(вы|ты|олег|мастер|сервис|находит)|(ваш|какой|твой)[^.]{0,10}адрес|куда\s*(подъехать|приехать|ехать|пригнать|подогнать)|как\s*(вас|тебя|к\s*вам)\s*(найти|проехать|доехать))|.*(во\s*сколько|до\s*скольк[иу]|со\s*скольк[иу])[^.]{0,15}(работа|открыт|закрыва|открыва)|.*(график|режим|часы)\s*работ|\s*(адрес|контакты)\s*[?!.]*\s*$|.*работаете\s*(сегодня|завтра|в\s*(суббот|воскрес|выходн|праздник)|ночью|круглосуточн))/],
     t:'адрес и часы работы',a:['Сервис: Алматы, ул. Мартынова, 39. Приём: пн–пт 09:00–18:00, сб 09:00–15:00, воскресенье — выходной. Срочный выезд по Алматы — круглосуточно.','Перед приездом позвоните или опишите поломку здесь — часто видно, что можно проверить самому.'],
@@ -376,7 +382,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
        'Нашли утечку или не нашли — всё равно не заводите: вызовите мастера по ГБО.'+(EAP?'\n\nВ Алматы — мастер по ГБО Виталий: +7 747 662-40-06. В другом городе — мастер по ГБО в вашем городе.':'')],
     tel:EAP?['📞 Виталий, мастер по ГБО: +7 747 662-40-06','+77476624006']:null,
     l:EAP?['🔧 Ремонт ГБО','/remont-gbo-almaty']:null, w:EAP?0:1},
-   {re:/^(?!.*(сцеплен|колодк|тормоз|феродо|дымогенератор))(?:.*(пахн|запах|воня|вонь|несет|несло)[а-я]*\s*(сильно\s*|немного\s*|как\s*будто\s*)?(горел|гар[ьию]|пален|жжен|дым|проводк)|.*горел[а-я]*\s*(проводк|изоляц|пластик|провод)|.*(дым|дымит|дымится|задымил)[а-я]*[^.]{0,15}(капот|проводк|провод|панел|торпед|салон|приборк|щиток|предохран|аккумулятор|акб|стартер|генератор)|.*(капот|проводк|панел|торпед|салон|приборк)[а-я]*[^.]{0,15}(дым|дымит|дымится|задымил)|.*(горит|загорел[а-я]*|плавится|задымил[а-я]*)\s*(проводк|провод|изоляц)|.*проводк[а-я]*\s*(горит|загорел|плавит|дымит)|.*пожар|.*(огонь|пламя)\s*(из|под|в\s*салон)|.*загорел(ась|ся|ось)\s*(машин|авто|мотор|двигател|под\s*капот|салон)(?![^.]{0,40}(^|[^а-я])на\s*(приборн[а-я]*\s*)?(панел|приборк|щитк|табло)|[а-я]*\s*(желт[а-я]*\s*|оранж[а-я]*\s*)?(со?\s*(гаечн|ключ|замк|замоч|волн|крив|след|открыт|стрелк|полос)|между))|.*(машин|авто|двигател)[а-я]*\s*загорел)/,
+   {re:/^(?!.*(сцеплен|колодк|тормоз|феродо|дымогенератор|машинк[а-я]*\s*(с|со|на)\s))(?:.*(пахн|запах|воня|вонь|несет|несло)[а-я]*\s*(сильно\s*|немного\s*|как\s*будто\s*)?(горел|гар[ьию]|пален|жжен|дым|проводк)|.*горел[а-я]*\s*(проводк|изоляц|пластик|провод)|.*(дым|дымит|дымится|задымил)[а-я]*[^.]{0,15}(капот|проводк|провод|панел|торпед|салон|приборк|щиток|предохран|аккумулятор|акб|стартер|генератор)|.*(капот|проводк|панел|торпед|салон|приборк)[а-я]*[^.]{0,15}(дым|дымит|дымится|задымил)|.*(горит|загорел[а-я]*|плавится|задымил[а-я]*)\s*(проводк|провод|изоляц)|.*проводк[а-я]*\s*(горит|загорел|плавит|дымит)|.*пожар|.*(огонь|пламя)\s*(из|под|в\s*салон)|.*загорел(ась|ся|ось)\s*(машин|авто|мотор|двигател|под\s*капот|салон)(?![^.]{0,40}(^|[^а-я])на\s*(приборн[а-я]*\s*)?(панел|приборк|щитк|табло)|[а-я]*\s*(желт[а-я]*\s*|оранж[а-я]*\s*)?(со?\s*(гаечн|ключ|замк|замоч|волн|крив|след|открыт|стрелк|полос)|между))|.*(машин|авто|двигател)[а-я]*\s*загорел)/,
     t:'запах гари / дым / искра',
     a:['⚠️ Запах гари, дым или искра — не заводите и выключите зажигание.',
        'Дым или огонь — сразу выйдите из машины, выведите людей и отойдите. Звоните 112. Огнетушитель — только если пламя маленькое и можно стоять в стороне.',
@@ -435,7 +441,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     var mp={'Р':'P','С':'C','В':'B','А':'A','Е':'E','О':'0','O':'0'};
     return (m[1]+m[2]+m[3]).replace(/[РСВАЕОO]/g,function(x){return mp[x];});
   }
-  function findSpn(t){var m=(t||'').toUpperCase().match(/(?:SPN|СПН)\s*(\d{2,6})/);return m?m[1]:null;}
+  function findSpn(t){var m=(t||'').toUpperCase().match(/(?:SPN|СПН)\s*(\d{2,6})/),b;if(m)return m[1];
+    b=/(^|\D)(5[12]\d{4})(?!\d)/.exec(t||'');return b&&+b[2]>=516096&&+b[2]<=524287&&/код|ошибк|error|fault|code|погрузчик|forklift|экскаватор|трактор|камаз|грузов|тягач/i.test(t)?b[2]:null;}
   /* индекс страниц кодов, которые реально есть на help: ссылку даём только на них, иначе — «пришлите Олегу» (без 404) */
   var KIDX=null;
   function kodyIndex(){if(KIDX)return Promise.resolve(KIDX);return fetch('/assets/kody-bot/_index.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(a){KIDX={};a.forEach(function(s){KIDX[s]=1;});return KIDX;}).catch(function(){return null;});}
@@ -454,7 +461,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
      б) группа известна по структуре SAE — называем ТОЛЬКО раздел системы, деталь не угадываем, даём действия и просим данные;
      в) код производителя (P1xxx, P30xx–P33xx, B1/C1/U1…) — не расшифровываем наугад, нужна марочная диагностика. Тупика нет. */
   function unknownCode(code){
-    if(/^SPN/.test(code))return ['По коду '+code+' готового разбора у меня пока нет. Пришлите его Олегу с маркой и годом машины — разберёт лично и подскажет, что проверить.'];
+    if(/^SPN/.test(code))return ['По коду '+code+' готового разбора у меня пока нет. Пришлите его Олегу с маркой и годом машины — разберёт лично и подскажет, что проверить.'+(EAP?'\n\nSPN и FMI — коды грузовиков и спецтехники. На легковой машине ищите на сканере код вида P0299.':'')];
     var c=code.toUpperCase(),sys=c.charAt(0),t2=c.charAt(1),t3=c.charAt(2);
     var REC='Запишите все коды и стоп-кадр: записали — можно стереть и посмотреть, вернётся ли код (стирать первым делом не нужно).';
     var SAFE='Проверьте то, что верно для любой машины: аккумулятор и клеммы (в покое 12,6–12,9 В), массы двигателя и кузова, видимые разъёмы и проводку этой системы — окись, вода, масло, перетёртый провод.';
@@ -594,26 +601,82 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   function znMatch(t,last){var n=norm(t);for(var i=0;i<ZN.length;i++){if(!ZN[i].last===!last&&ZN[i].re.test(n))return ZN[i];}return null;}
   /* тема ведёт на готовый совет приложения (go) — на эталоне показываем тот же совет целиком из общей базы; нет базы — короткий ответ темы */
   function znGo(z,t){if(z.g&&AKV&&!z.partner){akLoad().then(function(){if(AK&&AK.n[z.g]&&AK.n[z.g].q!==z.a[0])znReply(z,t);else akGo(z.g,t,function(){znReply(z,t);});});}else znReply(z,t);}
-  function znReply(z,t){znOut(z,t);psRow(z.i,t);}   /* строка «после чего» сама встаёт над кнопкой WhatsApp */
+  function znReply(z,t){znOut(z,t);psRow(z.i,t);pohAlt('R_z_'+z.id,t);}   /* строка «после чего» сама встаёт над кнопкой WhatsApp */
   function znOut(z,t){for(var i=0;i<z.a.length;i++)addBot(z.a[i]);if(EAP){if(z.pro)addBot(z.pro);if(z.tel)telBtn(z.tel[0],z.tel[1]);if(z.l)linkBtn(z.l[0],z.l[1]);if(z.sl)linkBtn('📰 '+z.sl[0],z.sl[1]);}if(z.les){addBot('📚 Есть урок по этой теме:');linkBtn('«'+z.les[0]+'»',z.les[1]);}else lesBtn(z.u);if(z.o&&z.o.length){addBot(z.oh);akChips(z.o,t);}if(!(EAP&&z.partner))waBtn(t,z.t);}
 
   /* Общая база с приложением — «один мозг, два окна» (Олег 17.12.2026: «нам нежелательно сильно далеко отпускать»): правила,
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='a976b9df', AK=null, AKP=null, AKC={};
+  var AKV='81aa77cc', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
     AKP=fetch('/assets/pbot/rules.json?v='+AKV).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
-      var rs=[];for(var i=0;i<d.r.length;i++){try{rs.push({re:new RegExp(d.r[i][0],d.r[i][1]),id:d.r[i][2],p:d.r[i][3]});}catch(e){}}
+      var rs=[];for(var i=0;i<d.r.length;i++){try{rs.push({re:new RegExp(d.r[i][0],d.r[i][1]),id:d.r[i][2],p:d.r[i][3],k:d.r[i][4],tr:d.r[i][5]});}catch(e){}}
       var zs=d.z||[];for(var k=0;k<zs.length;k++){try{var ze=zs[k][1];ze.re=new RegExp(zs[k][0]);ZN.push(ze);}catch(e){}}
-      AK={r:rs,n:d.n||{}};psInit(d.ps);return AK;
+      var xs=[],dx=d.x||[];for(var q=0;q<dx.length;q++){try{xs.push({re:new RegExp(dx[q][0],dx[q][1]),id:dx[q][2],p:dx[q][3],tr:1});}catch(e){}}
+      AK={r:rs,n:d.n||{},x:xs};psInit(d.ps);return AK;
     }).catch(function(){AKP=null;return null;});
     return AKP;
   }
   /* базу начинаем грузить, как только человек открыл помощник (своим слушателем — openP не трогаем) */
-  for(var ao=0;ao<openers.length;ao++)openers[ao].addEventListener('click',function(){akLoad();});
+  for(var ao=0;ao<openers.length;ao++)openers[ao].addEventListener('click',function(){akLoad().then(function(){pohLoad('');});});
+  /* «Похоже на это?» (25.12.2026): правила понимают не все живые слова. Тогда ищем самую похожую беду среди фраз, которые уже разобраны, — тем же расчётом,
+     что в приложении (assets/pbot/poh.js + poh_<язык>.json). Не загрузилось за 4 секунды — отвечаем по-старому. */
+  var POHV='b834fcd1',PQ=null,PJ={},PALT=null,LASTID='',LANGS={},PQT='',PQN='';
+  function pohJson(l){
+    return PJ[l]=PJ[l]||fetch('/assets/pbot/poh_'+l+'.json?v='+POHV).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){PBOT_POH.load(d,l);PBOT_POH.warm(l);return 1;}).catch(function(){PJ[l]=null;return 0;});
+  }
+  function pohLoad(t){
+    if(!POHV)return Promise.resolve(0);
+    if(!PQ)PQ=new Promise(function(ok){var s=document.createElement('script');s.src='/assets/pbot/poh.js?v='+POHV;s.onload=function(){ok(1);};s.onerror=function(){PQ=null;ok(0);};document.head.appendChild(s);});
+    var all=PQ.then(function(k){if(!k||!window.PBOT_POH)return 0;return pohJson('ru').then(function(x){var l=x&&PBOT_POH.lang(t);return l?pohJson(l):x;});});
+    return Promise.race([all,new Promise(function(ok){setTimeout(function(){ok(0);},4000);})]);
+  }
+  function znById(id){for(var i=0;i<ZN.length;i++)if('R_z_'+ZN[i].id===id)return ZN[i];return null;}
+  function akAny(id,t,fb){var z=/^R_z_/.test(id)&&znById(id);if(z)znGo(z,t);else akGo(id,t,fb);}
+  /* ответили по сходству — рядом две соседние беды: не угадали, человек поправит одним нажатием */
+  function pohAlt(id,t){
+    LASTID=id;var p=PALT,seen={},all=log.children,k=all.length;if(!p||p.id!==id)return;PALT=null;
+    while(k--&&!/pbot-u/.test(all[k].className))[].forEach.call(all[k].querySelectorAll('.pbot-chip'),function(b){seen[b.textContent]=1;});   /* такая кнопка уже есть под ответом */
+    var o=p.alt.map(function(x){return [PBOT_POH.name(x),x];}).filter(function(x){return x[0]&&!seen[x[0]];});if(!o.length)return;
+    var r=el('pbot-ps'),b=el('pbot-chips'),d=log.lastChild;r.appendChild(el('pbot-ps-q','Не то? Может быть, это:'));r.appendChild(b);pohBtns(b,o,t);
+    if(d&&d.className==='pbot-wa')log.insertBefore(r,d);else log.appendChild(r);toBottom();
+  }
+  function pohBtns(w,o,t){o.forEach(function(x){var b=document.createElement('button');b.type='button';b.className='pbot-chip';b.textContent=x[0];
+    b.addEventListener('click',function(){addUser(x[0]);setTimeout(function(){akAny(x[1],t+' → '+x[0]);},220);});w.appendChild(b);});}
+  /* разговор уже про перегрев: «вентилятор» — вентилятор радиатора, «предохранитель и реле работают» — дальше по его цепи (живое обращение 25.12) */
+  function pohCtx(n){
+    if(LASTID==='light1'&&AK&&AK.n.light_ok&&/^(да|нет|ну)?[\s,]*(все|всё|лампы|они|фары)?\s*(лампы|фары)?\s*(гор[ия]т|работа[ею]т|свет[ия]т)[\s.!]*$/.test(n))return 'light_ok';
+    if(!/^(fan1|fan2|fan_which|R_overheat|R_z_u_heat_up|R_z_fan_deep|R_fan_(fuse|sensor|cold))$/.test(LASTID)||/печк|салон|обдув|бардачк|не\s*завод/.test(n)||!znById('R_z_fan_deep'))return '';
+    return /^(?!.*(сгорел|не\s*(цел|работа[а-я]*\s*(реле|пр)|щелка)))(?=.*(пр[еи]д[ао]?хр[ао]н|реле))(?=.*(цел|рабоч|работа|исправ|норм|провер|помен|замен|в\s*порядк))/.test(n)||/вентилятор/.test(n)&&/(перв|1|мал|тих|низк)[а-я]*\s*скорост/.test(n)?'R_z_fan_deep':'';
+  }
+  function pohGo(t,id,own){   /* id — что нашли правила; '' — ничего */
+    if(!window.PBOT_POH)return false;
+    var p=PBOT_POH.find(t,id,own,!!LASTID&&t.trim().split(/\s+/).length<4);if(!p)return false;
+    pohLang(t);
+    if(p.go){PALT=p.alt&&p.alt.length?{id:p.go,alt:p.alt}:null;if(!psTry(t,p.go))akAny(p.go,t,function(){addBot(FALLBACK);waBtn(t,null);});return true;}
+    var o=p.ids.map(function(x){return [PBOT_POH.name(x),x];}).filter(function(x){return x[0];});if(!o.length)return false;
+    addBot('Похоже на что-то из этого? Выберите. Не то — опишите другими словами: что происходит и после чего началось.');
+    var w=el('pbot-chips');pohBtns(w,o,t);log.appendChild(w);waBtn(t,null);return true;
+  }
+  /* короткое уточнение («печка» → «всегда грела слабо») само по себе не жалоба: читаем вместе с прошлым вопросом */
+  function pohDuo(t){
+    if(!POHV||!PQT||!window.PBOT_POH||t.length>70)return false;
+    var q=PQT+' '+t,z=znMatch(q),a=akMatch(q),y=akIntl(q),id=y?y.id:a&&a.tr&&(!z||a.k<z.k)?a.id:z?(z.g||'R_z_'+z.id):a?a.id:'',p=PBOT_POH.find(q,id,0,true);
+    if(p&&p.go)id=p.go;if(!id||id===LASTID)return false;
+    PQT=q;akAny(id,t);return true;
+  }
+  function pohLang(t){   /* советы на сайте — по-русски; на английском и казахском тот же помощник есть в приложении */
+    var l=window.PBOT_POH&&PBOT_POH.lang(t);if(!l||LANGS[l])return;LANGS[l]=1;
+    if(l==='en'){addBot('I answer in Russian here. The same assistant speaks English in our app:');linkBtn('Open the assistant in English','https://help.avtoelektrik-pro.kz/en.html');}
+    else{addBot('Бұл жерде орысша жауап беремін. Қазақша көмекші — қолданбада:');linkBtn('Көмекшіні қазақша ашу','https://help.avtoelektrik-pro.kz/kk.html');}
+  }
+  function akIntl(t){   /* вопрос латиницей или по-казахски — свои правила */
+    var n=norm(t),i;if(!AK||!AK.x||/[а-я]/.test(n)&&!(window.PBOT_POH&&PBOT_POH.lang(t)==='kk'))return null;
+    for(i=0;i<AK.x.length;i++)if(AK.x[i].re.test(n))return AK.x[i];return null;
+  }
   function akMatch(t){if(!AK)return null;var n=norm(t);for(var i=0;i<AK.r.length;i++){if(AK.r[i].re.test(n))return AK.r[i];}return null;}
   function akCard(id){
     if(AKC[id])return Promise.resolve(AKC[id]);
@@ -632,7 +695,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     h=fuelQ(o[1][1]);for(i=0;i<h.length;i++)if(h[i][0].test(n))for(j=0;j<o.length;j++)if(o[j][1]===h[i][1])return h[i][1];return '';}
   function akGo(id,t,fb){
     AKQ=/^fuel_q/.test(id)?id:'';
-    if(AK&&AK.n[id]){addBot(AK.n[id].q);akChips(AK.n[id].o,t);psRow(id,t);return;}
+    if(AK&&AK.n[id]){addBot(AK.n[id].q);akChips(AK.n[id].o,t);psRow(id,t);pohAlt(id,t);return;}
     akCard(id).then(function(c){akShow(c,t,id);}).catch(function(){if(fb)fb();else{addBot(FALLBACK);waBtn(t,null);}});
   }
   /* водитель сказал, что у него есть сканер или ELM327 — к ответу о поломке короткий порядок проверки (Олег, 20.12.2026); то же в приложении: scanNoteHTML */
@@ -647,12 +710,14 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     if(c.fuses)addBot('Какой предохранитель проверить:\n• '+c.fuses.join('\n• ')+'\nТочное место — на схеме внутри крышки блока. Ставьте только такой же номинал.');
     scNote(id,t);
     if(c.tip)for(var j=0;j<c.tip.length;j++)addBot('💡 Совет Олега: '+c.tip[j]);
+    if(EAP&&id==='R_buy')linkBtn('📱 Проверка по шагам в приложении','https://help.avtoelektrik-pro.kz/#sprosi=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%20%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%BA%D0%BE%D0%B9');
     if(EAP){if(c.pro)addBot(c.pro);if(c.l)linkBtn(c.l[0],c.l[1]);}
     if(c.les){addBot('📚 Есть урок по этой теме:');linkBtn('«'+c.les[0]+'»',c.les[1]);}
     if(PS&&PS.to===id&&PS.from&&PS.from!==' ')c={o:(c.o||[]).concat([['Не помогло — дальше по порядку',PS.from]]),oh:c.oh,t:c.t};
     if(c.o&&c.o.length){addBot(c.oh||'Не помогло или не то — выберите, что подходит:');akChips(c.o,t);}
     psRow(id,t);
     waBtn(t,c.t);
+    pohAlt(id,t);
   }
   function akChips(o,t){
     var wrap=el('pbot-chips');
@@ -712,7 +777,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     var aq=akAns(t),sf=safeMatch(t);
     if(sf){PS=null;psOff();rxReply(sf,t);return;}
     if(psSaid(t))return;
-    PS=null;psOff();
+    PS=null;psOff();PALT=null;PQT=PQN;PQN=t;
     var code=findCode(t);
     if(code){codeReply(code,t);return;}
     var spn=findSpn(t);
@@ -722,15 +787,22 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     var pr=preMatch(t);
     if(pr){rxReply(pr,t);return;}
     if(aq){akGo(aq,t);return;}
-    akLoad().then(function(){   /* на эталоне темы знания приходят вместе с общей базой; у клонов — уже в app.js */
-      var z=znMatch(t);
-      if(z){if(!psTry(t,z.i))znGo(z,t);return;}
+    akLoad().then(function(){return pohLoad(t);}).then(function(){   /* на эталоне темы знания приходят вместе с общей базой; у клонов — уже в app.js */
+      var u=window.PBOT_POH?PBOT_POH.ruText(t):t;if(u!==t&&!LANGS.ru){LANGS.ru=1;}
+      var z=znMatch(u),y=akIntl(u),g=z?null:akMatch(u),x=pohCtx(norm(u)),e=akMatch(u);
+      if(x){akAny(x,t);return;}
+      if(y&&!(z&&(!/[а-я]/.test(u)||/\d{4}/.test(u)))){if(!pohGo(u,y.id,1)){pohLang(t);if(!psTry(t,y.id))akAny(y.id,t);}return;}
+      if(e&&e.tr&&(!z||e.k<z.k)){if(!pohGo(u,e.id,e.tr)&&!psTry(t,e.id))akAny(e.id,t);return;}
+      if(z){if(!pohGo(u,z.g||'R_z_'+z.id,z.tr)&&!psTry(t,z.i))znGo(z,t);return;}
+      t=u;
       var r=rxMatch(t);
       if(r){if(!psTry(t,'',r.pg))rxReply(r,t);return;}
       var m=match(t);
       if(m&&PRICE.test(norm(t))&&/цена/.test(m.t)){addBot(m.a);if(EAP)linkBtn('🔧 Компьютерная диагностика','/kompyuternaya-diagnostika-avto-v-almaty');waBtn(t,m.t);return;}
       var a=akMatch(t),c=PSD&&(!a||a.id===PSD.how)?psCut(t):'';
       if(c&&(c=akMatch(c))&&psTry(t,c.id))return;
+      if(!a&&m&&/цена/.test(m.t)){rest(t,m);return;}
+      if(!/оплат|рассрочк|(^|[^а-я])плат(а|ить|ите)(?![а-я])/.test(norm(t))&&pohGo(t,a?a.id:'',0))return;
       if(a){if(!psTry(t,a.id))akGo(a.id,t,function(){rest(t,m);});return;}
       rest(t,m);
     });
@@ -740,7 +812,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     if(zl){znGo(zl,t);}
     else if(m){addBot(m.a);lesBtn(m.u);psRow('',t,m.pg);waBtn(t,m.t);}
     else if(HEXQ){HEXQ=false;addBot('Это код ошибки со сканера? Какой блок и что написано рядом с ним? Пришлите текст расшифровки целиком — Launch пишет её по-русски, — тогда разберу.');waBtn(t,null);}
-    else{addBot(FALLBACK);waBtn(t,null);}
+    else if(LASTID==='R_z_buy_choose'&&/\d/.test(t)){addBot('Записал. По году и пробегу не скажу, хороша ли именно эта машина: это покажут холодный пуск, коробка и сканирование всех блоков. Дальше — проверка по шагам, прямо у машины.');akAny('R_buy',t);}   /* выбирают машину (25.12): год и пробег — ответ на нашу просьбу, а не поломка */
+    else if(!pohDuo(t)){addBot(FALLBACK);waBtn(t,null);}
   }
   function userSay(t){t=(t||'').trim();if(!t)return;addUser(t);inp.value='';setTimeout(function(){respond(t);},260);}
 
