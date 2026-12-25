@@ -608,7 +608,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='729b12f0', AK=null, AKP=null, AKC={};
+  var AKV='4275dc40', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
@@ -624,7 +624,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   for(var ao=0;ao<openers.length;ao++)openers[ao].addEventListener('click',function(){akLoad().then(function(){pohLoad('');});});
   /* «Похоже на это?» (25.12.2026): правила понимают не все живые слова. Тогда ищем самую похожую беду среди фраз, которые уже разобраны, — тем же расчётом,
      что в приложении (assets/pbot/poh.js + poh_<язык>.json). Не загрузилось за 4 секунды — отвечаем по-старому. */
-  var POHV='b834fcd1',PQ=null,PJ={},PALT=null,LASTID='',LANGS={},PQT='',PQN='';
+  var POHV='54258012',PQ=null,PJ={},PALT=null,LASTID='',LANGS={},PQT='',PQN='';
   function pohJson(l){
     return PJ[l]=PJ[l]||fetch('/assets/pbot/poh_'+l+'.json?v='+POHV).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){PBOT_POH.load(d,l);PBOT_POH.warm(l);return 1;}).catch(function(){PJ[l]=null;return 0;});
   }

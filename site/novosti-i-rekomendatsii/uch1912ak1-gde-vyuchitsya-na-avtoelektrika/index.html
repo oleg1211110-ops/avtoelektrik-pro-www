@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=22e715b3">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=52a0f278">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Где выучиться на автоэлектрика: колледж, курсы или самому</title>
 <meta name="description" content="Где учиться на автоэлектрика в Казахстане: колледж после 9 и 11 класса, курсы или самостоятельно. Сроки, документы, поступление — сверено 19.12.2026.">
@@ -285,6 +285,7 @@ details.mapx[open] .mcard{border-color:var(--acc)}
 .form input,.form textarea{width:100%;background:var(--panel2);border:1px solid var(--ln);border-radius:11px;padding:13px 14px;color:var(--tx);font:inherit}
 .form input:focus,.form textarea:focus{outline:0;border-color:var(--acc)}
 .form .err{color:#ff6b6b;font-size:13px;display:none}
+@media(min-width:821px){main:has(>.crumbs) .cb-body .form{max-width:none!important;grid-template-columns:1fr 1fr}main:has(>.crumbs) .cb-body .form>:nth-child(n+3){grid-column:1/-1}main:has(>.crumbs) .cb-body .form>.btn{justify-self:start;min-width:240px;justify-content:center;text-align:center}}
 .form input.bad,.form textarea.bad{border-color:#ff6b6b}
 /* breadcrumbs + prose */
 .crumbs{font-size:13px;color:var(--mut);padding-block:14px 0}
@@ -352,6 +353,9 @@ picture{display:contents}
 .eqh{font-size:15px;color:var(--acc);margin:16px 0 6px;display:flex;align-items:center;gap:8px}
 .eqph{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:6px 0 12px}
 .phrow{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0 20px}.phrow figure{margin:0;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--panel)}.phrow img{display:block;width:100%;height:auto}.phrow figcaption{padding:8px 12px;font-size:14px;color:var(--mut);line-height:1.45}@media(min-width:760px){.phrow{grid-template-columns:repeat(3,1fr)}.phrow img{aspect-ratio:4/3;object-fit:cover}}
+@media(min-width:760px){.phrow[style]{grid-template-columns:repeat(6,minmax(0,1fr))}.phrow[style]>figure{grid-column:span 2}.phrow[style] img{aspect-ratio:var(--r)}.phrow.f2>figure,.phrow.f4>figure,.phrow.f5>figure:nth-child(-n+2),.phrow.f7>figure:nth-child(n+4){grid-column:span 3}
+.phrow.f1>figure{grid-column:1/-1;display:flex;align-items:center}.phrow.f1>figure>:is(picture,img,a){display:block;flex:0 0 auto;width:var(--w);max-width:62%}.phrow.f1 img{width:100%;height:auto}.phrow.f1 figcaption{flex:1;padding:16px 24px;font-size:16.5px;color:var(--tx);line-height:1.5}}
+@media(max-width:560px){.vt3 thead{display:none}.vt3 table,.vt3 caption,.vt3 tbody,.vt3 tr,.vt3 td{display:block;width:auto!important}.vt3 tr{border:1px solid var(--ln);border-radius:12px;background:var(--panel);padding:10px 13px;margin:0 0 10px}.vt3 td{border:0!important;padding:3px 0!important;background:none!important}.vt3 td[data-l]:before{content:attr(data-l) ": ";color:var(--mut);font-size:13px;font-weight:400}}
 .eqp{background:var(--panel2);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .eqp img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#0b0c0e;margin:0;border-radius:0}
 .eqp .ph{aspect-ratio:1/1;display:grid;place-items:center;font-size:46px;background:var(--panel)}
@@ -361,6 +365,12 @@ picture{display:contents}
 details.q.tools summary{font-size:16px}
 details.q.tools .a{padding:2px 14px 14px}
 .eqgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:0 0 6px}
+@media(min-width:760px){.eqgrid:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.eqgrid:has(>:nth-child(5):last-child)>*{grid-column:span 2}.eqgrid:has(>:nth-child(5):last-child)>:nth-child(n+4){grid-column:span 3}.tri{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.tri{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}.tri>a{text-decoration:none;color:var(--acc)}
+@media(min-width:900px){.rovno:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child)>*{grid-column:span 3}.rovno:has(>:nth-child(5):last-child)>:nth-child(n+3){grid-column:span 2}}
+@media(min-width:821px){details.q.tools>.a{max-width:none!important}}
+@media(min-width:960px){.eqph{grid-template-columns:repeat(5,minmax(0,1fr))}.eqph:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.eqph{grid-template-columns:repeat(2,minmax(0,1fr))}.eqph>:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center}.eqph>:last-child:nth-child(odd)>:is(img,picture,.ph){flex:0 0 42%;width:42%}.eqph>:last-child:nth-child(odd) img{width:100%}}
 .eqc{display:flex;gap:11px;align-items:flex-start;background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 13px}
 .eqi{flex:0 0 auto;font-size:21px;line-height:1.3}
 .eqc b{display:block;font-size:14.5px;margin-bottom:2px}
@@ -763,7 +773,7 @@ details[open]::details-content{block-size:auto}
 <p>Одно другому не мешает. Студент колледжа спокойно проходит онлайн-уроки по вечерам, а мастер с десятилетним стажем едет на пятидневный курс по одной теме.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🎓</span> Колледж: как называется специальность</h2><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Электрика автоэлектрик по вашей марке: проводка, ключ и иммобилайзер, датчики, стартер и генератор, АКБ по очереди подсвечиваются, нахожу и чиню"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Предохранители по одному вынимают, стрелка прибора показывает, где утекает ток"><img src="/assets/video/vnutri-provodka_utechka.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-provodka_utechka.mp4"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
 function all(){K.forEach(pl)}
 function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
@@ -803,7 +813,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Ограничение тоже есть, и оно не в обиду колледжам: программа общая, а машины меняются быстро. Сколько часов вы проведёте со сканером, осциллографом и живой проводкой, зависит от конкретной мастерской. Поэтому на дне открытых дверей просите показать не актовый зал, а бокс: какие там машины, есть ли сканер и сколько человек на один стенд.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">⚡</span> Курсы: от пяти дней до полугода</h2><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
+<h2 class="wp-block-heading"><span aria-hidden="true">⚡</span> Курсы: от пяти дней до полугода</h2><div class="kn kn-v" role="img" aria-label="Сканер подключён к машине, блоки на экране отвечают один за другим"><img src="/assets/video/vnutri-diag_opros.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-diag_opros.mp4"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
 
 <p>Курсы выбирают те, кому нужен навык, а не годы учёбы. Разброс большой: интенсив на пять дней у стенда, дистанционная программа на несколько месяцев, уроки в телефоне. По открытым ценам — от 30 000 до 300 000 ₸; что за эти деньги предлагают, разложил на странице <a href="/kursy-avtoelektrika-almaty#ceny">сколько стоят курсы автоэлектрика</a>.</p>
 
@@ -895,7 +905,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     </aside>
   </div>
 </section>
-<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/nu207ovkn1-kak-ustanovit-avto-signalizatsiyu-samost" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/7c6c12180419157214da.webp"><img width="570" height="380" src="/assets/img/7c6c12180419157214da.jpg" alt="Как установить авто сигнализацию самостоятельно" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как установить авто сигнализацию самостоятельно</div><div class="d">📅 <time datetime="2026-03-22">22 марта 2026</time></div></div></a>
+<section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/nu207ovkn1-kak-ustanovit-avto-signalizatsiyu-samost" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/foto/montazh-signalizatsii-provoda-blok-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/foto/montazh-signalizatsii-provoda-blok.jpg" alt="Как установить авто сигнализацию самостоятельно" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как установить авто сигнализацию самостоятельно</div><div class="d">📅 <time datetime="2026-03-22">22 марта 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/k7f0xrsjv1-kak-proverit-massu-v-avtomobile" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/d86b06cfd7d214e5c04c.webp"><img width="600" height="471" src="/assets/img/d86b06cfd7d214e5c04c.jpg" alt="Как проверить массу в автомобиле" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить массу в автомобиле</div><div class="d">📅 <time datetime="2026-03-14">14 марта 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/udl61mj531-kak-pravilno-proverit-tekuschie-parametr" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/7465206f0f7075b80a4f-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/7465206f0f7075b80a4f.jpg" alt="Как правильно проверить текущие параметры двигателя" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как правильно проверить текущие параметры двигателя</div><div class="d">📅 <time datetime="2026-04-06">6 апреля 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/t4e8n2k71-volkswagen-tiguan-2015-ne-rabotaet-usilitel-rulya-03375-u0114" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/volkswagen-tiguan-4motion-oshibki-na-skanere-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/volkswagen-tiguan-4motion-oshibki-na-skanere.jpg" alt="Volkswagen Tiguan 2015: отказал электроусилитель руля, пропала связь с полным приводом" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Volkswagen Tiguan 2015: отказал электроусилитель руля, пропала связь с полным приводом</div><div class="d">📅 <time datetime="2026-12-25">25 декабря 2026</time></div></div></a>
@@ -1004,7 +1014,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=22e715b3" defer></script>
+<script src="/assets/app.js?v=52a0f278" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

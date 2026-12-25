@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=22e715b3">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=52a0f278">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Курсы ремонта ЭБУ +7 701 121 11 10 Олег</title>
 <meta name="description" content="Курсы ремонта ЭБУ онлайн: 25 уроков, первые 8 бесплатно. Проверка блока на столе, поиск сгоревшей детали, пайка, копия памяти, разборы DAF. Полный курс — 12 490 ₸.">
@@ -289,6 +289,7 @@ details.mapx[open] .mcard{border-color:var(--acc)}
 .form input,.form textarea{width:100%;background:var(--panel2);border:1px solid var(--ln);border-radius:11px;padding:13px 14px;color:var(--tx);font:inherit}
 .form input:focus,.form textarea:focus{outline:0;border-color:var(--acc)}
 .form .err{color:#ff6b6b;font-size:13px;display:none}
+@media(min-width:821px){main:has(>.crumbs) .cb-body .form{max-width:none!important;grid-template-columns:1fr 1fr}main:has(>.crumbs) .cb-body .form>:nth-child(n+3){grid-column:1/-1}main:has(>.crumbs) .cb-body .form>.btn{justify-self:start;min-width:240px;justify-content:center;text-align:center}}
 .form input.bad,.form textarea.bad{border-color:#ff6b6b}
 /* breadcrumbs + prose */
 .crumbs{font-size:13px;color:var(--mut);padding-block:14px 0}
@@ -356,6 +357,9 @@ picture{display:contents}
 .eqh{font-size:15px;color:var(--acc);margin:16px 0 6px;display:flex;align-items:center;gap:8px}
 .eqph{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:6px 0 12px}
 .phrow{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0 20px}.phrow figure{margin:0;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--panel)}.phrow img{display:block;width:100%;height:auto}.phrow figcaption{padding:8px 12px;font-size:14px;color:var(--mut);line-height:1.45}@media(min-width:760px){.phrow{grid-template-columns:repeat(3,1fr)}.phrow img{aspect-ratio:4/3;object-fit:cover}}
+@media(min-width:760px){.phrow[style]{grid-template-columns:repeat(6,minmax(0,1fr))}.phrow[style]>figure{grid-column:span 2}.phrow[style] img{aspect-ratio:var(--r)}.phrow.f2>figure,.phrow.f4>figure,.phrow.f5>figure:nth-child(-n+2),.phrow.f7>figure:nth-child(n+4){grid-column:span 3}
+.phrow.f1>figure{grid-column:1/-1;display:flex;align-items:center}.phrow.f1>figure>:is(picture,img,a){display:block;flex:0 0 auto;width:var(--w);max-width:62%}.phrow.f1 img{width:100%;height:auto}.phrow.f1 figcaption{flex:1;padding:16px 24px;font-size:16.5px;color:var(--tx);line-height:1.5}}
+@media(max-width:560px){.vt3 thead{display:none}.vt3 table,.vt3 caption,.vt3 tbody,.vt3 tr,.vt3 td{display:block;width:auto!important}.vt3 tr{border:1px solid var(--ln);border-radius:12px;background:var(--panel);padding:10px 13px;margin:0 0 10px}.vt3 td{border:0!important;padding:3px 0!important;background:none!important}.vt3 td[data-l]:before{content:attr(data-l) ": ";color:var(--mut);font-size:13px;font-weight:400}}
 .eqp{background:var(--panel2);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .eqp img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#0b0c0e;margin:0;border-radius:0}
 .eqp .ph{aspect-ratio:1/1;display:grid;place-items:center;font-size:46px;background:var(--panel)}
@@ -365,6 +369,12 @@ picture{display:contents}
 details.q.tools summary{font-size:16px}
 details.q.tools .a{padding:2px 14px 14px}
 .eqgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:0 0 6px}
+@media(min-width:760px){.eqgrid:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.eqgrid:has(>:nth-child(5):last-child)>*{grid-column:span 2}.eqgrid:has(>:nth-child(5):last-child)>:nth-child(n+4){grid-column:span 3}.tri{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.tri{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}.tri>a{text-decoration:none;color:var(--acc)}
+@media(min-width:900px){.rovno:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child)>*{grid-column:span 3}.rovno:has(>:nth-child(5):last-child)>:nth-child(n+3){grid-column:span 2}}
+@media(min-width:821px){details.q.tools>.a{max-width:none!important}}
+@media(min-width:960px){.eqph{grid-template-columns:repeat(5,minmax(0,1fr))}.eqph:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.eqph{grid-template-columns:repeat(2,minmax(0,1fr))}.eqph>:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center}.eqph>:last-child:nth-child(odd)>:is(img,picture,.ph){flex:0 0 42%;width:42%}.eqph>:last-child:nth-child(odd) img{width:100%}}
 .eqc{display:flex;gap:11px;align-items:flex-start;background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 13px}
 .eqi{flex:0 0 auto;font-size:21px;line-height:1.3}
 .eqc b{display:block;font-size:14.5px;margin-bottom:2px}
@@ -715,6 +725,8 @@ details[open]::details-content{block-size:auto}
 .kc-photos figure{margin:0;background:var(--panel);border:1px solid var(--ln);border-radius:12px;overflow:hidden}
 .kc-photos img{display:block;width:100%;height:170px;object-fit:cover}
 .kc-photos figcaption{font-size:12.5px;color:var(--mut);padding:7px 10px;line-height:1.35}
+.kc-photos figure[style] img{height:auto;aspect-ratio:var(--k)}
+@media(min-width:700px){.kc-photos figure[style] img{aspect-ratio:var(--d)}}
 .kc-cities{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
 .kc-cities a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--panel);border:1px solid var(--ln);color:var(--tx);font-weight:700}
 .kc-cities a:hover{border-color:var(--acc);color:var(--acc)}
@@ -735,6 +747,7 @@ details[open]::details-content{block-size:auto}
 .kv-t{width:100%;border-collapse:collapse;margin:6px 0 16px;font-size:15px}
 .kv-t th,.kv-t td{text-align:left;vertical-align:top;border-bottom:1px solid var(--ln);padding:10px 10px 10px 0;overflow-wrap:anywhere}
 .kv-t th{color:var(--mut);font-size:13px;font-weight:700}
+.kv-t td:first-child{overflow-wrap:break-word}
 .kv-t td b{color:var(--tx)}
 @media(max-width:640px){.kv-t thead{display:none}.kv-t,.kv-t tbody,.kv-t tr,.kv-t td{display:block;width:100%}
 .kv-t tr{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:10px 13px;margin:0 0 10px}
@@ -781,6 +794,8 @@ details[open]::details-content{block-size:auto}
 .kv-photos figure{margin:0;background:var(--panel);border:1px solid var(--ln);border-radius:12px;overflow:hidden}
 .kv-photos img{display:block;width:100%;height:220px;object-fit:cover}
 .kv-photos figcaption{font-size:13px;color:var(--mut);padding:8px 11px;line-height:1.4}
+.kv-photos[style] img{height:auto;aspect-ratio:var(--r)}
+@media(min-width:640px){.kv-photos.f2{grid-template-columns:repeat(2,minmax(0,var(--w)))}.kv-photos.f1>figure{display:flex;align-items:center}.kv-photos.f1>figure>:is(picture,img){display:block;flex:0 0 auto;width:var(--w);max-width:60%}.kv-photos.f1 figcaption{flex:1;padding:14px 22px;font-size:15.5px;color:var(--tx);line-height:1.5}}
 </style>
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="preconnect" href="https://mc.yandex.ru">
@@ -940,7 +955,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
     <h2>Рабочее место: без чего блок не чинят</h2>
 
     <p>Дорогих приборов на старте не нужно. Нужен порядок, при котором трудно ошибиться: много блоков добивают не поломкой, а неаккуратным ремонтом.</p>
-    <table class="kv-t"><thead><tr><th>Что</th><th>Зачем</th><th>На чём не экономить</th></tr></thead><tbody><tr><td><b>Лабораторный блок питания</b></td><td data-l="Зачем">Запитать блок вне машины и видеть ток</td><td data-l="На чём не экономить">Ограничение тока и запас до 30 В — для грузовых блоков</td></tr><tr><td><b>Антистатика</b></td><td data-l="Зачем">Не убить микросхему разрядом</td><td data-l="На чём не экономить">Браслет и коврик с общим заземлением</td></tr><tr><td><b>Паяльная станция и термофен</b></td><td data-l="Зачем">Снять и поставить деталь, не перегрев соседей</td><td data-l="На чём не экономить">Регулировка температуры: обычный паяльник для плат не годится</td></tr><tr><td><b>Оптика</b></td><td data-l="Зачем">Увидеть трещину пайки и след нагрева</td><td data-l="На чём не экономить">Хороший свет важнее большого увеличения</td></tr><tr><td><b>Мультиметр и осциллограф</b></td><td data-l="Зачем">Проверить питание, сигнал, выход</td><td data-l="На чём не экономить">Мультиметр — сразу, осциллограф можно позже</td></tr></tbody></table><div class="kv-photos"><figure><picture><source type="image/webp" srcset="/assets/img/foto/stend-proverki-ebu-mst-9000.webp"><img width="1400" height="1050" src="/assets/img/foto/stend-proverki-ebu-mst-9000.jpg" alt="Стенд MST-9000+ для проверки блоков управления, мультиметр и блок питания" loading="lazy" decoding="async"></picture><figcaption>Мой стенд: имитатор сигналов, мультиметр и блок питания</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/payalnaya-stanciya-ik-podogrev-ebu.webp"><img width="1400" height="1050" src="/assets/img/foto/payalnaya-stanciya-ik-podogrev-ebu.jpg" alt="Паяльная станция и нижний подогрев для плат блоков управления" loading="lazy" decoding="async"></picture><figcaption>Паяльная станция и подогрев платы</figcaption></figure></div>
+    <table class="kv-t"><thead><tr><th>Что</th><th>Зачем</th><th>На чём не экономить</th></tr></thead><tbody><tr><td><b>Лабораторный блок питания</b></td><td data-l="Зачем">Запитать блок вне машины и видеть ток</td><td data-l="На чём не экономить">Ограничение тока и запас до 30 В — для грузовых блоков</td></tr><tr><td><b>Антистатика</b></td><td data-l="Зачем">Не убить микросхему разрядом</td><td data-l="На чём не экономить">Браслет и коврик с общим заземлением</td></tr><tr><td><b>Паяльная станция и термофен</b></td><td data-l="Зачем">Снять и поставить деталь, не перегрев соседей</td><td data-l="На чём не экономить">Регулировка температуры: обычный паяльник для плат не годится</td></tr><tr><td><b>Оптика</b></td><td data-l="Зачем">Увидеть трещину пайки и след нагрева</td><td data-l="На чём не экономить">Хороший свет важнее большого увеличения</td></tr><tr><td><b>Мультиметр и осциллограф</b></td><td data-l="Зачем">Проверить питание, сигнал, выход</td><td data-l="На чём не экономить">Мультиметр — сразу, осциллограф можно позже</td></tr></tbody></table><div class="kv-photos f2" style="--r:1.333;--w:613px"><figure><picture><source type="image/webp" srcset="/assets/img/foto/stend-proverki-ebu-mst-9000.webp"><img width="1400" height="1050" src="/assets/img/foto/stend-proverki-ebu-mst-9000.jpg" alt="Стенд MST-9000+ для проверки блоков управления, мультиметр и блок питания" loading="lazy" decoding="async"></picture><figcaption>Мой стенд: имитатор сигналов, мультиметр и блок питания</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/payalnaya-stanciya-ik-podogrev-ebu.webp"><img width="1400" height="1050" src="/assets/img/foto/payalnaya-stanciya-ik-podogrev-ebu.jpg" alt="Паяльная станция и нижний подогрев для плат блоков управления" loading="lazy" decoding="async"></picture><figcaption>Паяльная станция и подогрев платы</figcaption></figure></div>
     <p>Свой стенд можно собрать самому: блок питания, предохранитель, выключатели «плюс» и «зажигание», реле, гнёзда и нагрузки. Этому посвящён урок 4, он бесплатный.</p>
   </div>
 </section>
@@ -951,7 +966,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
     <p>Сначала глазами, потом прибором. На плате часто стоят два одинаковых канала рядом — это подарок для поиска: сравниваете подозрительный с исправным соседом, и разница в замерах показывает, кто пострадал. На моём снимке так и вышло: ключ U7 сгорел, а такой же U14 рядом цел.</p>
     <p>Второй вопрос важнее первого: <b>почему</b> сгорело. Драйвер форсунки редко умирает сам — его добивает замкнувшая обмотка или перетёртый провод. Поставите новую деталь, не проверив проводку, — сожжёте и её. Поэтому блок и машину всегда проверяют в паре.</p>
-    <div class="kv-photos"><figure><picture><source type="image/webp" srcset="/assets/img/foto/ebu-plata-vygorevshie-elementy.webp"><img width="900" height="985" src="/assets/img/foto/ebu-plata-vygorevshie-elementy.jpg" alt="Выгоревшие резисторы на плате блока управления крупным планом" loading="lazy" decoding="async"></picture><figcaption>Выгоревшие элементы: по ним видно, какая цепь была перегружена</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/ebu-plata-processor-krupno.webp"><img width="900" height="1200" src="/assets/img/foto/ebu-plata-processor-krupno.jpg" alt="Плата блока управления: процессор и обвязка вблизи" loading="lazy" decoding="async"></picture><figcaption>Процессор и его обвязка: здесь без оптики и ровных рук делать нечего</figcaption></figure></div>
+    <div class="kv-photos f2" style="--r:0.832;--w:383px"><figure><picture><source type="image/webp" srcset="/assets/img/foto/ebu-plata-vygorevshie-elementy.webp"><img width="900" height="985" src="/assets/img/foto/ebu-plata-vygorevshie-elementy.jpg" alt="Выгоревшие резисторы на плате блока управления крупным планом" loading="lazy" decoding="async"></picture><figcaption>Выгоревшие элементы: по ним видно, какая цепь была перегружена</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/ebu-plata-processor-krupno.webp"><img width="900" height="1200" src="/assets/img/foto/ebu-plata-processor-krupno.jpg" alt="Плата блока управления: процессор и обвязка вблизи" loading="lazy" decoding="async"></picture><figcaption>Процессор и его обвязка: здесь без оптики и ровных рук делать нечего</figcaption></figure></div>
   </div>
 </section>
 
@@ -994,7 +1009,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
     <p>На DAF с моторами PACCAR MX блок двигателя стоит прямо на моторе и трясётся вместе с ним. Держат его демпферные втулки: они изнашиваются — и вибрация идёт прямо на корпус ЭБУ. Дальше может треснуть пайка под процессором, и связь пропадает.</p>
     <p>Так было с <a href="/novosti-i-rekomendatsii/msjbc2k2t1-remont-ebu-daf-106-2018-vosstanovlenie-s">DAF 106 2018 года</a>: блок молчал, мотор не запускался. Процессор сняли, восстановили шариковые выводы, поставили обратно — связь вернулась, двигатель завёлся. В курсе этот ремонт разобран по этапам, от приёма до выдачи, а отдельные уроки посвящены вибрации и перепайке BGA.</p>
-    <div class="kv-photos"><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-paccar-delphi-pitanie-27v.webp"><img width="900" height="1008" src="/assets/img/foto/daf-ebu-paccar-delphi-pitanie-27v.jpg" alt="Блок PACCAR грузовика DAF запитан на столе от лабораторного блока питания, 27 вольт" loading="lazy" decoding="async"></picture><figcaption>Блок DAF на столе: питание 27 В, ток видно на приборе</figcaption></figure></div>
+    <div class="kv-photos f1" style="--r:0.893;--w:411px"><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-paccar-delphi-pitanie-27v.webp"><img width="900" height="1008" src="/assets/img/foto/daf-ebu-paccar-delphi-pitanie-27v.jpg" alt="Блок PACCAR грузовика DAF запитан на столе от лабораторного блока питания, 27 вольт" loading="lazy" decoding="async"></picture><figcaption>Блок DAF на столе: питание 27 В, ток видно на приборе</figcaption></figure></div>
     <p>Основу по сети 24 В, массе и кодам SPN даёт <a href="https://help.avtoelektrik-pro.kz/kursy/gruzovye-24v/" target="_blank" rel="noopener">курс «Грузовые 24 В»</a>.</p>
   </div>
 </section>
@@ -1127,7 +1142,7 @@ b.forEach(function(x,i){x.addEventListener('click',function(){b.forEach(function
   </div>
 </div>
 
-<script src="/assets/app.js?v=22e715b3" defer></script>
+<script src="/assets/app.js?v=52a0f278" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

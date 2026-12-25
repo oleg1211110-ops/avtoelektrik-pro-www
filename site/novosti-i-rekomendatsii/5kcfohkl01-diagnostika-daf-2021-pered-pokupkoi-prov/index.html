@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=22e715b3">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=52a0f278">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Диагностика DAF 2021 перед покупкой — проверка VIN, пробега и двигателя</title>
 <meta name="description" content="Компьютерная диагностика DAF 2021 перед покупкой: проверили VIN, пробег, ошибки, параметры двигателя и топливной системы, провели тест форсунок и цилиндров.">
@@ -285,6 +285,7 @@ details.mapx[open] .mcard{border-color:var(--acc)}
 .form input,.form textarea{width:100%;background:var(--panel2);border:1px solid var(--ln);border-radius:11px;padding:13px 14px;color:var(--tx);font:inherit}
 .form input:focus,.form textarea:focus{outline:0;border-color:var(--acc)}
 .form .err{color:#ff6b6b;font-size:13px;display:none}
+@media(min-width:821px){main:has(>.crumbs) .cb-body .form{max-width:none!important;grid-template-columns:1fr 1fr}main:has(>.crumbs) .cb-body .form>:nth-child(n+3){grid-column:1/-1}main:has(>.crumbs) .cb-body .form>.btn{justify-self:start;min-width:240px;justify-content:center;text-align:center}}
 .form input.bad,.form textarea.bad{border-color:#ff6b6b}
 /* breadcrumbs + prose */
 .crumbs{font-size:13px;color:var(--mut);padding-block:14px 0}
@@ -352,6 +353,9 @@ picture{display:contents}
 .eqh{font-size:15px;color:var(--acc);margin:16px 0 6px;display:flex;align-items:center;gap:8px}
 .eqph{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:6px 0 12px}
 .phrow{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0 20px}.phrow figure{margin:0;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--panel)}.phrow img{display:block;width:100%;height:auto}.phrow figcaption{padding:8px 12px;font-size:14px;color:var(--mut);line-height:1.45}@media(min-width:760px){.phrow{grid-template-columns:repeat(3,1fr)}.phrow img{aspect-ratio:4/3;object-fit:cover}}
+@media(min-width:760px){.phrow[style]{grid-template-columns:repeat(6,minmax(0,1fr))}.phrow[style]>figure{grid-column:span 2}.phrow[style] img{aspect-ratio:var(--r)}.phrow.f2>figure,.phrow.f4>figure,.phrow.f5>figure:nth-child(-n+2),.phrow.f7>figure:nth-child(n+4){grid-column:span 3}
+.phrow.f1>figure{grid-column:1/-1;display:flex;align-items:center}.phrow.f1>figure>:is(picture,img,a){display:block;flex:0 0 auto;width:var(--w);max-width:62%}.phrow.f1 img{width:100%;height:auto}.phrow.f1 figcaption{flex:1;padding:16px 24px;font-size:16.5px;color:var(--tx);line-height:1.5}}
+@media(max-width:560px){.vt3 thead{display:none}.vt3 table,.vt3 caption,.vt3 tbody,.vt3 tr,.vt3 td{display:block;width:auto!important}.vt3 tr{border:1px solid var(--ln);border-radius:12px;background:var(--panel);padding:10px 13px;margin:0 0 10px}.vt3 td{border:0!important;padding:3px 0!important;background:none!important}.vt3 td[data-l]:before{content:attr(data-l) ": ";color:var(--mut);font-size:13px;font-weight:400}}
 .eqp{background:var(--panel2);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .eqp img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#0b0c0e;margin:0;border-radius:0}
 .eqp .ph{aspect-ratio:1/1;display:grid;place-items:center;font-size:46px;background:var(--panel)}
@@ -361,6 +365,12 @@ picture{display:contents}
 details.q.tools summary{font-size:16px}
 details.q.tools .a{padding:2px 14px 14px}
 .eqgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:0 0 6px}
+@media(min-width:760px){.eqgrid:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.eqgrid:has(>:nth-child(5):last-child)>*{grid-column:span 2}.eqgrid:has(>:nth-child(5):last-child)>:nth-child(n+4){grid-column:span 3}.tri{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.tri{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}.tri>a{text-decoration:none;color:var(--acc)}
+@media(min-width:900px){.rovno:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child)>*{grid-column:span 3}.rovno:has(>:nth-child(5):last-child)>:nth-child(n+3){grid-column:span 2}}
+@media(min-width:821px){details.q.tools>.a{max-width:none!important}}
+@media(min-width:960px){.eqph{grid-template-columns:repeat(5,minmax(0,1fr))}.eqph:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.eqph{grid-template-columns:repeat(2,minmax(0,1fr))}.eqph>:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center}.eqph>:last-child:nth-child(odd)>:is(img,picture,.ph){flex:0 0 42%;width:42%}.eqph>:last-child:nth-child(odd) img{width:100%}}
 .eqc{display:flex;gap:11px;align-items:flex-start;background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 13px}
 .eqi{flex:0 0 auto;font-size:21px;line-height:1.3}
 .eqc b{display:block;font-size:14.5px;margin-bottom:2px}
@@ -784,6 +794,23 @@ details[open]::details-content{block-size:auto}
 
 <p>Поэтому я рекомендую перед покупкой DAF проверять пробег не только по показаниям панели приборов, но и по информации, доступной через электронные блоки.</p>
 
+<style>.kna{margin:6px 0 16px}.kna-v{position:relative;width:100%;aspect-ratio:12/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}
+.kna-v img,.kna-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kna-v video{opacity:0;transition:opacity .5s}.kna.on .kna-v video{opacity:1}
+.kna-b{display:flex;gap:8px;justify-content:center;margin:10px 0 0}.kna-b[hidden]{display:none}.kna-b button{font:inherit;font-size:14px;line-height:1.2;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ln);background:none;color:inherit;cursor:pointer}
+.kna-b button[aria-pressed=true]{background:#FFA500;border-color:#FFA500;color:#111;font-weight:700}.kna-t{margin:0!important;padding-top:8px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}
+.kna-t span{transition:opacity .35s}.kna-sa .kna-2,.kna-sb .kna-1{opacity:.45}</style><div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Сканер сверяет пробег на приборной панели с пробегом в электронных блоках: данные не сошлись"><img src="/assets/video/vnutri-pokupka_probeg.webp?v=789e6e" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-pokupka_probeg.mp4?v=9ceb18"></video></div><p class="kn-t kna-t">Пример: панель показывает одно, электронные блоки другое. Поэтому пробег сверяют в двух местах</p></div><script>(function(){if(window.__kna)return;window.__kna=1;var c=navigator.connection||{},off=c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(){[].forEach.call(document.querySelectorAll('.kna'),function(f){if(f.__k)return;f.__k=1;var v=f.querySelector('video'),t=f.getAttribute('data-t').split(',').map(Number),g=f.querySelector('.kna-b'),B=g?g.querySelectorAll('button'):[],hold=0,vis=0;
+function st(s){f.classList.remove('kna-sa','kna-sb');if(s)f.classList.add('kna-s'+s)}
+function ld(){if(!v.getAttribute('src'))v.src=v.getAttribute('data-src')}
+function pl(){if(off||!vis||hold||document.hidden||v.error||!v.paused)return;ld();v.muted=true;var p=v.play();p&&p.catch&&p.catch(function(){})}
+v.addEventListener('playing',function(){f.classList.add('on')});v.addEventListener('seeked',function(){if(hold)f.classList.add('on')});v.addEventListener('timeupdate',function(){if(!hold&&!v.paused)st(v.currentTime<t[2]?'a':'b')});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){vis=x[x.length-1].isIntersecting;vis?pl():v.pause()},{threshold:.2}).observe(f);else{vis=1;pl()}
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,pl)});['pageshow','focus','scroll','touchend'].forEach(function(x){addEventListener(x,pl,{passive:true})});
+if(g){g.hidden=false;[].forEach.call(B,function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-s'),on=b.getAttribute('aria-pressed')!='true';[].forEach.call(B,function(x){x.setAttribute('aria-pressed','false')});
+if(on){hold=1;b.setAttribute('aria-pressed','true');st(s);v.preload='auto';ld();v.pause();var q=t[s=='a'?0:1],k=function(){try{v.currentTime=q}catch(e){}};v.readyState>0?k():v.addEventListener('loadedmetadata',k,{once:true})}
+else{hold=0;st('');pl()}})})}})}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
+
 <h3 class="wp-block-heading">Полная компьютерная диагностика</h3>
 
 <p>Следующим этапом выполнили <strong>полное сканирование электронных систем DAF</strong>.</p>
@@ -1025,7 +1052,7 @@ details[open]::details-content{block-size:auto}
   </div>
 </div>
 
-<script src="/assets/app.js?v=22e715b3" defer></script>
+<script src="/assets/app.js?v=52a0f278" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=22e715b3">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=52a0f278">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Что такое масса в машине и как проверить её мультиметром</title>
 <meta name="description" content="Признаки плохой массы: тусклый свет, вялый стартер, ошибки датчиков. Как проверить массу мультиметром по падению напряжения и где она пропадает чаще.">
@@ -285,6 +285,7 @@ details.mapx[open] .mcard{border-color:var(--acc)}
 .form input,.form textarea{width:100%;background:var(--panel2);border:1px solid var(--ln);border-radius:11px;padding:13px 14px;color:var(--tx);font:inherit}
 .form input:focus,.form textarea:focus{outline:0;border-color:var(--acc)}
 .form .err{color:#ff6b6b;font-size:13px;display:none}
+@media(min-width:821px){main:has(>.crumbs) .cb-body .form{max-width:none!important;grid-template-columns:1fr 1fr}main:has(>.crumbs) .cb-body .form>:nth-child(n+3){grid-column:1/-1}main:has(>.crumbs) .cb-body .form>.btn{justify-self:start;min-width:240px;justify-content:center;text-align:center}}
 .form input.bad,.form textarea.bad{border-color:#ff6b6b}
 /* breadcrumbs + prose */
 .crumbs{font-size:13px;color:var(--mut);padding-block:14px 0}
@@ -352,6 +353,9 @@ picture{display:contents}
 .eqh{font-size:15px;color:var(--acc);margin:16px 0 6px;display:flex;align-items:center;gap:8px}
 .eqph{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:6px 0 12px}
 .phrow{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0 20px}.phrow figure{margin:0;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--panel)}.phrow img{display:block;width:100%;height:auto}.phrow figcaption{padding:8px 12px;font-size:14px;color:var(--mut);line-height:1.45}@media(min-width:760px){.phrow{grid-template-columns:repeat(3,1fr)}.phrow img{aspect-ratio:4/3;object-fit:cover}}
+@media(min-width:760px){.phrow[style]{grid-template-columns:repeat(6,minmax(0,1fr))}.phrow[style]>figure{grid-column:span 2}.phrow[style] img{aspect-ratio:var(--r)}.phrow.f2>figure,.phrow.f4>figure,.phrow.f5>figure:nth-child(-n+2),.phrow.f7>figure:nth-child(n+4){grid-column:span 3}
+.phrow.f1>figure{grid-column:1/-1;display:flex;align-items:center}.phrow.f1>figure>:is(picture,img,a){display:block;flex:0 0 auto;width:var(--w);max-width:62%}.phrow.f1 img{width:100%;height:auto}.phrow.f1 figcaption{flex:1;padding:16px 24px;font-size:16.5px;color:var(--tx);line-height:1.5}}
+@media(max-width:560px){.vt3 thead{display:none}.vt3 table,.vt3 caption,.vt3 tbody,.vt3 tr,.vt3 td{display:block;width:auto!important}.vt3 tr{border:1px solid var(--ln);border-radius:12px;background:var(--panel);padding:10px 13px;margin:0 0 10px}.vt3 td{border:0!important;padding:3px 0!important;background:none!important}.vt3 td[data-l]:before{content:attr(data-l) ": ";color:var(--mut);font-size:13px;font-weight:400}}
 .eqp{background:var(--panel2);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .eqp img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#0b0c0e;margin:0;border-radius:0}
 .eqp .ph{aspect-ratio:1/1;display:grid;place-items:center;font-size:46px;background:var(--panel)}
@@ -361,6 +365,12 @@ picture{display:contents}
 details.q.tools summary{font-size:16px}
 details.q.tools .a{padding:2px 14px 14px}
 .eqgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:0 0 6px}
+@media(min-width:760px){.eqgrid:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.eqgrid:has(>:nth-child(5):last-child)>*{grid-column:span 2}.eqgrid:has(>:nth-child(5):last-child)>:nth-child(n+4){grid-column:span 3}.tri{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.tri{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}.tri>a{text-decoration:none;color:var(--acc)}
+@media(min-width:900px){.rovno:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child)>*{grid-column:span 3}.rovno:has(>:nth-child(5):last-child)>:nth-child(n+3){grid-column:span 2}}
+@media(min-width:821px){details.q.tools>.a{max-width:none!important}}
+@media(min-width:960px){.eqph{grid-template-columns:repeat(5,minmax(0,1fr))}.eqph:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.eqph{grid-template-columns:repeat(2,minmax(0,1fr))}.eqph>:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center}.eqph>:last-child:nth-child(odd)>:is(img,picture,.ph){flex:0 0 42%;width:42%}.eqph>:last-child:nth-child(odd) img{width:100%}}
 .eqc{display:flex;gap:11px;align-items:flex-start;background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 13px}
 .eqi{flex:0 0 auto;font-size:21px;line-height:1.3}
 .eqc b{display:block;font-size:14.5px;margin-bottom:2px}
@@ -829,7 +839,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Когда к мастеру.</strong> Масса «рассыпалась» там, где нет доступа, или проблемы повторяются после зачистки — нужно искать недостающую или повреждённую массу по схеме. Помогает <a href="/remont-provodki-avto">ремонт проводки</a>.</p>
 
-<h2 class="wp-block-heading">🔩 Масса двигателя — где она и чем опасна плохая</h2><div class="kn kn-v" role="img" aria-label="Ремонт проводки: чистка окисленных контактов разъёма"><img src="/assets/video/usluga-vn_kontakt.webp?v=6209b9" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_kontakt.mp4?v=81c191"></video></div><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p>
+<h2 class="wp-block-heading">🔩 Масса двигателя — где она и чем опасна плохая</h2><div class="kn kn-v" role="img" aria-label="Разъём фары: контакты почистили, ходовые огни горят ровно"><img src="/assets/video/vnutri-dho_razem.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dho_razem.mp4"></video></div><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p>
 
 <p>Масса — это «минус» всей электрики. Ток к каждому прибору идёт по проводу, а обратно к аккумулятору возвращается через кузов и двигатель. Основных масс обычно три:</p>
 
@@ -869,7 +879,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>Когда к мастеру.</strong> Всё зачистили, а симптомы остались; провод массы греется или рассыпается под изоляцией; после мойки двигателя начались неисправности. Тут нужна проверка падением напряжения (раздел ниже) и поиск обрыва по схеме.</p>
 
-<h2 class="wp-block-heading">⚡ Проверка падением напряжения — как делаю я</h2><div class="kn kn-v" role="img" aria-label="Ремонт проводки: поиск обрыва мультиметром, прозвонка провода"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><p class="kn-t">Прозвонка провода: ищем обрыв</p>
+<h2 class="wp-block-heading">⚡ Проверка падением напряжения — как делаю я</h2><div class="kn kn-v" role="img" aria-label="Жгут в гофре двери: один провод переломился, его соединили, ток снова идёт"><img src="/assets/video/vnutri-provodka_gofra.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-provodka_gofra.mp4"></video></div><p class="kn-t">Прозвонка провода: ищем обрыв</p>
 
 <p>Самый точный способ проверить массу — померить, сколько вольт на ней теряется под нагрузкой:</p>
 
@@ -953,7 +963,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/vdlb6p89o1-greetsya-klemma-akkumulyatora" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fe6729af535b6430fff8-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/fe6729af535b6430fff8.jpg" alt="Греется клемма аккумулятора" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Греется клемма аккумулятора</div><div class="d">📅 <time datetime="2026-04-23">23 апреля 2026</time></div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/fonlfak1n1-okislilis-kontakti-v-mashine" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/b2aef20bf873ce2ae3df.webp"><img width="639" height="430" src="/assets/img/b2aef20bf873ce2ae3df.jpg" alt="Окислились контакты в машине" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Окислились контакты в машине</div><div class="d">📅 <time datetime="2026-03-28">28 марта 2026</time></div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/fonlfak1n1-okislilis-kontakti-v-mashine" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/foto/okislennyj-razem-provodki.webp"><img width="635" height="374" src="/assets/img/foto/okislennyj-razem-provodki.jpg" alt="Окислились контакты в машине" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Окислились контакты в машине</div><div class="d">📅 <time datetime="2026-03-28">28 марта 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/gr4m7s2k61-gruzovik-2024-priborka-vklyuchalas-s-treskom-sgnil-vyklyuchatel-massy" data-cat="avtoelektrik-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/gruzovik-2024-pod-snegom-ne-vklyuchalas-pribornaya-panel-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/gruzovik-2024-pod-snegom-ne-vklyuchalas-pribornaya-panel.jpg" alt="Грузовик 2024 года: приборка включалась с потрескиванием — сгнил выключатель массы" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Грузовик 2024 года: приборка включалась с потрескиванием — сгнил выключатель массы</div><div class="d">📅 <time datetime="2026-12-22">22 декабря 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/t4e8n2k71-volkswagen-tiguan-2015-ne-rabotaet-usilitel-rulya-03375-u0114" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/volkswagen-tiguan-4motion-oshibki-na-skanere-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/volkswagen-tiguan-4motion-oshibki-na-skanere.jpg" alt="Volkswagen Tiguan 2015: отказал электроусилитель руля, пропала связь с полным приводом" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Volkswagen Tiguan 2015: отказал электроусилитель руля, пропала связь с полным приводом</div><div class="d">📅 <time datetime="2026-12-25">25 декабря 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/hy7e2l4n41-hyundai-elantra-posle-dtp-ne-rabotal-rul-i-tpms-oborvan-provod-datchika" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch.jpg" alt="Hyundai Elantra после ДТП: отказали электроусилитель руля и TPMS — обрыв провода" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Hyundai Elantra после ДТП: отказали электроусилитель руля и TPMS — обрыв провода</div><div class="d">📅 <time datetime="2026-12-21">21 декабря 2026</time></div></div></a>
@@ -1061,7 +1071,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=22e715b3" defer></script>
+<script src="/assets/app.js?v=52a0f278" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

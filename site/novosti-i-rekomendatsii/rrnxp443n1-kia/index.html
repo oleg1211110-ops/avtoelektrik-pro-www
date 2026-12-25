@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=22e715b3">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=52a0f278">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Компьютерная диагностика Kia — точное выявление неисправностей автомобиля</title>
 <meta name="description" content="Компьютерная диагностика Kia позволяет быстро выявить ошибки двигателя, АКПП, ABS, ESP, SRS и других электронных систем.">
@@ -285,6 +285,7 @@ details.mapx[open] .mcard{border-color:var(--acc)}
 .form input,.form textarea{width:100%;background:var(--panel2);border:1px solid var(--ln);border-radius:11px;padding:13px 14px;color:var(--tx);font:inherit}
 .form input:focus,.form textarea:focus{outline:0;border-color:var(--acc)}
 .form .err{color:#ff6b6b;font-size:13px;display:none}
+@media(min-width:821px){main:has(>.crumbs) .cb-body .form{max-width:none!important;grid-template-columns:1fr 1fr}main:has(>.crumbs) .cb-body .form>:nth-child(n+3){grid-column:1/-1}main:has(>.crumbs) .cb-body .form>.btn{justify-self:start;min-width:240px;justify-content:center;text-align:center}}
 .form input.bad,.form textarea.bad{border-color:#ff6b6b}
 /* breadcrumbs + prose */
 .crumbs{font-size:13px;color:var(--mut);padding-block:14px 0}
@@ -352,6 +353,9 @@ picture{display:contents}
 .eqh{font-size:15px;color:var(--acc);margin:16px 0 6px;display:flex;align-items:center;gap:8px}
 .eqph{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:6px 0 12px}
 .phrow{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0 20px}.phrow figure{margin:0;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--panel)}.phrow img{display:block;width:100%;height:auto}.phrow figcaption{padding:8px 12px;font-size:14px;color:var(--mut);line-height:1.45}@media(min-width:760px){.phrow{grid-template-columns:repeat(3,1fr)}.phrow img{aspect-ratio:4/3;object-fit:cover}}
+@media(min-width:760px){.phrow[style]{grid-template-columns:repeat(6,minmax(0,1fr))}.phrow[style]>figure{grid-column:span 2}.phrow[style] img{aspect-ratio:var(--r)}.phrow.f2>figure,.phrow.f4>figure,.phrow.f5>figure:nth-child(-n+2),.phrow.f7>figure:nth-child(n+4){grid-column:span 3}
+.phrow.f1>figure{grid-column:1/-1;display:flex;align-items:center}.phrow.f1>figure>:is(picture,img,a){display:block;flex:0 0 auto;width:var(--w);max-width:62%}.phrow.f1 img{width:100%;height:auto}.phrow.f1 figcaption{flex:1;padding:16px 24px;font-size:16.5px;color:var(--tx);line-height:1.5}}
+@media(max-width:560px){.vt3 thead{display:none}.vt3 table,.vt3 caption,.vt3 tbody,.vt3 tr,.vt3 td{display:block;width:auto!important}.vt3 tr{border:1px solid var(--ln);border-radius:12px;background:var(--panel);padding:10px 13px;margin:0 0 10px}.vt3 td{border:0!important;padding:3px 0!important;background:none!important}.vt3 td[data-l]:before{content:attr(data-l) ": ";color:var(--mut);font-size:13px;font-weight:400}}
 .eqp{background:var(--panel2);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .eqp img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#0b0c0e;margin:0;border-radius:0}
 .eqp .ph{aspect-ratio:1/1;display:grid;place-items:center;font-size:46px;background:var(--panel)}
@@ -361,6 +365,12 @@ picture{display:contents}
 details.q.tools summary{font-size:16px}
 details.q.tools .a{padding:2px 14px 14px}
 .eqgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:0 0 6px}
+@media(min-width:760px){.eqgrid:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.eqgrid:has(>:nth-child(5):last-child)>*{grid-column:span 2}.eqgrid:has(>:nth-child(5):last-child)>:nth-child(n+4){grid-column:span 3}.tri{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.tri{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}.tri>a{text-decoration:none;color:var(--acc)}
+@media(min-width:900px){.rovno:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}.rovno:has(>:nth-child(5):last-child)>*{grid-column:span 3}.rovno:has(>:nth-child(5):last-child)>:nth-child(n+3){grid-column:span 2}}
+@media(min-width:821px){details.q.tools>.a{max-width:none!important}}
+@media(min-width:960px){.eqph{grid-template-columns:repeat(5,minmax(0,1fr))}.eqph:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.eqph{grid-template-columns:repeat(2,minmax(0,1fr))}.eqph>:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row;align-items:center}.eqph>:last-child:nth-child(odd)>:is(img,picture,.ph){flex:0 0 42%;width:42%}.eqph>:last-child:nth-child(odd) img{width:100%}}
 .eqc{display:flex;gap:11px;align-items:flex-start;background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:12px 13px}
 .eqi{flex:0 0 auto;font-size:21px;line-height:1.3}
 .eqc b{display:block;font-size:14.5px;margin-bottom:2px}
@@ -931,7 +941,7 @@ details[open]::details-content{block-size:auto}
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/lkt9zjdno1-kia-cerato-2016-net-svyazi-s-blokami" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/8b5dce37b221ff0a4edc-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/8b5dce37b221ff0a4edc.jpg" alt="Kia Cerato 2016 нет связи с блоками" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Cerato 2016 нет связи с блоками</div><div class="d">📅 <time datetime="2026-09-26">26 сентября 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/efysn5ij01-kia-soul-2009-ne-zavoditsya-oshibki-p034" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/173df12dd96de327b9fc-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/173df12dd96de327b9fc.jpg" alt="Kia Soul 2009 не заводится — ошибки P0343, P0336 и замена бензонасоса" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Soul 2009 не заводится — ошибки P0343, P0336 и замена бензонасоса</div><div class="d">📅 <time datetime="2026-10-18">18 октября 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/r3k9w5s41-renault-arkana-signal-sos-neispraven-posle-razborki-salona" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/renault-arkana-signal-sos-neispraven-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/renault-arkana-signal-sos-neispraven.jpg" alt="Renault Arkana: «Сигнал SOS неисправен» после разборки салона" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Renault Arkana: «Сигнал SOS неисправен» после разборки салона</div><div class="d">📅 <time datetime="2026-12-25">25 декабря 2026</time></div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/0pphndmbx1-volkswagen-polo-2021-oshibka-p0116-posto" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/533bd4dcaa775756ea19-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/533bd4dcaa775756ea19.jpg" alt="Volkswagen Polo 2021 — ошибка P0116, постоянно работает вентилятор" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Volkswagen Polo 2021 — ошибка P0116, постоянно работает вентилятор</div><div class="d">📅 <time datetime="2026-10-18">18 октября 2026</time></div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/0pphndmbx1-volkswagen-polo-2021-oshibka-p0116-posto" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/foto/salon-vw-polo-pribory-vklyucheny-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/foto/salon-vw-polo-pribory-vklyucheny.jpg" alt="Volkswagen Polo 2021 — ошибка P0116, постоянно работает вентилятор" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Volkswagen Polo 2021 — ошибка P0116, постоянно работает вентилятор</div><div class="d">📅 <time datetime="2026-10-18">18 октября 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/buc745yya1-haval-m6-2023-troit-i-glohnet-diagnostik" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/488a1b2a5d33d1357be3-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/488a1b2a5d33d1357be3.jpg" alt="Haval M6 2023 троит и глохнет — диагностика пропусков зажигания" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Haval M6 2023 троит и глохнет — диагностика пропусков зажигания</div><div class="d">📅 <time datetime="2026-10-17">17 октября 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/5vrpux97i1-chery-tiggo-pro-postoyanno-rabotaet-vent" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/e0f2e29c45ef01a61e6d-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/e0f2e29c45ef01a61e6d.jpg" alt="Chery Tiggo Pro постоянно работает вентилятор" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chery Tiggo Pro постоянно работает вентилятор</div><div class="d">📅 <time datetime="2026-10-08">8 октября 2026</time></div></div></a></div></div></section>
 <section class="sec"><div class="wrap"><details class="abcard reveal"><summary><span class="abava" aria-hidden="true">ОД</span><span class="abcard-t"><b>Олег Дмитриев — автоэлектрик</b><span class="abcard-lead muted">Стаж 26 лет. Компьютерная диагностика, ремонт и восстановление ЭБУ, иммобилайзеры и ключи — легковые и грузовые.</span><span class="abcard-hint">подробнее ↓</span></span><span class="abcard-chev" aria-hidden="true">⌄</span></summary><div class="abcard-body"><p class="muted">Работаю на сервисе и с выездом по Алматы и области, официально, с гарантией на работы. Начинал мастером в дилерском центре, сейчас — своё дело. Понимаю логику электроники, поэтому нахожу причину, а не просто стираю ошибку.</p><a class="mini" href="/ob-avtore">Подробнее об Олеге →</a></div></details></div></section>
@@ -1036,7 +1046,7 @@ details[open]::details-content{block-size:auto}
   </div>
 </div>
 
-<script src="/assets/app.js?v=22e715b3" defer></script>
+<script src="/assets/app.js?v=52a0f278" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
