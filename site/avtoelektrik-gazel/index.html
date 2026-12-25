@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=10efc343">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=487db202">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Газель — Next, Бизнес, 3302</title>
 <meta name="description" content="Автоэлектрик ГАЗель с выездом: не заводится, глохнет, иммобилайзер, генератор, стартёр, проводка, ABS. Бизнес и Next, УМЗ, Cummins ISF2.8. Олег.">
@@ -748,8 +748,22 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому:<br>🔎 напряжение аккумулятора и массу — слабое питание даёт кучу ошибок;<br>🔎 что ставили из допов: газ, сигнализацию, магнитолу;<br>🔎 постоянна ли ошибка или появляется на кочках и в сырость;<br>🔎 что писала панель, мигает ли Check Engine.<br>Если не помогло — звоните, приеду и разберусь на месте.</p>
 
-<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
+<style>.kna{margin:6px 0 16px}.kna-v{position:relative;width:100%;aspect-ratio:12/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}
+.kna-v img,.kna-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kna-v video{opacity:0;transition:opacity .5s}.kna.on .kna-v video{opacity:1}
+.kna-b{display:flex;gap:8px;justify-content:center;margin:10px 0 0}.kna-b[hidden]{display:none}.kna-b button{font:inherit;font-size:14px;line-height:1.2;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ln);background:none;color:inherit;cursor:pointer}
+.kna-b button[aria-pressed=true]{background:#FFA500;border-color:#FFA500;color:#111;font-weight:700}.kna-t{margin:0!important;padding-top:8px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}
+.kna-t span{transition:opacity .35s}.kna-sa .kna-2,.kna-sb .kna-1{opacity:.45}</style><div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Щиток приборов: горят контрольные лампы, после проверки они гаснут"><img src="/assets/video/vnutri-diag_panel.webp?v=f00d69" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-diag_panel.mp4?v=8ed0c3"></video></div><p class="kn-t kna-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p></div><script>(function(){if(window.__kna)return;window.__kna=1;var c=navigator.connection||{},off=c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(){[].forEach.call(document.querySelectorAll('.kna'),function(f){if(f.__k)return;f.__k=1;var v=f.querySelector('video'),t=f.getAttribute('data-t').split(',').map(Number),g=f.querySelector('.kna-b'),B=g?g.querySelectorAll('button'):[],hold=0,vis=0;
+function st(s){f.classList.remove('kna-sa','kna-sb');if(s)f.classList.add('kna-s'+s)}
+function ld(){if(!v.getAttribute('src'))v.src=v.getAttribute('data-src')}
+function pl(){if(off||!vis||hold||document.hidden||v.error||!v.paused)return;ld();v.muted=true;var p=v.play();p&&p.catch&&p.catch(function(){})}
+v.addEventListener('playing',function(){f.classList.add('on')});v.addEventListener('seeked',function(){if(hold)f.classList.add('on')});v.addEventListener('timeupdate',function(){if(!hold&&!v.paused)st(v.currentTime<t[2]?'a':'b')});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){vis=x[x.length-1].isIntersecting;vis?pl():v.pause()},{threshold:.2}).observe(f);else{vis=1;pl()}
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,pl)});['pageshow','focus','scroll','touchend'].forEach(function(x){addEventListener(x,pl,{passive:true})});
+if(g){g.hidden=false;[].forEach.call(B,function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-s'),on=b.getAttribute('aria-pressed')!='true';[].forEach.call(B,function(x){x.setAttribute('aria-pressed','false')});
+if(on){hold=1;b.setAttribute('aria-pressed','true');st(s);v.preload='auto';ld();v.pause();var q=t[s=='a'?0:1],k=function(){try{v.currentTime=q}catch(e){}};v.readyState>0?k():v.addEventListener('loadedmetadata',k,{once:true})}
+else{hold=0;st('');pl()}})})}})}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
 
 <h2 class="wp-block-heading">🚨 ГАЗель не заводится</h2>
 
@@ -787,7 +801,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому:<br>🔎 не пропадает ли что-то на кочках, в сырую погоду, после мойки;<br>🔎 состояние масс на двигатель и кузов;<br>🔎 что доустанавливали — газ, сигнализацию, фаркоп с проводкой.<br>Если плавает и не ловится — звоните, найду под нагрузкой.</p>
 
-<div class="kn kn-v" role="img" aria-label="Грузовой автоэлектрик: мультиметр ищет обрыв и плохую массу на раме грузовика"><img src="/assets/video/usluga-vn_gmassa.webp?v=87b7e3" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gmassa.mp4?v=8271de"></video></div><p class="kn-t">Проводка и масса рамы: обрыв, нет контакта — плохая масса найдена. 0,2 Ом — масса в норме</p>
+<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Грузовой автоэлектрик: мультиметр ищет обрыв и плохую массу на раме грузовика"><img src="/assets/video/usluga-vn_gmassa.webp?v=87b7e3" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_gmassa.mp4?v=8271de"></video></div><p class="kn-t">Проводка и масса рамы: обрыв, нет контакта — плохая масса найдена. 0,2 Ом — масса в норме</p>
 
 <h2 class="wp-block-heading">⛽ ГАЗель глохнет на ходу</h2>
 
@@ -805,7 +820,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <p>Подключаюсь сканером прямо в кабине — ошибки, живые данные, проверка проводки и предохранителей.</p>
 <div class="phrow"><figure><picture><source type="image/webp" srcset="/assets/img/foto/gazel-next-diagnostika-launch.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/gazel-next-diagnostika-launch.jpg" alt="ГАЗель Next: в кабине подключён сканер Launch и тестер" width="900" height="1200"></picture><figcaption>ГАЗель Next: сканер Launch подключён в кабине, рядом тестер — проверяю блоки и проводку.</figcaption></figure></div>
 
-<div class="kn kn-v" role="img" aria-label="Выезд и сервис автоэлектрик по вашей марке: приеду на место или сделаю в сервисе"><img src="/assets/video/gde1.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/gde1.mp4"></video></div><p class="kn-t">Приеду на место или сделаю в сервисе</p>
+<div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Предохранители по одному вынимают из блока, стрелка прибора показывает, где утекает ток"><img src="/assets/video/vnutri-provodka_utechka.webp?v=6c4ec2" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-provodka_utechka.mp4?v=bfc2bd"></video></div><p class="kn-t kna-t">Приеду на место или сделаю в сервисе</p></div>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🧭</span> ГАЗель Next и «Бизнес»: чем отличается электрика</h2>
 
@@ -900,7 +915,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   <div class="wrap">
     <div class="sec-head"><span class="tag">Разборы</span><h2>Случаи по Газель</h2></div>
     <div class="hscroll" role="list" aria-label="Статьи по марке"><a class="post-card reveal" href="/novosti-i-rekomendatsii/0avdjeifs1-gazel-cummins-2023-ne-zavoditsya-net-5-v" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/f047c4f1c97ebec7eb5b-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/f047c4f1c97ebec7eb5b.jpg" alt="Газель Cummins 2023 не заводится — нет 5 В, проверка ЭБУ с выездом" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Газель Cummins 2023 не заводится — нет 5 В, проверка ЭБУ с выездом</div><div class="d">📅 <time datetime="2026-10-30">30 октября 2026</time></div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/ocb4gp96z1-gazel" data-cat="diagnostika-gruzovyh"><picture><source type="image/webp" srcset="/assets/img/0cd548fc860bdae43abc-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/0cd548fc860bdae43abc.jpg" alt="Компьютерная диагностика Газели" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Компьютерная диагностика Газели</div><div class="d">📅 <time datetime="2026-05-30">30 мая 2026</time></div></div></a></div>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/ocb4gp96z1-gazel" data-cat="diagnostika-gruzovyh"><picture><source type="image/webp" srcset="/assets/video/vnutri-diag_opros.webp"><img width="960" height="400" src="/assets/video/vnutri-diag_opros.webp" alt="Компьютерная диагностика Газели" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Компьютерная диагностика Газели</div><div class="d">📅 <time datetime="2026-05-30">30 мая 2026</time></div></div></a></div>
   </div>
 </section>
 <section class="sec" style="padding:22px 0"><div class="wrap"><div class="prose"><p>Работаю и с соседними марками: <a href="/avtoelektrik-lada">Lada (ВАЗ)</a>, <a href="/avtoelektrik-kamaz">КамАЗ</a>, <a href="/avtoelektrik-ford">Ford</a>, <a href="/avtoelektrik-renault">Renault</a>.</p></div></div></section>
@@ -1067,7 +1082,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=10efc343" defer></script>
+<script src="/assets/app.js?v=487db202" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=10efc343">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=487db202">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Kia — Sportage, Cerato, Rio, Sorento</title>
 <meta name="description" content="Автоэлектрик Kia (Киа): диагностика Киа, Smart Key и иммобилайзер, запуск, генератор, стартёр, проводка, ABS и SRS. Rio, Cerato, Sportage, Sorento, K5. Сервис и выезд. Олег.">
@@ -748,8 +748,22 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому:<br>🔎 напряжение аккумулятора — слабая батарея даёт десятки несвязанных ошибок;<br>🔎 что недавно ставили: сигнализацию, магнитолу, камеру;<br>🔎 постоянны ли ошибки или появляются в сырую погоду и после мойки;<br>🔎 запишите, что писала панель приборов.<br>Если не помогло — звоните, приеду и разберусь на месте.</p>
 
-<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
+<style>.kna{margin:6px 0 16px}.kna-v{position:relative;width:100%;aspect-ratio:12/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}
+.kna-v img,.kna-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kna-v video{opacity:0;transition:opacity .5s}.kna.on .kna-v video{opacity:1}
+.kna-b{display:flex;gap:8px;justify-content:center;margin:10px 0 0}.kna-b[hidden]{display:none}.kna-b button{font:inherit;font-size:14px;line-height:1.2;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ln);background:none;color:inherit;cursor:pointer}
+.kna-b button[aria-pressed=true]{background:#FFA500;border-color:#FFA500;color:#111;font-weight:700}.kna-t{margin:0!important;padding-top:8px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}
+.kna-t span{transition:opacity .35s}.kna-sa .kna-2,.kna-sb .kna-1{opacity:.45}</style><div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Щиток приборов: горят контрольные лампы, после проверки они гаснут"><img src="/assets/video/vnutri-diag_panel.webp?v=f00d69" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-diag_panel.mp4?v=8ed0c3"></video></div><p class="kn-t kna-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p></div><script>(function(){if(window.__kna)return;window.__kna=1;var c=navigator.connection||{},off=c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(){[].forEach.call(document.querySelectorAll('.kna'),function(f){if(f.__k)return;f.__k=1;var v=f.querySelector('video'),t=f.getAttribute('data-t').split(',').map(Number),g=f.querySelector('.kna-b'),B=g?g.querySelectorAll('button'):[],hold=0,vis=0;
+function st(s){f.classList.remove('kna-sa','kna-sb');if(s)f.classList.add('kna-s'+s)}
+function ld(){if(!v.getAttribute('src'))v.src=v.getAttribute('data-src')}
+function pl(){if(off||!vis||hold||document.hidden||v.error||!v.paused)return;ld();v.muted=true;var p=v.play();p&&p.catch&&p.catch(function(){})}
+v.addEventListener('playing',function(){f.classList.add('on')});v.addEventListener('seeked',function(){if(hold)f.classList.add('on')});v.addEventListener('timeupdate',function(){if(!hold&&!v.paused)st(v.currentTime<t[2]?'a':'b')});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){vis=x[x.length-1].isIntersecting;vis?pl():v.pause()},{threshold:.2}).observe(f);else{vis=1;pl()}
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,pl)});['pageshow','focus','scroll','touchend'].forEach(function(x){addEventListener(x,pl,{passive:true})});
+if(g){g.hidden=false;[].forEach.call(B,function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-s'),on=b.getAttribute('aria-pressed')!='true';[].forEach.call(B,function(x){x.setAttribute('aria-pressed','false')});
+if(on){hold=1;b.setAttribute('aria-pressed','true');st(s);v.preload='auto';ld();v.pause();var q=t[s=='a'?0:1],k=function(){try{v.currentTime=q}catch(e){}};v.readyState>0?k():v.addEventListener('loadedmetadata',k,{once:true})}
+else{hold=0;st('');pl()}})})}})}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
 
 <h2 class="wp-block-heading">🚨 Kia не заводится</h2>
 
@@ -769,7 +783,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Проверьте сами:<br>🔎 тип батареи в вашей машине: обычная или для старт-стопа, подходящая по размеру и ёмкости;<br>🔎 напряжение на заведённой машине: ориентир 13,5–14,8 В (идеально 13,8–14,2);<br>🔎 утечка тока: если батарея садится за ночь, подозрение на постоянный потребитель.<br>После замены батареи на части комплектаций сканером сбрасывают адаптации. Звоните мне.</p>
 
-<div class="kn kn-v" role="img" aria-label="Зарядка аккумулятора: генератор вырабатывает ток, ток идёт к АКБ, индикатор заряда растёт"><img src="/assets/video/usluga-generator.webp?v=1addc6" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-generator.mp4?v=2c1f9c"></video></div><p class="kn-t">Генератор заряжает АКБ</p>
+<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Зарядка аккумулятора: генератор вырабатывает ток, ток идёт к АКБ, индикатор заряда растёт"><img src="/assets/video/usluga-generator.webp?v=1addc6" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-generator.mp4?v=2c1f9c"></video></div><p class="kn-t">Генератор заряжает АКБ</p>
 
 <h2 class="wp-block-heading">⚡ Генератор Kia</h2>
 
@@ -789,7 +804,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Проверьте сами:<br>🔎 переходы жгута между дверью и кузовом: надломанные провода дают отказ стекла или замка;<br>🔎 подкапотный блок: окисление, влага под крышкой;<br>🔎 что подключали недавно: магнитола, сигнализация, камера, обогрев.<br>Проводку осматривают первой на любой машине, не только на Kia. Если плавает и не ловится — звоните, найду под нагрузкой.</p>
 
-<div class="kn kn-v" role="img" aria-label="Электрика автоэлектрик по вашей марке: проводка, ключ и иммобилайзер, датчики, стартер и генератор, АКБ по очереди подсвечиваются, нахожу и чиню"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><p class="kn-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p>
+<div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Блок реле: одно реле перегрелось, его сняли, пропаяли на столе и вернули"><img src="/assets/video/vnutri-marka_rele.webp?v=77879a" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-marka_rele.mp4?v=a03a22"></video></div><p class="kn-t kna-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p></div>
 
 <h2 class="wp-block-heading">📡 CAN-шина и связь блоков Kia (U-коды)</h2>
 
@@ -807,7 +822,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Rio и Cerato — массовые седаны, частые темы по запуску, генератору и проводке. K5 — побогаче электроникой. Sportage, Sorento и Seltos — кроссоверы: Smart Key, кузовные блоки, комфорт. Вашей модели нет в списке — всё равно привозите, работаю со всеми Kia.</p>
 
-<div class="kn kn-v" role="img" aria-label="Выезд и сервис автоэлектрик по вашей марке: приеду на место или сделаю в сервисе"><img src="/assets/video/gde1.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/gde1.mp4"></video></div><p class="kn-t">Приеду на место или сделаю в сервисе</p>
+<div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Ремень генератора проскальзывает, горит лампа зарядки; натяжитель поджал ремень, лампа погасла"><img src="/assets/video/vnutri-generator_remen.webp?v=4c5bd8" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-generator_remen.mp4?v=62092c"></video></div><p class="kn-t kna-t">Приеду на место или сделаю в сервисе</p></div>
 
 <h2 class="wp-block-heading">⚠️ На что чаще всего жалуются владельцы Kia</h2>
 
@@ -919,9 +934,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <section class="sec">
   <div class="wrap">
     <div class="sec-head"><span class="tag">Разборы</span><h2>Случаи по Kia</h2></div>
-    <div class="hscroll" role="list" aria-label="Статьи по марке"><a class="post-card reveal" href="/novosti-i-rekomendatsii/y64lk943r1-kia-i-hyundai" data-cat="remont-immobilayzera"><picture><source type="image/webp" srcset="/assets/img/6e428529b6f3495fbddc-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/6e428529b6f3495fbddc.jpg" alt="Ремонт иммобилайзера Kia и Hyundai" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт иммобилайзера Kia и Hyundai</div><div class="d">📅 <time datetime="2026-06-21">21 июня 2026</time></div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/zfays2is21-remont-ebu-kia" data-cat="remont-avtoelektroniki"><picture><source type="image/webp" srcset="/assets/img/e4ad494e753d1f08ceaa-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/e4ad494e753d1f08ceaa.jpg" alt="Ремонт ЭБУ KIA" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт ЭБУ KIA</div><div class="d">📅 <time datetime="2026-06-06">6 июня 2026</time></div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/rrnxp443n1-kia" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/afa81f84fd5ebbd9a4f6-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/afa81f84fd5ebbd9a4f6.jpg" alt="Компьютерная диагностика Kia" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Компьютерная диагностика Kia</div><div class="d">📅 <time datetime="2026-06-05">5 июня 2026</time></div></div></a>
+    <div class="hscroll" role="list" aria-label="Статьи по марке"><a class="post-card reveal" href="/novosti-i-rekomendatsii/y64lk943r1-kia-i-hyundai" data-cat="remont-immobilayzera"><picture><source type="image/webp" srcset="/assets/video/vnutri-immo_privyazka.webp"><img width="960" height="400" src="/assets/video/vnutri-immo_privyazka.webp" alt="Ремонт иммобилайзера Kia и Hyundai" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт иммобилайзера Kia и Hyundai</div><div class="d">📅 <time datetime="2026-06-21">21 июня 2026</time></div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/zfays2is21-remont-ebu-kia" data-cat="remont-avtoelektroniki"><picture><source type="image/webp" srcset="/assets/video/vnutri-ebu_payka.webp"><img width="960" height="400" src="/assets/video/vnutri-ebu_payka.webp" alt="Ремонт ЭБУ KIA" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Ремонт ЭБУ KIA</div><div class="d">📅 <time datetime="2026-06-06">6 июня 2026</time></div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/rrnxp443n1-kia" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/video/vnutri-diag_opros.webp"><img width="960" height="400" src="/assets/video/vnutri-diag_opros.webp" alt="Компьютерная диагностика Kia" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Компьютерная диагностика Kia</div><div class="d">📅 <time datetime="2026-06-05">5 июня 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/3yyzooorz1-pochemu-lomaetsya-ebu-kia-i-hyundai" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/c91d79118260a6fcc725-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/c91d79118260a6fcc725.jpg" alt="Почему ломается ЭБУ Kia и Hyundai" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Почему ломается ЭБУ Kia и Hyundai</div><div class="d">📅 <time datetime="2026-03-26">26 марта 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/kk5v8d3r61-kia-k5-ne-zavoditsya-akkumulyator-4-5-volta" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/kia-k5-akkumulyator-4-5-volta-tester-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/kia-k5-akkumulyator-4-5-volta-tester.jpg" alt="Kia K5 открывается, но не заводится — пока ехал, перестала и открываться: на аккумуляторе 4,5 В" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia K5 открывается, но не заводится — пока ехал, перестала и открываться: на аккумуляторе 4,5 В</div><div class="d">📅 <time datetime="2026-12-18">18 декабря 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/q8fnfr9371-kia-rio-2014-troit-katushka-4-cilindra-dublikat" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/39c2309d70de07eb4da7-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/39c2309d70de07eb4da7.jpg" alt="Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Kia Rio 2014 троит двигатель — катушка 4-го цилиндра и дубликат на 2-м</div><div class="d">📅 <time datetime="2026-12-16">16 декабря 2026</time></div></div></a>
@@ -1093,7 +1108,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=10efc343" defer></script>
+<script src="/assets/app.js?v=487db202" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

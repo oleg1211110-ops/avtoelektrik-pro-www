@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=10efc343">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=487db202">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Автоэлектрик Subaru — Forester, Outback, Legacy, Impreza, XV</title>
 <meta name="description" content="Автоэлектрик Subaru (Субару): диагностика, иммобилайзер и ключи, зарядка, генератор, стартёр, проводка, ABS/VDC, EyeSight, вариатор Lineartronic. Сервис и выезд.">
@@ -748,8 +748,22 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому:<br>🔎 напряжение аккумулятора — слабая батарея даёт кучу несвязанных ошибок и «мигающие» лампы;<br>🔎 что недавно ставили или ремонтировали: сигнализацию, магнитолу, камеру, свет, заменяли колёса, стекло, аккумулятор;<br>🔎 постоянна ли ошибка или появляется в сырую погоду, после мойки, на холодную;<br>🔎 запишите или сфотографируйте, что показывала панель.<br>Если не помогло — звоните, приеду и разберусь на месте.</p>
 
-<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Диагностика автоэлектрик по вашей марке: сканер подключён к OBD, читает коды, оборудование под любую марку и все протоколы"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p>
+<style>.kna{margin:6px 0 16px}.kna-v{position:relative;width:100%;aspect-ratio:12/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}
+.kna-v img,.kna-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kna-v video{opacity:0;transition:opacity .5s}.kna.on .kna-v video{opacity:1}
+.kna-b{display:flex;gap:8px;justify-content:center;margin:10px 0 0}.kna-b[hidden]{display:none}.kna-b button{font:inherit;font-size:14px;line-height:1.2;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ln);background:none;color:inherit;cursor:pointer}
+.kna-b button[aria-pressed=true]{background:#FFA500;border-color:#FFA500;color:#111;font-weight:700}.kna-t{margin:0!important;padding-top:8px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}
+.kna-t span{transition:opacity .35s}.kna-sa .kna-2,.kna-sb .kna-1{opacity:.45}</style><div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Датчик колеса в грязи, сигнал рваный; датчик и разъём чистят, сигнал ровный"><img src="/assets/video/vnutri-diag_abs.webp?v=e4468c" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-diag_abs.mp4?v=5de66a"></video></div><p class="kn-t kna-t">Читаю коды P0xxx, U0xxx, B1xxx на любой марке: CAN, UDS, K-Line, OBD — все протоколы</p></div><script>(function(){if(window.__kna)return;window.__kna=1;var c=navigator.connection||{},off=c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(){[].forEach.call(document.querySelectorAll('.kna'),function(f){if(f.__k)return;f.__k=1;var v=f.querySelector('video'),t=f.getAttribute('data-t').split(',').map(Number),g=f.querySelector('.kna-b'),B=g?g.querySelectorAll('button'):[],hold=0,vis=0;
+function st(s){f.classList.remove('kna-sa','kna-sb');if(s)f.classList.add('kna-s'+s)}
+function ld(){if(!v.getAttribute('src'))v.src=v.getAttribute('data-src')}
+function pl(){if(off||!vis||hold||document.hidden||v.error||!v.paused)return;ld();v.muted=true;var p=v.play();p&&p.catch&&p.catch(function(){})}
+v.addEventListener('playing',function(){f.classList.add('on')});v.addEventListener('seeked',function(){if(hold)f.classList.add('on')});v.addEventListener('timeupdate',function(){if(!hold&&!v.paused)st(v.currentTime<t[2]?'a':'b')});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){vis=x[x.length-1].isIntersecting;vis?pl():v.pause()},{threshold:.2}).observe(f);else{vis=1;pl()}
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,pl)});['pageshow','focus','scroll','touchend'].forEach(function(x){addEventListener(x,pl,{passive:true})});
+if(g){g.hidden=false;[].forEach.call(B,function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-s'),on=b.getAttribute('aria-pressed')!='true';[].forEach.call(B,function(x){x.setAttribute('aria-pressed','false')});
+if(on){hold=1;b.setAttribute('aria-pressed','true');st(s);v.preload='auto';ld();v.pause();var q=t[s=='a'?0:1],k=function(){try{v.currentTime=q}catch(e){}};v.readyState>0?k():v.addEventListener('loadedmetadata',k,{once:true})}
+else{hold=0;st('');pl()}})})}})}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
 
 <h2 class="wp-block-heading">🚨 Subaru не заводится</h2>
 
@@ -769,7 +783,8 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому:<br>🔎 давно ли меняли аккумулятор и подходит ли он по типу и размеру;<br>🔎 клеммы — без окисления, затянуты плотно;<br>🔎 не стоит ли машина подолгу без езды, особенно зимой;<br>🔎 не появился ли разряд после установки доп. оборудования;<br>🔎 напряжение на заведённой — стабильное ли.<br>Если разряжается быстро, проверю заодно утечку тока и генератор. Звоните мне.</p>
 
-<div class="kn kn-v" role="img" aria-label="Зарядка аккумулятора: генератор вырабатывает ток, ток идёт к АКБ, индикатор заряда растёт"><img src="/assets/video/usluga-generator.webp?v=1addc6" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-generator.mp4?v=2c1f9c"></video></div><p class="kn-t">Генератор заряжает АКБ</p>
+<style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Зарядка аккумулятора: генератор вырабатывает ток, ток идёт к АКБ, индикатор заряда растёт"><img src="/assets/video/usluga-generator.webp?v=1addc6" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-generator.mp4?v=2c1f9c"></video></div><p class="kn-t">Генератор заряжает АКБ</p>
 
 <h2 class="wp-block-heading">⚡ Генератор Subaru</h2>
 
@@ -783,7 +798,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому:<br>🔎 заряжен ли аккумулятор — вялый старт часто из-за него;<br>🔎 есть ли щелчок при попытке запуска;<br>🔎 клеммы и массу на двигатель и кузов;<br>🔎 не изменилось ли поведение после мойки двигателя или сырой погоды.<br>Если аккумулятор в порядке, а старта нет — ищу по цепи стартёра. Звоните мне.</p>
 
-<div class="kn kn-v" role="img" aria-label="Электрика автоэлектрик по вашей марке: проводка, ключ и иммобилайзер, датчики, стартер и генератор, АКБ по очереди подсвечиваются, нахожу и чиню"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><p class="kn-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p>
+<div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Окисленная клемма стартера: её зачистили и затянули, ток пошёл"><img src="/assets/video/vnutri-starter_klemma.webp?v=482fa2" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-starter_klemma.mp4?v=c38ef4"></video></div><p class="kn-t kna-t">Нахожу и чиню: проводка, ключ, датчики, стартер и генератор, АКБ</p></div>
 
 <h2 class="wp-block-heading">🔌 Проводка и массы Subaru</h2>
 
@@ -823,7 +838,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Что проверить самому:<br>🔎 как ведёт себя при разгоне — плавно или с рывками, провалами, вибрацией;<br>🔎 нет ли предупреждений на панели по коробке;<br>🔎 не перегревалась ли машина и когда менялось масло в вариаторе;<br>🔎 появились ли симптомы после ремонта, замены аккумулятора или отключения клемм.<br>Электрическую часть проверю прибором. Звоните, разберёмся честно.</p>
 
-<div class="kn kn-v" role="img" aria-label="Выезд и сервис автоэлектрик по вашей марке: приеду на место или сделаю в сервисе"><img src="/assets/video/gde1.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/gde1.mp4"></video></div><p class="kn-t">Приеду на место или сделаю в сервисе</p>
+<div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Сканер сбрасывает старые значения коробки, муфты сжимаются мягко"><img src="/assets/video/vnutri-scena_sbros.webp?v=778123" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-scena_sbros.mp4?v=402bf4"></video></div><p class="kn-t kna-t">Приеду на место или сделаю в сервисе</p></div>
 
 <h2 class="wp-block-heading">🛒 Берёте Subaru б/у, в том числе пригнанную — проверьте сами</h2>
 
@@ -908,7 +923,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   <div class="wrap">
     <div class="sec-head"><span class="tag">Разборы</span><h2>Случаи по Subaru</h2></div>
     <div class="hscroll" role="list" aria-label="Статьи по марке"><a class="post-card reveal" href="/novosti-i-rekomendatsii/5vz3zyv161-subaru-outback-2025-oshibka-b2d04" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/d0e12ed64d2ab1acf2bf-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/d0e12ed64d2ab1acf2bf.jpg" alt="Subaru Outback 2025 — ошибка B2D04" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Subaru Outback 2025 — ошибка B2D04</div><div class="d">📅 <time datetime="2026-08-01">1 августа 2026</time></div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/6jhs740mz1-subaru-avtoelektrik" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/25f01bca714dcb75f079-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/25f01bca714dcb75f079.jpg" alt="Subaru автоэлектрик" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Subaru автоэлектрик</div><div class="d">📅 <time datetime="2025-09-08">8 сентября 2025</time></div></div></a></div>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/6jhs740mz1-subaru-avtoelektrik" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/video/vnutri-diag_opros.webp"><img width="960" height="400" src="/assets/video/vnutri-diag_opros.webp" alt="Subaru автоэлектрик" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Subaru автоэлектрик</div><div class="d">📅 <time datetime="2025-09-08">8 сентября 2025</time></div></div></a></div>
   </div>
 </section>
 <section class="sec" style="padding:22px 0"><div class="wrap"><div class="prose"><p>Работаю и с соседними марками: <a href="/avtoelektrik-mitsubishi">Mitsubishi</a>, <a href="/avtoelektrik-mazda">Mazda</a>, <a href="/avtoelektrik-honda">Honda</a>, <a href="/avtoelektrik-toyota">Toyota</a>, <a href="/avtoelektrik-suzuki">Suzuki</a>.</p></div></div></section>
@@ -1075,7 +1090,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   </div>
 </div>
 
-<script src="/assets/app.js?v=10efc343" defer></script>
+<script src="/assets/app.js?v=487db202" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
