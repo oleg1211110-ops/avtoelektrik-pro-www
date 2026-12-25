@@ -802,7 +802,16 @@ details[open]::details-content{block-size:auto}
 <li>сбой синхронизации ключа.</li>
 </ul>
 
-<h3 class="wp-block-heading">Неисправен датчик педали тормоза</h3>
+<h3 class="wp-block-heading">Неисправен датчик педали тормоза</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/vnutri-starter_knopka.webp?v=a3fd52" alt="Педаль тормоза с датчиком и кнопка Start-Stop: педаль нажали, кнопка стала зелёной" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-starter_knopka.mp4?v=5881fd"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Пока нет сигнала от педали тормоза, кнопка мотор не запускает</p>
 
 <p>Многие автомобили не запускаются без сигнала от педали тормоза или сцепления.</p>
 
@@ -875,13 +884,13 @@ details[open]::details-content{block-size:auto}
 button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
 @media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Разобрать вашу ситуацию — кнопка Start-Stop"><div class="askcard-t"><span aria-hidden="true">🤖</span> Разобрать вашу ситуацию — кнопка Start-Stop</div><p class="askcard-l">Нажмите, что похоже, — помощник спросит, что делали с машиной, и подскажет, что проверить самому</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Кнопка Start-Stop не реагирует совсем">Кнопка не реагирует совсем</button><button type="button" class="pbot-open askcard-btn" data-ask="При нажатии Start-Stop пишет, что ключ не обнаружен">Пишет, что ключ не обнаружен</button><button type="button" class="pbot-open askcard-btn" data-ask="Нажимаю тормоз и кнопку Start-Stop, а машина не заводится">Нажимаю на тормоз — не заводится</button><button type="button" class="pbot-open askcard-btn" data-ask="Нажимаю Start-Stop, стартер не крутит">Стартер не крутит</button></div></div>
-<h2 class="wp-block-heading"><span aria-hidden="true">🔑</span> Как завести, если машина не видит смарт-ключ</h2>
+<h2 class="wp-block-heading"><span aria-hidden="true">🔑</span> Как завести, если машина не видит смарт-ключ</h2><div class="kn kn-v"><img src="/assets/video/usluga-marka-chery.webp?v=52dae9" alt="Брелок с севшей батарейкой и кнопка запуска: батарейку заменили, кнопка загорелась" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-marka-chery.mp4?v=109878"></video></div><p class="kn-t">Батарейка в брелке села, и кнопка его не видит. С новой батарейкой запуск идёт</p>
 
 <p>Сначала посмотрите на панель: на многих машинах она пишет «ключ не обнаружен» или «низкий заряд батарейки ключа». Часто помогает самый простой способ: приложить брелок к кнопке Start-Stop или к метке, указанной в руководстве (у некоторых машин — подстаканник или консоль). В брелоке есть резервная антенна, и она читается даже при севшей батарейке.</p>
 
 <p>Если способ сработал, поменяйте батарейку в брелоке: чаще всего это плоская литиевая круглая батарейка, тип указан внутри корпуса ключа. Нужны ещё и свежие батарейки во втором ключе. Если брелок не определяется даже рядом с кнопкой, причина может быть в антенне считывания или иммобилайзере (<a href="/remont-immobilayzera">ремонт иммобилайзера</a>). См. также: <a href="/novosti-i-rekomendatsii/u71a7t6lf1-pochemu-mashina-ne-vidit-klyuch-prichini">почему машина не видит ключ</a>.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">🔒</span> Руль заблокирован или коробка не выходит из P</h2>
+<h2 class="wp-block-heading"><span aria-hidden="true">🔒</span> Руль заблокирован или коробка не выходит из P</h2><div class="kn kn-v"><img src="/assets/video/usluga-blokrul.webp?v=df3bab" alt="Электронный замок держит рулевой вал, потом отпускает его" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-blokrul.mp4?v=6305d8"></video></div><p class="kn-t">Рулевой замок держит вал: пока он не отпустит, запуска не будет</p>
 
 <p>Типичные причины, по которым кнопка «не реагирует»<br>🔹 не выжата педаль тормоза (на механике — сцепления): без неё на многих машинах включается только режим «зажигание»;<br>🔹 заблокирован рулевой замок — покачайте руль в стороны и одновременно нажмите кнопку;<br>🔹 селектор не в положении P или N;<br>🔹 не горят стоп-сигналы: блок не получает сигнал педали тормоза, а значит, не разрешает запуск.</p>
 

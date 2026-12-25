@@ -776,7 +776,16 @@ details[open]::details-content{block-size:auto}
 
 <h3 class="wp-block-heading">Основные причины поломки ЭБУ DAF</h3>
 
-<h4 class="wp-block-heading">1. Вибрация и износ креплений</h4>
+<h4 class="wp-block-heading">1. Вибрация и износ креплений</h4><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/vnutri-ebu_payka.webp?v=530e04" alt="Пайка на плате блока крупно: треснувшую точку пропаивают" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-ebu_payka.mp4?v=8c5478"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">От вибрации на плате появляются микротрещины, детали отпаиваются</p>
 
 <p>Одна из самых частых причин — <strong>разрушение амортизаторных колечек</strong>, на которых крепится блок управления к двигателю.</p>
 
@@ -844,7 +853,7 @@ details[open]::details-content{block-size:auto}
 <li>сгорание силовых элементов ЭБУ</li>
 </ul>
 
-<h4 class="wp-block-heading">4. Замыкание проводки</h4>
+<h4 class="wp-block-heading">4. Замыкание проводки</h4><div class="kn kn-v"><img src="/assets/video/usluga-marka-gazel.webp?v=365f2a" alt="Жгут на раме перетёрся до меди, после ремонта задний фонарь горит" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-marka-gazel.mp4?v=bfce20"></video></div><p class="kn-t">Жгут перетёрся о металл: такое замыкание перегружает и сам блок</p>
 
 <p>Повреждённая проводка — серьёзная угроза для блока управления.</p>
 
@@ -928,7 +937,7 @@ details[open]::details-content{block-size:auto}
 
 <p>Так было на <a href="/novosti-i-rekomendatsii/msjbc2k2t1-remont-ebu-daf-106-2018-vosstanovlenie-s">DAF 106 2018</a>: блок не выходил на связь из-за нарушенной пайки под процессором. Блок стоит на виброгасящих втулках — когда они дубеют, вибрация идёт прямо на плату.</p>
 
-<h2 class="wp-block-heading">⚡ Прикурить грузовик и не убить блок</h2>
+<h2 class="wp-block-heading">⚡ Прикурить грузовик и не убить блок</h2><div class="kn kn-v"><img src="/assets/video/scena-ao-truck-norm.webp?v=37c41a" alt="Два заряженных аккумулятора грузовика соединены перемычкой, фара горит" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-ao-truck-norm.mp4?v=96562f"></video></div><p class="kn-t">Два аккумулятора по 12 В соединены последовательно, вместе дают 24 В</p>
 
 <p>На DAF, как и на большинстве грузовиков, 24 вольта: два аккумулятора по 12 В соединены последовательно. Донор тоже должен давать 24 В — так прямо пишет Volvo в руководстве к своим грузовикам.</p>
 
@@ -975,13 +984,23 @@ details[open]::details-content{block-size:auto}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Какие проблемы бывают с электроникой DAF 106?", "acceptedAnswer": {"@type": "Answer", "text": "Из того, с чем приезжали ко мне: блок не выходил на связь из-за нарушенной пайки под процессором (DAF 106 2018); у DAF 106 перед покупкой диагностика показала пробег больше миллиона километров вместо заявленных 400 тысяч. Причину ищут по кодам, а не по модели."}}, {"@type": "Question", "name": "Можно ли отремонтировать ЭБУ DAF?", "acceptedAnswer": {"@type": "Answer", "text": "Часто да: восстанавливают пайку, дорожки после влаги, силовые элементы после неудачного прикуривания. Новый блок нужен не всегда — ремонт ЭБУ DAF."}}, {"@type": "Question", "name": "Почему DAF не заводится, а стартер крутит?", "acceptedAnswer": {"@type": "Answer", "text": "Нет пускового давления топлива, воздух в системе, неисправный датчик давления, забитый глушитель или турбина — и только потом блок. Начинают со сканера."}}, {"@type": "Question", "name": "Как правильно прикурить DAF?", "acceptedAnswer": {"@type": "Answer", "text": "Только от 24 В, на выключенном зажигании, стартер не дольше 15 секунд за раз (по инструкции MAN; для DAF — руководство водителя)."}}, {"@type": "Question", "name": "Блок DAF намок после мойки. Что делать в первый час?", "acceptedAnswer": {"@type": "Answer", "text": "Не включайте зажигание. Отключите аккумуляторы, снимите разъёмы и посмотрите контакты. Продуйте сухим воздухом без сильного нагрева. Если внутри корпуса видна вода, блок лучше сразу отдать на стол: пока плату не съело, её отмывают и восстанавливают. Подробно — ремонт компьютера."}}, {"@type": "Question", "name": "Можно ли поставить на DAF 106 блок с разборки?", "acceptedAnswer": {"@type": "Answer", "text": "Поставить можно, поехать сразу — нет. В блоке записаны данные своей машины, и без привязки двигатель не запустится или уйдёт в ограничение. Номер детали должен совпасть до последних знаков. Часто дешевле починить родной: он уже знает вашу машину. Был и такой случай: DAF 106 на столе."}}]}</script>
 
 <!--ARTLINK--></div>
+      <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="DAF не заводится или в ошибках? Разберём"><div class="askcard-t"><span aria-hidden="true">🤖</span> DAF не заводится или в ошибках? Разберём</div><p class="askcard-l">Выберите, что похоже на вашу машину: помощник задаст пару вопросов и подскажет, с чего начать проверку</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Грузовик крутит стартером, но не заводится">Крутит, но не заводится</button><button type="button" class="pbot-open askcard-btn" data-ask="Нет связи с блоком двигателя, сканер его не видит">Нет связи с блоком двигателя</button><button type="button" class="pbot-open askcard-btn" data-ask="Почему ломается ЭБУ">Почему выходит из строя ЭБУ</button></div></div></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Почему ломается компьютер DAF 105 и DAF 106" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/rt5laoky11-pochemu-lomaetsya-kompyuter-daf-105-i-da">Поделиться</button></div>
     </article>
     <aside>
       <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
-        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%9D%D0%B5%D1%82%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8%20%D1%81%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE%D0%BC%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%AD%D0%91%D0%A3%20%E2%80%94%20%D1%87%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Нет связи с блоком или подозрение на ЭБУ — что проверить?»</a>
+        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Бесплатные инструменты, чтобы разобраться без мастера:</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-ecu" target="_blank" rel="noopener">🎓 Курс «Ремонт ЭБУ» — часть уроков бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
       </div></div>

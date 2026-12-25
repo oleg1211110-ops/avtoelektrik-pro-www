@@ -772,7 +772,16 @@ details[open]::details-content{block-size:auto}
 <li>отсутствие питания</li>
 </ul>
 
-<h2 class="wp-block-heading">Как понять, что именно сломалось</h2>
+<h2 class="wp-block-heading">Как понять, что именно сломалось</h2><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/usluga-vn_obryv.webp?v=0f3210" alt="Мультиметр и жёлтый провод: место обрыва нашли и соединили" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_obryv.mp4?v=9e00cb"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Не греет всё стекло: мультиметром проверяют, доходит ли до него питание</p>
 
 <p>Перед ремонтом важно проверить:</p>
 
@@ -862,7 +871,7 @@ details[open]::details-content{block-size:auto}
 
 <p>Как найти сам обрыв мультиметром, я разобрал в статье <a href="/novosti-i-rekomendatsii/yebx65zjy1-ne-rabotaet-obogrev-zadnego-stekla">не работает обогрев заднего стекла</a>.</p>
 
-<h2 class="wp-block-heading">Ремонт контактов обогрева</h2>
+<h2 class="wp-block-heading">Ремонт контактов обогрева</h2><div class="kn kn-v"><img src="/assets/video/usluga-vn_kontakt.webp?v=6209b9" alt="Разъём с зелёным налётом на контактах, после чистки контакты блестят и ток проходит" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_kontakt.mp4?v=81c191"></video></div><p class="kn-t">Окисленный контакт не пропускает ток, и стекло не греет</p>
 
 <p>Если не работает всё стекло:</p>
 
@@ -918,7 +927,7 @@ details[open]::details-content{block-size:auto}
 
 <p>🧻 мойте стекло изнутри мягкой тряпкой вдоль нитей, без скребков и абразивных губок;<br>🏷️ не клейте наклейки на нити и не срывайте их потом;<br>📦 следите, чтобы груз в багажнике не тёрся о заднее стекло;<br>🎞️ тонировку снимайте аккуратно, с прогревом, — вместе со старой плёнкой часто отрываются и нити.</p>
 
-<h2 class="wp-block-heading">Полезный совет от автоэлектрика</h2>
+<h2 class="wp-block-heading">Полезный совет от автоэлектрика</h2><div class="kn kn-v"><img src="/assets/video/vnutri-marka_dver.webp?v=34a8f6" alt="Гофра в дверном проёме снята, внутри видны перебитые провода" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-marka_dver.mp4?v=9640f0"></video></div><p class="kn-t">Нити могут быть целы, а провод оборван в гофре: его там гнут при каждом открывании</p>
 
 <p>Очень часто проблема не в нитях, а в:</p>
 
@@ -959,13 +968,23 @@ details[open]::details-content{block-size:auto}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько сохнет токопроводящий клей?", "acceptedAnswer": {"@type": "Answer", "text": "Смотрите инструкцию на упаковке. Обычно это десятки минут, но обогрев лучше не включать раньше, чем там написано."}}, {"@type": "Question", "name": "Можно ли паять нити обогрева?", "acceptedAnswer": {"@type": "Answer", "text": "Не советую. Нить — тонкий слой на стекле, паяльник легко её сожжёт, а от местного нагрева стекло может треснуть. Клей надёжнее."}}, {"@type": "Question", "name": "Почему после ремонта нить всё равно не греет?", "acceptedAnswer": {"@type": "Answer", "text": "Место плохо обезжирили, слой клея слишком тонкий или обрывов несколько. Проверьте нить мультиметром ещё раз по всей длине."}}, {"@type": "Question", "name": "Что делать, если нити восстановить не получается?", "acceptedAnswer": {"@type": "Answer", "text": "Остаётся замена стекла — это не ко мне, а в стекольную мастерскую. А если на стекло не приходит питание, это электрика: тут помогу — ремонт проводки."}}, {"@type": "Question", "name": "Сколько времени сохнет токопроводящий состав?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно от нескольких часов до суток, точное время указано на упаковке. Включать обогрев раньше нельзя."}}, {"@type": "Question", "name": "Можно ли ремонтировать нити зимой на улице?", "acceptedAnswer": {"@type": "Answer", "text": "Лучше в тепле: при низкой температуре состав плохо схватывается. Если нужно срочно, прогрейте стекло и работайте в гараже."}}, {"@type": "Question", "name": "Хватит ли ремкомплекта на несколько обрывов?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно хватает на несколько небольших участков, но смотрите объём тюбика. Для множества обрывов проще заменить стекло."}}, {"@type": "Question", "name": "Почему после ремонта нить греется слабее?", "acceptedAnswer": {"@type": "Answer", "text": "Слишком тонкий слой состава или перекрытие недостаточное. Нанесите второй слой после высыхания."}}, {"@type": "Question", "name": "Можно ли мыть стекло после ремонта?", "acceptedAnswer": {"@type": "Answer", "text": "Через сутки после ремонта — мягкой тряпкой, без скребков вдоль нитей."}}, {"@type": "Question", "name": "Что делать, если стекло не греет вообще?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте предохранитель, реле, кнопку и напряжение на клеммах. Если цепь исправна, нити повреждены во многих местах."}}, {"@type": "Question", "name": "Когда лучше менять стекло, а не ремонтировать?", "acceptedAnswer": {"@type": "Answer", "text": "Если нити стёрты на больших участках, много обрывов, трещины в стекле или повреждены контакты на краях."}}, {"@type": "Question", "name": "Нужна ли помощь мастера?", "acceptedAnswer": {"@type": "Answer", "text": "Если не нашли обрыв, нет питания на стекле или после ремонта не греет, лучше показать машину мастеру."}}]}</script>
 
 <!--ARTLINK--></div>
+      <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Заднее стекло греет не всё? Найдём обрыв"><div class="askcard-t"><span aria-hidden="true">🤖</span> Заднее стекло греет не всё? Найдём обрыв</div><p class="askcard-l">Похоже, но не совсем? Нажмите ближайшее и допишите, что происходит с вашей машиной</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Обогрев заднего стекла греет только часть стекла">Греет только часть стекла</button><button type="button" class="pbot-open askcard-btn" data-ask="Не работает обогрев заднего стекла совсем">Не греет всё стекло</button><button type="button" class="pbot-open askcard-btn" data-ask="Как найти обрыв нити обогрева заднего стекла">Как найти обрыв нити</button></div></div></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Как восстановить обогрев стекла" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/ktuxcviyt1-kak-vosstanovit-obogrev-stekla">Поделиться</button></div>
     </article>
     <aside>
       <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
-        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%9D%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA%D0%B0%20%D0%BA%D1%83%D0%B7%D0%BE%D0%B2%D0%B0%20%E2%80%94%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Не работает электрика кузова — с чего начать?»</a>
+        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Бесплатные инструменты, чтобы разобраться без мастера:</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-driver" target="_blank" rel="noopener">🎓 Курс «Для водителей» — все уроки бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
       </div></div>

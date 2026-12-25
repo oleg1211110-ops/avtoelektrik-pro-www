@@ -760,7 +760,16 @@ details[open]::details-content{block-size:auto}
 
 <div class="vtab" data-v23="1"><style>.vtab{margin:16px 0}.vtab table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}.vtab caption{text-align:left;font-weight:700;padding:0 0 8px;font-size:15px}.vtab th,.vtab td{vertical-align:top;overflow-wrap:anywhere;word-break:break-word;font-size:14px;line-height:1.45}.vtab th{font-size:13px}.vtab td:first-child{font-weight:600;width:38%}</style><table><caption>После удара: что видно и что делать сначала</caption><thead><tr><th>Что видите</th><th>Первое действие</th></tr></thead><tbody><tr><td>Пахнет бензином, капает</td><td>Не заводить, отойти, звонить 101 или 112</td></tr><tr><td>Всё погасло</td><td>Мог сработать пиропатрон на плюсовом проводе</td></tr><tr><td>Стартер крутит, насос молчит</td><td>Отсечка топлива после удара</td></tr><tr><td>Горит лампа подушек</td><td>Клемму снять, разъёмы у руля не трогать</td></tr><tr><td>Завелась, но течёт антифриз</td><td>Заглушить, эвакуатор</td></tr></tbody></table></div>
 
-<h3 class="wp-block-heading">Возможные причины</h3>
+<h3 class="wp-block-heading">Возможные причины</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/usluga-provodka.webp?v=bb8cd2" alt="Жгут проводов с порванным жёлтым проводом, после ремонта ток идёт" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-provodka.mp4?v=2c78be"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">После удара провод в жгуте может оборваться или замкнуть</p>
 
 <p>🔋 <strong>Сработал пиропатрон аккумулятора</strong> — разорвана силовая цепь питания.</p>
 
@@ -803,7 +812,7 @@ details[open]::details-content{block-size:auto}
 button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
 @media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Разобрать вашу ситуацию — не заводится после удара"><div class="askcard-t"><span aria-hidden="true">🤖</span> Разобрать вашу ситуацию — не заводится после удара</div><p class="askcard-l">Нажмите, что похоже, — помощник спросит, что делали с машиной, и подскажет, что проверить самому</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Машина не заводится после удара">Не заводится после удара</button><button type="button" class="pbot-open askcard-btn" data-ask="Не заводится после ДТП, стартер не крутит">Стартер не крутит после ДТП</button><button type="button" class="pbot-open askcard-btn" data-ask="Не заводится после удара, стартер крутит, но двигатель не схватывает">Стартер крутит, не схватывает</button></div></div>
-<h2 class="wp-block-heading"><span aria-hidden="true">🔋</span> Отсечка аккумулятора и питание блоков</h2>
+<h2 class="wp-block-heading"><span aria-hidden="true">🔋</span> Отсечка аккумулятора и питание блоков</h2><div class="kn kn-v"><img src="/assets/video/usluga-marka-changan.webp?v=b05093" alt="Аккумулятор с ослабшей клеммой и погасший экран, затем экран включается" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-marka-changan.mp4?v=ddc725"></video></div><p class="kn-t">Удар мог ослабить клемму: аккумулятор заряжен, а питание пропадает</p>
 
 <p>На части машин в цепи аккумулятора стоит пиропатрон: при сильном ударе он отсекает питающий провод, чтобы избежать короткого замыкания. Такой узел не лечится перемычкой, его меняют по инструкции производителя. Признак: аккумулятор заряжен, а питания в салоне нет вообще.</p>
 
@@ -815,7 +824,7 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
 
 <p>При запахе топлива или дыме сразу отойдите от машины и вызывайте помощь: отключение клеммы допустимо только если это безопасно.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">📸</span> Что запомнить и показать мастеру</h2>
+<h2 class="wp-block-heading"><span aria-hidden="true">📸</span> Что запомнить и показать мастеру</h2><div class="kn kn-v"><picture><source type="image/webp" srcset="/assets/img/foto/kontrolnye-lampy-na-shchitke-priborov.webp"><img width="1280" height="800" src="/assets/img/foto/kontrolnye-lampy-na-shchitke-priborov.jpg" alt="Щиток приборов за рулём, горят контрольные лампы" style="object-position:50% 62%" loading="lazy" decoding="async"></picture></div><p class="kn-t">Запомните или снимите на телефон, какие лампы загорелись сразу после удара</p>
 
 <p>Эти детали ускоряют диагностику<br>🔹 как и куда пришёлся удар (спереди, сзади, сбоку);<br>🔹 какие лампы загорелись и что показала панель сразу после;<br>🔹 слышны ли щелчки реле, жужжание бензонасоса при включении зажигания;<br>🔹 крутит ли стартер, и заводится ли мотор на мгновение;<br>🔹 что менялось или ремонтировалось после удара.</p>
 
@@ -849,7 +858,7 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
 
 <p>✔️ Восстановление запуска без лишней замены исправных деталей.</p>
 
-<h3 class="wp-block-heading">Если автомобиль не заводится после удара</h3>
+<h3 class="wp-block-heading">Если автомобиль не заводится после удара</h3><div class="kn kn-v"><img src="/assets/video/usluga-kursy3d.webp?v=3ff358" alt="Машина на просвет: видны проводка, блоки и узлы под капотом" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-kursy3d.mp4?v=b61931"></video></div><p class="kn-t">Блоки, проводка, питание, топливная система: после удара проверяют всё, что нужно для запуска</p>
 
 <p>🚗 Не пытайтесь менять детали наугад. Профессиональная диагностика поможет быстро найти причину неисправности и восстановить запуск автомобиля.</p>
 

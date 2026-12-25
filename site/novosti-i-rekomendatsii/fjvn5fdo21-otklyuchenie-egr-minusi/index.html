@@ -774,7 +774,16 @@ details[open]::details-content{block-size:auto}
 <li>возрастает риск прогара клапанов и повреждения ГБЦ</li>
 </ul>
 
-<h3 class="wp-block-heading">Более долгий прогрев двигателя</h3>
+<h3 class="wp-block-heading">Более долгий прогрев двигателя</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/vnutri-et_salon.webp?v=bc5301" alt="Заиндевевшее лобовое стекло изнутри: тёплый воздух постепенно его очищает" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-et_salon.mp4?v=2e8f23"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Мотор дольше греется, и зимой печка позже начинает работать</p>
 
 <p>Это один из самых недооценённых минусов.</p>
 
@@ -798,7 +807,7 @@ details[open]::details-content{block-size:auto}
 <li>в салоне дольше остаётся холодно</li>
 </ul>
 
-<h3 class="wp-block-heading">Ошибки и некорректная работа ЭБУ</h3>
+<h3 class="wp-block-heading">Ошибки и некорректная работа ЭБУ</h3><div class="kn kn-v"><img src="/assets/video/usluga-diag.webp?v=3ff7bd" alt="Щиток приборов с горящим Check Engine и подключённый сканер" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-diag.mp4?v=e4c1ea"></video></div><p class="kn-t">Отключили EGR без прошивки: загорелся Check Engine, сканер показывает ошибки</p>
 
 <p>Если отключить EGR без прошивки:</p>
 
@@ -848,7 +857,7 @@ details[open]::details-content{block-size:auto}
 <li>в некоторых режимах двигатель работает менее эффективно</li>
 </ul>
 
-<h3 class="wp-block-heading">Проблемы с другими системами</h3>
+<h3 class="wp-block-heading">Проблемы с другими системами</h3><div class="kn kn-v"><img src="/assets/video/scena-ao-dpf-zabit.webp?v=6e8857" alt="Забитый сажевый фильтр в разрезе, стрелка давления в красной зоне" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-ao-dpf-zabit.mp4?v=4e3796"></video></div><p class="kn-t">EGR работает вместе с турбиной, впрыском и сажевым фильтром</p>
 
 <p>На современных автомобилях EGR работает вместе с:</p>
 
@@ -905,6 +914,17 @@ details[open]::details-content{block-size:auto}
 <p>Перед отключением лучше провести диагностику и оценить состояние системы.</p>
 
 <!--ARTLINK--></div>
+      <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Проблема с EGR? Разберём вашу машину"><div class="askcard-t"><span aria-hidden="true">🤖</span> Проблема с EGR? Разберём вашу машину</div><p class="askcard-l">Нажмите на свой случай: помощник уточнит, после чего началось, и даст порядок проверки</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Плавают обороты, грешу на клапан EGR">Плавают обороты, грешу на EGR</button><button type="button" class="pbot-open askcard-btn" data-ask="Ошибка P0401, что проверить">Ошибка P0401 — что проверить</button><button type="button" class="pbot-open askcard-btn" data-ask="Как почистить клапан EGR">Как почистить клапан EGR</button></div></div></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
 <p>Проверили сами, а причина не нашлась — куда дальше:</p><ul><li><a href="/remont-avtopechek-almaty">ремонт автопечки</a> — если в холод стынет салон</li><li><a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a> — когда причина не очевидна — опрос всех блоков и проверка датчиков сканером</li></ul></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Отключение EGR: минусы" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/fjvn5fdo21-otklyuchenie-egr-minusi">Поделиться</button></div>

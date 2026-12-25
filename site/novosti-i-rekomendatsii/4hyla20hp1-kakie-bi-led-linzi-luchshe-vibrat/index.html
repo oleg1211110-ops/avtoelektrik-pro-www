@@ -798,7 +798,16 @@ details[open]::details-content{block-size:auto}
 
 <p>Лучше выбирать 5000–5500K — глаза меньше устают и лучше видно дорогу.</p>
 
-<h3 class="wp-block-heading">Охлаждение и качество</h3>
+<h3 class="wp-block-heading">Охлаждение и качество</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/scena-dho-drajver.webp?v=ec2195" alt="Блок-драйвер с радиатором питает светодиодные огни машины" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-dho-drajver.mp4?v=5c6124"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Светодиодам нужен свой драйвер и отвод тепла</p>
 
 <p>Хорошие линзы обязательно имеют:</p>
 
@@ -868,7 +877,7 @@ details[open]::details-content{block-size:auto}
 <li>слепят встречных</li>
 </ul>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Как подключать Bi-LED, чтобы не оплавить разъём</h2>
+<h2 class="wp-block-heading"><span aria-hidden="true">🔌</span> Как подключать Bi-LED, чтобы не оплавить разъём</h2><div class="kn kn-v"><img src="/assets/video/vnutri-dho_massa.webp?v=b406cf" alt="Две фары и провод массы: контакт зачистили щёткой, свет появился" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dho_massa.mp4?v=17fa72"></video></div><p class="kn-t">Питание отдельным проводом через предохранитель и реле, масса чистая</p>
 
 <p>Мощные линзы берут ток больше, чем штатная лампа. Штатный разъём и провода к фаре рассчитаны на лампу накаливания, и при замене на мощные линзы они греются, а контакт темнеет. Правильное подключение: отдельное питание от аккумулятора через предохранитель и реле, управление реле от штатного провода фары.</p>
 
@@ -918,6 +927,17 @@ details[open]::details-content{block-size:auto}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли реле для Bi-LED?", "acceptedAnswer": {"@type": "Answer", "text": "Рекомендуется: оно снимает нагрузку со штатной проводки и разъёма. Если линзы потребляют заметно больше штатной лампы, реле почти обязательно."}}, {"@type": "Question", "name": "Какая цветовая температура лучше — 4300 или 6000 К?", "acceptedAnswer": {"@type": "Answer", "text": "Для ближнего света чаще выбирают 4300–5000 К: свет ближе к белому и лучше виден в дождь и туман. При 6000 К и выше он синеет, а видимость на мокрой дороге хуже."}}, {"@type": "Question", "name": "Почему после установки Bi-LED моргает свет или горит ошибка?", "acceptedAnswer": {"@type": "Answer", "text": "Блок кузова не видит нужный ток или помеха идёт от драйвера. Ставьте модули с защитой от ошибок цепи и проверьте массу."}}, {"@type": "Question", "name": "Можно ли ставить Bi-LED в обычную фару с отражателем?", "acceptedAnswer": {"@type": "Answer", "text": "Не рекомендуется: линза даёт правильный пучок только в корпусе, рассчитанном под неё. Иначе свет слепит встречных и плохо освещает дорогу."}}, {"@type": "Question", "name": "Нужна ли регулировка света после установки линз?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Регулировка по стене или на стенде — обязательный шаг: без неё свет бьёт в глаза встречным или в землю."}}, {"@type": "Question", "name": "Почему запотела фара после установки линз?", "acceptedAnswer": {"@type": "Answer", "text": "Корпус вскрывали и закрыли без герметика, либо крышки не встали на место. Нужно заново герметизировать корпус и проверить вентиляцию."}}, {"@type": "Question", "name": "Греются ли Bi-LED линзы?", "acceptedAnswer": {"@type": "Answer", "text": "Греются, поэтому у хороших линз есть радиатор и вентилятор. Следите, чтобы вентилятор не забивался пылью, а корпус фары не перегревался."}}, {"@type": "Question", "name": "Можно ли оставить штатные лампы, если нужна только корректировка света?", "acceptedAnswer": {"@type": "Answer", "text": "Если свет штатный и не слепит, замена не обязательна. Линзы ставят, когда нужен другой рисунок света, и заменой лампы проблему не решить."}}, {"@type": "Question", "name": "Какой размер линзы выбрать?", "acceptedAnswer": {"@type": "Answer", "text": "Размер определяется посадочным местом в фаре: чаще всего 2,5 или 3 дюйма. Смотрите размеры корпуса и совместимость с вашей моделью."}}]}</script>
 
 <!--ARTLINK--></div>
+      <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Фары светят плохо? Разберём, в чём дело"><div class="askcard-t"><span aria-hidden="true">🤖</span> Фары светят плохо? Разберём, в чём дело</div><p class="askcard-l">Выберите, что похоже на вашу машину: помощник задаст пару вопросов и подскажет, с чего начать проверку</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Фары светят тускло">Фары светят тускло</button><button type="button" class="pbot-open askcard-btn" data-ask="Фары слепят встречных водителей">Слепят встречных</button><button type="button" class="pbot-open askcard-btn" data-ask="Поставил светодиодные лампы, фары мигают">Мигают после светодиодов</button></div></div></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
 <p>Проверили сами, а причина не нашлась — куда дальше:</p><ul><li><a href="/remont-hodovyh-ognej">ремонт фар</a> — если фара после переделки светит тускло или погасла — проверка фары, разъёма и питания</li></ul></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Какие Bi-LED линзы лучше выбрать" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/4hyla20hp1-kakie-bi-led-linzi-luchshe-vibrat">Поделиться</button></div>
@@ -925,8 +945,7 @@ details[open]::details-content{block-size:auto}
     <aside>
       <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
-        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%9D%D0%B5%20%D0%B3%D0%BE%D1%80%D0%B8%D1%82%20%D1%81%D0%B2%D0%B5%D1%82%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%20%E2%80%94%20%D1%87%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%82%D1%8C%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Не горит свет или поворотник — что проверить?»</a>
+        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Бесплатные инструменты, чтобы разобраться без мастера:</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-driver" target="_blank" rel="noopener">🎓 Курс «Для водителей» — все уроки бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
       </div></div>

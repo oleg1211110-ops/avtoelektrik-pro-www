@@ -766,7 +766,16 @@ details[open]::details-content{block-size:auto}
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Основные причины</h2>
 
-<h3 class="wp-block-heading">1. Утечка тока (самая частая причина)</h3>
+<h3 class="wp-block-heading">1. Утечка тока (самая частая причина)</h3><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/vnutri-prikurit_stoyanka.webp?v=9896c3" alt="Машина стоит на парковке, заряд аккумулятора тает" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-prikurit_stoyanka.mp4?v=e5afa7"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Машина стоит, а какой-то потребитель работает, и аккумулятор пустеет</p>
 
 <p>Когда машина стоит, всё должно быть почти обесточено.</p>
 
@@ -808,7 +817,7 @@ details[open]::details-content{block-size:auto}
 <li>утром еле крутит</li>
 </ul>
 
-<h3 class="wp-block-heading">3. Генератор не даёт зарядку</h3>
+<h3 class="wp-block-heading">3. Генератор не даёт зарядку</h3><div class="kn kn-v"><img src="/assets/video/scena-ao-charge-weak.webp?v=7ab625" alt="Генератор даёт слабый ток, аккумулятор почти пустой" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-ao-charge-weak.mp4?v=1124a9"></video></div><p class="kn-t">Генератор заряжает слабо: за поездку аккумулятор не успевает набрать заряд</p>
 
 <p>Бывает, что аккумулятор не заряжается во время езды.</p>
 
@@ -906,7 +915,7 @@ details[open]::details-content{block-size:auto}
 
 <p>Нашли утечку — по одному вынимайте (при подключённом мультиметре) предохранители и смотрите, когда ток падает: в той цепи, на которой он упал, и есть утечка. Подробнее — в <a href="/novosti-i-rekomendatsii/rsr2nyko61-kak-naiti-utechku-toka-v-avtomobile-prov">статье про поиск утечки</a>.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">🔍</span> Чаще всего дело не в «электронных блоках», а в добавленном оборудовании</h2>
+<h2 class="wp-block-heading"><span aria-hidden="true">🔍</span> Чаще всего дело не в «электронных блоках», а в добавленном оборудовании</h2><div class="kn kn-v"><img src="/assets/video/scena-ao-alarm-drain.webp?v=097fff" alt="Машина ночью на стоянке: сигнализация берёт ток от аккумулятора" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-ao-alarm-drain.mp4?v=c87a8b"></video></div><p class="kn-t">Сигнализация с постоянным питанием понемногу тянет ток всю ночь</p>
 
 <p>На практике самая частая причина — сигнализация, видеорегистратор с постоянным питанием, магнитола или усилитель, подключённые мимо замка зажигания. Дальше идут перегретая сигнализация, зависший блок кузова, бардачок или багажник, где не гаснет лампочка (проверьте концевик), и зарядка телефона, оставленная в розетке, которая не отключается.</p>
 
@@ -967,6 +976,17 @@ details[open]::details-content{block-size:auto}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько утечка тока считается нормой?", "acceptedAnswer": {"@type": "Answer", "text": "У большинства современных машин в покое после «засыпания» блоков до 50–60 мА. У машин с большим числом блоков и старт-стопом допуск выше, смотрите данные производителя."}}, {"@type": "Question", "name": "Через сколько машина «засыпает»?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно через 20–40 минут после закрытия дверей и выключения зажигания, на некоторых — до часа. Если измерять раньше, ток будет завышен."}}, {"@type": "Question", "name": "Можно ли ездить с утечкой, подзаряжая аккумулятор?", "acceptedAnswer": {"@type": "Answer", "text": "Можно временно, но каждый глубокий разряд убивает ёмкость, а причину это не лечит. Лучше найти потребитель и устранить."}}, {"@type": "Question", "name": "Почему аккумулятор садится только зимой?", "acceptedAnswer": {"@type": "Answer", "text": "Мороз снижает ёмкость, а стартеру нужен больший ток. Небольшая утечка, незаметная летом, зимой «добивает» батарею. Проверьте и аккумулятор, и ток покоя."}}, {"@type": "Question", "name": "Может ли машина разряжать батарею из-за неисправной сигнализации?", "acceptedAnswer": {"@type": "Answer", "text": "Да, сигнализация и добавленное оборудование — частая причина. Для проверки временно отключите их и замерьте ток покоя."}}, {"@type": "Question", "name": "Что делать, если аккумулятор сел и ничего не работает?", "acceptedAnswer": {"@type": "Answer", "text": "Попробуйте запустить от другого автомобиля, соблюдая порядок подключения, или зарядить. Если после запуска машина снова садится, нужен поиск утечки."}}, {"@type": "Question", "name": "Как проверить, держит ли аккумулятор заряд?", "acceptedAnswer": {"@type": "Answer", "text": "Зарядите полностью, отключите от сети машины на сутки и замерьте напряжение. Если упало ниже 12,4 В без нагрузки — ёмкость утрачена."}}, {"@type": "Question", "name": "Нужно ли отключать клемму на ночь?", "acceptedAnswer": {"@type": "Answer", "text": "Как постоянное решение — нет, это обходной путь. Если нужно оставить машину надолго, клемму снимают, но причину утечки всё равно ищут."}}]}</script>
 
 <!--ARTLINK--></div>
+      <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Аккумулятор садится за ночь? Найдём причину"><div class="askcard-t"><span aria-hidden="true">🤖</span> Аккумулятор садится за ночь? Найдём причину</div><p class="askcard-l">Выберите, что похоже на вашу машину: помощник задаст пару вопросов и подскажет, с чего начать проверку</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Аккумулятор садится за ночь">Садится за ночь</button><button type="button" class="pbot-open askcard-btn" data-ask="Как проверить утечку тока">Как проверить утечку тока</button><button type="button" class="pbot-open askcard-btn" data-ask="Новый аккумулятор тоже садится">Новый аккумулятор тоже садится</button></div></div></div>
       <div class="prose"><h2><span aria-hidden="true">🔧</span> Где это сделать</h2>
 <p>Проверили сами, а причина не нашлась — куда дальше:</p><ul><li><a href="/remont-startera">ремонт стартера</a> — если причина оказалась не в утечке, а в пуске или зарядке</li></ul><p>Похожий случай: <a href="/novosti-i-rekomendatsii/2sbkh2xhx1-lexus-gx-460-sel-akkumulyator-prikurivan">Lexus GX 460 сел аккумулятор — прикуривание и запуск с выездом</a></p><p class="muted an-more"><b>Ещё по теме:</b> <a href="/avtonovosti/elektrotaksi-zimoy-almaty">как мороз влияет на запас хода электромобиля</a> и почему «маленький» аккумулятор не даёт машине проснуться.</p></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Почему аккумулятор садится за ночь" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/65h1lp9dc1-pochemu-akkumulyator-saditsya-za-noch">Поделиться</button></div>
@@ -974,8 +994,7 @@ details[open]::details-content{block-size:auto}
     <aside>
       <div class="lipko"><div class="aside reveal">
         <b>Сначала сам — проверьте в приложении</b>
-        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Похожая история? Помощник спросит, что делали с машиной, и подскажет, что проверить самому.</p>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%A1%D0%B0%D0%B4%D0%B8%D1%82%D1%81%D1%8F%20%D0%B0%D0%BA%D0%BA%D1%83%D0%BC%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%E2%80%94%20%D0%BA%D0%B0%D0%BA%20%D0%BD%D0%B0%D0%B9%D1%82%D0%B8%20%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D1%83%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Садится аккумулятор — как найти причину?»</a>
+        <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Бесплатные инструменты, чтобы разобраться без мастера:</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-driver" target="_blank" rel="noopener">🎓 Курс «Для водителей» — все уроки бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
       </div></div>

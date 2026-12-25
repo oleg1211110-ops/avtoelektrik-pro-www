@@ -778,7 +778,16 @@ details[open]::details-content{block-size:auto}
 <li>мигает или горит Check Engine</li>
 </ul>
 
-<h2 class="wp-block-heading">Что происходит при пропусках</h2>
+<h2 class="wp-block-heading">Что происходит при пропусках</h2><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v"><img src="/assets/video/scena-rashod-lyambda.webp?v=413a5d" alt="Цилиндр в разрезе: смесь сгорает, датчик кислорода измеряет выхлоп" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-rashod-lyambda.mp4?v=5c5600"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Так должно быть: смесь вспыхивает в каждом цилиндре</p>
 
 <p>В норме топливно-воздушная смесь должна воспламеняться в каждом цилиндре.</p>
 
@@ -836,7 +845,7 @@ details[open]::details-content{block-size:auto}
 
 <p>👉 смесь нарушается и не воспламеняется</p>
 
-<h3 class="wp-block-heading">4. Подсос воздуха</h3>
+<h3 class="wp-block-heading">4. Подсос воздуха</h3><div class="kn kn-v"><img src="/assets/video/vnutri-z_podsos.webp?v=3e248d" alt="Трещина в патрубке под капотом: туда затягивает лишний воздух" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-z_podsos.mp4?v=4bb378"></video></div><p class="kn-t">Лишний воздух через трещину в патрубке портит смесь, и мотор работает неровно</p>
 
 <p>Лишний воздух:</p>
 
@@ -882,7 +891,7 @@ details[open]::details-content{block-size:auto}
 
 <p>👉 особенно при критических сбоях</p>
 
-<h2 class="wp-block-heading">🎯 Один цилиндр или случайные пропуски</h2>
+<h2 class="wp-block-heading">🎯 Один цилиндр или случайные пропуски</h2><div class="kn kn-v"><img src="/assets/video/vnutri-diag_katushki.webp?v=6200b3" alt="Четыре цилиндра и экран сканера: один столбик красный, катушка молчит" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-diag_katushki.mp4?v=54923d"></video></div><p class="kn-t">Сканер показывает, какой цилиндр пропускает вспышки</p>
 
 <p>Код ошибки сразу сужает поиск:</p>
 
@@ -924,7 +933,7 @@ details[open]::details-content{block-size:auto}
 <li>считать ошибки (если есть сканер)</li>
 </ul>
 
-<h2 class="wp-block-heading">Как проходит диагностика</h2>
+<h2 class="wp-block-heading">Как проходит диагностика</h2><div class="kn kn-v"><img src="/assets/video/scena-kompressiya-zamer.webp?v=3e7a41" alt="Компрессометр вкручен вместо свечи, стрелка поднимается" width="1152" height="480" loading="lazy" decoding="async"><video aria-hidden="true" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/scena-kompressiya-zamer.mp4?v=358dd7"></video></div><p class="kn-t">Замер компрессии: проверяют цилиндр, когда свеча и катушка исправны</p>
 
 <p>Автоэлектрик проверяет:</p>
 
@@ -975,6 +984,17 @@ details[open]::details-content{block-size:auto}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Check Engine мигает — это серьёзно?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Мигающая лампа — сильные пропуски: несгоревшее топливо уходит в выпуск и перегревает катализатор. Сбавьте нагрузку, не разгоняйтесь и не откладывайте диагностику."}}, {"@type": "Question", "name": "Почему троит, а ошибки нет?", "acceptedAnswer": {"@type": "Answer", "text": "Блок записывает ошибку не сразу и не на каждой машине одинаково. Поэтому смотрю не только ошибки, но и работу цилиндров вживую. Пример такого случая — Omoda 2022: пропуски зажигания без ошибок."}}, {"@type": "Question", "name": "Поменял свечи, а пропуски остались — что дальше?", "acceptedAnswer": {"@type": "Answer", "text": "Значит, причина не только в свечах. Переставьте катушку на соседний цилиндр и посмотрите, куда «уйдёт» ошибка. Не ушла — проверяем форсунку, проводку и компрессию."}}, {"@type": "Question", "name": "Пропуски только на газу — почему?", "acceptedAnswer": {"@type": "Answer", "text": "На газу искре труднее поджечь смесь, поэтому слабые свечи, провода и катушки дают о себе знать раньше, чем на бензине. Начните со свечей и проводов."}}]}</script>
 
 <!--ARTLINK--></div>
+      <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
+.askcard-t{font-weight:800;font-size:18px;line-height:1.3;margin:0 0 6px;color:var(--tx)}
+.prose .askcard-l{color:var(--mut);font-size:14.5px;line-height:1.45;margin:0 0 12px}
+.askcard-b{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.askcard-btn{min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--acc);background:var(--panel);color:var(--tx);font:inherit;font-weight:700;font-size:15px;line-height:1.3;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .15s}
+.askcard-btn:hover{background:rgba(255,165,0,.16)}
+.askcard-btn:active{transform:scale(.98)}
+.askcard-btn.fill{border-style:dashed;background:transparent}
+button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Машина троит? Разберём по шагам"><div class="askcard-t"><span aria-hidden="true">🤖</span> Машина троит? Разберём по шагам</div><p class="askcard-l">Похоже, но не совсем? Нажмите ближайшее и допишите, что происходит с вашей машиной</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Троит на холодную">Троит на холодную</button><button type="button" class="pbot-open askcard-btn" data-ask="Мигает Check Engine, двигатель троит">Мигает чек, троит</button><button type="button" class="pbot-open askcard-btn" data-ask="Ошибка P0300, что проверить">Ошибка P0300 — что проверить</button></div></div></div>
       <div class="prose"><h2><span aria-hidden="true">🔢</span> Коды ошибок по теме — разбор</h2>
 <p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания в нескольких цилиндрах;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0351/" target="_blank" rel="noopener">P0351</a> — цепь катушки зажигания A (обычно 1-й цилиндр);<br><a href="https://help.avtoelektrik-pro.kz/kody/p0313/" target="_blank" rel="noopener">P0313</a> — пропуски зажигания при низком уровне топлива;<br><a href="https://help.avtoelektrik-pro.kz/kody/p0201/" target="_blank" rel="noopener">P0201</a> — цепь форсунки 1-го цилиндра.</p></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Пропуски зажигания — причины, признаки и что делать" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/9svhoit661-propuski-zazhiganiya-prichini-priznaki-i">Поделиться</button></div>
@@ -985,7 +1005,6 @@ details[open]::details-content{block-size:auto}
         <p class="muted" style="margin:8px 0 10px;font-size:13.5px">Есть код ошибки? Откройте разбор — что он значит и что проверить самому, до мастера.</p>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kod=P0306" target="_blank" rel="noopener">🔢 P0306 — пропуски зажигания в 6-м цилиндре → разбор в приложении</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#znachok=engine" target="_blank" rel="noopener">🟡 Значок «Check Engine» — можно ли ехать</a>
-        <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#sprosi=%D0%A2%D1%80%D0%BE%D0%B8%D1%82%20%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B8%D0%BB%D0%B8%20%D0%BD%D0%B5%D1%82%20%D0%B8%D1%81%D0%BA%D1%80%D1%8B%20%E2%80%94%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%3F" target="_blank" rel="noopener">💬 Спросите помощника: «Троит двигатель или нет искры — с чего начать?»</a>
         <a class="mini" style="margin-bottom:8px" href="https://help.avtoelektrik-pro.kz/#kursy-grm" target="_blank" rel="noopener">🎓 Курс «ГРМ и зажигание» — часть уроков бесплатно</a>
         <p class="muted" style="margin:6px 0 0;font-size:12.5px">Все инструменты: <a href="https://help.avtoelektrik-pro.kz/" target="_blank" rel="noopener">📱 Напарник автоэлектрика</a> · <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">🔢 Коды ошибок</a> · <a href="https://help.avtoelektrik-pro.kz/kursy/" target="_blank" rel="noopener">🎓 Курсы</a></p>
       </div></div>
