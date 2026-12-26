@@ -756,7 +756,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💻</span> Что показал сканер</h2>
 
-<p>Прогнал все блоки. В отчёте сорок одна запись, но почти все с пометкой «память»: это было раньше. С пометкой «активна» пять, их и разбирают первыми. Две стоят в блоке системы SOS:</p>
+<p>Прогнал все блоки. В отчёте сорок одна ошибка, но почти все с пометкой «память»: это было раньше. С пометкой «активна» пять, их и разбирают первыми. Две стоят в блоке системы SOS:</p>
 
 <ul class="wp-block-list">
 <li><strong>AE0E49</strong> — неисправность внутренней схемы блока;</li>
@@ -778,13 +778,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💺</span> Ошибки подушек — след разборки салона</h2>
 
-<p>Боковые подушки на Arkana стоят в передних сиденьях, датчик пассажира тоже в сиденье. Салон реставрировали, а с отключённым сиденьем блок подушек видит обрыв. Поэтому эти три кода не считаем отдельной поломкой: они объясняются работами в салоне.</p>
+<p>Боковые подушки на Arkana стоят в передних сиденьях, датчик пассажира тоже в сиденье. Салон реставрировали, а с отключённым сиденьем блок подушек показывает обрыв. Поэтому эти три кода не считаем отдельной поломкой: они объясняются работами в салоне.</p>
 
 <p>Но и забывать про них нельзя. Когда сиденья встанут на место, разъёмы под ними подключают, ошибки стирают и смотрят, погасла ли лампа подушек. Пока цепь разорвана, подушка в аварии не сработает.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔗</span> При чём тут кнопка SOS</h2>
 
-<p>По руководству Arkana система сама вызывает помощь, когда сработали подушки или натяжители ремней. Значит, блок SOS всё время слушает блок подушек. Пока там обрыв, код AE0529 может держаться только из-за этого. Стирать его раньше времени бесполезно.</p>
+<p>По руководству Arkana система сама вызывает помощь, когда сработали подушки или натяжители ремней. Значит, блок SOS всё время получает сигнал от блока подушек. Пока там обрыв, код AE0529 может держаться только из-за этого. Стирать его раньше времени бесполезно.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">✅</span> Чем закончилось: контакт в фишке блока</h2>
 
@@ -803,11 +803,11 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <li>И только потом думать о самом блоке.</li>
 </ul>
 
-<p>Для этого нужен сканер, который заходит во все блоки, а не один двигатель. Так устроена <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>: сначала отделить живые ошибки от старых, потом проверять цепи.</p>
+<p>Для этого нужен сканер, который заходит во все блоки, а не один двигатель. Так устроена <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>: сначала отделить активные ошибки от старых, потом проверять цепи.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔋</span> Почему остальные коды не пугают</h2>
 
-<p>В памяти двигателя записан обрыв сразу по всем четырём катушкам зажигания. Четыре катушки разом не выходят из строя, так выглядит снятый разъём или пропавшее питание. А четыре блока запомнили низкое напряжение: такое бывает, если аккумулятор разрядился или его отключали.</p>
+<p>В памяти блока двигателя записан обрыв сразу по всем четырём катушкам зажигания. Четыре катушки разом не выходят из строя, так выглядит снятый разъём или пропавшее питание. А в четырёх блоках записано низкое напряжение: такое бывает, если аккумулятор разрядился или его отключали.</p>
 
 <p>Похожая картина была на <a href="/novosti-i-rekomendatsii/bx5g8w2n41-bmw-x5-posle-zameny-akkumulyatora-oborvan-remen-generatora">BMW X5 с просевшим напряжением</a>: ошибок много, причина одна. Поэтому аккумулятор и зарядку проверяют до того, как что-то менять.</p>
 
@@ -817,7 +817,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <li>Вспомните, не снимали ли недавно сиденья, бардачок, потолок, магнитолу. Химчистка салона и чехлы тоже считаются.</li>
 <li>Посмотрите на огонёк у кнопки SOS. По руководству Arkana зелёный — система работает, не горит — нет сети, красный — неисправность.</li>
 <li>Проверьте, не горит ли лампа подушек безопасности при заведённом моторе.</li>
-<li>Измерьте аккумулятор: 12,6–12,9 В на заглушённой машине и 13,5–14,8 В на заведённой.</li>
+<li>Измерьте напряжение аккумулятора: 12,6–12,9 В на заглушённой машине и 13,5–14,8 В на заведённой.</li>
 <li>Сфотографируйте надпись и лампы, пока они горят.</li>
 <li>Разъёмы под сиденьями сами не трогайте: это цепь подушек безопасности. Мастер сначала снимает клемму аккумулятора и выжидает.</li>
 </ul>
@@ -855,7 +855,7 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
 @media(max-width:560px){.askcard-b{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.askcard-btn{transition:none}.askcard-btn:active{transform:none}}</style><div class="askcard" role="group" aria-label="Горит SOS или Airbag? Разберём"><div class="askcard-t"><span aria-hidden="true">🤖</span> Горит SOS или Airbag? Разберём</div><p class="askcard-l">Помощник откроется на этой же странице: скажет, что можно проверить самому и когда пора к мастеру</p><div class="askcard-b"><button type="button" class="pbot-open askcard-btn" data-ask="Неисправна кнопка SOS">Неисправна кнопка SOS</button><button type="button" class="pbot-open askcard-btn" data-ask="После разборки салона горит Airbag">Airbag после разборки салона</button><button type="button" class="pbot-open askcard-btn" data-ask="Как самому считать ошибки сканером">Как самому считать ошибки</button></div></div></div>
       <div class="prose"><h2><span aria-hidden="true">🔢</span> Коды ошибок по теме — разбор</h2>
-<p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0351/" target="_blank" rel="noopener">P0351</a> — обрыв в цепи катушки первого цилиндра; на этой Arkana такие записи стояли в памяти по всем четырём;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0151/" target="_blank" rel="noopener">U0151</a> — нет связи с блоком подушек безопасности; на Arkana блок SOS пишет про подушки свой код AE0529;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0126/" target="_blank" rel="noopener">U0126</a> — нет связи с датчиком угла руля; на этой Arkana в памяти стояло другое: датчик без калибровки.</p></div>
+<p>Нажмите код — откроется разбор: что он значит и что проверить самому. Коды общие для многих марок — что именно значит код на вашей машине, смотрите в разборе.<br><a href="https://help.avtoelektrik-pro.kz/kody/p0351/" target="_blank" rel="noopener">P0351</a> — обрыв в цепи катушки первого цилиндра; на этой Arkana такие ошибки стояли в памяти по всем четырём;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0151/" target="_blank" rel="noopener">U0151</a> — нет связи с блоком подушек безопасности; на Arkana блок SOS пишет про подушки свой код AE0529;<br><a href="https://help.avtoelektrik-pro.kz/kody/u0126/" target="_blank" rel="noopener">U0126</a> — нет связи с датчиком угла руля; на этой Arkana в памяти стояло другое: датчик без калибровки.</p></div>
       <div class="cta" style="margin-top:18px"><button type="button" class="btn primary ao-share" data-sh-t="Renault Arkana: «Сигнал SOS неисправен» после разборки салона" data-sh-u="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/r3k9w5s41-renault-arkana-signal-sos-neispraven-posle-razborki-salona">Поделиться</button></div>
     </article>
     <aside>
@@ -870,8 +870,8 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
   </div>
 </section>
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="tag">Похожее</span><h2>Ещё по теме</h2></div><div class="hscroll" role="list" aria-label="Похожие разборы"><a class="post-card reveal" href="/novosti-i-rekomendatsii/hy7e2l4n41-hyundai-elantra-posle-dtp-ne-rabotal-rul-i-tpms-oborvan-provod-datchika" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/hyundai-elantra-posle-dtp-panel-skaner-launch.jpg" alt="Hyundai Elantra после ДТП: отказали электроусилитель руля и TPMS — обрыв провода" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Hyundai Elantra после ДТП: отказали электроусилитель руля и TPMS — обрыв провода</div><div class="d">📅 <time datetime="2026-12-21">21 декабря 2026</time></div></div></a>
-<a class="post-card reveal" href="/novosti-i-rekomendatsii/rg8fun7mb1-kak-proverit-prikurivatel-v-avtomobile-p" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fcfb02715b6d7a7cd4f0-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/fcfb02715b6d7a7cd4f0.jpg" alt="Как проверить прикуриватель в автомобиле – предохранитель CIG / PWR OUTLET" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить прикуриватель в автомобиле – предохранитель CIG / PWR OUTLET</div><div class="d">📅 <time datetime="2026-03-14">14 марта 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/ac9h2dp7k1-hyundai-accent-2009-diagnostika-pered-pokupkoj" data-cat="diagnostika-priobretaemogo-avto"><picture><source type="image/webp" srcset="/assets/img/foto/hyundai-accent-2009-skaner-launch-v-salone-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/foto/hyundai-accent-2009-skaner-launch-v-salone.jpg" alt="Hyundai Accent 2009: компьютерная диагностика перед покупкой" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Hyundai Accent 2009: компьютерная диагностика перед покупкой</div><div class="d">📅 <time datetime="2026-12-26">26 декабря 2026</time></div></div></a>
+<a class="post-card reveal" href="/novosti-i-rekomendatsii/rg8fun7mb1-kak-proverit-prikurivatel-v-avtomobile-p" data-cat="101-oshibka"><picture><source type="image/webp" srcset="/assets/img/fcfb02715b6d7a7cd4f0-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/fcfb02715b6d7a7cd4f0.jpg" alt="Как проверить прикуриватель в автомобиле – предохранитель CIG / PWR OUTLET" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Как проверить прикуриватель в автомобиле – предохранитель CIG / PWR OUTLET</div><div class="d">📅 <time datetime="2026-03-14">14 марта 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/0pphndmbx1-volkswagen-polo-2021-oshibka-p0116-posto" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/foto/salon-vw-polo-pribory-vklyucheny-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/foto/salon-vw-polo-pribory-vklyucheny.jpg" alt="Volkswagen Polo 2021 — ошибка P0116, постоянно работает вентилятор" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Volkswagen Polo 2021 — ошибка P0116, постоянно работает вентилятор</div><div class="d">📅 <time datetime="2026-10-18">18 октября 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/buc745yya1-haval-m6-2023-troit-i-glohnet-diagnostik" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/488a1b2a5d33d1357be3-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/488a1b2a5d33d1357be3.jpg" alt="Haval M6 2023 троит и глохнет — диагностика пропусков зажигания" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Haval M6 2023 троит и глохнет — диагностика пропусков зажигания</div><div class="d">📅 <time datetime="2026-10-17">17 октября 2026</time></div></div></a>
 <a class="post-card reveal" href="/novosti-i-rekomendatsii/5vrpux97i1-chery-tiggo-pro-postoyanno-rabotaet-vent" data-cat="diagnostika-avto"><picture><source type="image/webp" srcset="/assets/img/e0f2e29c45ef01a61e6d-640w.webp"><img data-sp="1" width="640" height="400" src="/assets/img/e0f2e29c45ef01a61e6d.jpg" alt="Chery Tiggo Pro постоянно работает вентилятор" loading="lazy" decoding="async"></picture><div class="b"><div class="t">Chery Tiggo Pro постоянно работает вентилятор</div><div class="d">📅 <time datetime="2026-10-08">8 октября 2026</time></div></div></a>

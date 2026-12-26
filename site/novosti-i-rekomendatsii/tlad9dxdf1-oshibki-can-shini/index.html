@@ -846,7 +846,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <p>Именно поэтому при повреждении одного провода сеть начинает работать нестабильно либо полностью перестаёт работать.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📏</span> Какое сопротивление должно быть у CAN-шины</h2><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Провод без изоляции: внутри порваны жилки. Обрыв закрыли гильзой, лампочка загорелась"><img src="/assets/video/vnutri-provodka_zhilki.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-provodka_zhilki.mp4"></video></div><p class="kn-t">Прозвонка провода: ищем обрыв</p>
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Провод без изоляции: внутри порваны жилки. Обрыв соединили гильзой, лампочка загорелась"><img src="/assets/video/vnutri-provodka_zhilki.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-provodka_zhilki.mp4"></video></div><p class="kn-t">Прозвонка провода: ищем обрыв</p>
 
 <p>Одно из самых важных измерений при диагностике — сопротивление CAN-линии.</p>
 
@@ -876,7 +876,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Оговорка. Цифра 60 Ом относится к высокоскоростной шине (High Speed CAN). Её меряют на выводах 6 (CAN-H) и 14 (CAN-L) диагностического разъёма при отключённом аккумуляторе: в бюллетене GM норма 60 ± 5 Ом, а около 120 Ом бывает при обрыве шины. Но выводы 6 и 14 подходят не везде: у Chrysler (бюллетень FCA) три шины на разных парах выводов — 6 и 14, 12 и 13, 11 и 3 — и на каждой около 60 Ом. У FCA и Ram бывает защитный шлюз (SGW), который обычно не даёт проверять шину через диагностический разъём.</p>
 
-<p>У низкоскоростной шины (fault-tolerant, до 125 кбит/с) терминаторы стоят в каждом блоке отдельно, поэтому 60 Ом на ней мерить нельзя — показания будут другими. После отключения аккумулятора подождите несколько минут: пока в блоках остаётся заряд, замер лучше не делать.</p>
+<p>У низкоскоростной шины (fault-tolerant, до 125 кбит/с) терминаторы стоят в каждом блоке отдельно, поэтому 60 Ом на ней вы не увидите — показания будут другими. После отключения аккумулятора подождите несколько минут: пока в блоках остаётся заряд, замер лучше не делать.</p>
 
 <p><em>Источники, сверено 09.12.2026: <a href="https://static.nhtsa.gov/odi/tsbs/2015/MC-10114600-9999.pdf" target="_blank" rel="nofollow noopener">GM, бюллетень PIT4667D: диагностика высокоскоростной шины (NHTSA)</a>; <a href="https://static.nhtsa.gov/odi/tsbs/2020/MC-10175684-9999.pdf" target="_blank" rel="nofollow noopener">FCA, бюллетень STAR S1508000235: сопротивление CAN-шин (NHTSA)</a>; <a href="https://vehicleservicepros.com/service-repair/article/53089732/diagnosing-faults-in-high-speed-communications-2021-04-05" target="_blank" rel="nofollow noopener">Vehicle Service Pros — диагностика высокоскоростной CAN-шины</a>; <a href="https://www.ni.com/en/support/documentation/supplemental/09/can-physical-layer-and-termination-guide.html" target="_blank" rel="nofollow noopener">NI — CAN: физический уровень и терминаторы</a>.</em></p>
 
@@ -956,7 +956,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>📡 Китайские GPS-трекеры и сигнализации</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">🔎</span> Как найти участок с неисправностью по шагам</h2><div class="kn kn-v" role="img" aria-label="Разъём фары: контакты почистили, ходовые огни горят ровно"><img src="/assets/video/vnutri-dho_razem.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dho_razem.mp4"></video></div><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p>
+<h2 class="wp-block-heading"><span aria-hidden="true">🔎</span> Как найти участок с неисправностью по шагам</h2><div class="kn kn-v" role="img" aria-label="Разъём фары: контакты почистили, ходовые огни горят ровно"><img src="/assets/video/vnutri-dho_razem.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dho_razem.mp4"></video></div><p class="kn-t">Было: контакты в разъёме окислились, контакта нет. Стало: почистили, контакт есть</p>
 
 <p>Сначала снимите питание: выключите зажигание, подождите несколько минут, чтобы блоки уснули (на части машин — до 15–20 минут). Измерьте сопротивление между контактами диагностического разъёма: CAN-H (обычно контакт 6) и CAN-L (контакт 14).</p>
 
@@ -966,7 +966,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">📟</span> Какие ошибки показывает шина и что они значат</h2><div class="kn kn-v" role="img" aria-label="Сканер подключён к машине, блоки на экране отвечают один за другим"><img src="/assets/video/vnutri-diag_opros.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-diag_opros.mp4"></video></div><p class="kn-t">Сканер через OBD-II: P0300 — пропуски, P0171 — смесь, U0100 — CAN, P0420 — катализатор</p>
 
-<p>Ошибки группы U — это ошибки связи: блок «не слышит» другой блок. Поэтому при сбое шины часто горят сразу несколько лампочек (ABS, ESP, подушки, Check Engine), а сканер видит множество «потерь связи». Не меняйте блоки по этим ошибкам: сначала проверьте шину, питание и массу.</p>
+<p>Ошибки группы U — это ошибки связи: блок не получает сигнал от другого блока. Поэтому при сбое шины часто горят сразу несколько лампочек (ABS, ESP, подушки, Check Engine), а сканер показывает множество «потерь связи». Не меняйте блоки по этим ошибкам: сначала проверьте шину, питание и массу.</p>
 
 <p>Примеры разборов<br>🔹 <a href="https://help.avtoelektrik-pro.kz/kody/u0100/" target="_blank" rel="noopener">U0100 — нет связи с блоком двигателя</a>;<br>🔹 <a href="https://help.avtoelektrik-pro.kz/kody/u0126/" target="_blank" rel="noopener">U0126 — нет связи с датчиком угла руля</a>;<br>🔹 <a href="https://help.avtoelektrik-pro.kz/kody/u0151/" target="_blank" rel="noopener">U0151 — нет связи с блоком подушек безопасности</a>;<br>🔹 <a href="https://help.avtoelektrik-pro.kz/kody/u0201/" target="_blank" rel="noopener">U0201 — нет связи с блоком управления впрыском</a>.<br>Для разбора конкретной машины читать ошибки нужно сканером: <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерная диагностика</a>.</p>
 
@@ -976,7 +976,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Если вместе с шиной пропали показания приборной панели, посмотрите статью <a href="/novosti-i-rekomendatsii/hzh0ueh361-ne-rabotaet-schitok-priborov">не работает щиток приборов</a> и услугу <a href="/remont-cifrovyh-schitkov-priborov-almaty">ремонт приборной панели</a>. Если блок повреждён, его проверяют на стенде: <a href="/remont-avtokompyutera">ремонт ЭБУ</a>.</p>
 
-<p>Мастерам: чем отличить обрыв шины от молчащего блока, разбирается в уроке «Блок не выходит на связь» — он есть в <a href="/kursy-remonta-ebu">программе курса по ЭБУ</a>.</p>
+<p>Мастерам: чем отличить обрыв шины от блока, который не отвечает, разбирается в уроке «Блок не выходит на связь» — он есть в <a href="/kursy-remonta-ebu">программе курса по ЭБУ</a>.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">💡</span> Важно понимать</h2>
 
@@ -1040,7 +1040,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h3 class="wp-block-heading">0 В на линии</h3>
 
-<p>Возможен:</p>
+<p>Возможно:</p>
 
 <ul class="wp-block-list">
 <li>обрыв</li>
@@ -1065,7 +1065,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <p>Может быть:</p>
 
 <ul class="wp-block-list">
-<li>короткое между CAN-H и CAN-L</li>
+<li>короткое замыкание между CAN-H и CAN-L</li>
 
 <li>проблема с терминаторами</li>
 
@@ -1147,7 +1147,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <div class="faqx">
 <div class="fg"><span aria-hidden="true">❓</span> CAN-шина</div>
 <details class="q"><summary>Почему при неисправности CAN горит много лампочек сразу?</summary><div class="a">Блоки теряют связь друг с другом, а приборная панель получает недостаточно данных. Поэтому загораются ABS, ESP, подушки и Check Engine.</div></details>
-<details class="q"><summary>Можно ли ехать, если сбоит CAN-шина?</summary><div class="a">Зависит от машины. Если двигатель работает, но панель «умерла» и ABS/подушки недоступны, ехать небезопасно.</div></details>
+<details class="q"><summary>Можно ли ехать, если сбоит CAN-шина?</summary><div class="a">Зависит от машины. Если двигатель работает, но панель погасла и ABS/подушки недоступны, ехать небезопасно.</div></details>
 <details class="q"><summary>Можно ли измерить CAN мультиметром?</summary><div class="a">Сопротивление — да (при выключенной шине), и это даёт первую картину. Форму сигнала видно только на осциллографе.</div></details>
 <details class="q"><summary>Что значит 60 Ом на разъёме?</summary><div class="a">Две параллельные ветки по 120 Ом (терминаторы на концах шины). Это нормальное значение при исправной шине.</div></details>
 <details class="q"><summary>Почему шина отказывает после замены аккумулятора?</summary><div class="a">Часто это просто просадка и окисленные клеммы: блоки «зависают». После замены проверьте массу и клеммы.</div></details>
@@ -1156,7 +1156,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <details class="q"><summary>Нужна ли диагностика, если машина ведёт себя нормально, а ошибки есть?</summary><div class="a">Желательно: сбои шины могут проявляться не сразу. Диагностика покажет, какие блоки теряют связь.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему при неисправности CAN горит много лампочек сразу?", "acceptedAnswer": {"@type": "Answer", "text": "Блоки теряют связь друг с другом, а приборная панель получает недостаточно данных. Поэтому загораются ABS, ESP, подушки и Check Engine."}}, {"@type": "Question", "name": "Можно ли ехать, если сбоит CAN-шина?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от машины. Если двигатель работает, но панель «умерла» и ABS/подушки недоступны, ехать небезопасно."}}, {"@type": "Question", "name": "Можно ли измерить CAN мультиметром?", "acceptedAnswer": {"@type": "Answer", "text": "Сопротивление — да (при выключенной шине), и это даёт первую картину. Форму сигнала видно только на осциллографе."}}, {"@type": "Question", "name": "Что значит 60 Ом на разъёме?", "acceptedAnswer": {"@type": "Answer", "text": "Две параллельные ветки по 120 Ом (терминаторы на концах шины). Это нормальное значение при исправной шине."}}, {"@type": "Question", "name": "Почему шина отказывает после замены аккумулятора?", "acceptedAnswer": {"@type": "Answer", "text": "Часто это просто просадка и окисленные клеммы: блоки «зависают». После замены проверьте массу и клеммы."}}, {"@type": "Question", "name": "Помогает ли сброс клеммы?", "acceptedAnswer": {"@type": "Answer", "text": "Иногда блоки «просыпаются», но причина остаётся. Если ошибки возвращаются — искать неисправность."}}, {"@type": "Question", "name": "CAN-шина и сигнализация — как связаны?", "acceptedAnswer": {"@type": "Answer", "text": "Если сигнализацию подключили к шине неправильно, она может нарушить связь. После установки проверьте ошибки."}}, {"@type": "Question", "name": "Нужна ли диагностика, если машина ведёт себя нормально, а ошибки есть?", "acceptedAnswer": {"@type": "Answer", "text": "Желательно: сбои шины могут проявляться не сразу. Диагностика покажет, какие блоки теряют связь."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Почему при неисправности CAN горит много лампочек сразу?", "acceptedAnswer": {"@type": "Answer", "text": "Блоки теряют связь друг с другом, а приборная панель получает недостаточно данных. Поэтому загораются ABS, ESP, подушки и Check Engine."}}, {"@type": "Question", "name": "Можно ли ехать, если сбоит CAN-шина?", "acceptedAnswer": {"@type": "Answer", "text": "Зависит от машины. Если двигатель работает, но панель погасла и ABS/подушки недоступны, ехать небезопасно."}}, {"@type": "Question", "name": "Можно ли измерить CAN мультиметром?", "acceptedAnswer": {"@type": "Answer", "text": "Сопротивление — да (при выключенной шине), и это даёт первую картину. Форму сигнала видно только на осциллографе."}}, {"@type": "Question", "name": "Что значит 60 Ом на разъёме?", "acceptedAnswer": {"@type": "Answer", "text": "Две параллельные ветки по 120 Ом (терминаторы на концах шины). Это нормальное значение при исправной шине."}}, {"@type": "Question", "name": "Почему шина отказывает после замены аккумулятора?", "acceptedAnswer": {"@type": "Answer", "text": "Часто это просто просадка и окисленные клеммы: блоки «зависают». После замены проверьте массу и клеммы."}}, {"@type": "Question", "name": "Помогает ли сброс клеммы?", "acceptedAnswer": {"@type": "Answer", "text": "Иногда блоки «просыпаются», но причина остаётся. Если ошибки возвращаются — искать неисправность."}}, {"@type": "Question", "name": "CAN-шина и сигнализация — как связаны?", "acceptedAnswer": {"@type": "Answer", "text": "Если сигнализацию подключили к шине неправильно, она может нарушить связь. После установки проверьте ошибки."}}, {"@type": "Question", "name": "Нужна ли диагностика, если машина ведёт себя нормально, а ошибки есть?", "acceptedAnswer": {"@type": "Answer", "text": "Желательно: сбои шины могут проявляться не сразу. Диагностика покажет, какие блоки теряют связь."}}]}</script>
 
 <!--ARTLINK--></div>
       <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}

@@ -797,7 +797,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <ul class="wp-block-list">
 <li>🔎 Клеммы и предохранители блока управления: на грузовиках 24 В окисленная клемма даёт странные «глюки».</li>
 
-<li>🔎 Массовые провода от двигателя и рамы: плохая масса — частая причина потери связи.</li>
+<li>🔎 Провода массы от двигателя и рамы: плохая масса — частая причина потери связи.</li>
 
 <li>🔎 Нет ли следов влаги или масла в разъёмах ЭБУ.</li>
 
@@ -808,13 +808,13 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h3 class="wp-block-heading">Как ищу причину</h3>
 
-<p>Перед тем как вскрывать блок, проверяю всё снаружи. Измеряю питание и массу на разъёме ЭБУ под нагрузкой, смотрю CAN-шину: целостность линий и сигнал. Часто «умер» не сам блок, а проводка, датчик или реле. Если же питание и шина в порядке, а блок молчит или ведёт себя нестабильно, дальше ремонт платы и компонентов.</p>
+<p>Перед тем как вскрывать блок, проверяю всё снаружи. Измеряю питание и массу на разъёме ЭБУ под нагрузкой, смотрю CAN-шину: целостность линий и сигнал. Часто неисправен не сам блок, а проводка, датчик или реле. Если же питание и шина в порядке, а блок не отвечает или работает нестабильно, дальше ремонт платы и компонентов.</p>
 
-<p>Особенно внимательно смотрю на последствия замыкания или скачка напряжения: после них выгорают силовые ключи и драйверы форсунок. Такое восстанавливается, но важно найти, что именно вызвало сбой, иначе новый блок погибнет так же.</p>
+<p>Особенно внимательно смотрю на последствия замыкания или скачка напряжения: после них выгорают силовые ключи и драйверы форсунок. Такое восстанавливается, но важно найти, что именно вызвало сбой, иначе новый блок сгорит так же.</p>
 
 <h3 class="wp-block-heading"><span aria-hidden="true">📸</span> Из практики: блок на столе</h3>
 <p>Перепаял процессоры, подключил блок на столе — он включился и показывает ошибки. Значит, блок живой, дальше проверка с машиной.</p>
-<div class="phrow f5" style="--r:1.500;--w:620px"><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-perepayka-bga.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-perepayka-bga.jpg" alt="Плата блока DAF PACCAR PCI: процессоры BGA сняты перед перепайкой" width="900" height="1109"></picture><figcaption>Перепайка процессоров (BGA): микросхемы сняты, площадки на плате подготовлены.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-mpc5566-posle-perepayki.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-mpc5566-posle-perepayki.jpg" alt="Процессор MPC5566 на плате блока DAF после перепайки, блок на лабораторном питании" width="900" height="1216"></picture><figcaption>Процессор MPC5566 на месте после перепайки. Блок запитан от лабораторного блока питания: смотрю ток потребления.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-plata-na-pitanii.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-plata-na-pitanii.jpg" alt="Плата блока DAF MX-11 / MX-13 после ремонта, проверка мультиметром" width="1000" height="562"></picture><figcaption>Плата после ремонта: прохожу цепи мультиметром, прежде чем собрать блок.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-na-stole.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-na-stole.jpg" alt="Блок управления DAF подключён к питанию и сканеру на рабочем столе" width="900" height="503"></picture><figcaption>Подключение на столе: блок запитан и подключён к сканеру — без машины.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-oshibki-na-stole.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-oshibki-na-stole.jpg" alt="Сканер читает ошибки блока DAF CF 2019 MX-11 / MX-13 на столе" width="900" height="503"></picture><figcaption>Блок ожил: отвечает сканеру и отдаёт ошибки. Часть ошибок на столе — норма: нет машины, нагрузки и других блоков.</figcaption></figure></div>
+<div class="phrow f5" style="--r:1.500;--w:620px"><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-perepayka-bga.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-perepayka-bga.jpg" alt="Плата блока DAF PACCAR PCI: процессоры BGA сняты перед перепайкой" width="900" height="1109"></picture><figcaption>Перепайка процессоров (BGA): микросхемы сняты, площадки на плате подготовлены.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-mpc5566-posle-perepayki.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-mpc5566-posle-perepayki.jpg" alt="Процессор MPC5566 на плате блока DAF после перепайки, блок на лабораторном питании" width="900" height="1216"></picture><figcaption>Процессор MPC5566 на месте после перепайки. Блок запитан от лабораторного блока питания: смотрю ток потребления.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-plata-na-pitanii.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-plata-na-pitanii.jpg" alt="Плата блока DAF MX-11 / MX-13 после ремонта, проверка мультиметром" width="1000" height="562"></picture><figcaption>Плата после ремонта: прохожу цепи мультиметром, прежде чем собрать блок.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-na-stole.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-na-stole.jpg" alt="Блок управления DAF подключён к питанию и сканеру на рабочем столе" width="900" height="503"></picture><figcaption>Подключение на столе: блок запитан и подключён к сканеру — без машины.</figcaption></figure><figure><picture><source type="image/webp" srcset="/assets/img/foto/daf-ebu-oshibki-na-stole.webp"><img loading="lazy" decoding="async" src="/assets/img/foto/daf-ebu-oshibki-na-stole.jpg" alt="Сканер читает ошибки блока DAF CF 2019 MX-11 / MX-13 на столе" width="900" height="503"></picture><figcaption>Блок заработал: отвечает сканеру и отдаёт ошибки. Часть ошибок на столе — норма: нет машины, нагрузки и других блоков.</figcaption></figure></div>
 
 <h3 class="wp-block-heading"><span aria-hidden="true">🛡</span> Демпферные втулки крепления ЭБУ — PACCAR MX-11 / MX-13</h3>
 
@@ -830,9 +830,9 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p><strong>❓ Частые вопросы</strong></p>
 
-<details class="q"><summary>Всегда ли нужно менять блок на новый?</summary><p>Нет. Многие неисправности убираются ремонтом платы. Решение принимаем после диагностики.</p></details>
+<details class="q"><summary>Всегда ли нужно менять блок на новый?</summary><p>Нет. Многие неисправности устраняются ремонтом платы. Решение принимаем после диагностики.</p></details>
 
-<details class="q"><summary>Можно ли ехать с аварийным режимом?</summary><p>Лучше не ездить: режим включается неспроста, и можно усугубить поломку.</p></details>
+<details class="q"><summary>Можно ли ехать в аварийном режиме?</summary><p>Лучше не ездить: режим включается неспроста, и можно усугубить поломку.</p></details>
 
 <details class="q"><summary>Втулка крепления ЭБУ треснула — можно просто подтянуть болты?</summary><p>Нет. Треснувшая или просевшая резина уже не гасит вибрацию, а затяжка только сильнее прижмёт корпус к двигателю. Втулки меняются, лучше сразу комплектом.</p></details>
 

@@ -774,7 +774,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <p>И когда проявляется: только на холодную или на горячую, на кочках, в дождь, под нагрузкой. Запишите это. Мне по телефону такие подробности часто говорят больше, чем код ошибки.</p>
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔧</span> Шаг 1. Осмотр без приборов (самый важный этап)</h2><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Разъём стоит в воде под ковриком, контакты позеленели"><img src="/assets/video/vnutri-pokupka_voda.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-pokupka_voda.mp4"></video></div><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p>
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Разъём стоит в воде под ковриком, контакты окислились"><img src="/assets/video/vnutri-pokupka_voda.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-pokupka_voda.mp4"></video></div><p class="kn-t">Было: контакты в разъёме окислились, контакта нет. Стало: почистили, контакт есть</p>
 
 <p>Начинать диагностику всегда нужно <strong>не со сканера, а с обычного осмотра</strong>.</p>
 
@@ -850,7 +850,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Код из пяти знаков читается по частям:</p>
 
-<p>🅿️ <strong>первая буква</strong> — система: P — двигатель и коробка, B — кузов и салон, C — шасси (ABS, подвеска), U — связь между блоками;<br>0️⃣ <strong>вторая цифра</strong> — 0 значит код общий для всех машин, 1 — свой у производителя;<br>🔢 <strong>последние цифры</strong> — конкретная цепь или датчик.</p>
+<p>🅿️ <strong>первая буква</strong> — система: P — двигатель и коробка, B — кузов и салон, C — шасси (ABS, подвеска), U — связь между блоками;<br>0️⃣ <strong>второй знак</strong> — 0 значит код общий для всех машин, 1 — свой у производителя;<br>🔢 <strong>последние цифры</strong> — конкретная цепь или датчик.</p>
 
 <p>Например, <a href="https://help.avtoelektrik-pro.kz/kody/p0300/" target="_blank" rel="noopener">P0300</a> — пропуски зажигания, <a href="https://help.avtoelektrik-pro.kz/kody/p0171/" target="_blank" rel="noopener">P0171</a> — бедная смесь, <a href="https://help.avtoelektrik-pro.kz/kody/u0100/" target="_blank" rel="noopener">U0100</a> — нет связи с блоком двигателя. Разборы кодов с причинами и проверками — в <a href="https://help.avtoelektrik-pro.kz/kody/" target="_blank" rel="noopener">справочнике кодов</a>.</p>
 
@@ -861,14 +861,14 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <ul class="wp-block-list">
 <li>считайте коды ошибок (DTC)</li>
 
-<li>посмотрите «живые данные» (датчики, температура, обороты)</li>
+<li>посмотрите «текущие параметры» (датчики, температура, обороты)</li>
 
 <li>запишите все ошибки</li>
 </ul>
 
 <p>⚠️ Важно понимать:</p>
 
-<p><strong>ошибка — это не всегда причина, а только направление поиска</strong></p>
+<p><strong>ошибка — это ещё не причина, а только подсказка, где искать</strong></p>
 
 <p>Пример:</p>
 
@@ -884,7 +884,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔍</span> Шаг 5. Проверка конкретного узла</h2>
 
-<p>После получения ошибки:</p>
+<p>Когда прочитали ошибку:</p>
 
 <ul class="wp-block-list">
 <li>проверьте разъёмы и фишки</li>
@@ -896,7 +896,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <li>осмотрите проводку</li>
 </ul>
 
-<p>👉 Именно здесь решается большинство проблем, а не заменой деталей</p>
+<p>👉 Именно так решается большинство проблем, а не заменой деталей</p>
 
 <h2 class="wp-block-heading">📸 Перед сбросом сохраните стоп-кадр</h2>
 
@@ -906,14 +906,14 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔄</span> Шаг 6. Сброс ошибки и повторная проверка</h2>
 
-<p>После устранения:</p>
+<p>После ремонта:</p>
 
 <ol class="wp-block-list">
 <li>Сбросьте ошибку</li>
 
 <li>Заведите автомобиль</li>
 
-<li>Проверьте — появляется ли снова</li>
+<li>Проверьте, не появилась ли она снова</li>
 </ol>
 
 <p>Если ошибка вернулась — проблема не решена.</p>
@@ -973,12 +973,12 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <details class="q"><summary>Что нужно для диагностики авто самому?</summary><div class="a">Адаптер OBD2 с приложением на телефоне, мультиметр и фонарик. Для ABS, подушек и коробки часто нужен сканер под марку.</div></details>
 <details class="q"><summary>Как считать ошибки с машины без сканера?</summary><div class="a">На части старых машин коды можно вызвать перемычкой в диагностическом разъёме или комбинацией ключа — порядок у каждой марки свой. На современных машинах без сканера или адаптера ошибки не прочитать.</div></details>
 <details class="q"><summary>Можно ли ездить, если горит Check Engine?</summary><div class="a">Горит ровно — можно аккуратно доехать и проверить. Мигает — это сильные пропуски зажигания: несгоревшее топливо губит катализатор, нагружать мотор нельзя.</div></details>
-<details class="q"><summary>Ошибок нет, а машина работает плохо — что смотреть?</summary><div class="a">Живые параметры: температуру, расход воздуха, топливные коррекции, напряжение. Как это делать — в статье <a href="/novosti-i-rekomendatsii/e4883r1pu1-kak-sdelat-kompyuternuyu-diagnostiku-avt">как сделать компьютерную диагностику самому</a>.</div></details>
+<details class="q"><summary>Ошибок нет, а машина работает плохо — что смотреть?</summary><div class="a">Текущие параметры: температуру, расход воздуха, топливные коррекции, напряжение. Как это делать — в статье <a href="/novosti-i-rekomendatsii/e4883r1pu1-kak-sdelat-kompyuternuyu-diagnostiku-avt">как сделать компьютерную диагностику самому</a>.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что нужно для диагностики авто самому?", "acceptedAnswer": {"@type": "Answer", "text": "Адаптер OBD2 с приложением на телефоне, мультиметр и фонарик. Для ABS, подушек и коробки часто нужен сканер под марку."}}, {"@type": "Question", "name": "Как считать ошибки с машины без сканера?", "acceptedAnswer": {"@type": "Answer", "text": "На части старых машин коды можно вызвать перемычкой в диагностическом разъёме или комбинацией ключа — порядок у каждой марки свой. На современных машинах без сканера или адаптера ошибки не прочитать."}}, {"@type": "Question", "name": "Можно ли ездить, если горит Check Engine?", "acceptedAnswer": {"@type": "Answer", "text": "Горит ровно — можно аккуратно доехать и проверить. Мигает — это сильные пропуски зажигания: несгоревшее топливо губит катализатор, нагружать мотор нельзя."}}, {"@type": "Question", "name": "Ошибок нет, а машина работает плохо — что смотреть?", "acceptedAnswer": {"@type": "Answer", "text": "Живые параметры: температуру, расход воздуха, топливные коррекции, напряжение. Как это делать — в статье как сделать компьютерную диагностику самому."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Что нужно для диагностики авто самому?", "acceptedAnswer": {"@type": "Answer", "text": "Адаптер OBD2 с приложением на телефоне, мультиметр и фонарик. Для ABS, подушек и коробки часто нужен сканер под марку."}}, {"@type": "Question", "name": "Как считать ошибки с машины без сканера?", "acceptedAnswer": {"@type": "Answer", "text": "На части старых машин коды можно вызвать перемычкой в диагностическом разъёме или комбинацией ключа — порядок у каждой марки свой. На современных машинах без сканера или адаптера ошибки не прочитать."}}, {"@type": "Question", "name": "Можно ли ездить, если горит Check Engine?", "acceptedAnswer": {"@type": "Answer", "text": "Горит ровно — можно аккуратно доехать и проверить. Мигает — это сильные пропуски зажигания: несгоревшее топливо губит катализатор, нагружать мотор нельзя."}}, {"@type": "Question", "name": "Ошибок нет, а машина работает плохо — что смотреть?", "acceptedAnswer": {"@type": "Answer", "text": "Текущие параметры: температуру, расход воздуха, топливные коррекции, напряжение. Как это делать — в статье как сделать компьютерную диагностику самому."}}]}</script>
 
-<p>Если самостоятельной проверки недостаточно, а причина не находится, лучше показать машину мастеру: при <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерной диагностике в Алматы</a> читают ошибки всех блоков и смотрят живые данные, чтобы найти причину, а не сбросить лампу.</p>
+<p>Если самостоятельной проверки недостаточно, а причина не находится, лучше показать машину мастеру: при <a href="/kompyuternaya-diagnostika-avto-v-almaty">компьютерной диагностике в Алматы</a> читают ошибки всех блоков и смотрят текущие параметры, чтобы найти причину, а не сбросить лампу.</p>
 
 <!--ARTLINK--></div>
       <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}

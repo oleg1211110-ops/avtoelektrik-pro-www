@@ -845,7 +845,7 @@ function go(){if(st)return;if(document.readyState=='loading'){document.addEventL
 if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
 ['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
 var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
-function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Секция ДХО не светит: часть LED-диодов погасла</p>
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><p class="kn-t">Секция ДХО не светит: часть светодиодов погасла</p>
 
 <p>Многие думают: поставил LED-лампу — и всё нормально. На практике:</p>
 
@@ -943,7 +943,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Не горит одна лампа — сначала проверьте лампу и предохранитель, потом разъём. Если лампа новая, предохранитель целый, а свет не горит — дальше уже <a href="/remont-hodovyh-ognej">ремонт фар и ДХО</a>: найдём, в чём дело — в лампе, разъёме или блоке.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">🚗</span> Свет отказал в дороге — что говорят ПДД</h2><div class="kn kn-v" role="img" aria-label="Разъём фары: контакты почистили, ходовые огни горят ровно"><img src="/assets/video/vnutri-dho_razem.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dho_razem.mp4"></video></div><p class="kn-t">Было: окислы в разъёме, контакта нет. Стало: почистили, контакт есть</p>
+<h2 class="wp-block-heading"><span aria-hidden="true">🚗</span> Свет отказал в дороге — что говорят ПДД</h2><div class="kn kn-v" role="img" aria-label="Разъём фары: контакты почистили, ходовые огни горят ровно"><img src="/assets/video/vnutri-dho_razem.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dho_razem.mp4"></video></div><p class="kn-t">Было: контакты в разъёме окислились, контакта нет. Стало: почистили, контакт есть</p>
 
 <ul class="wp-block-list">
 <li><strong>п. 11:</strong> неисправность в пути — устранить. Если нельзя — ехать к месту стоянки или ремонта, соблюдая меры предосторожности.</li>
