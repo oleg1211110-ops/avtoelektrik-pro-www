@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=218af98f">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=ed21194d">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Как восстановить иммобилайзер самостоятельно — причины неисправности и способы ремонта</title>
 <meta name="description" content="Подробная инструкция по восстановлению иммобилайзера своими руками. Причины неисправности, проверка ключа, антенны, проводки и блока управления.">
@@ -765,7 +765,15 @@ details[open]::details-content{block-size:auto}
     <article>
       <picture><source type="image/webp" srcset="/assets/img/foto/dva-klyucha-s-chipami-u-zamka-c800.webp 800w, /assets/img/foto/dva-klyucha-s-chipami-u-zamka.webp 1280w" sizes="(min-width:1000px) 1100px, 100vw"><img width="1280" height="800" data-sp="1" fetchpriority="high" class="cover" src="/assets/img/foto/dva-klyucha-s-chipami-u-zamka.jpg" alt="Два ключа с чипами у замка зажигания, на щитке горит красный замок" loading="eager" decoding="async"></picture>
       <div class="prose"><h2 class="wp-block-heading"><span aria-hidden="true">🚗</span> Что такое иммобилайзер и как он работает</h2><style>.kn{position:relative;width:100%;aspect-ratio:12/5;margin:12px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}.kn img,.kn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kn video{opacity:0;transition:opacity .6s;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}.kn.on video{opacity:1}
-.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Иммобилайзер: антенна-кольцо у замка зажигания считывает чип в ключе, индикатор security гаснет и двигатель заводится"><img src="/assets/video/usluga-immo.webp?v=c4956b" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-immo.mp4?v=2cfc44"></video></div>
+.kn-v{margin:6px 0 16px}.kn-v:has(+.kn-t){margin-bottom:8px}.kn-t{margin:0 0 16px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}</style><div class="kn kn-v" role="img" aria-label="Иммобилайзер: антенна-кольцо у замка зажигания считывает чип в ключе, индикатор security гаснет и двигатель заводится"><img src="/assets/video/usluga-immo.webp?v=c4956b" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-immo.mp4?v=2cfc44"></video></div><script>(function(){if(window.__kn)return;window.__kn=1;var c=navigator.connection||{},K=[],st=0;if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function pl(h){var v=h.v;if(!h.vis||document.hidden||v.error||!v.paused)return;v.muted=true;if(!v.getAttribute('src'))v.src=v.dataset.src;var p=v.play();p&&p.catch&&p.catch(function(){})}
+function all(){K.forEach(pl)}
+function go(){if(st)return;if(document.readyState=='loading'){document.addEventListener('DOMContentLoaded',go);return}st=1;
+[].forEach.call(document.querySelectorAll('.kn,.hg,.hs-kv'),function(e){var v=e.querySelector('video'),h={v:v,vis:0};if(!v)return;K.push(h);v.addEventListener('playing',function(){e.classList.add('on')},{once:true});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){h.vis=x[x.length-1].isIntersecting;h.vis?pl(h):v.pause()},{threshold:.2}).observe(e);else{h.vis=1;pl(h)}});
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,all)});['pageshow','focus','scroll','touchstart','touchend','click'].forEach(function(x){addEventListener(x,all,{passive:true})});
+var n=0,t=setInterval(function(){all();if(++n>12)clearInterval(t)},1500)}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
 
 <p>Иммобилайзер — это электронная система защиты автомобиля, которая блокирует запуск двигателя без «родного» ключа. Внутри ключа находится чип (транспондер), который передает сигнал на антенну замка зажигания.</p>
 
@@ -1197,7 +1205,7 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
   </div>
 </div>
 
-<script src="/assets/app.js?v=218af98f" defer></script>
+<script src="/assets/app.js?v=ed21194d" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

@@ -16,7 +16,7 @@ window.PBOT_YAZ=function(log,ver){
   }
   function tx(s){var o=String(s).split('\n').map(ln);return o.indexOf(null)<0?o.join('\n'):null;}
   function obr(){
-    if(!L)return;var a=log.children,k=a.length,g=[],b=[],x=[];
+    if(!L||!J[L]||!J[L].ok)return;var a=log.children,k=a.length,g=[],b=[],x=[];
     while(k--){g.unshift(a[k]);if(/pbot-u/.test(a[k].className))break;}
     if(!g.length||g[0].yzn||!/pbot-u/.test(g[0].className))return;
     g.forEach(function(e){if(/pbot-b/.test(e.className)){if(!e.yz)b.push([e,tx(e.textContent)]);}else if(/pbot-(u|wa|lnk)/.test(e.className))x.push(e);else x.push.apply(x,e.querySelectorAll('.pbot-chip,.pbot-ps-q'));});
@@ -32,7 +32,7 @@ window.PBOT_YAZ=function(log,ver){
   }
   new MutationObserver(obr).observe(log,{childList:true,subtree:true});
   return {
-    yaz:function(l,t){if(!l){if(L&&/[а-яё]/i.test(t)&&(L==='en'||t.trim().split(/\s+/).length>2)&&tx(t)==null)L='';return Promise.resolve();}L=l;return get(l).then(obr);},
+    yaz:function(l,t,nb){if(!l){if(L&&/[а-яё]/i.test(t)&&(L==='en'||t.trim().split(/\s+/).length>2||nb&&/(^|[^а-яё])(не\s+[а-яё]+т(ся)?|[а-яё]{2,}(ит|ает|еет|ует|ют|[хс]нет|[еи]тся))(?![а-яё])/i.test(t))&&(nb||tx(t)==null))L='';return Promise.resolve();}L=l;return get(l).then(obr);},
     zhdi:function(id,f){if(!L)return 0;var s=L+'/'+otp(id)%64,p=get(s);if(p.ok)return 0;p.then(f);return 1;}
   };
 };
