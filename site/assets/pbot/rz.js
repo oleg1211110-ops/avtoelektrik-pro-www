@@ -85,7 +85,21 @@ const RZ = (() => {
   const leaf = (d, e) => !!d && !!d.id && !(d.ids && d.ids.length) && !e.menu(d.id);
   const lg = s => /[а-я]/.test(s) ? 'ru' : 'en';
   const val = (e, g, t, id) => { let m = 0; [[g, lg(g)], t && [t, 'kk']].forEach(x => { if (x) e.top(x[0], x[1]).forEach(y => { if (y[0] === id && y[1] > m) m = y[1]; }); }); return m; };
+  const TYA = /^R_(no_rev|z_speed_limit|z_limp_revs)$/, TGR = /камаз|грузовик|(^| )фур[аеуы](?= |$)|тягач|трактор|комбайн|экскаватор|погрузчик|самосвал|автобус|скани[яи]|актрос|шакман|(^| )(?:semi|freightliner|kenworth|peterbilt)(?= |$)/;
+  const tya = (id, s, e) => {
+    const x = cl(low(s));
+    if (id === 'R_derate') return e.tg && e.tg() || TGR.test(x) || /дизел|солярк|diesel|мочевин|адблю|adblue|сажев|прожиг|регенер|nox|scr|dpf|derat|truck|жук|(^| )def(?= |$)/.test(kaz(x)) ? id : 'R_no_rev';
+    if (!TYA.test(id)) return id;
+    if (/мочевин|адблю|adblue|(^| )def(?= |$)/.test(x)) return 'R_adb_limit';
+    if (TGR.test(x)) return 'R_derate';
+    return id !== 'R_no_rev' ? id : /дизел|солярк|diesel/.test(x) ? 'R_z_tyaga_diz' : /бензинов|gasoline/.test(x) ? 'R_z_tyaga_benz' : id;
+  };
   function razbor(t, e){
+    const r = razbor0(t, e), g = isKk(low(t)) ? gl(t) : t, d = r ? r.d : e.D(t), o = r ? r.id : d.id || '', id = o ? tya(o, g + ' ' + low(t), e) : o;
+    if (id === o || !e.name(id) || d.safe || (d.ids || []).length) return r;
+    return Object.assign({esh: [], g: g}, r, {id: id, d: {id: id, src: 'k'}, esh: (r ? r.esh : []).filter(x => x[0] !== id)});
+  }
+  function razbor0(t, e){
     const D0 = e.D; e = Object.assign({}, e, {D: x => { let d = D0(x); if (nepozhar(d.id, isKk(low(x)) ? gl(x) : x)) d = {id: '', src: ''}; const v = (d.id || (d.ids || []).length) && (d.id === 'R_z_u_heater_co' && !UG.test(low(x)) && /гасн|глох|туха|выключа|shuts? (?:off|down)|cuts? out|quits?|dies/.test(low(x)) ? [0, 0, 'R_heat_flame'] : SV.find(y => y[1].test(d.id) && y[0].test(low(x)))); return v ? Object.assign({}, d, {id: v[2], ids: null, src: v[2] ? 'a' : ''}) : d; }});
     const s0 = low(t), kk = isKk(s0) || !!(e.kk && e.kk(t)), g0 = kk ? gl(s0) : s0.replace(/at (?:a |the )?(?:red|traffic|stop) ?lights?/g, 'at idle'), F0 = e.D(kk ? t : g0 === s0 ? t : g0), F1 = D0(t);
     if (F0.safe) return null;
