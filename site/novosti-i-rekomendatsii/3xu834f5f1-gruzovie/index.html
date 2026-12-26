@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=68818a81">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=06d50f5b">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Ремонт иммобилайзера грузовых автомобилей — диагностика и восстановление</title>
 <meta name="description" content="Ремонт иммобилайзера грузовых автомобилей, автобусов и спецтехники. Грузовик не видит ключ, не запускается или глохнет после запуска.">
@@ -732,6 +732,13 @@ details[open]::details-content{block-size:auto}
   </div>
 </header>
 <main id="content">
+<script id="prazd1">(function(){var d=new Date(Date.now()+18e6),n=d.getUTCFullYear()*1e4+(d.getUTCMonth()+1)*100+d.getUTCDate(),k=n>=20270101&&n<=20270103?2:n>=20261230&&n<20270101?1:0;window.__prazd=k;if(!k||/^\/kursy/.test(location.pathname))return;
+document.currentScript.insertAdjacentHTML('beforebegin','<div class="prazd1" role="status" style="background:var(--tx);color:var(--bg);text-align:center;font-weight:600;font-size:16px;line-height:1.35;padding:10px 16px">'+(k>1?'Сегодня не работаю: 1–3 января. Заявку можно оставить, с 4 января снова в работе.':'С 1 по 3 января не работаю. Заявку можно оставить, с 4 января снова в работе.')+'</div>');
+if(k<2||!window.MutationObserver)return;
+function z(e){if(e.nodeType===3){if(e.data.indexOf('24/7')>=0)e.data=e.data.replace(/24\/7/g,'с 4 января').replace('Ночной и праздничный выезд','Ночной выезд');}else if(e.nodeType===1&&!/^(SCRIPT|STYLE|H1|TEXTAREA)$/.test(e.nodeName))[].forEach.call(e.childNodes,z);}
+function g(e){for(var p=e.parentNode;p;p=p.parentNode)if(/^(SCRIPT|STYLE|H1|TEXTAREA)$/.test(p.nodeName))return;z(e);}
+var o=new MutationObserver(function(m){m.forEach(function(x){[].forEach.call(x.addedNodes,g);});});o.observe(document.documentElement,{childList:true,subtree:true});
+addEventListener('load',function(){setTimeout(function(){o.disconnect();},0);});})();</script>
 
 <div class="wrap crumbs"><a href="/">Главная</a> › <a href="/novosti-i-rekomendatsii">101 ошибка</a> › Ремонт иммобилайзера грузовых автомобилей</div>
 <section class="sec" style="border-top:0;padding-top:22px">
@@ -961,7 +968,7 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
   </div>
 </div>
 
-<script src="/assets/app.js?v=68818a81" defer></script>
+<script src="/assets/app.js?v=06d50f5b" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>

@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=68818a81">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=06d50f5b">
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('aepSplash'))document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Как проверить текущие параметры двигателя — нормы и отклонения</title>
 <meta name="description" content="Разбираем, какие параметры двигателя нужно смотреть через сканер: давление воздуха, температура, топливо. Нормы для бензина и дизеля.">
@@ -732,6 +732,13 @@ details[open]::details-content{block-size:auto}
   </div>
 </header>
 <main id="content">
+<script id="prazd1">(function(){var d=new Date(Date.now()+18e6),n=d.getUTCFullYear()*1e4+(d.getUTCMonth()+1)*100+d.getUTCDate(),k=n>=20270101&&n<=20270103?2:n>=20261230&&n<20270101?1:0;window.__prazd=k;if(!k||/^\/kursy/.test(location.pathname))return;
+document.currentScript.insertAdjacentHTML('beforebegin','<div class="prazd1" role="status" style="background:var(--tx);color:var(--bg);text-align:center;font-weight:600;font-size:16px;line-height:1.35;padding:10px 16px">'+(k>1?'Сегодня не работаю: 1–3 января. Заявку можно оставить, с 4 января снова в работе.':'С 1 по 3 января не работаю. Заявку можно оставить, с 4 января снова в работе.')+'</div>');
+if(k<2||!window.MutationObserver)return;
+function z(e){if(e.nodeType===3){if(e.data.indexOf('24/7')>=0)e.data=e.data.replace(/24\/7/g,'с 4 января').replace('Ночной и праздничный выезд','Ночной выезд');}else if(e.nodeType===1&&!/^(SCRIPT|STYLE|H1|TEXTAREA)$/.test(e.nodeName))[].forEach.call(e.childNodes,z);}
+function g(e){for(var p=e.parentNode;p;p=p.parentNode)if(/^(SCRIPT|STYLE|H1|TEXTAREA)$/.test(p.nodeName))return;z(e);}
+var o=new MutationObserver(function(m){m.forEach(function(x){[].forEach.call(x.addedNodes,g);});});o.observe(document.documentElement,{childList:true,subtree:true});
+addEventListener('load',function(){setTimeout(function(){o.disconnect();},0);});})();</script>
 
 <div class="wrap crumbs"><a href="/">Главная</a> › <a href="/novosti-i-rekomendatsii">101 ошибка</a> › Как правильно проверить текущие параметры двигателя</div>
 <section class="hero" style="padding:30px 0 24px">
@@ -930,7 +937,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <div class="fg"><span aria-hidden="true">❓</span> Параметры двигателя</div>
 <details class="q"><summary>Какие параметры смотреть в первую очередь?</summary><div class="a">Коррекции топлива, обороты холостого, температуру ОЖ, напряжение бортсети, показания ДМРВ или MAP. Они быстро показывают, куда копать.</div></details>
 <details class="q"><summary>Почему на холостом коррекция в плюсе, а на оборотах нормализуется?</summary><div class="a">Классический признак подсоса воздуха: на холостом лишний воздух заметнее, на оборотах его доля падает.</div></details>
-<details class="q"><summary>Нужен ли профессиональный сканер, чтобы смотреть параметры?</summary><div class="a">Для базовых параметров достаточно хорошего OBD-адаптера и программы. Для блоков АКПП, ABS, подушек нужен сканер с нужными протоколами.</div></details>
+<details class="q"><summary>Нужен ли профессиональный сканер, чтобы смотреть параметры?</summary><div class="a">Для базовых параметров достаточно хорошего OBD-адаптера и программы: я советую vLinker MC+. Для блоков АКПП, ABS, подушек нужен сканер с нужными протоколами.</div></details>
 <details class="q"><summary>Что значит «замороженные кадры»?</summary><div class="a">Это параметры в момент появления ошибки: обороты, нагрузка, температура. Они помогают понять условия сбоя.</div></details>
 <details class="q"><summary>Нормальная ли температура ОЖ 85–95 °C?</summary><div class="a">Да, обычно рабочий диапазон 85–100 °C для большинства двигателей. Ниже — не прогревается, выше — перегрев.</div></details>
 <details class="q"><summary>Можно ли смотреть параметры дизеля так же?</summary><div class="a">Принцип тот же, но параметры другие: давление в топливной рейке, температура, дымность, коррекции форсунок. Нужна своя методика.</div></details>
@@ -938,7 +945,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 <details class="q"><summary>Сколько времени занимает диагностика по параметрам?</summary><div class="a">Обычно 30–60 минут: подключение, чтение ошибок, анализ параметров и, если нужно, пробная поездка.</div></details>
 </div>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Какие параметры смотреть в первую очередь?", "acceptedAnswer": {"@type": "Answer", "text": "Коррекции топлива, обороты холостого, температуру ОЖ, напряжение бортсети, показания ДМРВ или MAP. Они быстро показывают, куда копать."}}, {"@type": "Question", "name": "Почему на холостом коррекция в плюсе, а на оборотах нормализуется?", "acceptedAnswer": {"@type": "Answer", "text": "Классический признак подсоса воздуха: на холостом лишний воздух заметнее, на оборотах его доля падает."}}, {"@type": "Question", "name": "Нужен ли профессиональный сканер, чтобы смотреть параметры?", "acceptedAnswer": {"@type": "Answer", "text": "Для базовых параметров достаточно хорошего OBD-адаптера и программы. Для блоков АКПП, ABS, подушек нужен сканер с нужными протоколами."}}, {"@type": "Question", "name": "Что значит «замороженные кадры»?", "acceptedAnswer": {"@type": "Answer", "text": "Это параметры в момент появления ошибки: обороты, нагрузка, температура. Они помогают понять условия сбоя."}}, {"@type": "Question", "name": "Нормальная ли температура ОЖ 85–95 °C?", "acceptedAnswer": {"@type": "Answer", "text": "Да, обычно рабочий диапазон 85–100 °C для большинства двигателей. Ниже — не прогревается, выше — перегрев."}}, {"@type": "Question", "name": "Можно ли смотреть параметры дизеля так же?", "acceptedAnswer": {"@type": "Answer", "text": "Принцип тот же, но параметры другие: давление в топливной рейке, температура, дымность, коррекции форсунок. Нужна своя методика."}}, {"@type": "Question", "name": "Почему значения у меня отличаются от «нормы» из интернета?", "acceptedAnswer": {"@type": "Answer", "text": "Нормы привязаны к конкретной модели и состоянию двигателя. Сравнивайте с данными для вашей машины."}}, {"@type": "Question", "name": "Сколько времени занимает диагностика по параметрам?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно 30–60 минут: подключение, чтение ошибок, анализ параметров и, если нужно, пробная поездка."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Какие параметры смотреть в первую очередь?", "acceptedAnswer": {"@type": "Answer", "text": "Коррекции топлива, обороты холостого, температуру ОЖ, напряжение бортсети, показания ДМРВ или MAP. Они быстро показывают, куда копать."}}, {"@type": "Question", "name": "Почему на холостом коррекция в плюсе, а на оборотах нормализуется?", "acceptedAnswer": {"@type": "Answer", "text": "Классический признак подсоса воздуха: на холостом лишний воздух заметнее, на оборотах его доля падает."}}, {"@type": "Question", "name": "Нужен ли профессиональный сканер, чтобы смотреть параметры?", "acceptedAnswer": {"@type": "Answer", "text": "Для базовых параметров достаточно хорошего OBD-адаптера и программы: я советую vLinker MC+. Для блоков АКПП, ABS, подушек нужен сканер с нужными протоколами."}}, {"@type": "Question", "name": "Что значит «замороженные кадры»?", "acceptedAnswer": {"@type": "Answer", "text": "Это параметры в момент появления ошибки: обороты, нагрузка, температура. Они помогают понять условия сбоя."}}, {"@type": "Question", "name": "Нормальная ли температура ОЖ 85–95 °C?", "acceptedAnswer": {"@type": "Answer", "text": "Да, обычно рабочий диапазон 85–100 °C для большинства двигателей. Ниже — не прогревается, выше — перегрев."}}, {"@type": "Question", "name": "Можно ли смотреть параметры дизеля так же?", "acceptedAnswer": {"@type": "Answer", "text": "Принцип тот же, но параметры другие: давление в топливной рейке, температура, дымность, коррекции форсунок. Нужна своя методика."}}, {"@type": "Question", "name": "Почему значения у меня отличаются от «нормы» из интернета?", "acceptedAnswer": {"@type": "Answer", "text": "Нормы привязаны к конкретной модели и состоянию двигателя. Сравнивайте с данными для вашей машины."}}, {"@type": "Question", "name": "Сколько времени занимает диагностика по параметрам?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно 30–60 минут: подключение, чтение ошибок, анализ параметров и, если нужно, пробная поездка."}}]}</script>
 
 <!--ARTLINK--></div>
       <div class="prose"><style>.askcard{border:2px solid var(--acc);border-radius:16px;padding:16px 16px 14px;margin:24px 0;background:linear-gradient(180deg,rgba(255,165,0,.13),rgba(255,165,0,.04));box-shadow:0 0 0 4px rgba(224,123,0,.10),0 8px 26px rgba(224,123,0,.16)}
@@ -1077,7 +1084,7 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
   </div>
 </div>
 
-<script src="/assets/app.js?v=68818a81" defer></script>
+<script src="/assets/app.js?v=06d50f5b" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=6c5e9f9e" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
