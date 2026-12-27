@@ -61,7 +61,7 @@ const RZ = (() => {
   const DEV = /(автоном|вебаст|печк|кондиц|коробк|акпп|вариатор|сигнал[иь]|магнитол|камер|гбо(?![а-я])|дизел|фур[аеуы](?![а-я])|камаз|прицеп|стекл|дворник|фар[аыу](?![а-я])|габарит|стартер|генератор|аккум|акб|батаре|ключ|брел|замо?к|двер|багажник|тормоз|педал|рул[ьяе]|руль|колес|вентилятор|насос|форсун|свеч|катушк|турбин|глушител|катализ|радиатор|термостат|антифриз|масл|спидометр|тахометр|приборк|щиток|панел|люк|сидень|подушк|парктроник|мотор|двигател|обороты|чек(?![а-я])|abs|абс|(?:bunk|diesel|parking) heater|heater|ac(?![a-z])|transmission|trans(?![a-z])|alarm|key|window|door|brake|engine|battery|starter|fan|light|wheel|steering|radio|camera|gas)/;
   const dev = s => (s.match(new RegExp('(?:^| )(' + DEV.source.slice(1, -1) + ')[а-яa-z]*', 'g')) || []).map(x => x.trim());
   const RED = /^R_(gas_smell|burn|overheat|srs$|z_u_(brakes|fire|sparks|co|heater_co|oil|truck_park|air_lost|gas_hiss|fuel|srs_crash|wheel_hot))/;
-  const AF = /^R_drain_add$|^R_z_(af_|after_|jump_again|alarm_install|stall_after|universal_lambda|led_err|bcm_swap|hu_lost|key_after|u_newbulb|fuel_(after|batt|filter)|bad_fuel|wash_engine|wet_idle|rem_)/;
+  const AF = /^R_drain_add$|^R_z_(af_|after_|jump_again|alarm_install|stall_after|universal_lambda|led_err|bcm_swap|hu_lost|key_after|u_newbulb|fuel_(after|batt|filter)|bad_fuel|wash_engine|wet_idle|rem_|vse_novoe|mozgi_|gbc)/;
   const SV = [[/автоном|вебаст|вэбаст|планар|бинар|эбер|webasto|espar|(?:bunk|diesel|parking) heater/, /^R_(white|blue|black)_smoke$/, 'R_heat_smoke'], [/автоном|вебаст|вэбаст|планар|бинар|эбер|webasto|espar|(?:bunk|diesel|parking) heater/, /^R_(start_stall|z_u_stall_\w+|z_auto_off)$/, 'R_heat_flame'],
     [/(?:no|not? a|not even a|without|dont|doesnt|ни|без|не) (?:even )?(?:a )?(?:click|щелч|щелк)/, /^(ns1c|R_click|R_click_fast)$/, 'R_silence'], [/lights? (?:just )?(?:came|comes|is|stays|stayed|went|popped|pops) (?:back )?on(?= |$)/, /^light1$/, ''],
     [/^(?!.*(?:черн|бел|сиз|син|сер|выхлоп|труб|глушител|black|white|blue|gr[ae]y|exhaust|tail ?pipe|без дыма|дыма? (?:нет|не)(?= |$)|no smoke)).*(?:(?:^| )(?:за|по|на)?дым|smok)/, /^(R_check|check1|R_z_check_\w+)$/, 'R_burn'],
@@ -95,6 +95,7 @@ const RZ = (() => {
     return id !== 'R_no_rev' ? id : /дизел|солярк|diesel/.test(x) ? 'R_z_tyaga_diz' : /бензинов|gasoline/.test(x) ? 'R_z_tyaga_benz' : id;
   };
   function razbor(t, e){
+    const rn = e.D(t); if (rn.id === 'R_diesel_runaway' && rn.src !== 'p') return null;   // дизель вразнос — срочное, отвечаем сразу и только про него (26.12)
     const r = razbor0(t, e), g = isKk(low(t)) ? gl(t) : t, d = r ? r.d : e.D(t), o = r ? r.id : d.id || '', id = o ? tya(o, g + ' ' + low(t), e) : o;
     if (id === o || !e.name(id) || d.safe || (d.ids || []).length) return r;
     return Object.assign({esh: [], g: g}, r, {id: id, d: {id: id, src: 'k'}, esh: (r ? r.esh : []).filter(x => x[0] !== id)});
@@ -239,6 +240,300 @@ const RZ = (() => {
   const livn = P => { ((P || {}).ev || []).forEach(x => x.forEach((s, i) => { if (typeof s === 'string') x[i] = s.replace('|ливн|', '|(^| )ливн|'); })); };
   return {livn: livn, dlin: dlin, po: (id, t) => AF.test(id) || RED.test(id) || MO.test(cl(low(t))), slova: slova, knopka: knopka, sver: sver, kto: kto, gl: gl, isKk: isKk, chasti: chasti, razbor: razbor, cut: cut, low: low, cl: cl, trb: trb, kaz: kaz};
 })();
+const RAS = (() => {
+  const B = '(?:^| )', E = '(?= |$)', rx = (s, f) => new RegExp(B + '(?:' + s + ')' + E, f || '');
+  const U = [['sv', 'св[еи]ч[а-я]*(?! накал)|(?:spark )?plugs?'], ['pr', '(?:(?:вв|высоковольтн[а-я]*|св[еи]чн[а-я]*|броне) ?)?провод(?:а|ов|ы|ам|ами)?|бронепровод[а-я]*|(?:plug |ignition )?(?:wires?|leads?)'], ['kt', 'катушк[а-я]*|катушек|модул[а-я]*(?: зажиган[а-я]*)?|бобин[а-я]*|(?:ignition )?coils?(?: packs?)?|ignition module'],
+    ['fl', '(?:топливн[а-я]* |воздушн[а-я]* )?фильтр[а-я]*|(?:fuel |air )?filters?'], ['fr', 'форсун[а-я]*|инжектор[а-я]*|injectors?'], ['ts', 'бензонасос[а-я]*|(?:топливн[а-я]* )?насос[а-я]*|fuel pumps?'], ['gb', '(?:прокладк[а-я]* )?(?:под )?(?:гбц|головк[а-я]*(?: блока)?|голову)|прокладк[а-я]* блока|head gasket'], ['rm', 'кап ?ремонт[а-я]*|капиталк[а-я]*|капиталил[а-я]*|(?:перебор[а-я]*|перебрал[а-я]*|ремонт[а-я]*) (?:мотор|двигател)[а-я]*|rebuil[a-z]*'],
+    ['gr', '(?:рем(?:ень|ня)|цеп[а-я]*|метк[а-я]*) грм|грм|timing (?:belt|chain|marks?)'], ['km', 'компресси[а-я]*|compression'], ['dt', 'давлени[а-я]* (?:топлив[а-я]*|бензин[а-я]*|в (?:рампе|рейке|топлив[а-я]*))|давлени[ея](?! масл)|fuel pressure'], ['kv', '(?:датчик[а-я]* )?(?:положени[а-я]* )?(?:коленвал[а-я]*|дпкв)|crank(?:shaft)?(?: position)? sensor'],
+    ['dr', 'дроссел[а-я]*|заслонк[а-я]*|throttle(?: body)?'], ['mf', 'дмрв|расходомер[а-я]*|датчик[а-я]* (?:расхода )?воздуха|maf(?: sensor)?'], ['ks', 'катализатор[а-я]*|cat(?:alytic converter)?'], ['ak', 'аккум[а-я]*|акб|клемм[а-я]*|battery'], ['is', 'искр[а-я]*|spark(?! plug)'], ['po', 'поршн[а-я]*|кольц[а-я]*|pistons?|rings?'],
+    ['pv', 'проводк[а-я]*|wiring'], ['tb', 'турбин[а-я]*|патрубк[а-я]*|turbo'], ['eb', 'эбу|мозг[а-я]*|блок[а-я]* управлени[а-я]*|ecu|ecm|pcm']];
+  const UR = U.map(u => [u[0], u[1]]);
+  const M = '(?:по|за|об|от)?мен(?:ял|ил|ен|ян)[а-я]*|нов(?:ый|ая|ое|ые|ых|ую|енькие)|(?:по|у|вы)?став(?:ил|лял)[а-я]*|установил[а-я]*|купил[а-я]*|(?:замен|смен)[аеыу]|(?:по|про|вы|от)?(?:чистил|мыл)[а-я]*|сделал[а-я]*|дела(?:л|н)[а-я]*|перебрал[а-я]*|перебирал[а-я]*|снимал[а-я]*|снял[а-я]*|replaced|changed|new|swapped|installed|put in|cleaned',
+    P = 'провер(?:ял|ил|ен)[а-я]*|(?:по|о)?смотрел[а-я]*|(?:за|по|из)?мер(?:ял|ил|ен)[а-я]*|тестировал[а-я]*|прозв[ао]н(?:ил|ивал)[а-я]*|цел(?:ый|ая|ое|ые|о)|исправ(?:ен|на|но|ны|ный|ная|ные)|рабоч(?:ий|ая|ее|ие)|заря(?:жен|дил)[а-я]*|в (?:норме|порядке)|норма?|нормальн[а-я]*|хорош(?:ий|ая|ее|ие|о|ая)|перекидывал[а-я]*|перекинул[а-я]*|перестав(?:лял|ил)[а-я]*|checked|tested|measured|good|fine|ok|okay|normal|within spec',
+    N = '(?:не|ни разу не|not|havent|haven t|didn t|didnt|never|hasnt|wasnt) (?:еще |все |yet )?';
+  const V = '((?:' + N + ')?)(?:(' + M + ')|(' + P + ')|(?:очень |совсем )?(?:стар(?:ый|ая|ое|ые)|old))';   /* «свечи старые» — не меняли */
+  const uniq = a => a.filter((x, i) => a.indexOf(x) === i), T = (r, x) => rx(r).test(x);
+  const CH = s => s.replace(/(^|[^а-я])перв(?:ый|ого|ом|ая|ой|ые)?(?![а-я])/g, '$11').replace(/(^|[^а-я])втор(?:ой|ого|ом|ые)(?![а-я])/g, '$12').replace(/(^|[^а-я])трет(?:ий|ьего|ьем|ьи|ей)(?![а-я])/g, '$13').replace(/(^|[^а-я])четв[а-я]*рт(?:ый|ого|ом|ые)?(?![а-я])/g, '$14').replace(/(^|[^а-я])пят(?:ый|ого|ом)(?![а-я])/g, '$15').replace(/(^|[^а-я])шест(?:ой|ого|ом)(?![а-я])/g, '$16').replace(/(^|[^а-я])(?:два|двух|две|пара|паре|пару)(?= цилиндр)/g, '$12').replace(/(^|[^a-z])(?:two|both)(?= (?:dead )?cyl)/g, '$12');
+  const KK = [['(?:кате|кателик)[а-я]*', 'кодов'], ['кодов (?:жок|корсетпе|шыкпа)[а-я]*', 'кодов нет'], ['кодов (?:бар|корсет|шык)[а-я]*', 'есть код'], ['калган[а-я]*|баскалары[а-я]*', 'в остальных'], ['биринши[а-я]*', '1'], ['екинши[а-я]*', '2'], ['ушинши[а-я]*', '3'], ['тортинши[а-я]*', '4'], ['жане', 'и'], ['кейде', 'иногда'],
+    ['ауыстыр(?:ма[а-я]*|ган жок[а-я]*)', 'не менял'], ['ауыстыр[а-я]*', 'менял'], ['тексер(?:ме[а-я]*|ген жок[а-я]*)', 'не проверял'], ['тексер[а-я]*|олше[а-я]*', 'проверял'], ['жаса(?:ма[а-я]*|тпа[а-я]*|(?:т?кан|ган) жок[а-я]*)', 'не делал'], ['жасат[а-я]*', 'сделал'], ['шам[а-я]* жанба[а-я]*', 'лампы не горят'], ['шам[а-я]* жан[а-я]*', 'лампа горит'], ['(?:от алдыру )?билте[а-я]*', 'свечи'], ['бари жана[а-я]*|барин менял', 'все новое'], ['жана', 'новые'], ['тутик[а-я]*', 'форсунки']].map(x => [new RegExp('(^|[^а-я])(?:' + x[0] + ')(?![а-я])', 'g'), '$1' + x[1]]);
+  const kkRu = t => KK.reduce((s, x) => s.replace(x[0], x[1]), RZ.kaz(t));
+  function dela(s, w){
+    const R = {m: [], p: [], n: []};
+    s.split(/[.!?;\n→|]+/).forEach(one => {
+      const Q = one.split(/,| а | но | зато | but |—|–/).map(RZ.cl).filter(Boolean).map(x => {
+        const e = [], v = []; let k;
+        UR.forEach(u => { const r = new RegExp(B + '(' + u[1] + ')' + E, 'g'); while ((k = r.exec(x))){ e.push([u[0], k.index]); r.lastIndex = k.index + 1; } });
+        const r = new RegExp(B + V + E, 'g'); while ((k = r.exec(x))){ v.push([k[1] ? 'n' : k[2] ? 'm' : k[3] ? 'p' : 'n', k.index, k[0]]); r.lastIndex = k.index + 1; }
+        return {e: e.filter((a, i) => !e.some((b, j) => i !== j && (a[0] === 'fr' && 0 || a[0] === 'pr' && b[0] === 'pv' && a[1] === b[1]))), v: v, x: x};
+      });
+      Q.forEach((q, i) => q.e.forEach(e => {
+        const pos = q.v.filter(y => y[1] > e[1]), do_ = q.v.filter(y => y[1] < e[1]); let v = !q.v.length ? null : q.e[0][1] < q.v[0][1] ? pos[0] || do_[do_.length - 1] : do_[do_.length - 1] || pos[0];
+        for (let j = i + 1; !v && j < Q.length; j++) v = Q[j].v[0];
+        for (let j = i - 1; !v && j >= 0; j--) v = Q[j].v[Q[j].v.length - 1];
+        let k = v ? v[0] : w; if (!k && (e[0] === 'rm' || e[0] === 'gb' && /после|after/.test(q.x))) k = 'm';
+        if (e[0] === 'is') k = T('(?:есть|хорош[а-я]*|синяя|норм[а-я]*|good|strong)', q.x) ? 'p' : '';
+        if (e[0] === 'km' && k !== 'n' && /\d/.test(q.x)) k = 'p';
+        if (e[0] === 'ak' && v && /сн[яи]/.test(v[2])) k = '';
+        if (/^(?:km|dt|pv|po|is)$/.test(e[0]) && k === 'm' && e[0] !== 'po') k = 'p';
+        if (k && R[k]) R[k].push(e[0]);
+      }));
+    });
+    R.m = uniq(R.m.filter(x => R.n.indexOf(x) < 0)); R.p = uniq(R.p.filter(x => R.n.indexOf(x) < 0)); return R;
+  }
+  const CK = '(?:чек|check|джеки(?: чан)?|ламп[а-я]* (?:двигател[а-я]*|check)|check engine|engine light|cel)';
+  function lampa(x, w){
+    if (T(CK + '(?: [а-яa-z]+){0,2} (?:за|по)?(?:мига|морга)[а-я]*|(?:за)?(?:мига|морга)[а-я]*(?: [а-я]+){0,2} ' + CK + '|' + CK + '(?: [a-z]+){0,2} (?:flash|blink)[a-z]*|(?:flash|blink)[a-z]*(?: [a-z]+){0,2} ' + CK, x) && !/не (?:мига|морга)/.test(x)) return 'mig';
+    if (T('(?:ключ[а-я]*|замок|замочек|иммо[а-я]*|security|key)(?: [а-яa-z]+){0,2} (?:мига|морга|гор|flash|blink)[а-яa-z]*|(?:мига|морга|горит)[а-я]*(?: [а-я]+){0,2} (?:ключ[а-я]*|замок|security)', x)) return 'key';
+    if (T('(?:' + CK + '|ламп[а-я]*|ничего|ничто|индикатор[а-я]*|ошибк[а-я]*|посторонн[а-я]*)(?: [а-я]+){0,2} не (?:за)?(?:гор|свет)[а-я]*|не гор(?:ит|ят|ело|ел)(?: [а-я]+){0,2} (?:' + CK + '|ламп[а-я]*|ничего)|ламп[а-я]*(?: [а-я]+)? нет|нет(?: [а-я]+)? ламп[а-я]*|no (?:warning |dash |engine )?lights?|(?:no|not|never) ' + CK + '|' + CK + ' (?:is )?(?:off|not on)', x)) return 'net';
+    if (T(CK + '(?: [а-яa-z]+){0,2} (?:за|по)?гор[а-я]*|(?:за)?гор(?:ит|ел)[а-я]*(?: [а-я]+){0,2} ' + CK + '|' + CK + '(?: [a-z]+){0,2} (?:on|lit)|(?:on|got) (?:the )?' + CK, x)) return 'gor';
+    if (T('(?:абс|abs|есп|esp|масл[а-я]*|airbag|подушк[а-я]*|srs|температур[а-я]*|ламп[а-я]*)(?: [а-я]+){0,2} (?:за)?гор(?:ит|ят|ел)[а-я]*|(?:за)?гор(?:ит|ят|ел)[а-я]*(?: [а-я]+){0,2} (?:абс|abs|есп|esp|масл[а-я]*|airbag|подушк[а-я]*|srs)', x)) return 'dr';
+    if (w === 'm'){ if (/(?:^| )(?:нет?|ничего)? ?не (?:гор|мига)/.test(x)) return 'net'; if (/(?:^| )(?:мига|flashing|blinking)/.test(x)) return 'mig'; if (/(?:^| )(?:горит|lights? (?:is |are |came |stays )?on)(?= |$)/.test(x)) return 'gor'; }
+    return '';
+  }
+  function skaner(x, t){
+    if (/(^|[^а-яa-z])[pbcu]\d[0-9a-f]{3}(?![0-9a-z])/.test(t)) return 'kod';
+    if (T('ошибок (?:совсем |вообще |никаких )?(?:нет|нету|не [а-я]+|ноль)|нет (?:никаких )?ошибок|без ошибок|ошибк[а-я]* не (?:показ|выда|наш|видит|был|пишет)[а-я]*|0 ошибок|кодов нет|нет кодов|no (?:fault |error |trouble )?codes?(?: stored)?', x)) return 'net';
+    if (T('(?:диагност[а-я]*|скан[а-я]*|комп[а-я]*|ошибк[а-я]*)(?: [а-я]+){0,2} не (?:дела|провер|счит|смотр|подключ|был)[а-я]*|не (?:дела|провер|счит|смотр|подключ|скан)[а-я]*(?: [а-я]+){0,2} (?:диагност|скан|ошибк|комп)[а-я]*|(?:сканера|диагностики) (?:нет|не было)|нет сканера|без диагностики|(?:not|never|havent|haven t|didnt|didn t)(?: been)?(?: yet)? scan[a-z]*|no scan(?:ner| tool)?', x)) return 'ne';
+    if (T('(?:есть|показ[а-я]*|выда[а-я]*|вылез[а-я]*|пишет)(?: [а-я]+)? (?:код[а-я]*|ошибк[а-я]*)|(?:код[а-я]*|ошибк[а-я]*)(?: [а-я]+)? (?:есть|показ[а-я]*|вылез[а-я]*|по [а-я]+)|codes? (?:stored|found|says?|is)|has (?:a )?codes?', x)) return 'kod';
+    if (T('диагностик[а-я]*(?: [а-я]+){0,2} (?:с?делал|про[шх]|был)[а-я]*|(?:с?делал|про[шх])[а-я]*(?: [а-я]+){0,2} диагностик[а-я]*|скан[а-я]* (?:смотрел|проверял|подключал)[а-я]*|(?:смотрел|проверял|подключал)[а-я]* скан[а-я]*|scanned(?: it)?', x)) return 'da';
+    return '';
+  }
+  function cilindry(x){
+    let k;
+    if ((k = /(?:^| )([1-8]) (?:и |and |ый |й |н |на )?([1-8]) (?:[а-яa-z]+ ){0,1}?(?:цилиндр|cyl)/.exec(x)) || (k = /(?:цилиндр[а-я]*|cyl(?:inders?)?s?) (?:[а-яa-z]+ ){0,3}?([1-8]) (?:и |and |й |ый )?([1-8])(?= |$)/.exec(x)) || /цилиндр|тро[ия]т|пропуск|искр|cyl|misfir|spark/.test(x) && (k = /(?:^| )([14]) (?:и |and )([14])(?= |$)|(?:^| )([23]) (?:и |and )([23])(?= |$)/.exec(x))){ const a = +(k[1] || k[3]), b = +(k[2] || k[4]); if (a !== b) return [a, b].sort(); }
+    if ((k = /(?:^| )([1-8])(?: й| ый)? цилиндр(?:е|ом|у)?(?= |$)/.exec(x)) || (k = /цилиндр[а-я]* (?:номер |n |№ )?([1-8])(?= |$)/.exec(x)) || (k = /(?:^| )cyl(?:inder)? (?:number |no )?([1-8])(?= |$)/.exec(x)) || (k = /(?:^| )p030([1-8])(?= |$)/.exec(x))) return [+k[1]];
+    return /(?:^| )2 (?:dead )?(?:цилиндра|цилиндрах|cylinders)(?= |$)/.test(x) && !/(?:работает|едет|тянет|runs?|running)(?: только)? (?:на |on )?2 /.test(x) ? ['x'] : [];
+  }
+  function kompr(s){
+    const i = s.search(/компресси|compression/); if (i < 0) return null;
+    const x = CH(s.slice(i)).replace(/(\d)[.,](\d)(?!\d)/g, '$1_$2'), nu = y => parseFloat(String(y).replace('_', '.')), D = '(\\d{1,2}(?:_\\d)?)';
+    let k = new RegExp('([1-8])\\s*-?(?:й|ый|ом|м)?\\s*(?:цилиндр[а-я]*)?[\\s:—–-]*' + D + '(?!\\d)[^\\d]{1,30}?(?:остальн|друг|трех|rest|other)[^\\d]{0,20}' + D).exec(x);
+    if (k && nu(k[2]) > 3) return {lo: Math.min(nu(k[2]), nu(k[3])), hi: Math.max(nu(k[2]), nu(k[3])), n: nu(k[2]) < nu(k[3]) ? +k[1] : 0, a: nu(k[2]), b: nu(k[3])};
+    if ((k = new RegExp(D + '(?:\\s*(?:бар|атм|bar|кг)[а-я]*)?\\s*(?:в|во|on|in)\\s*(?:cylinder |цилиндре )?([1-8])(?![\\d_])[^\\d]{0,20}' + D + '[^\\d]{0,8}(?:остальн|друг|rest|other)').exec(x)) && nu(k[1]) > 3) return {lo: Math.min(nu(k[1]), nu(k[3])), hi: Math.max(nu(k[1]), nu(k[3])), n: nu(k[1]) < nu(k[3]) ? +k[2] : 0, a: nu(k[1]), b: nu(k[3])};
+    let L = (x.match(/\d{1,2}(?:_\d)?/g) || []).map(nu); if (L.length >= 6 && L[0] === 1 && L[2] === 2 && L[4] === 3) L = L.filter((y, j) => j % 2);
+    L = L.filter(y => y >= 4 && y < 40); if (L.length < 3) return null;
+    const lo = Math.min.apply(0, L), hi = Math.max.apply(0, L); return {lo: lo, hi: hi, n: L.filter(y => y === lo).length === 1 ? L.indexOf(lo) + 1 : 0, L: L};
+  }
+  function fakt(t, f, w){
+    f = f ? JSON.parse(JSON.stringify(f)) : {m: [], p: [], c: []};
+    const T0 = RZ.isKk(RZ.low(t)) ? kkRu(RZ.low(t)) : RZ.low(t), s = CH(T0 !== RZ.low(t) ? RZ.gl(T0) : T0), x = RZ.cl(s), kr = x.split(' ').length < 4;
+    const d = dela(s.replace(/(?:по|пере)?менял[а-я]* местами|местами (?:по|пере)?менял[а-я]*/g, 'переставлял').replace(/(\d)[.,](\d)/g, '$1 $2'), w);
+    f.m = uniq(f.m.concat(d.m.filter(y => y !== 'eb'))); f.p = uniq(f.p.concat(d.p.filter(y => y !== 'eb'))); if (f.m.length) f.m0 = 0;
+    const l = lampa(x, w), sk = skaner(x, RZ.low(t)), z = kompr(T0), c = cilindry(x);
+    if (l) f.l = l; if (sk && !(sk === 'da' && f.s)) f.s = sk;
+    const kd = RZ.low(t).match(/(^|[^а-яa-z])[pbcu]\d[0-9a-f]{3}(?![0-9a-z])/g); if (kd) f.kd = uniq((f.kd || []).concat(kd.map(y => y.replace(/[^a-z0-9]/g, '').toUpperCase())));
+    if (z){ f.z = z; if (f.p.indexOf('km') < 0) f.p.push('km'); }
+    if (c.length && !(c[0] === 'x' && f.c.length > 1) && !(z && c.length < 2 && c[0] === z.n)) f.c = c;
+    if (/цилиндр|троит|троят|троен|пропуск|cylinder|misfir/.test(x)) f.tr = 1;
+    if (/(?:^| )нет искры|искры нет|no spark/.test(x)) f.i0 = 1;
+    if (w !== 'p' && !d.m.length && !d.n.length && T('ничего (?:такого )?не (?:меня|дела|трога|был)[а-я]*|не (?:меня|трога)л[а-я]*(?: ничего)?|само по себе|ни с того ни с сего|nothing(?: changed)?|by itself', x) && !f.m.length || w === 'm' && kr && /^(нет|ничего|не|no|nothing)( |$)/.test(x) && !l && !sk && !f.m.length) f.m0 = 1;
+    if (w === 'p' && kr && /^(нет|ничего|не|no|nothing)( |$)/.test(x) && !f.p.length || w === 'p' && /(?:^| )ничего(?: [а-я]+)? не (?:провер|мер|смотр)/.test(x)) f.p0 = 1;
+    if (T('(?:все|все остальное)(?: [а-я]+)? (?:уже )?(?:нов[а-я]*|поменян[а-я]*)|все (?:уже )?(?:по|за|пере)?менял[а-я]*|все (?:уже )?заменил[а-я]*|(?:everything|all)(?: [a-z]+){0,2} (?:new|replaced|changed)|replaced everything', x)) f.al = 1;
+    if (/(?:^| )(?:время от времени|временами|периодическ[а-я]*|иногда|через раз|когда как|то (?:троит|работает|есть|тянет|едет|ровно|нормально|все нормально)(?: [а-я]+){0,2} то |плавающ[а-я]*|comes and goes|intermittent[a-z]*|sometimes|on and off)(?= |$|)/.test(x)) f.t = 1;
+    if (/(?:^| )(?:мозг[а-я]*|эбу|блок(?: управлени[а-я]*)?|ecu|ecm|pcm)(?: [а-яa-z]+){0,2} (?:по|за|пере)?(?:меня|кидыва|кинул|ставл|снима|сня|swap|reset)|(?:^| )(?:по|за|пере|под)?(?:меня|кидыва|кинул|снима|сня|swap[a-z]*|chang[a-z]*|reset[a-z]*)[а-я]*(?: [а-яa-z]+){0,2} (?:мозг|эбу|блок управ|ecu|ecm|pcm)/.test(x)) f.b = 1;
+    else if (/(?:^| )(?:сбр[оа]с|стер|стира|обнул)[а-я]*(?: [а-я]+){0,2} (?:ошибк|код)|(?:^| )(?:снима|сним|сня|скид|скин)[а-я]*(?: [а-я]+){0,2} клемм/.test(x) && /работа|норм|ровно|потом|опять|снова|помога/.test(x)) f.b = 2;
+    if (!f.b && /(?:^| )(?:эбу|мозг[аи]?|мозгах|блок(?:е)?(?: управлени[а-я]*)?|компьютер[а-я]*|ecu|ecm|pcm|computer)(?= |$)/.test(x) && (/может|наверн|виноват|скорее|дело|думаю|грешу|глюч|глюк|умер|неисправ|could|maybe|bad|faulty|is it/.test(x) || /(?:эбу|мозги|блок|ecu|computer)[а-яa-z ]*\?/.test(RZ.low(t)) || kr)) f.q = 1;
+    if (/дизел|солярк|diesel|тнвд/.test(x)) f.d = 1; else if (/бензинов|(?:мотор|двигатель|двс) бензин(?= |$)|(?:petrol|gasoline) (?:engine|car|motor)/.test(x)) f.g = 1;
+    return f;
+  }
+  const KEY = ['m', 'm0', 'p', 'p0', 'c', 'l', 's', 'kd', 'z', 't', 'b', 'q', 'al', 'e', 'i0'];
+  const novoe = (a, b) => KEY.filter(k => JSON.stringify(a && a[k] || 0) !== JSON.stringify(b[k] || 0) && !(Array.isArray(b[k]) && !b[k].length));
+  const para = f => f.c.length === 2 || f.c[0] === 'x';
+  const nado = f => { const a = []; if (!f.m.length && !f.m0 && !f.al && !f.e) a.push('m'); if (!f.l && f.s !== 'kod') a.push('l'); if (!f.s || f.s === 'da') a.push('s'); return a.length === 1 && a[0] === 'l' ? [] : a; };
+  const nadoP = (f, id) => !f.p.length && !f.p0 && !f.al && !/^ns_/.test(id);
+  function knopki(q, f, k, R, ev){
+    const est = f.m.concat(f.p), im = a => a.filter(x => est.indexOf(x) < 0).map(x => [x, R.u[x][0]]);
+    if (q === 'm') return im(f.d ? R.md : R.m).concat((ev || []).filter(e => (k === 'gl' || k === 'zv' ? /^(?:wash|batt|alarm|jump)$/ : /^(?:wash|batt)$/).test(e[0])).map(e => ['e:' + e[0], e[1]]), [['0', R.m0]]);
+    if (q === 'l') return R.l.filter(x => x[0] !== 'key' || k === 'gl' || k === 'zv');
+    if (q === 's') return R.s;
+    return im((f.d ? R.pd : R.p)[k]).concat([['0', R.p0]]);
+  }
+  function nazhal(f, q, v){
+    f = JSON.parse(JSON.stringify(f));
+    if (q === 'm'){ if (v === '0') f.m0 = 1; else if (v.slice(0, 2) === 'e:') f.e = v.slice(2); else f.m = uniq(f.m.concat([v])); }
+    else if (q === 'p'){ if (v === '0') f.p0 = 1; else f.p = uniq(f.p.concat([v])); }
+    else f[q] = v;
+    return f;
+  }
+  function vyvod(f, k, card, b){
+    const L = [], a = (x, y) => { if (y) L.push(x); }, tr = k === 'tr' || f.tr, zd = f.z && f.z.hi && (f.z.hi - f.z.lo) / f.z.hi, sch = /^R_z_(?:para_cil|vse_novoe|schetchik|net_impulsa|mozgi|gbc)/.test(card), nov = !f.d && ['sv', 'pr', 'kt'].some(x => f.m.indexOf(x) >= 0);
+    a('mig', f.l === 'mig'); a('gn', (f.l === 'gor') && f.s === 'net'); a('kd', f.s === 'kod' && !(f.kd || []).length);
+    a('zl', f.z && zd > .1); a('zp', f.z && zd > .1 && para(f)); a('gb', (f.m.indexOf('gb') >= 0 || f.m.indexOf('rm') >= 0) && card !== 'R_z_gbc'); a('zn', f.z && zd <= .1); a(!tr ? 'eb2' : sch ? 'eb1' : 'eb', f.q && card !== 'R_z_net_impulsa');
+    a('n_' + (tr ? 'tr' : k), f.s === 'net' && !(tr && sch) && f.l !== 'gor'); a('c1', tr && f.c.length === 1 && f.c[0] !== 'x');
+    a('nw', tr && nov && !f.al); a(tr ? 'pl' : 'pl2', f.t);  a('al', f.al && card !== 'R_z_vse_novoe');
+    if (b && tr && sch) b.n_tr = 1;
+    return L.filter(x => !b || !b[x] && !(/^eb/.test(x) && (b.eb || b.eb1 || b.eb2))).slice(0, 4);
+  }
+  const karta = (f, k, b) => [[f.b === 1, 'R_z_mozgi'], [f.b === 2, 'R_z_mozgi_sbros'], [para(f) && !f.d, 'R_z_para_cil'], [f.al && (k === 'tr' || f.tr) && !f.d, 'R_z_vse_novoe']].filter(x => x[0] && !(b && b[x[1]])).map(x => x[1])[0] || '';
+  function kuda(f, k, id, b, o){
+    const x = karta(f, k, b); if (x) return x;
+    if (/^(?:ns_immo|R_no_rev|R_z_tyaga_benz)$/.test(id) && f.tr && f.l !== 'key' && !f.d) return f.l === 'mig' ? 'R_misfire' : 'R_misfire_check';   /* глохнет или не тянет, да ещё и троит */
+    if (id === 'ns_immo') return f.l === 'key' ? o[0] : f.m.indexOf('dr') >= 0 || f.e === 'batt' ? o[2] : o[1];
+    if (f.l === 'key' && (k === 'gl' || k === 'zv')) return 'R_immo';
+    if (f.l === 'mig' && (k === 'tr' || k === 'tg') && !f.d) return 'R_misfire';
+    if (id === 'R_no_rev' && (f.d || f.g)) return f.d ? 'R_z_tyaga_diz' : 'R_z_tyaga_benz';   /* мотор уже назвали — не спрашиваем */
+    return id === 'R_misfire' && f.l !== 'mig' && (f.l || f.s) ? 'R_misfire_check' : id;   /* Check не мигает — карточка про мигающий Check ни к чему */
+  }
+  function nachalo(id, k, t, old, dz){
+    const f = fakt(t, old && old.f, ''); if (dz) f.d = 1;
+    if (!f.e && /(?:забрал|вернул|взял|пригнал)[а-я]*(?: [а-я]+){0,2} (?:из|с|со|от) (?:сервис|сто(?= |$)|ремонт|мастер)|(?:picked (?:it|her|the car) up|got it back) from (?:the )?(?:shop|garage|mechanic)/.test(RZ.cl(RZ.low(t)))) f.e = 'rem';
+    return {id: id, k: f.tr && !f.d && k === 'tg' ? 'tr' : k, t: t, f: f, sh: Object.assign({}, old && old.sh), cards: {}, w: '', sl: []};
+  }
+  const tochno = id => /^R_z_(?:vse_novoe|gbc|mozgi|net_impulsa)/.test(id);   /* точная тема отвечает сразу, сказанное запоминаем */
+  const VOPR = /\?\s*$|^(?:а |и |ну |скажите )?(?:где|когда|сколько|как|можно|во сколько|куда|кто|почему|зачем|что (?:такое|делать|мне|проверять|проверить)|с чего|what|where|how|when|why|can you|do you|кайда|канша|калай|неге|кашан|не истеу)(?= |$)/;
+  const SHAG = /как (?:[а-я]+ ){0,2}(?:провер|посмотр|узна|найти|устран|(?:с|по)чин)|что (?:мне |тогда |теперь )?(?:делать|проверить|проверять|смотреть)|с чего нач|how (?:do|can|to)|what (?:should|do) i|where do i start|калай тексер|не истеу|неден баста|(?:^| )сам(?:а|ому|ой|остоятельно)? (?:[а-я]+ )?(?:смогу|можно|почин|сдела|провер)|(?:почин|сдела|провер)[а-я]* (?:это )?сам(?:ому|ой|остоятельно)?(?= |$|\?)|fix (?:it|this) myself/;
+  const OBSH = /^(?:а |и |ну |так |тогда )*(?:что (?:мне |тогда |теперь |сначала )*(?:делать|проверить|проверять|смотреть)|с чего (?:мне |лучше )?нач[а-я]*)(?: сначала| первым делом| дальше| теперь)?$/;
+  const shag = t => SHAG.test(RZ.kaz(RZ.low(t)));   /* «что делать», «как это проверить» */
+  function slovo(S, t, A){
+    const w = S.w, lw = RZ.kaz(RZ.low(t)), vo = VOPR.test(lw) || /(?:^| )(?:может|наверно[а-я]*|maybe|perhaps|could it be)(?= )/.test(lw);   /* «может, свечи?» — догадка, а не «свечи меняли» */
+    const f = fakt(t, S.f, vo ? '' : w); if ((f.kd || []).length > (S.f.kd || []).length) return {do: 'kod', f: f};
+    const d = A.D(t), k = A.kind(d.id), gr = S.k === 'zv' ? 'start' : 'run'; let e = A.ev(t, gr, w === 'm'); if (e === 'rem' && (f.m0 || /(?:^| )не (?:по|за)?(?:меня|трога|дела|чини|ремонт)/.test(RZ.cl(RZ.low(t))))) e = '';
+    if (e && !(e === 'rem' && f.m.length) && !(e === 'batt' && w !== 'm')) f.e = e;
+    const nw = novoe(S.f, f), beda = RZ.trb(RZ.cl(RZ.low(t))), fam = A.fam.indexOf(d.id) >= 0, svoe = !d.id || (d.ids || []).length || k || fam || A.psg(d.id) === gr && nw.length;
+    if (/^R_z_(?:price_q|teh_price)/.test(d.id) && !nw.length) return {do: 'cena'};
+    const pusto = !d.id && !(d.ids || []).length;
+    if (w && !nw.length && vo) return {do: k || (pusto || (d.ids || []).length || d.id === 'R_check' || OBSH.test(lw.replace(/[?!.,\s]+$/, ''))) && (shag(t) || UR.some(u => T(u[1], RZ.cl(lw)))) ? 'shag' : 'mimo'};
+    if (!w && !nw.length && pusto) return {do: 'mimo'};
+    if (w && k && k !== S.k && !nw.length && k + S.k !== 'trtg' && k + S.k !== 'tgtr') return {do: 'nov', f: f};   /* спросили про «глохнет», а он: «двигатель троит» — это другая беда, а не ответ */
+    if (!svoe && !(nw.length && !beda) || !w && (!nw.length || k && k !== S.k && !karta(f, S.k, S.cards))) return {do: 'nov', f: svoe ? f : null};
+    return {do: 'da', f: f, id: w && d.id && !(d.ids || []).length && !k && !fam && A.psg(d.id) === gr ? d.id : ''};   /* назвал точнее: «троит только на холодную» */
+  }
+  function vtoroj(S){
+    const f = S.f; if (para(f) || f.tr && S.k === 'tg') S.k = f.d ? S.k : 'tr';
+    return S.w === 'm' && !(f.e && f.e !== 'rem') && f.l !== 'key' && f.l !== 'mig' && nadoP(f, S.id) && !karta(f, S.k, {R_z_para_cil: 1});
+  }
+  const pamyat = S => { const o = Object.assign({}, S.f, {c: []}); ['t', 'b', 'q', 'al', 'e', 'i0', 'tr'].forEach(k => delete o[k]); return {f: o, sh: S.sh}; };
+  function ubrat(steps, f){
+    const est = f.m.concat(f.p), net = [];
+    const out = steps.filter(s => {
+      const x = RZ.low(String(s).replace(/<[^>]+>/g, '')); if (/импульс|управлени|счетчик|текущие параметры/.test(x) || /^(?:меняли|началось|ставили|снимаете)/.test(x)) return true;
+      if (/после чего началось|что было перед этим/.test(x) && (f.m.length || f.m0 || f.e) && !/фильтр/.test(x)) return false;
+      if (/^посмотрите на лампу check/.test(x) && f.l) return false;
+      if (/^(?:считайте|прочитайте|подключите сканер|коды ошибок подскажут)/.test(x) && f.s === 'net') return false;
+      const one = x.split(/[.!?—:](?= |$)/).map(RZ.cl).map(y => U.filter(u => T(u[1], y)).map(u => u[0]).filter((u, i, a) => !(u === 'pr' && a.indexOf('pv') >= 0))).find(a => a.length);
+      if (!one || !one.every(u => est.indexOf(u) >= 0)) return true;
+      one.forEach(u => { if (net.indexOf(u) < 0) net.push(u); }); return false;
+    });
+    if (net.some(u => /^(?:sv|pr|kt)$/.test(u))) ['sv', 'pr', 'kt'].forEach(u => { if (f.m.indexOf(u) >= 0 && net.indexOf(u) < 0) net.push(u); });
+    return {steps: out, net: net};
+  }
+  function itog(f, R, ev, t){
+    t = t || (x => x); const L = R.w, O = [], a = (k, v) => { if (v) O.push([t(L[k]), v]); }, im = X => X.map(x => t(R.u[x][1])).join(', '), z = f.z;
+    a('ev', f.e && ev ? t(ev) : '');
+    a('m', [im(f.m), f.al ? t(L.al) : ''].filter(Boolean).join(', ') || (f.m0 ? t(L.m0) : ''));
+    a('l', f.l && t(L[f.l])); a('s', (f.kd || []).join(', ') || f.s && t(L['s_' + f.s]));
+    a('c', f.c.length === 2 ? f.c.join(', ') : f.c[0] === 'x' ? t(L.two) : f.c.join());
+    a('p', im(f.p.filter(x => !(x === 'km' && z))));
+    a('km', !z ? '' : z.L ? z.L.join(', ') : (z.n ? '№' + z.n + ' — ' : '') + z.a + ', ' + t(L.ost) + ' ' + z.b);
+    a('d', [f.i0 && L.ne_is, f.t && L.t, f.b && L.b, f.q && L.q].filter(Boolean).map(t).join(', '));
+    return O;
+  }
+  return {fakt: fakt, novoe: novoe, nado: nado, nadoP: nadoP, knopki: knopki, nazhal: nazhal, vyvod: vyvod, karta: karta, ubrat: ubrat, itog: itog, para: para, dela: dela, kuda: kuda, nachalo: nachalo, tochno: tochno, slovo: slovo, pamyat: pamyat, vtoroj: vtoroj, shag: shag};
+})();
+window.PBOT_RAS = A => {
+  let S = null, old = null, box = null, ava = '', mot = '';   /* old — что человек уже говорил: в новой жалобе не переспрашиваем; ava и mot — «Лада Калина бензин», написанное до жалобы */
+  const R = () => { const p = A.pst(); return p && p.ras; }, kind = i => { const r = R(); return r && Object.keys(r.k).find(k => r.k[k].indexOf(i) >= 0) || ''; };
+  const gr = () => S.k === 'zv' ? 'start' : 'run', ev = () => { const e = (A.pst().ev || []).find(x => x[0] === S.f.e); return e && e[2]; };
+  const MARKA = /(^|[^а-яa-z])(лад[аыуе]|ваз|калин|грант|приор|нив[аыу]|уаз|газ(ель|он)|тойот|toyota|камри|camry|королл|corolla|прад|рав|хунд|хенд|hyundai|солярис|акцент|кia|kia|киа|рио|ниссан|nissan|шевр|chevrolet|кобальт|нексия|дэу|daewoo|матиз|форд|ford|фокус|рено|renault|логан|дастер|мерс|mercedes|бмв|bmw|ауди|audi|фольц|vw|volkswagen|пассат|гольф|шкод|skoda|мазд|mazda|мицуб|mitsubishi|субару|subaru|хонд|honda|лексус|lexus|опел|opel|пежо|peugeot|ситроен|citroen|чери|chery|джили|geely|хавал|haval|джип|jeep|камаз|маз|вольво|volvo|скани|scania|ман(?![а-я])|даф)/;
+  const st = document.createElement('style'); st.textContent = '.pbot-chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#141414}.pbot-chip[aria-pressed=true]::before{content:"\\2713\\00a0"}.pbot-ps-q+.pbot-chips{margin-bottom:10px}'; document.head.appendChild(st);
+  const off = () => { if (box && box.parentNode) box.parentNode.removeChild(box); box = null; };
+  const sled = t => S.t + (t && t !== S.t ? ' → ' + t : '');
+  function vopros(Q){   /* Q — вопросы одного сообщения; кнопки отмечаем, «Дальше» отвечает сразу на все */
+    const r = R(), V = {}; off(); S.w = Q[0] === 'p' ? 'p' : 'm'; box = A.el('pbot-ps');
+    A.bot(S.w === 'p' ? (RAS.novoe(null, S.f).length ? r.q.h2 : r.q.h3) : r.q.h + (S.k === 'tr' && !S.f.l ? '\n' + r.q.mig : ''));
+    Q.forEach(q => {
+      const w = A.el('pbot-chips'); V[q] = []; box.appendChild(A.el('pbot-ps-q', r.q[q])); box.appendChild(w);
+      RAS.knopki(q, S.f, S.k, r, A.pst().ev).forEach(x => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'pbot-chip'; b.textContent = x[1]; b.setAttribute('aria-pressed', 'false'); b.setAttribute('data-ras', q + ':' + x[0]);
+        b.addEventListener('click', () => {
+          const on = b.getAttribute('aria-pressed') === 'true', odin = q === 'l' || q === 's' || x[0] === '0';
+          [].forEach.call(w.children, y => { if (y !== b && (odin || /:0$/.test(y.getAttribute('data-ras')))) y.setAttribute('aria-pressed', 'false'); });
+          b.setAttribute('aria-pressed', on ? 'false' : 'true'); V[q] = [].filter.call(w.children, y => y.getAttribute('aria-pressed') === 'true').map(y => [y.getAttribute('data-ras').slice(q.length + 1), y.textContent]);
+        }); w.appendChild(b);
+      });
+    });
+    const w = A.el('pbot-chips');
+    [[r.q.ok, () => { Q.forEach(q => V[q].forEach(x => { S.f = RAS.nazhal(S.f, q, x[0]); })); return Q.map(q => V[q].map(x => x[1]).join(', ')).filter(Boolean).join('; ') || w.firstChild.textContent; }, dalshe],
+      [r.q.net, () => w.lastChild.textContent, () => { skip(); sob() || pokaz(S.id); }]].forEach(x => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'pbot-chip pbot-ras'; b.textContent = x[0];
+      b.addEventListener('click', () => { if (!S || !box) return; const u = x[1](); off(); A.user(u); setTimeout(x[2], 220); }); w.appendChild(b);
+    });
+    w.firstChild.style.cssText = 'border-color:var(--acc);color:var(--tx);font-weight:700'; box.appendChild(w); A.log.appendChild(box); A.down();
+  }
+  function dalshe(){
+    if (RAS.vtoroj(S)) return vopros(['p']);
+    otvet();
+  }
+  function stroka(L){ const r = R(); if (!L.length) return; L.forEach(x => { S.sh[x] = 1; }); A.bot((S.v ? '' : r.q.v + '\n') + L.map(x => (S.v && L.length < 2 ? '' : '• ') + r.t[x]).join('\n')); S.v = 1; }
+  const skip = () => { off(); S.w = ''; S.done = S.skip = 1; };
+  function pokaz(id){   /* сам ответ — прежний путь помощника */
+    if (!S.skip) A.psk(S.t); S.cards[id] = 1; S.card = id;
+    const x = /^t:/.test(id) && A.rx(S.t); if (x) A.rxr(x, S.t); else if (/^t:/.test(id)) A.rest(S.t); else A.go(id, sled(S.last));
+  }
+  const sob = () => { const e = S.f.e, g = e && !(e === 'rem' && S.f.m.length) && A.pst().go[gr()][e]; if (g) A.psgo(e, gr(), S.t, /^t:/.test(S.id) ? ' ' : S.id); return g; };
+  function otvet(){
+    const f = S.f; S.w = ''; S.done = 1;
+    const id = RAS.kuda(f, S.k, S.id, S.cards, S.id === 'ns_immo' ? A.ak().n.ns_immo.o.map(o => o[1]) : []);
+    stroka(RAS.vyvod(f, S.k, id, S.sh));
+    if (id !== S.id || !sob()) pokaz(id);
+  }
+  function eshche(t){   /* ответ уже был, человек дописал: говорим только новое */
+    const f = S.f, id = RAS.karta(f, S.k, S.cards); if (RAS.para(f) && !f.d) S.k = 'tr';
+    const L = RAS.vyvod(f, S.k, id || S.card, S.sh); S.last = t; stroka(L);
+    if (id) return pokaz(id);
+    if (!L.length) A.bot(R().q.zap); A.wa(sled(t), null);
+  }
+  const zapomni = () => { old = RAS.pamyat(S); };
+  const motor = () => { if (mot && !S.f.d && !S.f.g) S.f[mot] = 1; };
+  return {
+    mem(t){
+      const x = RZ.low(t); if (S && S.w || x.length > 60 || /\?|сколько|как|где|когда|почему|можно|нужн|цен[аыу]|стоит|ремонт|делает|how|where|price|can you|қанша|қалай|қайда|неге|бола ма/.test(x) || RZ.trb(RZ.cl(x))) return;
+      const m = /дизел|солярк|diesel/.test(x) ? 'd' : /бензин|petrol|gasoline/.test(x) ? 'g' : ''; if (m || MARKA.test(x)){ ava = MARKA.test(x) ? t.trim() : ava; mot = m || mot; }
+    },
+    uzel(id){
+      const m = id !== 'fuel2' ? '' : S && (S.f.d || S.f.g) ? (S.f.d ? 'd' : 'g') : mot, z = m && (m === 'd' ? 'nd_pump' : 'ns_fuel'); return z && A.ak() && A.ak().n[z] ? z : id;
+    },
+    sbros(){ off(); S = old = null; ava = mot = ''; },
+    stop(){ if (S){ zapomni(); off(); S = null; } },   /* опасное — сразу ответ, без вопросов; сказанное помним */
+    vhod(id, t){
+      const k = kind(id); if (A.net(t) || S && S.done || !R()) return 0;
+      if (!k){
+        if (S || !RAS.tochno(id)) return 0;
+        S = RAS.nachalo(id, 'tr', t, old); motor(); S.done = 1; S.card = id; S.cards[id] = 1; RAS.vyvod(S.f, 'tr', id, S.sh); old = null; return 0;
+      }
+      if (S && box){ if (!S.mi) return 1; skip(); S.card = id; S.cards[id] = 1; return 0; }   /* свой вопрос привёл к той же теме — показываем её */
+      if (/ → /.test(t) && !A.menu()) return 0;
+      S = RAS.nachalo(id, k, t, old); old = null; motor();
+      if (S.f.l === 'mig'){ S.done = 1; S.sh.mig = 1; return 0; }   /* мигает Check — сразу ответ, без вопросов */
+      const n = RAS.nado(S.f); if (n.length) vopros(n); else dalshe2(); return 1;
+    },
+    say(t){
+      if (!S || !R() || A.pre(t) && !(S.w && RAS.shag(t))) return 0;
+      const r = RAS.slovo(S, t, {D: A.D, kind: kind, psg: A.psg, fam: R().f, ev: (t, g, m) => A.ev(t, g, true) || (m ? A.ev(t, g, false, true) : '')});
+      S.mi = r.do === 'mimo' && S.w ? 1 : 0;
+      if (r.do === 'shag'){ S.sl.push(t); S.last = t; skip(); sob() || pokaz(S.id); return 1; }
+      if (r.do === 'kod'){ S.f = r.f; off(); S.w = ''; S.done = 1; return 0; }   /* прислал код — отвечает разбор кода */
+      if (r.do === 'cena' || r.do === 'mimo'){ if (r.do === 'cena' || !S.w) S.sl.push(t); return 0; }   /* спросил цену, адрес или «не помогло» — отвечаем на это, разговор держим; «спасибо», запись — A.pre выше */
+      if (r.do === 'nov'){ if (r.f) S.f = r.f; zapomni(); off(); S = null; return 0; }   /* другая беда — новый разговор, но без повторных вопросов */
+      const w = S.w; if (r.id) S.id = r.id; S.f = r.f; S.sl.push(t); off(); S.last = t; if (w) dalshe(); else eshche(t); return 1;
+    },
+    fil(c, id){
+      if (!S || !S.done || !(kind(id) || R().f.indexOf(id) >= 0)) return c;
+      const f = S.f, net = [], one = L => { const x = RAS.ubrat(L, f); x.net.forEach(u => { if (net.indexOf(u) < 0) net.push(u); }); return x.steps; }, n = Object.assign({}, c);
+      if (c.steps) n.steps = one(c.steps);
+      if (Array.isArray(c.a)) n.a = c.a.map(s => { let L = s.split('\n• '); return L.length < 2 ? s : (L = [L[0]].concat(one(L.slice(1)))).length > 1 ? L.join('\n• ') : ''; }).filter(Boolean);
+      if (net.length) A.bot(R().q.ub + '\n' + net.map(u => '• ' + R().u[u][0]).join('\n'));
+      return n;
+    },
+    itog(t, title){
+      if (!S || !R()) return '';
+      const w = R().w, L = RAS.itog(S.f, R(), ev()), x = S.t.split(' → '), q = [x[0]].concat(S.sl);
+      return 'Здравствуйте, Олег! Пишу с сайта.' + (MARKA.test(RZ.low(q.join(' '))) ? '' : '\n' + w.car + ': ' + ava) + '\n' + w.pr + ': ' + x.join(' → ') + (S.sl.length ? '\n' + w.sl + ': «' + S.sl.join(' / ') + '»' : '')
+        + L.map(y => '\n' + y[0] + ': ' + y[1]).join('') + (title ? '\n' + w.pod + ': ' + title : '') + '\nПодскажите, пожалуйста.';
+    }
+  };
+  function dalshe2(){ S.w = 'm'; const p = S; setTimeout(() => { if (S === p) dalshe(); }, 0); }
+};
 window.PBOT_RZ = A => {
   const URG = {}; ' R_black_smoke R_burn R_diesel_runaway R_gas_smell R_knock_engine R_overheat R_starter_on R_z_after_grm R_z_u_air_lost R_z_u_air_release R_z_u_at_hot R_z_u_batt_bad R_z_u_batt_frozen R_z_u_brakes R_z_u_co R_z_u_fire R_z_u_flood R_z_u_fuel R_z_u_gas_hiss R_z_u_heat_up R_z_u_heater_co R_z_u_hv R_z_u_jack R_z_u_lamp_coolant R_z_u_lock_child R_z_u_nolight R_z_u_oil R_z_u_oil_fuel R_z_u_oil_mix R_z_u_radiator R_z_u_roll R_z_u_self_rev R_z_u_sparks R_z_u_srs_self R_z_u_stall_move R_z_u_steer R_z_u_truck_park R_z_u_wheel_hot R_z_wheel_lock '.split(' ').forEach(i => { if (i) URG[i] = 1; });
   let e = null, K = null, ES = null, sam = 0, was = '';
@@ -272,6 +567,7 @@ window.PBOT_RZ = A => {
   const slo = s => { const x = s.replace(/^(?:и|а|но|еще|потом|теперь|сейчас) /, ''); return x.length < 46 ? x.charAt(0).toUpperCase() + x.slice(1) : ''; };
   const go = (id, t) => { sam = 0; A.lang(t); if (!/^R_/.test(id) || RZ.po(id, t) || !A.ps(t, id)) A.go(id, t); return 1; };
   return {
+    D: t => { if (!e) env(); return e.D(t); },
     say(t){
       let c = K; K = null; ES = null; if (!window.PBOT_POH || !A.ak()) return 0;
       const n = A.norm(t); if (A.ctx(n) || A.price.test(n)) return 0;
@@ -295,7 +591,7 @@ window.PBOT_RZ = A => {
       const r = RZ.knopka(K, e); return r ? vopros(r.vopros, s) : 0;
     },
     est(){
-      const o = ES, t = o && o.t; ES = null; if (!o || !o.length) return;
+      const t = ES && ES.t, o = ES && ES.filter(x => x[1] !== A.last()); ES = null; if (!o || !o.length) return;
       const r = A.el('pbot-ps'), w = A.el('pbot-chips'), d = A.log.lastChild; r.appendChild(A.el('pbot-ps-q', 'Ещё вы писали про это:')); r.appendChild(w);
       o.forEach(x => chip(w, x, x[2], 'data-esh'));
       if (d && d.className === 'pbot-wa') A.log.insertBefore(r, d); else A.log.appendChild(r); A.down();

@@ -310,7 +310,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     c:['Блокировка не нажата, предохранитель цел — стеклоподъёмники всё равно не работают']}
   ];
   function rxMatch(t){var n=norm(t);for(var i=0;i<RX.length;i++){for(var j=0;j<RX[i].re.length;j++){if(RX[i].re[j].test(n))return RX[i];}}return null;}
-  function rxReply(r,t){for(var i=0;i<r.a.length;i++)addBot(r.a[i]);if(r.tel)telBtn(r.tel[0],r.tel[1]);if(r.l)linkBtn(r.l[0],r.l[1]);lesBtn(r.u);if(r.c)chips(r.c);if(r.pg)psRow('',t,r.pg);if(r.w!==0)waBtn(t,r.t);}
+  function rxReply(r,t){if(RSI&&RSI.vhod('t:'+r.t,t))return;for(var i=0;i<r.a.length;i++)addBot(r.a[i]);if(r.tel)telBtn(r.tel[0],r.tel[1]);if(r.l)linkBtn(r.l[0],r.l[1]);lesBtn(r.u);if(r.c)chips(r.c);if(r.pg)psRow('',t,r.pg);if(r.w!==0)waBtn(t,r.t);}
   /* Особые вопросы (разбор «что не понял» 14.12) — раньше тем знания: узбекский язык (п. 68), курсы и уроки (п. 67). */
   var PRE=[
    {re:[/(^|[^а-яa-z])(узбек|узбеч|ўзбек|o['ʻ’`]?zbek|uzbek)[^.]{0,30}(язык|язик|тил|language)|(язык|язик|тил|language)[^.]{0,20}(узбек|ўзбек|uzbek)|^\s*(узбек|ўзбек)[а-я]*\s*[?.!]*\s*$/],
@@ -437,7 +437,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     a:['Датчики давления в шинах Олег не прописывает, только читает ошибку сканером: видно, какой датчик не отвечает.','Новые датчики прописывают на шиномонтаже. Спросите заранее, умеет ли их прибор вашу марку.']},
    {re:[/^(?=.*термостат)(?=.*(меняете|замените|поменяете|сможете\s*(по)?менять|(замена|заменить|поменять)[^.]{0,15}(сколько|цена|стоит)|(сколько|цена)[^.]{0,20}(замена|заменить|поменять)))/],t:'термостат',
     a:['Термостат Олег не меняет: проверяет, в нём ли дело, а с заменой отправляет к мотористу.','Проверить можно самому. Заведите холодный мотор и трогайте верхний шланг радиатора: греется сразу вместе с мотором — термостат, скорее всего, застрял открытым.']},
-   {re:[/^(?!.*(как\s*(постав|установ|подключ)|сам(ому|остоят)|поставил|установил|подключил|после\s*установ|рул|тормоз|антенн))(?=.*(сабвуфер|сабик|усилител))(?=.*(постав|установ|подключ))/],t:'сабвуфер и усилитель',
+   {re:[/^(?!.*(как\s*(постав|установ|подключ)|сам(ому|остоят)|поставил|установил|подключил|после\s*установ|рул|тормоз|антенн))(?=.*(сабвуфер|сабик|усилител))(?=.*((постав|став|установ|устанавлива|подключ)[а-я]*(ите|аете)(?![а-я])|(вы|олег)\s*(став|устан|подключ)|(сколько|цена|цену|стоимост|стоит)[^.]{0,30}(постав|установ|подключ)|(постав|установ|подключ)[а-я]*[^.]{0,30}(сколько|цена|стоит|стоимост)))/],t:'сабвуфер и усилитель',
     a:['Сабвуферы и усилители Олег не ставит.','Если после установки садится аккумулятор, моргает свет или горит предохранитель, с этим поможет: проверит проводку, зарядку и утечку тока.'],l:['🔧 Ремонт проводки','/remont-provodki-avto']},
    {re:[/^(?!.*(как\s*(постав|установ|подключ)|сам(ому|остоят)|поставил|установил|подключил|после\s*установ))(?=.*камер[аыуе])(?=.*(поставите|ставите|установите|устанавливаете|подключите|постановк|установк|(сколько|цена)[^.]{0,20}(постав|установ)))/],t:'камера заднего вида',
     a:['Да, камеру заднего вида Олег ставит с нуля, можно с выездом. Цену назовёт по телефону.','Напишите марку, год и какая магнитола: штатная или Android. Камера уже куплена — держите под рукой коробку от неё.'],l:['🔧 Ремонт проводки','/remont-provodki-avto']},
@@ -487,8 +487,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
    {re:/((^|[^а-я])чек|check|лампа\s*двигател|значок\s*двигател|джеки)[^.,!?]{0,12}(мига|морга|мерца|пульсир)|(мига|морга|мерца)[а-я]*\s*((сам|сразу|опять|снова|резко|тут\s*же)\s*)?(чек|check|лампа\s*двигател|значок\s*двигател|джеки)/,
     t:'мигает Check, троит',u:'d7',
     a:['Check мигает (а не просто горит) — это сильные пропуски зажигания: несгоревший бензин уходит в выпуск и плавит катализатор.',
-       '⚠️ Сейчас:\n• Не ездите под нагрузкой: сбросьте газ, без разгонов, обгонов и подъёмов.\n• Тихо доедьте до места, если близко. Далеко или мигает не переставая — заглушите и вызовите эвакуатор.\n• Код не сбрасывайте — по нему видно, какой цилиндр.\n• Машина на ГБО и мигает на газу — переключитесь на бензин.',
-       'Сами, на заглушенном моторе:\n• Вспомните, что недавно делали: свечи, катушки, провода, форсунки, заправка.\n• Есть сканер (ELM327) — считайте код: P0301–P0306 покажет цилиндр, P0300 — пропуски в нескольких.\n• Пропуски в одном цилиндре — поменяйте местами катушку с соседним цилиндром: ошибка ушла за катушкой — менять катушку.\n• Замигал после кочки, «лежачего» или удара снизу — после тряски чаще всего отходит фишка или контакт: осмотрите и прижмите разъёмы катушек и форсунок, датчика коленвала и провод массы двигателя.',
+       '⚠️ Сейчас:\n• Не ездите под нагрузкой: сбросьте газ, без разгонов, обгонов и подъёмов.\n• Перестал мигать — тихо доедьте до мастера. Мигает дальше или мотор сильно трясёт — остановитесь в безопасном месте, заглушите и вызовите эвакуатор.\n• Код не сбрасывайте — по нему видно, какой цилиндр.\n• Машина на ГБО и мигает на газу — переключитесь на бензин.',
+       'Сами, на заглушенном моторе:\n• Вспомните, что недавно делали: свечи, катушки, провода, форсунки, заправка.\n• Есть сканер (ELM327) — считайте код. Последняя цифра — номер цилиндра: P0301 — первый, P0304 — четвёртый. P0300 — пропуски в нескольких.\n• Пропуски в одном цилиндре — поменяйте местами катушку с соседним цилиндром: ошибка ушла за катушкой — менять катушку.\n• Замигал после кочки, «лежачего» или удара снизу — после тряски чаще всего отходит фишка или контакт: осмотрите и прижмите разъёмы катушек и форсунок, датчика коленвала и провод массы двигателя.',
        'Не нашли — к Олегу: найдёт цилиндр и причину сканером, пока катализатор цел.'],
     l:EAP?['🔧 Компьютерная диагностика','/kompyuternaya-diagnostika-avto-v-almaty']:null},
    {re:/^(?!.*(кресл|детск|от\s*детей))(?=.*(ребен|(^|[^а-я])дет(и|ей|ки)(?![а-я])|малыш|младен|собак|кошк|(^|[^а-я])кот(?![а-я])|животн))(?=.*(закрыт|закрыл|заперт|запер|захлопн|заблокир|остал))(?=.*(машин|авто|внутр|салон|двер)).*/,
@@ -506,7 +506,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   function addBot(t){log.appendChild(el('pbot-msg pbot-b',t));toBottom();}
 
   function waBtn(userText,title){
-    var msg='Здравствуйте, Олег! Пишу с сайта.\nВопрос: '+userText+(title?'\n(похоже на: '+title+')':'')+'\nМарка, год и мотор: \nПодскажите, пожалуйста.';
+    var msg=RSI&&RSI.itog(userText,title)||'Здравствуйте, Олег! Пишу с сайта.\nВопрос: '+userText+(title?'\n(похоже на: '+title+')':'')+'\nМарка, год и мотор: \nПодскажите, пожалуйста.';
     var a=document.createElement('a');
     a.className='pbot-wa';a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
     a.target='_blank';a.rel='noopener';a.textContent='📲 Отправить Олегу в WhatsApp';
@@ -711,14 +711,14 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   function znMatch(t,last){var n=norm(t);for(var i=0;i<ZN.length;i++){if(!ZN[i].last===!last&&ZN[i].re.test(n))return ZN[i];}return null;}
   /* тема ведёт на готовый совет приложения (go) — на эталоне показываем тот же совет целиком из общей базы; нет базы — короткий ответ темы */
   function znGo(z,t){if(YZ&&YZ.zhdi('R_z_'+z.id,function(){znGo(z,t);}))return;if(z.g&&AKV&&!z.partner){akLoad().then(function(){if(AK&&AK.n[z.g]&&AK.n[z.g].q!==z.a[0])znReply(z,t);else akGo(z.g,t,function(){znReply(z,t);});});}else znReply(z,t);}
-  function znReply(z,t){znOut(z,t);psRow(z.i,t);pohAlt('R_z_'+z.id,t);}   /* строка «после чего» сама встаёт над кнопкой WhatsApp */
+  function znReply(z,t){if(RSI){if(RSI.vhod('R_z_'+z.id,t))return;z=RSI.fil(z,'R_z_'+z.id);}znOut(z,t);psRow(z.i,t);pohAlt('R_z_'+z.id,t);}   /* строка «после чего» сама встаёт над кнопкой WhatsApp */
   function znOut(z,t){for(var i=0;i<z.a.length;i++)addBot(z.a[i]);if(EAP){if(z.pro)addBot(z.pro);if(z.tel)telBtn(z.tel[0],z.tel[1]);if(z.l)linkBtn(z.l[0],z.l[1]);if(z.sl)linkBtn('📰 '+z.sl[0],z.sl[1]);}if(z.les){addBot('📚 Есть урок по этой теме:');linkBtn('«'+z.les[0]+'»',z.les[1]);}else lesBtn(z.u);if(z.o&&z.o.length){addBot(z.oh);akChips(z.o,t);}if(!(EAP&&z.partner))waBtn(t,z.t);}
 
   /* Общая база с приложением — «один мозг, два окна» (Олег 17.12.2026: «нам нежелательно сильно далеко отпускать»): правила,
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='2049cc77', AK=null, AKP=null, AKC={};
+  var AKV='904ad357', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
@@ -734,7 +734,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   for(var ao=0;ao<openers.length;ao++)openers[ao].addEventListener('click',function(){akLoad().then(function(){pohLoad('');});});
   /* «Похоже на это?» (25.12.2026): правила понимают не все живые слова. Тогда ищем самую похожую беду среди фраз, которые уже разобраны, — тем же расчётом,
      что в приложении (assets/pbot/poh.js + poh_<язык>.json). Не загрузилось за 4 секунды — отвечаем по-старому. */
-  var POHV='443c2dcd',PQ=null,PJ={},PALT=null,LASTID='',LANGS={},PQT='',PQN='';
+  var POHV='654ecfdf',PQ=null,PJ={},PALT=null,LASTID='',LANGS={},PQT='',PQN='';
   function pohJson(l){
     return PJ[l]=PJ[l]||fetch('/assets/pbot/poh_'+l+'.json?v='+POHV).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){PBOT_POH.load(d,l);PBOT_POH.warm(l);return 1;}).catch(function(){PJ[l]=null;return 0;});
   }
@@ -780,7 +780,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   }
   /* спросили по-казахски или по-английски — и ответ на том же языке (26.12.2026): переводы те же, что в приложении (tools/pomoshnik_yazyki.py), грузятся только тогда.
      «ABS», «check engine» латиницей пишут и по-русски — это ещё не английский. */
-  var NAB=0,YZV='f838a394',YZ=null,YZP=null,YZE=/(^|[^a-z])(the|my|an?|is|are|was|its?|i|you|not?|won.?t|doesn.?t|don.?t|can.?t|isn.?t|keeps?|when|after|while|how|why|what|where|with|and|but|to|on|in|at|of|for|from|does|has|have|need|car|truck|battery|dead|lights?|starts?|stalls?|noise|smell|smoke|leak|broken|working|change|fix|rough|idle|limp|theft|protection|dying|drain|jump|heater|windows?|doors?|coolant|transmission|alternator|brakes?|overheat[a-z]*|misfir[a-z]*|shak[a-z]*|vibrat[a-z]*|steering|heavy|warranty|prices?|blows?|voltage|volts|hours|mechanic|assistance|inspection|gearbox|clutch|slip[a-z]*|warm|hot|cold|weak)(?![a-z])/;
+  var NAB=0,YZV='6dfa54a6',YZ=null,YZP=null,YZE=/(^|[^a-z])(the|my|an?|is|are|was|its?|i|you|not?|won.?t|doesn.?t|don.?t|can.?t|isn.?t|keeps?|when|after|while|how|why|what|where|with|and|but|to|on|in|at|of|for|from|does|has|have|need|car|truck|battery|dead|lights?|starts?|stalls?|noise|smell|smoke|leak|broken|working|change|fix|rough|idle|limp|theft|protection|dying|drain|jump|heater|windows?|doors?|coolant|transmission|alternator|brakes?|overheat[a-z]*|misfir[a-z]*|shak[a-z]*|vibrat[a-z]*|steering|heavy|warranty|prices?|blows?|voltage|volts|hours|mechanic|assistance|inspection|gearbox|clutch|slip[a-z]*|warm|hot|cold|weak)(?![a-z])/;
   function yz(t){
     var n=norm(t),l=window.PBOT_POH&&PBOT_POH.lang(t)||(/[әғқңөұүһі]/.test(n)?'kk':!/[а-я]/.test(n)&&YZE.test(n)?'en':'');
     if(l==='en'&&!(/[a-z]{2,}[^a-z]+[a-z]{2,}/.test(n)&&YZE.test(n))&&!/^en/i.test(navigator.language||''))l='';
@@ -810,6 +810,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     var n=norm(t).replace(/[^a-zа-яәғқңөұүһі0-9]+/g,' ').trim(),o=AK.n[id].o,h,i,j;if(n.length>60)return '';
     h=fuelQ(o[1][1]);for(i=0;i<h.length;i++)if(h[i][0].test(n))for(j=0;j<o.length;j++)if(o[j][1]===h[i][1])return h[i][1];return '';}
   function akGo(id,t,fb){
+    if(RSI){id=RSI.uzel(id);if(RSI.vhod(id,t))return;}
     if(YZ&&YZ.zhdi(id,function(){akGo(id,t,fb);}))return;
     AKQ=/^fuel_q/.test(id)?id:'';
     if(AK&&AK.n[id]){addBot(AK.n[id].q);akChips(AK.n[id].o,t);psRow(id,t);pohAlt(id,t);return;}
@@ -819,6 +820,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   var SCH=/(^|[^a-z])elm\s*-?\s*(327)?(?![a-z])|(^|[^а-я])(елм|элм|эльм)(?![а-я]{2})|(^|[^а-я])(есть|имеется|купил[аи]?|взял[аи]?|заказал[аи]?|подключил[аи]?|свой|своим)\s[^.!?]{0,25}(сканер|адаптер[а-я]*\s*(obd|обд)|(obd|обд)[\s-]*(2|ii)?[\s-]*адаптер|диагностическ[а-я]*\s*(прибор|адаптер)|autel|launch|лаунч|автел)/,SCN=/(нет|без|не\s*имею)\s*(у\s*меня\s*)?(никакого\s*)?(сканер|адаптер|elm|елм|элм)/,HSC=0;
   function scNote(id,t){var n=norm(t);if(SCH.test(n)&&!SCN.test(n))HSC=1;if(HSC&&!/^R_(scan|check|obd|gas_smell|burn|lang_none)$/.test(id||''))addBot('🔎 Раз есть сканер — проверьте сами: прочитайте и запишите ошибки → сбросьте → проверьте ещё раз → сравните параметры двигателя с эталоном. Код вернулся после сброса — начинайте с него.');}
   function akShow(c,t,id){
+    if(RSI)c=RSI.fil(c,id);
     addBot((c.t?c.t+'\n\n':'')+c.lead);
     if(c.warn)addBot('⚠️ '+c.warn);
     var st=(c.steps||[]).slice();
@@ -893,11 +895,13 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   /* «Рассказ» (25.12.2026): живой человек пишет историю — что меняли, что прошло, что беспокоит сейчас, — и бывает, что слова спорят с нажатой кнопкой.
      Разбор — assets/pbot/rz.js (tools/pomoshnik_rasskaz.js, один на сайт и приложение), грузится, когда открыли помощник. Не загрузился за 4 секунды —
      отвечаем по-старому. */
-  var RZV='1aa3cdaa',RZP=null,RZI=null,RZD=0,pohAlt0=pohAlt;
+  var RZV='779e1a6c',RZP=null,RZI=null,RSI=null,RZD=0,pohAlt0=pohAlt;   /* RSI — «помощник спрашивает, как Олег» (26.12.2026): tools/pomoshnik_ras.js, вопросы и выводы — RAS в tools/znanie_dialog.py */
   function rzLoad(){
     if(!RZV)return Promise.resolve(null);
     if(!RZP)RZP=new Promise(function(ok){var s=document.createElement('script');s.src='/assets/pbot/rz.js?v='+RZV;s.onload=function(){try{RZI=PBOT_RZ({norm:norm,safe:safeMatch,zn:znMatch,y:akIntl,e:akMatch,rx:rxMatch,
-      ctx:pohCtx,price:PRICE,ak:function(){return AK;},last:function(){return LASTID;},pst:function(){return PSD;},go:akAny,ps:psTry,lang:pohLang,bot:addBot,user:addUser,el:el,log:log,down:toBottom,rxr:rxReply});}catch(e){}ok(RZI);};
+      ctx:pohCtx,price:PRICE,ak:function(){return AK;},last:function(){return LASTID;},pst:function(){return PSD;},go:akAny,ps:psTry,lang:pohLang,bot:addBot,user:addUser,el:el,log:log,down:toBottom,rxr:rxReply});}catch(e){}
+      try{RSI=PBOT_RAS({D:RZI.D,ak:function(){return AK;},pst:function(){return PSD;},menu:function(){return !!(AK&&AK.n[LASTID]);},net:function(t){return PSX.test(norm(t));},ev:psEv,psg:function(i){return PSG[i]||'';},psk:function(t){PS={t:t,k:'ras'};},
+        psgo:function(k,g,t,id){PS={t:t,c:t,g:g,id:id};psGo(k,'',id);},rx:rxMatch,rxr:rxReply,rest:function(t){rest(t,match(t));},pre:preMatch,go:akAny,bot:addBot,user:addUser,wa:waBtn,el:el,log:log,down:toBottom});}catch(e){}ok(RZI);};
       s.onerror=function(){RZP=null;ok(null);};document.head.appendChild(s);});
     return Promise.race([RZP,new Promise(function(ok){setTimeout(function(){ok(null);},4000);})]);
   }
@@ -906,7 +910,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   function respond(t){
     if(/Своими словами: «/.test(t)&&!/Вопросов в разговоре/.test(t))t=t.replace(/\s*Помощник подсказал:[\s\S]*$/,'')||t;   /* прислали нашу же сводку: разбираем слова водителя, а не прошлый совет (26.12) */
     var aq=akAns(t),sf=safeMatch(t);yz(t);
-    if(sf){PS=null;psOff();rxReply(sf,t);return;}
+    if(sf){PS=null;psOff();if(RSI)RSI.stop();rxReply(sf,t);return;}
+    if(RSI)RSI.mem(t);if(!RZD&&RSI&&RSI.say(t))return;
     if(psSaid(t))return;
     PS=null;psOff();PALT=null;PQT=PQN;PQN=t;
     var code=findCode(t);
@@ -942,7 +947,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   function rest(t,m){
     var zl=m?null:znMatch(t,true);
     if(zl){znGo(zl,t);}
-    else if(m){addBot(m.a);lesBtn(m.u);psRow('',t,m.pg);waBtn(t,m.t);}
+    else if(m){if(RSI&&RSI.vhod('t:'+m.t,t))return;addBot(m.a);lesBtn(m.u);psRow('',t,m.pg);waBtn(t,m.t);}
     else if(HEXQ){HEXQ=false;addBot('Это код ошибки со сканера? Какой блок и что написано рядом с ним? Пришлите текст расшифровки целиком — Launch пишет её по-русски, — тогда разберу.');waBtn(t,null);}
     else if(LASTID==='R_z_buy_choose'&&/\d/.test(t)){addBot('Записал. По году и пробегу не скажу, хороша ли именно эта машина: это покажут холодный пуск, коробка и сканирование всех блоков. Дальше — проверка по шагам, прямо у машины.');akAny('R_buy',t);}   /* выбирают машину (25.12): год и пробег — ответ на нашу просьбу, а не поломка */
     else if(!pohDuo(t)){addBot(FALLBACK);waBtn(t,null);}
@@ -964,6 +969,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
       inp.value=ds.fill;setTimeout(function(){try{inp.focus();var n=inp.value.length;inp.setSelectionRange(n,n);}catch(e){}},80);return;}
     setTimeout(function(){try{inp.focus();}catch(e){}},80);}
   function closeP(){panel.classList.remove('open');}
+  function kluchBat(t){var z=znMatch(t),y=akIntl(t),e=akMatch(t);return [z&&(z.g||'R_z_'+z.id),y&&y.id,e&&e.id].indexOf('R_z_key_batt')>=0;}
+  if(typeof rzAsk==='function'){var rzAsk0=rzAsk;rzAsk=function(t){if(!/батаре|battery/i.test(t)){rzAsk0(t);return;}akLoad().then(function(){return pohLoad(t);}).then(function(){return yz(t);}).then(function(){var k=0;try{k=kluchBat(t);}catch(e){}if(!k){rzAsk0(t);return;}RZD=1;PQN=PQT;respond(t);RZD=0;});};}
 
   for(var oi=0;oi<openers.length;oi++)openers[oi].addEventListener('click',function(ev){openP(ev.currentTarget);});
   closeBtn.addEventListener('click',closeP);
