@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=58f695ed">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=efe886c5">
 <script>document.documentElement.classList.add('js');try{var c=navigator.connection||{};if(sessionStorage.getItem('aepSplash')||c.saveData||/2g|3g/.test(c.effectiveType||'')||navigator.deviceMemory<=3)document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Курсы автоэлектрика Алматы +7 701 121 11 10 Олег</title>
 <meta name="description" content="Обучение на автоэлектрика онлайн, с нуля: 424 урока от мастера, первые бесплатно, полный курс — 12 490 ₸. Диагностика сканером, ЭБУ, практика один на один в Алматы.">
@@ -1043,7 +1043,22 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   <div class="wrap">
     <h2>Как выглядит диагностика на экране сканера</h2>
     <p>Так читают ошибки блоков: сканер опрашивает машину и показывает коды. Дальше начинается самое важное — понять, откуда код взялся. Этому и учат уроки диагностики: программа и задача для пробы — на странице <a href="/kursy-avtodiagnostiki">курсы автодиагностики</a>.</p>
-    <div class="kn kn-v" role="img" aria-label="Компьютерная диагностика: сканер считывает коды ошибок из ЭБУ автомобиля"><img src="/assets/video/pribory.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/pribory.mp4"></video></div><p class="kn-t">Сканер через OBD-II: P0300 — пропуски, P0171 — смесь, U0100 — CAN, P0420 — катализатор</p>
+    <style>.kna{margin:6px 0 16px}.kna-v{position:relative;width:100%;aspect-ratio:12/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}
+.kna-v img,.kna-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kna-v video{opacity:0;transition:opacity .5s}.kna.on .kna-v video{opacity:1}
+.kna-b{display:flex;gap:8px;justify-content:center;margin:10px 0 0}.kna-b[hidden]{display:none}.kna-b button{font:inherit;font-size:14px;line-height:1.2;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ln);background:none;color:inherit;cursor:pointer}
+.kna-b button[aria-pressed=true]{background:#FFA500;border-color:#FFA500;color:#111;font-weight:700}.kna-t{margin:0!important;padding-top:8px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}
+.kna-t span{transition:opacity .35s}.kna-sa .kna-2,.kna-sb .kna-1{opacity:.45}</style><div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Прозрачная машина: сканер опрашивает блоки, один под капотом красный; мастер чистит разъём, все блоки зелёные"><img src="/assets/video/vnutri-diag_set_razem.webp?v=ac22d7" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-diag_set_razem.mp4?v=aa3904"></video></div><p class="kn-t kna-t">Сканер через OBD-II: P0300 — пропуски, P0171 — смесь, U0100 — CAN, P0420 — катализатор</p></div><script>(function(){if(window.__kna)return;window.__kna=1;var c=navigator.connection||{},off=c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(){[].forEach.call(document.querySelectorAll('.kna'),function(f){if(f.__k)return;f.__k=1;var v=f.querySelector('video'),t=f.getAttribute('data-t').split(',').map(Number),g=f.querySelector('.kna-b'),B=g?g.querySelectorAll('button'):[],hold=0,vis=0;
+function st(s){f.classList.remove('kna-sa','kna-sb');if(s)f.classList.add('kna-s'+s)}
+function ld(){if(!v.getAttribute('src'))v.src=v.getAttribute('data-src')}
+function pl(){if(off||!vis||hold||document.hidden||v.error||!v.paused)return;ld();v.muted=true;var p=v.play();p&&p.catch&&p.catch(function(){})}
+v.addEventListener('playing',function(){f.classList.add('on')});v.addEventListener('seeked',function(){if(hold)f.classList.add('on')});v.addEventListener('timeupdate',function(){if(!hold&&!v.paused)st(v.currentTime<t[2]?'a':'b')});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){vis=x[x.length-1].isIntersecting;vis?pl():v.pause()},{threshold:.2}).observe(f);else{vis=1;pl()}
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,pl)});['pageshow','focus','scroll','touchend'].forEach(function(x){addEventListener(x,pl,{passive:true})});
+if(g){g.hidden=false;[].forEach.call(B,function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-s'),on=b.getAttribute('aria-pressed')!='true';[].forEach.call(B,function(x){x.setAttribute('aria-pressed','false')});
+if(on){hold=1;b.setAttribute('aria-pressed','true');st(s);v.preload='auto';ld();v.pause();var q=t[s=='a'?0:1],k=function(){try{v.currentTime=q}catch(e){}};v.readyState>0?k():v.addEventListener('loadedmetadata',k,{once:true})}
+else{hold=0;st('');pl()}})})}})}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script>
   </div>
 </section>
 
@@ -1051,7 +1066,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
   <div class="wrap">
     <h2>Текущие параметры: как отличить норму от отклонения</h2>
     <p>Код показывает, где система заметила отклонение, а текущие параметры — как оно выглядит в движении. На уроках учатся читать обороты, температуру охлаждающей жидкости, напряжение сети и коррекции смеси на исправной машине, чтобы потом узнавать отклонение с первого взгляда.</p>
-    <div class="kn kn-v" role="img" aria-label="Текущие параметры датчиков: на экране в реальном времени меняются обороты, температура и напряжение"><img src="/assets/video/usluga-vn_param.webp?v=e6ca50" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/usluga-vn_param.mp4?v=ce1012"></video></div><p class="kn-t">Текущие параметры: обороты, температура, напряжение</p>
+    <div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Датчик расхода воздуха в патрубке: от грязи показание падает с 3,4 до 1,9, после чистки снова 3,4"><img src="/assets/video/vnutri-dmrv_zamer.webp?v=e19617" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dmrv_zamer.mp4?v=12924a"></video></div><p class="kn-t kna-t">Текущие параметры: обороты, температура, напряжение</p></div>
     <p>Дома это можно потренировать без риска: запишите значения на холодном и на прогретом моторе, на холостых и при небольшом росте оборотов, а потом сравните. Такие записи становятся основой для разбора неисправностей на практике.</p>
   </div>
 </section>
@@ -1225,7 +1240,7 @@ var q=$('#kc-quiz');if(q){
   </div>
 </div>
 
-<script src="/assets/app.js?v=58f695ed" defer></script>
+<script src="/assets/app.js?v=efe886c5" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=ec0b0678" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
