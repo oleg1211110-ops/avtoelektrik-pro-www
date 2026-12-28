@@ -29,6 +29,7 @@ function init(el){
   }
   function start(){
     var V=D.test.varianty,i;do{i=Math.floor(Math.random()*V.length)}while(V.length>1&&V[i]===fault);
+    if(el.mrVybor)i=el.mrVybor(V,i);                          /* 27.12: страница симулятора сама выбирает, какую поломку спрятать */
     fault=V[i];seen={};n=0;A('[data-p]').forEach(function(b){b.classList.remove('sel','byl')});
     A('[data-v]').forEach(function(b){b.className='mr-v';b.disabled=false});
     Q('.mr-snova').hidden=true;

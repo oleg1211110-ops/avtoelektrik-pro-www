@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=58f695ed">
-<script>document.documentElement.classList.add('js');try{var c=navigator.connection||{};if(sessionStorage.getItem('aepSplash')||c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3)document.documentElement.classList.add('splash-seen');}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var c=navigator.connection||{};if(sessionStorage.getItem('aepSplash')||c.saveData||/2g|3g/.test(c.effectiveType||'')||navigator.deviceMemory<=3)document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Toyota Land Cruiser 100 — рывки двигателя, ошибки 19 и 14</title>
 <meta name="description" content="Выездная диагностика Toyota Land Cruiser 100 2003 года. Дизельный двигатель периодически дёргается, загорается Check Engine. Обнаружены ошибки 19(2) и 14(4).">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/l65eaolh41-toyota-land-cruiser-100-rivki-dvigatelya">
@@ -680,7 +680,7 @@ details[open]::details-content{block-size:auto}
   var sp=document.getElementById('aep-splash'); if(!sp) return;
   var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
   var seen=false; try{seen=!!sessionStorage.getItem('aepSplash');}catch(e){}
-  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3||performance.now()>700;}catch(e){}
+  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||navigator.deviceMemory<=3||performance.now()>700;}catch(e){}
   if(seen||reduce||slow){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
   try{sessionStorage.setItem('aepSplash','1');}catch(e){}
   var q=function(s){return [].slice.call(sp.querySelectorAll(s));},sch=q('.aep-sch')[0],im=q('.aep-im'),lm=q('.aep-lm'),tr=q('.aep-tr'),nd=q('.aep-nd'),

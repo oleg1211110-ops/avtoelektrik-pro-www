@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=58f695ed">
-<script>document.documentElement.classList.add('js');try{var c=navigator.connection||{};if(sessionStorage.getItem('aepSplash')||c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3)document.documentElement.classList.add('splash-seen');}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var c=navigator.connection||{};if(sessionStorage.getItem('aepSplash')||c.saveData||/2g|3g/.test(c.effectiveType||'')||navigator.deviceMemory<=3)document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Toyota RAV4 2005 — ошибка P0125, скачет температура</title>
 <meta name="description" content="Компьютерная диагностика Toyota RAV4 2005 года, американская версия. Владелец пожаловался на нестабильные показания температуры охлаждающей жидкости.">
 <link rel="canonical" href="https://avtoelektrik-pro.kz/novosti-i-rekomendatsii/x87gud3rr1-toyota-rav4-2005-oshibka-p0125">
@@ -680,7 +680,7 @@ details[open]::details-content{block-size:auto}
   var sp=document.getElementById('aep-splash'); if(!sp) return;
   var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}
   var seen=false; try{seen=!!sessionStorage.getItem('aepSplash');}catch(e){}
-  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||c.rtt>=150||navigator.deviceMemory<=3||performance.now()>700;}catch(e){}
+  var slow=false; try{var c=navigator.connection||{};slow=c.saveData||/2g|3g/.test(c.effectiveType||'')||navigator.deviceMemory<=3||performance.now()>700;}catch(e){}
   if(seen||reduce||slow){ if(sp.parentNode)sp.parentNode.removeChild(sp); return; }
   try{sessionStorage.setItem('aepSplash','1');}catch(e){}
   var q=function(s){return [].slice.call(sp.querySelectorAll(s));},sch=q('.aep-sch')[0],im=q('.aep-im'),lm=q('.aep-lm'),tr=q('.aep-tr'),nd=q('.aep-nd'),
@@ -916,7 +916,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading">🧊 P0125 и P0128 — родственники</h2>
 
-<p>Рядом с P0125 часто стоит P0128 — температура ниже порога открытия термостата. Оба кода значат, что мотор работает слишком холодным, и проверка у них почти одинаковая: уровень, термостат, датчик температуры и его фишка.</p>
+<p>Рядом с P0125 часто стоит P0128 — температура ниже порога открытия термостата. Оба кода значат, что мотор работает слишком холодным, и проверка у них почти одинаковая: уровень, термостат, датчик температуры и его фишка. Термостат можно проверить руками, ничего не снимая: <a href="/novosti-i-rekomendatsii/t9rmst4t31-kak-ponyat-chto-termostat-neispraven-kak-proverit">как понять, что он застрял</a>.</p>
 
 <p>А P0171 и P0420 на этой машине — отдельная история: бедная смесь и катализатор. Катализатор по одному коду P0420 не меняйте — сначала смесь, <a href="/proverka-podsosa-vozduha">подсос воздуха</a> и топливные коррекции. Как проверить датчик самому — <a href="/novosti-i-rekomendatsii/jf3hrj85z1-kak-proverit-datchik-temperaturi-ohlazhd">проверка датчика температуры охлаждающей жидкости</a>.</p>
 
