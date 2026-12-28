@@ -5,7 +5,7 @@ var WA=(window.__SITE_WA||'77011211110'), TEL=(window.__SITE_TEL||'+77011211110'
 var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 function $(s,r){return (r||document).querySelector(s);}
 function $all(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
-function wa(text){return 'https://wa.me/'+WA+(text?'?text='+encodeURIComponent(text):'');}
+function wa(text){if(window.__SITE_WA&&text)text=text.replace('Здравствуйте, Олег!','Здравствуйте!');return 'https://wa.me/'+WA+(text?'?text='+encodeURIComponent(text):'');}
 
 /* Google Ads — конверсия «Заявка с сайта» (метка из кабинета Олега).
    Шлём ТОЛЬКО на сильные действия, которые автоматика Google сама НЕ считает: отправку формы,
@@ -173,7 +173,7 @@ $all('.diag').forEach(function(d){
     var k=sel.value, t=data[k];
     if(!t){out.innerHTML='';out.style.display='none';return;}
     out.innerHTML='<div class="card" style="margin-top:12px"><b>Что можно проверить самому:</b><div class="prose" style="margin-top:8px">'+t+'</div>'+
-      '<div class="cta" style="margin-top:14px"><a class="btn wa" href="'+wa('Здравствуйте, Олег! '+ (sel.options[sel.selectedIndex].text) +' — не помогло, нужна помощь.')+'">Не помогло — написать Олегу</a>'+
+      '<div class="cta" style="margin-top:14px"><a class="btn wa" href="'+wa('Здравствуйте, Олег! '+ (sel.options[sel.selectedIndex].text) +' — не помогло, нужна помощь.')+'">'+(window.__SITE_WA?'Не помогло — написать мастеру':'Не помогло — написать Олегу')+'</a>'+
       '<a class="btn ghost" href="tel:'+TEL+'">Позвонить</a></div></div>';
     out.style.display='block';
   });
@@ -191,7 +191,7 @@ $all('form.form').forEach(function(f){
     var name=(f.querySelector('[name=name]')||{}).value||'', phone=(f.querySelector('[name=phone]')||{}).value||'', msg=(f.querySelector('[name=msg]')||{}).value||'';
     var txt='Заявка с сайта:\nИмя: '+name+'\nТелефон: '+phone+(msg?('\nВопрос: '+msg):'');
     window.open(wa(txt),'_blank','noopener');
-    toast('Открываю WhatsApp — отправьте сообщение Олегу');
+    toast(window.__SITE_WA?'Открываю WhatsApp — отправьте сообщение мастеру':'Открываю WhatsApp — отправьте сообщение Олегу');
     f.reset();
   });
 });
@@ -507,9 +507,9 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 
   function waBtn(userText,title){
     var msg=RSI&&RSI.itog(userText,title)||'Здравствуйте, Олег! Пишу с сайта.\nВопрос: '+userText+(title?'\n(похоже на: '+title+')':'')+'\nМарка, год и мотор: \nПодскажите, пожалуйста.';
-    var a=document.createElement('a');
+    var a=document.createElement('a'),PM=!!window.__SITE_WA;if(PM)msg=msg.replace('Здравствуйте, Олег!','Здравствуйте!');
     a.className='pbot-wa';a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
-    a.target='_blank';a.rel='noopener';a.textContent='📲 Отправить Олегу в WhatsApp';
+    a.target='_blank';a.rel='noopener';a.textContent=PM?'📲 Отправить мастеру в WhatsApp':'📲 Отправить Олегу в WhatsApp';
     /* клик по этой wa.me-ссылке считает сама автоматика Google («клик WhatsApp») — свой fireLead не шлём, чтобы не задваивать */
     log.appendChild(a);toBottom();
   }
