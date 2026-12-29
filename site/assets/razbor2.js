@@ -45,7 +45,9 @@ function init(el){
   function fokus(m,w){gasi();okna(m,w);el.classList.add('fok');t1=setTimeout(function(){el.classList.remove('fok')},3700)}
 
   /* ---------- строка итога: было → стало ---------- */
-  function itog(z,p,c){Q('.m2-z').textContent=z;Q('.m2-i p').innerHTML=p;Q('.m2-i').className='m2-i '+(c||'')}
+  var chisto='';
+  function teZhe(){/* переключили, а слова и цифры прежние: говорим об этом, если влезает */var p=Q('.m2-i p'),i=Q('.m2-i'),h=p.innerHTML;p.innerHTML=h+(h?'. ':'')+'Показания те же';var a=i.firstElementChild.getBoundingClientRect(),b=i.getBoundingClientRect();if(a.top<b.top+2||a.bottom>b.bottom)p.innerHTML=h}
+  function itog(z,p,c){chisto=p;Q('.m2-z').textContent=z;Q('.m2-i p').innerHTML=p;Q('.m2-i').className='m2-i '+(c||'')}
   function chisla(r,do_){
     var o={};(r.pok||[]).forEach(function(x){o[x[0].toLowerCase()]=x[x.length-1].replace('✓','')});
     var h=(r.pok||[]).map(function(x,i){var im=i?x[0].charAt(0).toLowerCase()+x[0].slice(1):x[0],a=x.length>2?x[1]:do_[x[0].toLowerCase()],b=x[x.length-1],h=b.charAt(0)==='✓'?'h':0;b=b.replace('✓','');if(h&&x.length<3)a=null;if(!h&&x.length<3&&a===b)h='r';return im+' '+(a!=null&&a!==b?'<s>'+a+'</s> → ':'')+'<b'+(h?' class="'+h+'"':'')+'>'+b+'</b>'}).join(', ');
@@ -101,7 +103,7 @@ function init(el){
     if(d.a==='zakr'){obj(0,resh);return}
     if(d.a==='esche'||d.a==='isk'){zagadka();return}
     if(d.a==='vyhod'){var g=resh&&(D.test.var[fault[0]].m||fault[0]);vyhod();risuy();gasi();zeleno(g);obj(0);return}
-    if(d.c){S[d.c]=!S[d.c];risuy();gasi();if(osh!=='ok')mesto(tek.bm?null:osh);else mesto(tek.m);obj(0);return}
+    if(d.c){var t0=Q('.m2-z').textContent+chisto+OB;S[d.c]=!S[d.c];risuy();gasi();if(t0===Q('.m2-z').textContent+chisto+OB)teZhe();if(osh!=='ok')mesto(tek.bm?null:osh);else mesto(tek.m);obj(0);return}
     if(d.o){var st=osh;osh=d.o;
       if(osh==='ok'){nachalo();risuy();gasi();zeleno(st!=='ok'&&st)}
       else{var q=(D.me[osh]||{}).s;D.upr.forEach(function(u){S[u[0]]=q?!!q[u[0]]:true});risuy();mesto(osh);fokus(D.me[osh],tek.w)}
