@@ -799,7 +799,22 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <p>Документы по списку колледжей: аттестат, удостоверение личности, медицинская справка 075-У с флюорографией, фотографии 3×4. Перед подачей откройте свежую редакцию правил: сроки иногда сдвигают.</p>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">⚖️</span> Что колледж даёт, а чего не даст</h2>
+<style>.kna{margin:6px 0 16px}.kna-v{position:relative;width:100%;aspect-ratio:12/5;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#0b0f16;isolation:isolate}
+.kna-v img,.kna-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0;max-width:none}.kna-v video{opacity:0;transition:opacity .5s}.kna.on .kna-v video{opacity:1}
+.kna-b{display:flex;gap:8px;justify-content:center;margin:10px 0 0}.kna-b[hidden]{display:none}.kna-b button{font:inherit;font-size:14px;line-height:1.2;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ln);background:none;color:inherit;cursor:pointer}
+.kna-b button[aria-pressed=true]{background:#FFA500;border-color:#FFA500;color:#111;font-weight:700}.kna-t{margin:0!important;padding-top:8px!important;font-size:14px!important;line-height:1.5!important;color:var(--mut);text-align:center;overflow-wrap:anywhere}
+.kna-t span{transition:opacity .35s}.kna-sa .kna-2,.kna-sb .kna-1{opacity:.45}</style><div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="От одной точки расходятся три светящиеся дорожки: к учебному стенду, к машине на подъёмнике и к телефону, дальше все ведут к машине"><img src="/assets/video/vnutri-kf_puti.webp?v=e0e20f" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-kf_puti.mp4?v=6d5f74"></video></div><p class="kn-t kna-t">Дороги разные: стенд, подъёмник, урок в телефоне. Сходятся они у одной машины</p></div><script>(function(){if(window.__kna)return;window.__kna=1;var c=navigator.connection||{},off=c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(){[].forEach.call(document.querySelectorAll('.kna'),function(f){if(f.__k)return;f.__k=1;var v=f.querySelector('video'),t=f.getAttribute('data-t').split(',').map(Number),g=f.querySelector('.kna-b'),B=g?g.querySelectorAll('button'):[],hold=0,vis=0;
+function st(s){f.classList.remove('kna-sa','kna-sb');if(s)f.classList.add('kna-s'+s)}
+function ld(){if(!v.getAttribute('src'))v.src=v.getAttribute('data-src')}
+function pl(){if(off||!vis||hold||document.hidden||v.error||!v.paused)return;ld();v.muted=true;var p=v.play();p&&p.catch&&p.catch(function(){})}
+v.addEventListener('playing',function(){f.classList.add('on')});v.addEventListener('seeked',function(){if(hold)f.classList.add('on')});v.addEventListener('timeupdate',function(){if(!hold&&!v.paused)st(v.currentTime<t[2]?'a':'b')});
+if(window.IntersectionObserver)new IntersectionObserver(function(x){vis=x[x.length-1].isIntersecting;vis?pl():v.pause()},{threshold:.2}).observe(f);else{vis=1;pl()}
+['visibilitychange','prerenderingchange'].forEach(function(x){document.addEventListener(x,pl)});['pageshow','focus','scroll','touchend'].forEach(function(x){addEventListener(x,pl,{passive:true})});
+if(g){g.hidden=false;[].forEach.call(B,function(b){b.addEventListener('click',function(){var s=b.getAttribute('data-s'),on=b.getAttribute('aria-pressed')!='true';[].forEach.call(B,function(x){x.setAttribute('aria-pressed','false')});
+if(on){hold=1;b.setAttribute('aria-pressed','true');st(s);v.preload='auto';ld();v.pause();var q=t[s=='a'?0:1],k=function(){try{v.currentTime=q}catch(e){}};v.readyState>0?k():v.addEventListener('loadedmetadata',k,{once:true})}
+else{hold=0;st('');pl()}})})}})}
+function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventListener('load',d);setTimeout(go,2800)})()</script><h2 class="wp-block-heading"><span aria-hidden="true">⚖️</span> Что колледж даёт, а чего не даст</h2>
 
 <p>Колледж даёт то, чего не даст ни один онлайн-урок: диплом, расписание, мастера производственного обучения и людей, с которыми вы потом будете работать. Для парня или девушки после девятого класса это сильный вариант, особенно по госзаказу.</p>
 
@@ -847,7 +862,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <figure class="wp-block-table"><table><thead><tr><th>Кто вы</th><th>С чего начать</th></tr></thead><tbody><tr><td><strong>Заканчиваете 9 класс</strong></td><td>Колледж по квалификации электрика, а по вечерам — уроки, чтобы прийти на практику подготовленным</td></tr><tr><td><strong>После 11 класса</strong></td><td>Если нужен диплом — колледж, там короче на год; если диплом не нужен — курсы и место помощника на СТО</td></tr><tr><td><strong>Взрослый, меняете профессию</strong></td><td>Курсы вечерами, не бросая работу. Через пару месяцев станет ясно, ваше ли это</td></tr><tr><td><strong>Уже слесарь или моторист</strong></td><td>Сразу <a href="/kursy-avtodiagnostiki">автодиагностика</a>: мотор вы знаете, не хватает сканера и электрики</td></tr><tr><td><strong>Опытный автоэлектрик</strong></td><td>Следующая ступень — <a href="/kursy-remonta-ebu">ремонт блоков управления</a></td></tr></tbody></table></figure>
 
-<h2 class="wp-block-heading"><span aria-hidden="true">🚧</span> На чём чаще спотыкаются</h2>
+<div class="kna" data-t="0.4,4,2"><div class="kna-v" role="img" aria-label="Светлый бокс: грузовой тягач, прозрачная легковая со светящейся проводкой и кроссовер, к которому подключён сканер"><img src="/assets/video/vnutri-kf_klass.webp?v=ed86ad" alt="" width="960" height="400" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-kf_klass.mp4?v=2ea366"></video></div><p class="kn-t kna-t">Грузовик, легковая, проводка, сканер: всё сразу не освоить. Сначала основа</p></div><h2 class="wp-block-heading"><span aria-hidden="true">🚧</span> На чём чаще спотыкаются</h2>
 
 <ul class="wp-block-list">
 <li><strong>Начинают со сканера.</strong> Прибор купили, коды читают, а что делать дальше — непонятно. Сканер показывает, где искать, но ищут всё равно мультиметром.</li>
