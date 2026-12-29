@@ -47,13 +47,13 @@ function init(el){
   /* ---------- строка итога: было → стало ---------- */
   function itog(z,p,c){Q('.m2-z').textContent=z;Q('.m2-i p').innerHTML=p;Q('.m2-i').className='m2-i '+(c||'')}
   function chisla(r,do_){
-    var o={};(r.pok||[]).forEach(function(x){o[x[0].toLowerCase()]=x[x.length-1]});
-    var h=(r.pok||[]).map(function(x,i){var im=i?x[0].charAt(0).toLowerCase()+x[0].slice(1):x[0],a=x.length>2?x[1]:do_[x[0].toLowerCase()],b=x[x.length-1];return im+' '+(a!=null&&a!==b?'<s>'+a+'</s> → ':'')+'<b>'+b+'</b>'}).join(', ');
+    var o={};(r.pok||[]).forEach(function(x){o[x[0].toLowerCase()]=x[x.length-1].replace('✓','')});
+    var h=(r.pok||[]).map(function(x,i){var im=i?x[0].charAt(0).toLowerCase()+x[0].slice(1):x[0],a=x.length>2?x[1]:do_[x[0].toLowerCase()],b=x[x.length-1],h=b.charAt(0)==='✓'?'h':0;b=b.replace('✓','');if(h&&x.length<3)a=null;if(!h&&x.length<3&&a===b)h='r';return im+' '+(a!=null&&a!==b?'<s>'+a+'</s> → ':'')+'<b'+(h?' class="'+h+'"':'')+'>'+b+'</b>'}).join(', ');
     return [h+(r.d?(h?'. ':'')+r.d:''),o]}
   function poc(r){return (r.o||[['',r.txt||'']]).map(function(x){return '<p>'+(x[0]?'<b>'+x[0]+':</b> ':'')+x[1]+'</p>'}).join('')}
   var OB='';
   function obj(b,dop){var e=Q('.m2-o');b=b||SHIR.matches;Q('.m2-p').setAttribute('aria-expanded',!!b);
-    e.innerHTML=OB+'<div>'+(dop?'<button type="button" class="gl" data-a="esche">Другая поломка</button>':'')+'<button type="button" data-a="zakr">Закрыть</button></div>';e.hidden=!b;e.scrollTop=0}
+    e.innerHTML=OB+'<div>'+(dop?'<button type="button" class="gl" data-a="esche">Другая поломка</button>':'')+'<button type="button" data-a="zakr">'+(test&&!resh&&!n&&el.m2Nach?'К замерам':'Закрыть')+'</button></div>';e.hidden=!b;e.scrollTop=0}
 
   /* ---------- перерисовать ---------- */
   function risuy(kak){
@@ -71,15 +71,16 @@ function init(el){
     gasi();mesto(null);var t=D.test;kartinka({svet:t.svet,mig:t.mig,ef:t.ef,tok:t.tok,lp:t.lp,pb:{}});birki(null);
     itog('Что неисправно?',t.zad,'nado');
     OB='<p>'+t.zadacha+'</p><p><b>Норма.</b> '+t.tochki.map(function(x){return x[1].charAt(0).toUpperCase()+x[1].slice(1)+': '+x[3]}).join('; ')+'.</p>';
-    Q('.m2-p').innerHTML='Как искать\u00a0▾';obj(0)}
+    Q('.m2-p').innerHTML='Как искать\u00a0▾';
+    if(el.m2Nach)OB=el.m2Nach(fault)+(SHIR.matches?OB:'');obj(!!el.m2Nach)}      /* симулятор: сначала жалоба клиента */
   function zamer(b){
-    var p=b.dataset.p,t=D.test.tochki.filter(function(x){return x[0]===p})[0],v=fault[2][p],k=(D.test.kadry[p]||{}),q=k[fault[0]]||k['*']||{};
+    var p=b.dataset.p,t=D.test.tochki.filter(function(x){return x[0]===p})[0],v=fault[2][p],k=(D.test.kadry[p]||{}),q=k[fault[0]]||k['*']||{},pre=D.test.odin?D.test:tek;
     A('[data-p]').forEach(function(x){x.classList.toggle('sel',x===b)});b.classList.add('byl');if(!seen[p]){seen[p]=1;n++}
-    var r={},x;['svet','pb'].forEach(function(z){r[z]={};for(x in tek[z]||{})r[z][x]=tek[z][x];for(x in q[z]||{})r[z][x]=q[z][x]});
-    ['tok','zhar','tepl','net','mig','ef'].forEach(function(z){r[z]=(tek[z]||[]).concat(q[z]||[])});r.lp=q.lp||tek.lp;kartinka(r);
+    var r={},x;['svet','pb'].forEach(function(z){r[z]={};for(x in pre[z]||{})r[z][x]=pre[z][x];for(x in q[z]||{})r[z][x]=q[z][x]});
+    ['tok','zhar','tepl','net','mig','ef'].forEach(function(z){r[z]=(pre[z]||[]).concat(q[z]||[])});r.lp=q.lp||tek.lp;kartinka(r);
     var l=Q('[data-tl="'+p+'"]');if(l){l.textContent=q.b||v;l.classList.add('on');kraj()}
     itog(t[1].charAt(0).toUpperCase()+t[1].slice(1),'<b>'+v+'</b>. Норма: '+t[3],'nado');
-    OB='<p><b>'+t[1].charAt(0).toUpperCase()+t[1].slice(1)+':</b> '+t[2]+'</p><p><b>Норма:</b> '+t[3]+'</p><p>Проверьте другие точки и выберите, что неисправно.</p>';obj(0)}
+    OB='<p><b>'+t[1].charAt(0).toUpperCase()+t[1].slice(1)+':</b> '+t[2]+'</p>'+(el.m2Nach?'':'<p>Проверьте другие точки и выберите, что неисправно.</p>');obj(0)}
   function otvet(b){
     if(!n){itog('Сначала замерьте','Нажмите на точку на картинке','nado');return}
     var v=b.dataset.v;
@@ -87,7 +88,7 @@ function init(el){
     b.classList.add('da');A('[data-v]').forEach(function(x){x.disabled=true});once('razbor_nashel');resh=true;el.classList.add('resh');
     var r=D.test.var[v],k=r;if(r.k){var z=rule.apply(null,(function(){var o='ok',s={};D.upr.forEach(function(u){s[u[0]]=false});r.k.split(' ').forEach(function(t){if(t in s)s[t]=true;else o=t});return [o,s]})());k={};for(var x in z)k[x]=z[x];for(x in r)if('kmzt'.indexOf(x)<0)k[x]=r[x]}
     kartinka(k);birki(k.b);A('[data-tl]').forEach(function(l){l.classList.remove('on')});mesto(r.m||v);fokus(D.me[r.m||v],k.w);
-    itog('Верно: '+r.z,chisla(k,chisla(rule('ok',nach()),{})[1])[0],'plo');OB='<p><b>Верно.</b> '+(r.t||fault[3])+'</p><p>Замеров понадобилось: '+n+'.</p>';Q('.m2-p').innerHTML='Почему так\u00a0▾';obj(1,1)}
+    itog('Верно: '+r.z,chisla(k,chisla(rule('ok',nach()),{})[1])[0],'plo');OB=el.m2Otvet?el.m2Otvet(fault,n):'<p><b>Верно.</b> '+(r.t||fault[3])+'</p><p>Замеров понадобилось: '+n+'.</p>';Q('.m2-p').innerHTML='Почему так\u00a0▾';obj(1,1)}
   function nach(){var s={};D.upr.forEach(function(u){s[u[0]]=!!u[1]});return s}
   function vyhod(){test=resh=false;fault=null;osh='ok';nachalo();A('[data-tl]').forEach(function(l){l.classList.remove('on')})}
 
@@ -107,6 +108,8 @@ function init(el){
       obj(0);return}
     if(d.p&&fault&&!resh){zamer(b);return}
     if(d.v&&fault&&!resh)otvet(b)});
+  /* телефон: кнопки ушли под нижнюю панель или картинка за край — ставим машину к верху экрана */
+  el.addEventListener('click',function(e){if(SHIR.matches||!e.target.closest('.m2-ek'))return;var p=document.querySelector('.mbar'),v=Q('.m2-v').getBoundingClientRect(),n=p&&p.offsetHeight?p.getBoundingClientRect().top:innerHeight,s=parseFloat(el.style.getPropertyValue('--sh'))||0;if(v.top<s-2||Q('.m2-u').getBoundingClientRect().bottom>n+1&&v.top>s+2)scrollBy({top:v.top-s,behavior:TIHO?'auto':'smooth'})});
   function zeleno(f){if(!f){mesto(null);return}mesto(f,1);t2=setTimeout(function(){mesto(null)},2600)}
   var k=0;setInterval(function(){if(!el.classList.contains('viden')||TIHO)return;var sk=A('[data-pb]').filter(function(g){return (PR[g.dataset.pb]||0).length});if(sk.length){k++;sk.forEach(function(g){strel(g,PR[g.dataset.pb],k)})}},1300);
   if(OCH.length)setInterval(function(){if(TIHO||!el.classList.contains('viden')||!est(tek.mig,D.och[0]))return;k++;var m=2*(OCH.length-1),i=k%m;if(i>=OCH.length)i=m-i;OCH.forEach(function(x,j){x.style.opacity=j===i?1:0})},175);
