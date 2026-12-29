@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=0506dce4">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" as="script" href="/assets/app.js?v=055ea4e1">
 <script>document.documentElement.classList.add('js');try{var c=navigator.connection||{};if(sessionStorage.getItem('aepSplash')||c.saveData||/2g|3g/.test(c.effectiveType||'')||navigator.deviceMemory<=3)document.documentElement.classList.add('splash-seen');}catch(e){}</script>
 <title>Ошибки CAN-шины — виды CAN-линий и правильное сопротивление сети</title>
 <meta name="description" content="Какие бывают CAN-шины в автомобиле, как работает CAN-сеть, какое сопротивление считается нормой и почему появляются ошибки связи между блоками управления.">
@@ -963,7 +963,7 @@ function d(){setTimeout(go,900)}document.readyState=='complete'?d():addEventList
 
 <h2 class="wp-block-heading"><span aria-hidden="true">🔎</span> Как найти участок с неисправностью по шагам</h2><div class="kn kn-v" role="img" aria-label="Разъём фары: контакты почистили, ходовые огни горят ровно"><img src="/assets/video/vnutri-dho_razem.webp" alt="" width="1152" height="480" loading="lazy" decoding="async"><video muted loop playsinline disablepictureinpicture preload="none" tabindex="-1" data-src="/assets/video/vnutri-dho_razem.mp4"></video></div><p class="kn-t">Было: контакты в разъёме окислились, контакта нет. Стало: почистили, контакт есть</p>
 
-<p>Сначала снимите питание: выключите зажигание, подождите несколько минут, чтобы блоки уснули (на части машин — до 15–20 минут). Измерьте сопротивление между контактами диагностического разъёма: CAN-H (обычно контакт 6) и CAN-L (контакт 14).</p>
+<p>Сначала снимите питание: выключите зажигание, подождите несколько минут, чтобы блоки перешли в режим сна (на части машин — до 15–20 минут). Измерьте сопротивление между контактами диагностического разъёма: CAN-H (обычно контакт 6) и CAN-L (контакт 14).</p>
 
 <p>Дальше действуем так<br>🔹 60 Ом — шина целая, два «терминатора» по 120 Ом в норме; смотрите уже программные ошибки и питание блоков;<br>🔹 около 120 Ом — выпал один из двух терминаторов: чаще всего отключился блок с резистором или обрыв ветки;<br>🔹 около 0–10 Ом — короткое замыкание между H и L или на массу: ищем перетёртый жгут, влагу, повреждённый блок;<br>🔹 бесконечность — обрыв шины или не подключён разъём.<br>Чтобы выявить неисправный блок, отключайте блоки по одному (на машине с обесточенной шиной) и смотрите, когда сопротивление придёт в норму. Подушки безопасности и блоки с пиропатронами без инструкции не отключайте.</p>
 
@@ -1318,7 +1318,7 @@ button.mini.pbot-open{font:inherit;width:100%;text-align:left;cursor:pointer;-we
   </div>
 </div>
 
-<script src="/assets/app.js?v=0506dce4" defer></script>
+<script src="/assets/app.js?v=055ea4e1" defer></script>
 <script src="/assets/calls.js?v=2e8a2d48" defer></script>
 <script src="/assets/share.js?v=ec0b0678" defer></script>
 <script src="/assets/details.js?v=a0ccd5d8" defer></script>
