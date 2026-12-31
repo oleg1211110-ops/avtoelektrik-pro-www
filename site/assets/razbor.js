@@ -44,7 +44,7 @@ function init(el){
     else if(d.m){mode=d.m;draw();if(mode==='test')start()}
     else if(d.p&&fault){A('[data-p]').forEach(function(x){x.classList.toggle('sel',x===b)});b.classList.add('byl');if(!seen[d.p]){seen[d.p]=1;n++}
       var t=D.test.tochki.filter(function(x){return x[0]===d.p})[0],v=fault[2][d.p];
-      paint({svet:D.test.svet,ton:'',txt:t[2],pok:[['Прибор на точке «'+t[1]+'»',v],['Должно быть',t[3]]]})}
+      paint({svet:D.test.svet,ton:'',txt:t[2],pok:[['Точка «'+t[1]+'»',v],['Должно быть',t[3]]]})}
     else if(d.v&&fault){
       if(!n){Q('.mr-t').textContent='Сначала замерьте: нажмите на точку на машине.';return}
       if(d.v===fault[0]){b.classList.add('da');A('[data-v]').forEach(function(x){x.disabled=true});once('razbor_nashel');
