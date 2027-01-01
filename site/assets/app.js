@@ -789,7 +789,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     if(p.go){PALT=p.alt&&p.alt.length?{id:p.go,alt:p.alt}:null;if(!psTry(t,p.go))akAny(p.go,t,function(){addBot(FALLBACK);waBtn(t,null);});return true;}
     var o=p.ids.map(function(x){return [PBOT_POH.name(x),x];}).filter(function(x){return x[0];});if(!o.length)return false;
     addBot('Похоже на что-то из этого? Выберите. Не то — опишите другими словами: что происходит и после чего началось.');
-    var w=el('pbot-chips');pohBtns(w,o,t);log.appendChild(w);waBtn(t,null);return true;
+    var w=el('pbot-chips');pohBtns(w,o,t);log.appendChild(w);waBtn(t,null);if(!p.weak)neponZap(t);return true;
   }
   /* короткое уточнение («печка» → «всегда грела слабо») само по себе не жалоба: читаем вместе с прошлым вопросом */
   function pohDuo(t){
@@ -912,6 +912,22 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   var PRICE=/(сколько\s*(стоит|будет|возьм|берет|берете)|(^|[^а-я])цен[аыуе]?(?![а-я])|стоимост|почем(?!у)|прайс|выезд|приед|вызвать)/;
   var FALLBACK='Понял вас. Опишите своими словами, что происходит и после чего началось — что недавно делали с машиной (ремонт, мойка, замена аккумулятора, сигнализация). Так подскажу, что проверить самому.\n\nЕсть код ошибки — просто напишите его. А можно сразу отправить вопрос Олегу — ответит лично.';
   var HEXQ=false;
+  /* Не понял вопрос (Олег 29.12.2026: «в автомате проверяй каждый день непонятные для приложения вопросы») — текст уходит на наш сервер «Мастера рядом»,
+     как из приложения: телефон, VIN, госномер и почта закрыты, имени нет. Наши проверочные браузеры (webdriver) не пишут. Вечером вопрос разбирается. */
+  var NEPB={};
+  function nepon(t){
+    if(!EAP||navigator.webdriver)return '';
+    var q=String(t||'').replace(/(^|[^a-z0-9])[a-hj-npr-z0-9]{17}(?![a-z0-9])/gi,'$1[VIN]').replace(/(^|[^a-z0-9])\d{3}\s?[a-z]{2,3}\s?\d{2}(?![a-z0-9])/gi,'$1[госномер]').replace(/\+?\d[\d\s\-()]{8,}\d/g,'[номер]').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g,'[почта]').replace(/\s+/g,' ').trim().slice(0,300);
+    if(!/[a-zа-яёәғқңөұүһі]{3}/i.test(q.replace(/\[[^\]]*\]/g,'')))return '';
+    var k=q.toLowerCase();if(NEPB[k])return '';NEPB[k]=1;
+    var l=/[әғқңөұүһі]/i.test(q)?'kk':/[а-яё]/i.test(q)?'ru':'en';
+    try{fetch('https://mastera.avtoelektrikpro-apps.workers.dev/api/log',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({items:[{kind:'unclear',why:'not_understood',text:q,lang:l,ctx:{why:'not_understood',platform:'site',page:location.pathname.slice(0,100)}}]}),keepalive:true}).catch(function(){});}catch(e){return '';}
+    return l;
+  }
+  function neponZap(t){   /* записали — говорим об этом одной мелкой строкой, на языке вопроса */
+    var l=nepon(t);if(!l)return;var d=el('pbot-zap');d.style.cssText='font-size:12.5px;line-height:1.35;color:var(--mut,#9aa3ad);margin:-2px 6px 2px';
+    d.textContent={ru:'Вопрос записал без имени и телефона, чтобы научиться на него отвечать.',kk:'Сұрағыңызды аты-жөніңізсіз және телефоныңызсыз жазып алдым: оған жауап беруді үйренемін.',en:'I saved this question without your name or phone number, so I can learn to answer it.'}[l];log.appendChild(d);
+  }
   /* «Рассказ» (25.12.2026): живой человек пишет историю — что меняли, что прошло, что беспокоит сейчас, — и бывает, что слова спорят с нажатой кнопкой.
      Разбор — assets/pbot/rz.js (tools/pomoshnik_rasskaz.js, один на сайт и приложение), грузится, когда открыли помощник. Не загрузился за 4 секунды —
      отвечаем по-старому. */
@@ -970,7 +986,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
     else if(m){if(RSI&&RSI.vhod('t:'+m.t,t))return;addBot(m.a);lesBtn(m.u);psRow('',t,m.pg);waBtn(t,m.t);}
     else if(HEXQ){HEXQ=false;addBot('Это код ошибки со сканера? Какой блок и что написано рядом с ним? Пришлите текст расшифровки целиком — Launch пишет её по-русски, — тогда разберу.');waBtn(t,null);}
     else if(LASTID==='R_z_buy_choose'&&/\d/.test(t)){addBot('Записал. По году и пробегу не скажу, хороша ли именно эта машина: это покажут холодный пуск, коробка и сканирование всех блоков. Дальше — проверка по шагам, прямо у машины.');akAny('R_buy',t);}   /* выбирают машину (25.12): год и пробег — ответ на нашу просьбу, а не поломка */
-    else if(!pohDuo(t)){addBot(FALLBACK);waBtn(t,null);}
+    else if(!pohDuo(t)){addBot(FALLBACK);waBtn(t,null);neponZap(t);}
   }
   function userSay(t,nb){t=(t||'').trim();if(!t)return;NAB=nb?1:0;addUser(t);if(nb&&log.lastElementChild)log.lastElementChild.yz=1;inp.value='';setTimeout(function(){respond(t);},260);}
 
