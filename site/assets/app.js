@@ -738,7 +738,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
      советы и шаги-вопросы приложения (src/app.html), собирает tools/pbot_app_kb.py. Человек остаётся на сайте; поверх базы —
      цены Олега, его номер и маршрут к нему. Скорость страницы: базы нет в app.js — правила грузятся, когда человек открыл
      помощник, совет — отдельным маленьким файлом только тот, что нужен по вопросу. Нет базы (клоны сайта) — AKV пустой. */
-  var AKV='540fda84', AK=null, AKP=null, AKC={};
+  var AKV='f6fc856a', AK=null, AKP=null, AKC={};
   function akLoad(){
     if(!AKV)return Promise.resolve(null);
     if(AKP)return AKP;
@@ -754,7 +754,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   for(var ao=0;ao<openers.length;ao++)openers[ao].addEventListener('click',function(){akLoad().then(function(){pohLoad('');});});
   /* «Похоже на это?» (25.12.2026): правила понимают не все живые слова. Тогда ищем самую похожую беду среди фраз, которые уже разобраны, — тем же расчётом,
      что в приложении (assets/pbot/poh.js + poh_<язык>.json). Не загрузилось за 4 секунды — отвечаем по-старому. */
-  var POHV='c92f9e5c',PQ=null,PJ={},PALT=null,LASTID='',LANGS={},PQT='',PQN='';
+  var POHV='b39968bf',PQ=null,PJ={},PALT=null,LASTID='',LANGS={},PQT='',PQN='';
   function pohJson(l){
     return PJ[l]=PJ[l]||fetch('/assets/pbot/poh_'+l+'.json?v='+POHV).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){PBOT_POH.load(d,l);PBOT_POH.warm(l);return 1;}).catch(function(){PJ[l]=null;return 0;});
   }
@@ -800,7 +800,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   }
   /* спросили по-казахски или по-английски — и ответ на том же языке (26.12.2026): переводы те же, что в приложении (tools/pomoshnik_yazyki.py), грузятся только тогда.
      «ABS», «check engine» латиницей пишут и по-русски — это ещё не английский. */
-  var NAB=0,YZV='d2462242',YZ=null,YZP=null,YZE=/(^|[^a-z])(the|my|an?|is|are|was|its?|i|you|not?|won.?t|doesn.?t|don.?t|can.?t|isn.?t|keeps?|when|after|while|how|why|what|where|with|and|but|to|on|in|at|of|for|from|does|has|have|need|car|truck|battery|dead|lights?|starts?|stalls?|noise|smell|smoke|leak|broken|working|change|fix|rough|idle|limp|theft|protection|dying|drain|jump|heater|windows?|doors?|coolant|transmission|alternator|brakes?|overheat[a-z]*|misfir[a-z]*|shak[a-z]*|vibrat[a-z]*|steering|heavy|warranty|prices?|blows?|voltage|volts|hours|mechanic|assistance|inspection|gearbox|clutch|slip[a-z]*|warm|hot|cold|weak)(?![a-z])/;
+  var NAB=0,YZV='e09c081f',YZ=null,YZP=null,YZE=/(^|[^a-z])(the|my|an?|is|are|was|its?|i|you|not?|won.?t|doesn.?t|don.?t|can.?t|isn.?t|keeps?|when|after|while|how|why|what|where|with|and|but|to|on|in|at|of|for|from|does|has|have|need|car|truck|battery|dead|lights?|starts?|stalls?|noise|smell|smoke|leak|broken|working|change|fix|rough|idle|limp|theft|protection|dying|drain|jump|heater|windows?|doors?|coolant|transmission|alternator|brakes?|overheat[a-z]*|misfir[a-z]*|shak[a-z]*|vibrat[a-z]*|steering|heavy|warranty|prices?|blows?|voltage|volts|hours|mechanic|assistance|inspection|gearbox|clutch|slip[a-z]*|warm|hot|cold|weak)(?![a-z])/;
   function yz(t){
     var n=norm(t),l=window.PBOT_POH&&PBOT_POH.lang(t)||(/[әғқңөұүһі]/.test(n)?'kk':!/[а-я]/.test(n)&&YZE.test(n)?'en':'');
     if(l==='en'&&!(/[a-z]{2,}[^a-z]+[a-z]{2,}/.test(n)&&YZE.test(n))&&!/^en/i.test(navigator.language||''))l='';
